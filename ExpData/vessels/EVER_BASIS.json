@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER BASIS",
-  "last_updated": "2026-11-25",
-  "total_records": 93,
+  "last_updated": "2026-11-29",
+  "total_records": 94,
   "records": [
+    {
+      "DUE_DATE": "2027/01/11",
+      "CLASS": "CR",
+      "DESCRIPTION": "CR - 1. It is recommended that the malfunctioning Ballast Water Treatment System (BWTS) be permanently repaired as soon as possible but not later than 11 January 2027 as per the Dispensation Application DOC. No. ES-2026-0765 dated 18/11/2026 granted by the Flag Administration.\n2. The Dispensation Application DOC. No. ES-2026-0765 shall be kept onboard at all times together with the International Ballast Water Management Certificate.",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/01/31",
       "CLASS": "NK",
@@ -558,7 +564,7 @@
     {
       "DUE_DATE": "2033/03/01",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Propeller Shaft Survey which applies M1, M2 with maximum intervals of 15 years C (M1/M2)",
+      "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
       "CODE": "CB06"
     }
   ]

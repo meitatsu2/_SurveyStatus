@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER LYRIC",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 26,
   "records": [
     {
@@ -150,7 +150,7 @@
     {
       "DUE_DATE": "2040/05/08",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Propeller Shaft Survey which applies M1, M2 with maximum intervals of 15 years C (M1/M2)",
+      "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
       "CODE": "CB06"
     },
     {

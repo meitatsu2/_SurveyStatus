@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LEGEND",
-  "last_updated": "2026-11-25",
-  "total_records": 19,
+  "last_updated": "2026-11-29",
+  "total_records": 20,
   "records": [
     {
       "DUE_DATE": "2027/02/17",
@@ -79,6 +79,12 @@
       "DUE_DATE": "2027/04/06",
       "CLASS": "AB",
       "DESCRIPTION": "CMS - Stern Tube Lube Oil Pump NO.02 // MACHINERY > Stern Tube Lubricating Oil System > Stern Tube Lube Oil Pump NO.02",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/25",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - Elevator 4Remote",
       "CODE": ""
     },
     {

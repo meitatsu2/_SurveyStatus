@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER ARM",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 390,
   "records": [
     {
@@ -186,43 +186,43 @@
     {
       "DUE_DATE": "2027/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Cargo Gear Load Test\nSWL:0.9 tons at at Acc.A-Dk Fr.310(P)",
+      "DESCRIPTION": "Surv - Lifting Appliances Load Test\nSWL:0.9 tons at at Acc.A-Dk Fr.310(P)",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Cargo Gear Load Test\nSWL:0.9 tons at at Acc.A-Dk Fr.310(S)",
+      "DESCRIPTION": "Surv - Lifting Appliances Load Test\nSWL:0.9 tons at at Acc.A-Dk Fr.310(S)",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Cargo Gear Load Test\nSWL:4.0 tons at at Acc.C-Dk Fr.310(P)",
+      "DESCRIPTION": "Surv - Lifting Appliances Load Test\nSWL:4.0 tons at at Acc.C-Dk Fr.310(P)",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Cargo Gear Load Test\nSWL:4.0 tons at at Acc.C-Dk Fr.310(S)",
+      "DESCRIPTION": "Surv - Lifting Appliances Load Test\nSWL:4.0 tons at at Acc.C-Dk Fr.310(S)",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Cargo Gear Load Test\nSWL:13.0 tons at at E/R Fr.47~82(P)",
+      "DESCRIPTION": "Surv - Lifting Appliances Load Test\nSWL:13.0 tons at at E/R Fr.47~82(P)",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Cargo Gear Load Test\nSWL:13.0 tons at at E/R Fr.47~82(S)",
+      "DESCRIPTION": "Surv - Lifting Appliances Load Test\nSWL:13.0 tons at at E/R Fr.47~82(S)",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Cargo Gear Load Test\nSWL:13.0 tons at at E/Casing B-Dk Fr.65",
+      "DESCRIPTION": "Surv - Lifting Appliances Load Test\nSWL:13.0 tons at at E/Casing B-Dk Fr.65",
       "CODE": ""
     },
     {
@@ -2340,7 +2340,7 @@
     {
       "DUE_DATE": "2037/03/09",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Propeller Shaft Survey which applies M1, M2 with maximum intervals of 15 years C (M1/M2)",
+      "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
       "CODE": "CB06"
     }
   ]

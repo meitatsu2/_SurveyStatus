@@ -1,74 +1,8 @@
 {
   "vessel_name": "EVER ELITE",
-  "last_updated": "2026-11-25",
-  "total_records": 155,
+  "last_updated": "2026-11-29",
+  "total_records": 144,
   "records": [
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Automation Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Ballast Water Management Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Carriage of Dangerous Goods Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Hull Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual IAPP Annex VI Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual IOPP Annex I Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Load Line Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Machinery Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Safety Construction Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Safety Equipment Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Periodical Safety Radio Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2027/02/28",
       "CLASS": "AB",
@@ -156,13 +90,13 @@
     {
       "DUE_DATE": "2027/02/28",
       "CLASS": "AB",
-      "DESCRIPTION": "CMS - Cable // MACHINERY > Emergency Power Distribution System > Cable",
+      "DESCRIPTION": "CMS - Cable // MACHINERY > Main Power Distribution System > Cable",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/02/28",
       "CLASS": "AB",
-      "DESCRIPTION": "CMS - Cable // MACHINERY > Main Power Distribution System > Cable",
+      "DESCRIPTION": "CMS - Cable // MACHINERY > Emergency Power Distribution System > Cable",
       "CODE": ""
     },
     {

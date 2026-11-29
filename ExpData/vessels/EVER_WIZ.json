@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER WIZ",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 25,
   "records": [
     {
@@ -126,7 +126,7 @@
     {
       "DUE_DATE": "2029/11/20",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 1RemoteIn Progress",
+      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 1Remote",
       "CODE": "CB03"
     },
     {

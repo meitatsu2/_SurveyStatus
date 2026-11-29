@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER EMIT",
-  "last_updated": "2026-11-25",
-  "total_records": 6,
+  "last_updated": "2026-11-29",
+  "total_records": 9,
   "records": [
+    {
+      "DUE_DATE": "2027/01/25",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Ballast Water Management CertificateECC",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2029/06/15",
       "CLASS": "AB",
@@ -38,6 +44,18 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Propeller Shaft",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : It was reported by vessel's management that the remote-control panel of BWMS in deck office suddenly appears an alarm which the panel disconnected from PLC. And this alarm made the panel out of use. Chief officer tried the main panel in 4th deck in engine casing; it also shows the same alarm. This situation caused the panel can’t acknowledge the alarm of BWTS, then the BWMS is not allowed us to operate ballast or de-ballast.  Follow items were confirmed by Master,\n• All crew are made aware of the defective BWMS\n• The ballast water management officer shall ensure that the ballast water management is done as per the BWMP onboard, and the “contingency measures” according to IMO BWM.2/Circ.62 on “Guidance on contingency measures under the BWM Convention”, and meet the D1 discharge standard; \n• Port states will notify of the inoperable BWTS prior to each port arrival during the deficiency period\n• Risk assessment was carried out with risk control measures\nAs per Singapore SHIPPING CIRCULAR NO. 10 OF 2025, the survey performed by ABS data-enabled verification platform based on information provided by the owner and Vessel master, Short Term International Ballast Water Management Certificate valid until 25 January 2027 was issued pending repairing of malfunctioned BWMS\nFollow documents, photos provided by Master was reviewed and found satisfactory.\n1. Master's attestation\n2. Master's statement for defective BWMS\n3. Risk assessment\n4. Shipboard Meeting record for Malfunctioned BWMS\n5. Photos for error Alarm for BWMS\n6. Copy of Entries made in the Ballast Water Record Book (BWRB) about the defect",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Record Only Comment : Additional Class Notation \"BWT\" was temporarily dropped at this time due to malfunctioned Ballast Water Management System.  BWT system control panel shows an alarm which the panel disconnects from PLC, and this alarm causes inability to start system.\n\" BWT\" notation maybe cloud be reinstated upon completion repairing and testing of malfunctioned Ballast Water Management System, the attending Surveyor is to contact the responsible ACS prior to attendance for guidance.",
+      "CODE": "CA19"
     }
   ]
 }

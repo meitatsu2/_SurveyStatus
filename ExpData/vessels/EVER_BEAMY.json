@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER BEAMY",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 24,
   "records": [
     {
@@ -144,7 +144,7 @@
     {
       "DUE_DATE": "2033/06/07",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Propeller Shaft Survey which applies M1, M2 with maximum intervals of 15 years C (M1/M2)",
+      "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
       "CODE": "CB06"
     }
   ]

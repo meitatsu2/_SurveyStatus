@@ -1,12 +1,90 @@
 {
   "vessel_name": "EVER ECHO",
-  "last_updated": "2026-11-25",
-  "total_records": 7,
+  "last_updated": "2026-11-29",
+  "total_records": 20,
   "records": [
     {
       "DUE_DATE": "2027/02/26",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Automation Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Ballast Water Management Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Carriage of Dangerous Goods Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Hull Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual IAPP Annex VI Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual IOPP Annex I Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Load Line Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Machinery Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Safety Construction Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Safety Equipment Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - Elevator 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - NBLES 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Periodical Safety Radio Survey 1Remote",
       "CODE": ""
     },
     {

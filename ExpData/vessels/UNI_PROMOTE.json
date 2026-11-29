@@ -1,6 +1,6 @@
 {
   "vessel_name": "UNI-PROMOTE",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 35,
   "records": [
     {
@@ -210,7 +210,7 @@
     {
       "DUE_DATE": "2033/03/05",
       "CLASS": "CR",
-      "DESCRIPTION": "Surv - Propeller Shaft Survey which applies M1, M2 with maximum intervals of 15 years C (M1/M2)",
+      "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
       "CODE": "CB06"
     }
   ]

@@ -1,50 +1,8 @@
 {
   "vessel_name": "EVER LEADER",
-  "last_updated": "2026-11-25",
-  "total_records": 15,
+  "last_updated": "2026-11-29",
+  "total_records": 7,
   "records": [
-    {
-      "DUE_DATE": "2027/04/14",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Ballast Water Management Survey 4Remote",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/14",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Carriage of Dangerous Goods Survey 4Remote",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/14",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Hull Survey 4Remote",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/14",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual IOPP Annex I Survey 4Remote",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/14",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Load Line Survey 4Remote",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/14",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Machinery Survey 4Remote",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/14",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Safety Construction Survey 4Remote",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2027/10/24",
       "CLASS": "AB",
@@ -80,12 +38,6 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Tail Shaft",
       "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2099/12/31",
-      "CLASS": "AB",
-      "DESCRIPTION": "ABS Outstanding : The main engine No.1 top bracing end connection with ship structure was found fractured in way of welding seams with approx. 30mm of length.",
-      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2099/12/31",

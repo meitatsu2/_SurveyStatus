@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER SHINE",
-  "last_updated": "2026-11-25",
-  "total_records": 9,
+  "last_updated": "2026-11-29",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2026/12/31",
@@ -14,6 +14,12 @@
       "CLASS": "LR",
       "DESCRIPTION": "LR - Mooring winch no.2 out of operation",
       "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2027/05/27",
+      "CLASS": "LR",
+      "DESCRIPTION": "Surv - LAAC1 - LIFTING APPLIANCES ANNUAL\n*",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2027/09/27",

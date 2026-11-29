@@ -1,13 +1,25 @@
 {
   "vessel_name": "EVER MASS",
-  "last_updated": "2026-11-25",
-  "total_records": 3,
+  "last_updated": "2026-11-29",
+  "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2027/05/27",
       "CLASS": "LR",
       "DESCRIPTION": "Surv - BTMS - BOTTOM SURVEY",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/05/27",
+      "CLASS": "LR",
+      "DESCRIPTION": "Surv - ABS1 - AUXILIARY BOILER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/27",
+      "CLASS": "LR",
+      "DESCRIPTION": "Surv - ABS2 - AUXILIARY BOILER",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2029/05/27",

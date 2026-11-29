@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER LAUREL",
-  "last_updated": "2026-11-25",
-  "total_records": 7,
+  "last_updated": "2026-11-29",
+  "total_records": 8,
   "records": [
+    {
+      "DUE_DATE": "2027/05/26",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 5Remote",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2027/09/17",
       "CLASS": "AB",
