@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BLOOM",
   "VSL_CODE": "BLOM",
-  "last_updated": "2026-11-25",
-  "total_records": 8,
+  "last_updated": "2026-11-29",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2027/01/26",
@@ -67,6 +67,22 @@
       "SCHEDULE_DATE": "2027/01/10",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計202701施工"
+    },
+    {
+      "DUE_DATE": "2027/02/23",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/07/29",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "已安排2026/7/30 KSG 檢驗"
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CF07",
+      "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

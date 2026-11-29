@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PROBITY",
   "VSL_CODE": "PRBT",
-  "last_updated": "2026-11-25",
-  "total_records": 10,
+  "last_updated": "2026-11-29",
+  "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2026/12/07",
@@ -11,46 +11,6 @@
       "SCHEDULE_DATE": "2026/11/13",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "Please Update Record / Rearrange Work// 10月底前通知船上申請。"
-    },
-    {
-      "DUE_DATE": "2026/12/07",
-      "CODE": "CF10",
-      "NAME": "EEBD ANNUAL",
-      "SCHEDULE_DATE": "2026/11/13",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 10月底前通知船上申請。"
-    },
-    {
-      "DUE_DATE": "2026/12/07",
-      "CODE": "CF14",
-      "NAME": "P.F.E. CO2 ANNUAL",
-      "SCHEDULE_DATE": "2026/11/13",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 10月底前通知船上申請。"
-    },
-    {
-      "DUE_DATE": "2026/12/07",
-      "CODE": "CF16",
-      "NAME": "P.F.E. FOAM ANNUAL",
-      "SCHEDULE_DATE": "2026/11/13",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 10月底前通知船上申請。"
-    },
-    {
-      "DUE_DATE": "2026/12/07",
-      "CODE": "CF18",
-      "NAME": "P.F.E. DP ANNUAL",
-      "SCHEDULE_DATE": "2026/11/13",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 10月底前通知船上申請。"
-    },
-    {
-      "DUE_DATE": "2027/01/05",
-      "CODE": "CF11",
-      "NAME": "EEBD CYL. HYD. TEST",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/01/10",

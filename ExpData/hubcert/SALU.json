@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER SALUTE",
   "VSL_CODE": "SALU",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 2,
   "records": [
-    {
-      "DUE_DATE": "2026/11/28",
-      "CODE": "CB07",
-      "NAME": "C.M.S.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 已安排2026.11.22 TWKSG，ABS檢驗"
-    },
     {
       "DUE_DATE": "2027/02/14",
       "CODE": "CD01",
@@ -19,6 +11,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CB07",
+      "NAME": "C.M.S.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "已安排2026.11.22 TWKSG，ABS檢驗"
     }
   ]
 }

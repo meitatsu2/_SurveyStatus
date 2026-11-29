@@ -1,17 +1,9 @@
 {
   "VESSEL": "UNI-PREMIER",
   "VSL_CODE": "PRMR",
-  "last_updated": "2026-11-25",
-  "total_records": 5,
+  "last_updated": "2026-11-29",
+  "total_records": 4,
   "records": [
-    {
-      "DUE_DATE": "2026/12/03",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/11/22",
-      "PLANNED_PORT": "VNHCM",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排越南VNHCM更換"
-    },
     {
       "DUE_DATE": "2026/12/25",
       "CODE": "CF19",
@@ -40,9 +32,9 @@
       "DUE_DATE": "2027/02/22",
       "CODE": "CE13",
       "NAME": "LRIT ANNUAL CONFORMANCE TEST (FOR PANAMA FLAG ONLY)",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/01/31",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "通知船端進行申請"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER OCEAN",
   "VSL_CODE": "OEAN",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 4,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/08",

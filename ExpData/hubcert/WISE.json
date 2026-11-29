@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER WISE",
   "VSL_CODE": "WISE",
-  "last_updated": "2026-11-25",
-  "total_records": 10,
+  "last_updated": "2026-11-29",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2027/01/20",
@@ -80,6 +80,14 @@
       "DUE_DATE": "2027/02/22",
       "CODE": "CD01",
       "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

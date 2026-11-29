@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER WILL",
   "VSL_CODE": "WILL",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 2,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/11/27",
       "PLANNED_PORT": "SGSGP",
-      "REMARK": ""
+      "REMARK": "Please Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2026/12/03",

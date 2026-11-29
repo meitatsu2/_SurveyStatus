@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER VAST",
   "VSL_CODE": "VAST",
-  "last_updated": "2026-11-25",
-  "total_records": 1,
+  "last_updated": "2026-11-29",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2026/12/01",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "2026/11/18",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "Please Update Record / Rearrange Work// VAST26S06601R1 預計安排廠商登輪更換檢查"
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "20260108 Notice MS to apply requisition."
     }
   ]
 }

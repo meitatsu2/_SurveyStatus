@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER STRONG",
   "VSL_CODE": "STRO",
-  "last_updated": "2026-11-25",
-  "total_records": 5,
+  "last_updated": "2026-11-29",
+  "total_records": 6,
   "records": [
     {
       "DUE_DATE": "2026/12/19",
@@ -43,6 +43,14 @@
       "SCHEDULE_DATE": "2026/12/01",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排12/1高雄港"
+    },
+    {
+      "DUE_DATE": "2027/02/25",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

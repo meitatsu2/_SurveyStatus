@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER GENIUS",
   "VSL_CODE": "GENS",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 1,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

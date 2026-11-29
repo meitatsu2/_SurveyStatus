@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ALLY",
   "VSL_CODE": "ALYY",
-  "last_updated": "2026-11-25",
-  "total_records": 14,
+  "last_updated": "2026-11-29",
+  "total_records": 15,
   "records": [
     {
       "DUE_DATE": "2027/01/07",
@@ -115,6 +115,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CF07",
+      "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

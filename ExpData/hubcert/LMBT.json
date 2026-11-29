@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LAMBENT",
   "VSL_CODE": "LMBT",
-  "last_updated": "2026-11-25",
-  "total_records": 3,
+  "last_updated": "2026-11-29",
+  "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2026/12/01",
@@ -26,6 +26,46 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/23",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2026/02/21",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/23",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2026/02/21",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/23",
+      "CODE": "CF14",
+      "NAME": "P.F.E. CO2 ANNUAL",
+      "SCHEDULE_DATE": "2026/02/21",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/24",
+      "CODE": "CF16",
+      "NAME": "P.F.E. FOAM ANNUAL",
+      "SCHEDULE_DATE": "2026/02/21",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/24",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "2026/02/21",
+      "PLANNED_PORT": "CNSHG",
       "REMARK": ""
     }
   ]

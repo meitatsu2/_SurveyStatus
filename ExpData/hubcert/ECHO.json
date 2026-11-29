@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ECHO",
   "VSL_CODE": "ECHO",
-  "last_updated": "2026-11-25",
-  "total_records": 8,
+  "last_updated": "2026-11-29",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2026/12/31",
@@ -18,7 +18,7 @@
       "NAME": "LIFEJACKET ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/01/25",
@@ -26,7 +26,7 @@
       "NAME": "SCBA ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -64,6 +64,14 @@
       "DUE_DATE": "2027/02/11",
       "CODE": "CE02",
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/26",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

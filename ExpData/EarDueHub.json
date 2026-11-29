@@ -5,7 +5,7 @@
   },
   {
     "vessel_name": "EVER ACME",
-    "due_date": "2027/02/02"
+    "due_date": "2026/12/16"
   },
   {
     "vessel_name": "EVER ACT",
@@ -44,6 +44,10 @@
     "due_date": "2027/02/21"
   },
   {
+    "vessel_name": "EVER ATOP",
+    "due_date": "2027/02/23"
+  },
+  {
     "vessel_name": "EVER BALMY",
     "due_date": "2026/12/25"
   },
@@ -61,7 +65,7 @@
   },
   {
     "vessel_name": "EVER BEFIT",
-    "due_date": "2027/02/03"
+    "due_date": "9999/12/30"
   },
   {
     "vessel_name": "EVER BIRTH",
@@ -81,11 +85,11 @@
   },
   {
     "vessel_name": "EVER BLOOM",
-    "due_date": "9999/12/30"
+    "due_date": "2027/02/23"
   },
   {
     "vessel_name": "EVER BOOMY",
-    "due_date": "2027/01/26"
+    "due_date": "9999/12/30"
   },
   {
     "vessel_name": "EVER BRACE",
@@ -97,7 +101,11 @@
   },
   {
     "vessel_name": "EVER BREED",
-    "due_date": "9999/12/30"
+    "due_date": "2027/02/27"
+  },
+  {
+    "vessel_name": "EVER BUILD",
+    "due_date": "2027/02/24"
   },
   {
     "vessel_name": "EVER BURLY",
@@ -165,7 +173,7 @@
   },
   {
     "vessel_name": "EVER FOREVER",
-    "due_date": "2026/11/20"
+    "due_date": "2027/01/06"
   },
   {
     "vessel_name": "EVER FORTUNE",
@@ -193,7 +201,7 @@
   },
   {
     "vessel_name": "EVER GENTLE",
-    "due_date": "2027/01/26"
+    "due_date": "2027/01/31"
   },
   {
     "vessel_name": "EVER GIFTED",
@@ -229,7 +237,7 @@
   },
   {
     "vessel_name": "EVER LEARNED",
-    "due_date": "2026/11/27"
+    "due_date": "2026/12/28"
   },
   {
     "vessel_name": "EVER LEGACY",
@@ -246,6 +254,10 @@
   {
     "vessel_name": "EVER LENIENT",
     "due_date": "2026/12/01"
+  },
+  {
+    "vessel_name": "EVER LIBERAL",
+    "due_date": "2027/02/24"
   },
   {
     "vessel_name": "EVER LIBRA",
@@ -372,6 +384,10 @@
     "due_date": "9999/12/30"
   },
   {
+    "vessel_name": "EVER META",
+    "due_date": "2027/02/26"
+  },
+  {
     "vessel_name": "EVER MILD",
     "due_date": "2027/02/01"
   },
@@ -405,7 +421,7 @@
   },
   {
     "vessel_name": "EVER PRIMA",
-    "due_date": "2026/11/24"
+    "due_date": "2027/01/06"
   },
   {
     "vessel_name": "EVER SAFETY",
@@ -413,7 +429,7 @@
   },
   {
     "vessel_name": "EVER SALUTE",
-    "due_date": "2026/11/28"
+    "due_date": "2027/02/14"
   },
   {
     "vessel_name": "EVER SHINE",
@@ -437,7 +453,7 @@
   },
   {
     "vessel_name": "EVER STRONG",
-    "due_date": "9999/12/30"
+    "due_date": "2027/02/25"
   },
   {
     "vessel_name": "EVER SUMMIT",
@@ -529,7 +545,7 @@
   },
   {
     "vessel_name": "UNI-ACCORD",
-    "due_date": "2027/01/27"
+    "due_date": "2026/12/07"
   },
   {
     "vessel_name": "UNI-ACTIVE",
@@ -541,7 +557,7 @@
   },
   {
     "vessel_name": "UNI-PERFECT",
-    "due_date": "2026/12/04"
+    "due_date": "2027/02/07"
   },
   {
     "vessel_name": "UNI-POPULAR",
@@ -549,7 +565,7 @@
   },
   {
     "vessel_name": "UNI-PREMIER",
-    "due_date": "2026/12/03"
+    "due_date": "9999/12/30"
   },
   {
     "vessel_name": "UNI-PROBITY",

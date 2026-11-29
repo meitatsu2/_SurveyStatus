@@ -1,13 +1,21 @@
 {
   "VESSEL": "EVER MILD",
   "VSL_CODE": "MILD",
-  "last_updated": "2026-11-25",
-  "total_records": 1,
+  "last_updated": "2026-11-29",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CF04",
       "NAME": "IMMERSION SUIT INSP (<10Y)",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/26",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

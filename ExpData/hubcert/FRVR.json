@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER FOREVER",
   "VSL_CODE": "FRVR",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 2,
   "records": [
     {
-      "DUE_DATE": "2026/11/20",
+      "DUE_DATE": "2026/12/30",
       "CODE": "CA19",
       "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "2026/11/21",
-      "PLANNED_PORT": "KRPUS",
-      "REMARK": "Please Update Record / Rearrange Work// 已申請展延，並預計安排隨船至釜山20261123"
+      "SCHEDULE_DATE": "2027/01/04",
+      "PLANNED_PORT": "PACCT",
+      "REMARK": "已申請展延至20270105"
     },
     {
       "DUE_DATE": "2027/01/06",

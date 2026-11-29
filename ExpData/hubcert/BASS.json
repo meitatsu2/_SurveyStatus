@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BASIS",
   "VSL_CODE": "BASS",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-11-29",
   "total_records": 2,
   "records": [
     {
@@ -16,9 +16,9 @@
       "DUE_DATE": "2027/01/02",
       "CODE": "CF08",
       "NAME": "FIXED CO2 5Y VALVE CHECK",
-      "SCHEDULE_DATE": "2026/12/16",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "預計安排12/16高雄港施作。"
+      "SCHEDULE_DATE": "2026/12/28",
+      "PLANNED_PORT": "TWTPE",
+      "REMARK": "預計安排12/28台北港施作。"
     }
   ]
 }

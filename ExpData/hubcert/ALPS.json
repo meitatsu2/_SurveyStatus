@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ALP",
   "VSL_CODE": "ALPS",
-  "last_updated": "2026-11-25",
-  "total_records": 38,
+  "last_updated": "2026-11-29",
+  "total_records": 39,
   "records": [
     {
       "DUE_DATE": "2026/10/31",
@@ -304,6 +304,14 @@
       "DUE_DATE": "2027/02/10",
       "CODE": "CE13",
       "NAME": "LRIT ANNUAL CONFORMANCE TEST (FOR PANAMA FLAG ONLY)",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/24",
+      "CODE": "CF19",
+      "NAME": "P.F.E. DP CHARGE",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

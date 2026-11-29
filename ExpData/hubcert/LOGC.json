@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LOGIC",
   "VSL_CODE": "LOGC",
-  "last_updated": "2026-11-25",
-  "total_records": 8,
+  "last_updated": "2026-11-29",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2026/11/13",
@@ -51,14 +51,6 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Update Record / Rearrange Work// 已通知船端建單"
-    },
-    {
-      "DUE_DATE": "2026/12/02",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 更換窗口20261102~20261202"
     },
     {
       "DUE_DATE": "2027/02/02",

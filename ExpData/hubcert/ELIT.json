@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ELITE",
   "VSL_CODE": "ELIT",
-  "last_updated": "2026-11-25",
-  "total_records": 20,
+  "last_updated": "2026-11-29",
+  "total_records": 19,
   "records": [
     {
       "DUE_DATE": "2026/12/29",
@@ -10,14 +10,6 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/12/26",
       "PLANNED_PORT": "JPTYO",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB01",
-      "NAME": "CLASS A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
       "REMARK": ""
     },
     {

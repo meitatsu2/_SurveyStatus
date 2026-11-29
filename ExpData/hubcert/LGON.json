@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LEGION",
   "VSL_CODE": "LGON",
-  "last_updated": "2026-11-25",
-  "total_records": 2,
+  "last_updated": "2026-11-29",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/01/25",
@@ -10,12 +10,20 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "返航中國碼頭，由船上向港口代理提出申請。"
+      "REMARK": "Please Schedule / Arrange Work// 返航中國碼頭，由船上向港口代理提出申請。"
     },
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CE11",
       "NAME": "SART BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CF08",
+      "NAME": "FIXED CO2 5Y VALVE CHECK",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

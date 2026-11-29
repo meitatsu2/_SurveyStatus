@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER VIVE",
   "VSL_CODE": "VIVE",
-  "last_updated": "2026-11-25",
-  "total_records": 11,
+  "last_updated": "2026-11-29",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
@@ -88,6 +88,14 @@
       "DUE_DATE": "2027/02/18",
       "CODE": "CF07",
       "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

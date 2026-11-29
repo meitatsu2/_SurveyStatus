@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BEAMY",
   "VSL_CODE": "BEMY",
-  "last_updated": "2026-11-25",
-  "total_records": 11,
+  "last_updated": "2026-11-29",
+  "total_records": 13,
   "records": [
     {
       "DUE_DATE": "2026/12/05",
@@ -91,6 +91,22 @@
       "SCHEDULE_DATE": "2027/01/11",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排20270111 KSG施作"
+    },
+    {
+      "DUE_DATE": "2027/02/24",
+      "CODE": "CF11",
+      "NAME": "EEBD CYL. HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CF07",
+      "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

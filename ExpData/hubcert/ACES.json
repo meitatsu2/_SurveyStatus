@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ACE",
   "VSL_CODE": "ACES",
-  "last_updated": "2026-11-25",
-  "total_records": 2,
+  "last_updated": "2026-11-29",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/01/14",
@@ -19,6 +19,14 @@
       "SCHEDULE_DATE": "2023/03/25",
       "PLANNED_PORT": "TWKSG",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/25",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "20251014 SGP renew"
     }
   ]
 }
