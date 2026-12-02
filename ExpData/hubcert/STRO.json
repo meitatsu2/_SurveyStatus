@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER STRONG",
   "VSL_CODE": "STRO",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 6,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "FIXED CO2 ANNUAL",
       "SCHEDULE_DATE": "2026/12/01",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "預計12/4高雄港檢驗"
+      "REMARK": "Please Update Record / Rearrange Work// 預計12/4高雄港檢驗"
     },
     {
       "DUE_DATE": "2026/12/21",
@@ -18,7 +18,7 @@
       "NAME": "FIXED CO2 2Y WEIGHTING",
       "SCHEDULE_DATE": "2026/12/01",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "預計12/4高雄港檢驗"
+      "REMARK": "Please Update Record / Rearrange Work// 預計12/4高雄港檢驗"
     },
     {
       "DUE_DATE": "2027/01/19",
@@ -26,7 +26,7 @@
       "NAME": "EEBD CYL. HYD. TEST",
       "SCHEDULE_DATE": "2026/12/01",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "預計安排12/1高雄港"
+      "REMARK": "Please Update Record / Arrange Work// 預計安排12/1高雄港"
     },
     {
       "DUE_DATE": "2027/01/20",
@@ -34,7 +34,7 @@
       "NAME": "LIFEBOAT 5Y LOAD TEST",
       "SCHEDULE_DATE": "2026/12/01",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "預計安排12/1高雄港"
+      "REMARK": "Please Update Record / Arrange Work// 預計安排12/1高雄港"
     },
     {
       "DUE_DATE": "2027/01/20",
@@ -42,7 +42,7 @@
       "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
       "SCHEDULE_DATE": "2026/12/01",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "預計安排12/1高雄港"
+      "REMARK": "Please Update Record / Arrange Work// 預計安排12/1高雄港"
     },
     {
       "DUE_DATE": "2027/02/25",

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER VERSE",
   "VSL_CODE": "VRSE",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 2,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "已安排廠商登輪檢驗。"
+      "REMARK": "Please Update Record / Rearrange Work// 已安排廠商登輪檢驗。"
     },
     {
       "DUE_DATE": "2027/01/01",
@@ -18,7 +18,7 @@
       "NAME": "LIFERAFT HRU",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "已安排廠商登輪更換。"
+      "REMARK": "Please Update Record / Rearrange Work// 已安排廠商登輪更換。"
     }
   ]
 }

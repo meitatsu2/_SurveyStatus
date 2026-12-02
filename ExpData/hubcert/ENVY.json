@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER ENVOY",
   "VSL_CODE": "ENVY",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2026/12/23",
       "CODE": "CF06",
       "NAME": "FIXED CO2 ANNUAL",
-      "SCHEDULE_DATE": "2024/12/18",
+      "SCHEDULE_DATE": "2026/12/24",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 安排12/18 TWKSG 更新證書"
+      "REMARK": "安排KSG實施檢驗"
     },
     {
       "DUE_DATE": "2027/01/02",

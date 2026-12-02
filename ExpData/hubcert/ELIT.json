@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ELITE",
   "VSL_CODE": "ELIT",
-  "last_updated": "2026-11-29",
-  "total_records": 19,
+  "last_updated": "2026-12-02",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2026/12/29",
@@ -11,102 +11,6 @@
       "SCHEDULE_DATE": "2026/12/26",
       "PLANNED_PORT": "JPTYO",
       "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB10",
-      "NAME": "L/L A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB11",
-      "NAME": "S/C A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB12",
-      "NAME": "S/E A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB13",
-      "NAME": "S/R A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB14",
-      "NAME": "IOPP A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "安排年檢一併更新證書"
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB15",
-      "NAME": "IAPP A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB16",
-      "NAME": "DG A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CB17",
-      "NAME": "BWMS A/S",
-      "SCHEDULE_DATE": "2027/01/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CE03",
-      "NAME": "VDR ANNUAL INSP.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CE08",
-      "NAME": "EPIRB ANNUAL INSP.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CF21",
-      "NAME": "LIFEBOAT A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CF23",
-      "NAME": "LIFEBOAT DAVIT & WINCH A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",

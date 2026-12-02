@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PREMIER",
   "VSL_CODE": "PRMR",
-  "last_updated": "2026-11-29",
-  "total_records": 4,
+  "last_updated": "2026-12-02",
+  "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2026/12/25",
@@ -35,6 +35,14 @@
       "SCHEDULE_DATE": "2027/01/31",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "通知船端進行申請"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE05",
+      "NAME": "VDR RESERVE BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BREED",
   "VSL_CODE": "BRED",
-  "last_updated": "2026-11-29",
-  "total_records": 4,
+  "last_updated": "2026-12-02",
+  "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2026/12/31",
@@ -32,6 +32,14 @@
       "DUE_DATE": "2027/02/27",
       "CODE": "CB10",
       "NAME": "L/L A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CF08",
+      "NAME": "FIXED CO2 5Y VALVE CHECK",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

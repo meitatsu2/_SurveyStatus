@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ORIENT",
   "VSL_CODE": "OENT",
-  "last_updated": "2026-11-29",
-  "total_records": 4,
+  "last_updated": "2026-12-02",
+  "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2027/01/10",
@@ -35,6 +35,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

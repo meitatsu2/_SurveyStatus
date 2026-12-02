@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PRUDENT",
   "VSL_CODE": "PRDT",
-  "last_updated": "2026-11-29",
-  "total_records": 3,
+  "last_updated": "2026-12-02",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/02/03",
@@ -27,6 +27,14 @@
       "SCHEDULE_DATE": "2027/02/05",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "PRDT26S09001R1 安排202701 進行換證"
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2025/04/07",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排廠商登輪檢驗"
     }
   ]
 }

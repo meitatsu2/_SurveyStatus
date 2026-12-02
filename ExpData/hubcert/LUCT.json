@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LUCENT",
   "VSL_CODE": "LUCT",
-  "last_updated": "2026-11-29",
-  "total_records": 2,
+  "last_updated": "2026-12-02",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/02/01",
@@ -16,6 +16,14 @@
       "DUE_DATE": "2027/02/06",
       "CODE": "CD01",
       "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CE04",
+      "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

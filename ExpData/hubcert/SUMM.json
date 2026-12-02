@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER SUMMIT",
   "VSL_CODE": "SUMM",
-  "last_updated": "2026-11-29",
-  "total_records": 10,
+  "last_updated": "2026-12-02",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2026/12/23",
@@ -80,6 +80,14 @@
       "DUE_DATE": "2027/02/09",
       "CODE": "CF17",
       "NAME": "P.F.E. FOAM HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CB07",
+      "NAME": "C.M.S.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

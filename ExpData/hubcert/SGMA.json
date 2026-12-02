@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER SIGMA",
   "VSL_CODE": "SGMA",
-  "last_updated": "2026-11-29",
-  "total_records": 10,
+  "last_updated": "2026-12-02",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2027/01/21",
@@ -67,6 +67,14 @@
       "SCHEDULE_DATE": "2026/12/15",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排高雄施作"
+    },
+    {
+      "DUE_DATE": "2027/01/23",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",

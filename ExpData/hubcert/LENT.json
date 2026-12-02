@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LENIENT",
   "VSL_CODE": "LENT",
-  "last_updated": "2026-11-29",
-  "total_records": 10,
+  "last_updated": "2026-12-02",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2026/12/01",
@@ -10,7 +10,7 @@
       "NAME": "VDR RESERVE BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2026/12/18",
@@ -80,6 +80,22 @@
       "DUE_DATE": "2027/02/03",
       "CODE": "CB05",
       "NAME": "B/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CA11",
+      "NAME": "IAFS CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CB04",
+      "NAME": "D/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

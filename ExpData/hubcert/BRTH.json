@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER BIRTH",
   "VSL_CODE": "BRTH",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2026/12/18",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/12/04",
-      "PLANNED_PORT": "IDDKT",
-      "REMARK": "20261022 已通知船端"
+      "SCHEDULE_DATE": "2026/12/09",
+      "PLANNED_PORT": "IDSUB",
+      "REMARK": "20261022 已通知船端，1127船端回覆，安排2026/12/13 IDSUB 施作"
     },
     {
       "DUE_DATE": "2027/01/13",

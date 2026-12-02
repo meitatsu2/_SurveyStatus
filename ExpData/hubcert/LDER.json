@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LEADER",
   "VSL_CODE": "LDER",
-  "last_updated": "2026-11-29",
-  "total_records": 13,
+  "last_updated": "2026-12-02",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2026/11/10",
@@ -67,14 +67,6 @@
       "SCHEDULE_DATE": "2024/11/30",
       "PLANNED_PORT": "CNNBO",
       "REMARK": "Please Update Record / Rearrange Work// 安排20241129同年檢一併安排"
-    },
-    {
-      "DUE_DATE": "2026/12/05",
-      "CODE": "CB18",
-      "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "2026/11/15",
-      "PLANNED_PORT": "CNNBO",
-      "REMARK": "Please Update Record / Rearrange Work// 返航亞洲與年檢一併安排"
     },
     {
       "DUE_DATE": "2026/12/14",

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER SHINE",
   "VSL_CODE": "SINE",
-  "last_updated": "2026-11-29",
-  "total_records": 11,
+  "last_updated": "2026-12-02",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2026/12/13",
@@ -88,6 +88,14 @@
       "DUE_DATE": "2027/02/05",
       "CODE": "CF19",
       "NAME": "P.F.E. DP CHARGE",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE04",
+      "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

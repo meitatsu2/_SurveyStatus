@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LYRIC",
   "VSL_CODE": "LRIC",
-  "last_updated": "2026-11-29",
-  "total_records": 11,
+  "last_updated": "2026-12-02",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2026/12/10",
@@ -74,7 +74,7 @@
       "NAME": "VDR FLOAT-FREE HRU",
       "SCHEDULE_DATE": "2025/01/17",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Arrange Work// LRIC24S14201"
+      "REMARK": "Please Update Record / Rearrange Work// LRIC24S14201"
     },
     {
       "DUE_DATE": "2027/01/23",
@@ -88,6 +88,14 @@
       "DUE_DATE": "2027/01/31",
       "CODE": "CB07",
       "NAME": "C.M.S.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CF02",
+      "NAME": "LIFERAFT HRU",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

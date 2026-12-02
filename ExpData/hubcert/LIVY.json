@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LIVELY",
   "VSL_CODE": "LIVY",
-  "last_updated": "2026-11-29",
-  "total_records": 7,
+  "last_updated": "2026-12-02",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2026/10/05",
@@ -56,6 +56,22 @@
       "DUE_DATE": "2027/02/26",
       "CODE": "CF12",
       "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CF11",
+      "NAME": "EEBD CYL. HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

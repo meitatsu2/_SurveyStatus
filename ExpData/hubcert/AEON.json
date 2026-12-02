@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER AEON",
   "VSL_CODE": "AEON",
-  "last_updated": "2026-11-29",
-  "total_records": 7,
+  "last_updated": "2026-12-02",
+  "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2027/02/11",
@@ -56,6 +56,14 @@
       "DUE_DATE": "2027/02/11",
       "CODE": "CF18",
       "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CE04",
+      "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

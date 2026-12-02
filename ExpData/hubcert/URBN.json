@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER URBAN",
   "VSL_CODE": "URBN",
-  "last_updated": "2026-11-29",
-  "total_records": 2,
+  "last_updated": "2026-12-02",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
@@ -19,6 +19,22 @@
       "SCHEDULE_DATE": "2027/01/23",
       "PLANNED_PORT": "MYPKL",
       "REMARK": "將已提醒船端到期前30日提出申請"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CE12",
+      "NAME": "VHF BATTERY",
+      "SCHEDULE_DATE": "2027/02/02",
+      "PLANNED_PORT": "SGSGP",
+      "REMARK": "將安排廠商登輪更換。"
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "2026/12/12",
+      "PLANNED_PORT": "MYPKL",
+      "REMARK": "已申請遠端survey展延，預計12/12年檢完成檢驗。"
     }
   ]
 }

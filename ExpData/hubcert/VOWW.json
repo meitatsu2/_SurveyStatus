@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER VOW",
   "VSL_CODE": "VOWW",
-  "last_updated": "2026-11-29",
-  "total_records": 10,
+  "last_updated": "2026-12-02",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2026/12/28",
@@ -83,6 +83,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

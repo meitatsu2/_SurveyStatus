@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LIFTING",
   "VSL_CODE": "LFTG",
-  "last_updated": "2026-11-29",
-  "total_records": 1,
+  "last_updated": "2026-12-02",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/01/24",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work// 10/01 SGSGP已安排。"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

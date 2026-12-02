@@ -1,65 +1,9 @@
 {
   "VESSEL": "EVER MEGA",
   "VSL_CODE": "MEGA",
-  "last_updated": "2026-11-29",
-  "total_records": 10,
+  "last_updated": "2026-12-02",
+  "total_records": 4,
   "records": [
-    {
-      "DUE_DATE": "2026/11/26",
-      "CODE": "CF03",
-      "NAME": "LIFEJACKET ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2026/11/26",
-      "CODE": "CF06",
-      "NAME": "FIXED CO2 ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2026/11/26",
-      "CODE": "CF10",
-      "NAME": "EEBD ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2026/11/26",
-      "CODE": "CF12",
-      "NAME": "SCBA ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2026/11/26",
-      "CODE": "CF14",
-      "NAME": "P.F.E. CO2 ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2026/11/26",
-      "CODE": "CF16",
-      "NAME": "P.F.E. FOAM ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2026/11/26",
-      "CODE": "CF18",
-      "NAME": "P.F.E. DP ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
     {
       "DUE_DATE": "2026/12/08",
       "CODE": "CA19",
@@ -80,6 +24,14 @@
       "DUE_DATE": "2027/02/06",
       "CODE": "CG02",
       "NAME": "CALIBRATION CHECK CERTIFICATE FOR CD TANK",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CE04",
+      "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
