@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LUCKY",
-  "last_updated": "2026-11-29",
-  "total_records": 14,
+  "last_updated": "2026-12-03",
+  "total_records": 37,
   "records": [
     {
       "DUE_DATE": "2026/12/31",
@@ -55,6 +55,144 @@
       "DUE_DATE": "2027/04/30",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - NO.2 BOILER WATER FEED PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.6 CROSSHEAD PIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.6 CRANKPIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.6 CRANKJOURNAL & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 TURBO CHARGER OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 HYD. OIL PUMP ATT. TO M/E (ELEC. DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 JACKET COOL. F.W. PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 CENTRAL COOLING F.W. PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 F.O. CIRCULATING PUMP FOR G/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 F.O. SUPPLY PUMP FOR PURIFIER (SEPARATED)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 F.O. SUPPLY PUMP FOR PURIFIER (SEPARATED)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 MAIN L.O. PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 F.O. HEATER FOR M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 F.O. HEATER FOR PURIFIER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 F.O. HEATER FOR PURIFIER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 HYDR. PUMP OF STEERING GEAR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 HYDR. PUMP OF STEERING GEAR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 WINDLASS(ELECTRIC)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 WINDLASS(ELECTRIC)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 MOORING WINCH(ELECTRIC)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 MOORING WINCH(ELECTRIC)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.6 MOORING WINCH(ELECTRIC)",
       "CODE": ""
     },
     {

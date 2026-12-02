@@ -1,12 +1,18 @@
 {
   "vessel_name": "EVER MAGI",
-  "last_updated": "2026-11-29",
-  "total_records": 9,
+  "last_updated": "2026-12-03",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2027/01/13",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/01/27",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Air Pollution Prevention CertificateECC",
       "CODE": ""
     },
     {
@@ -56,6 +62,18 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Propeller Shaft",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : The owner's representative approached the Global Operations Center on 28 November 2026 to report the malfunction of the Main Engine Selective Catalytic Reduction (SCR) System via Data Enabled Verification (DEV).\nThe client reported that on 27 November 2026 at 1042 LT, while the vessel was en route to Savannah, USA, the Main Engine SCR could not be started before the vessel entered the North American Emission Control Area (ECA). The SCR control panel in the Engine Control Room reportedly displayed \"CAN 1 & 2 failure LDU LOCAL / CAN communication failure\" alarms, and the remaining SCR control panels were reportedly unresponsive or indicating a failure.\nSince then, the Main Engine has been operated in Tier II status. The manufacturer has been contacted, and the client reported that the crew will attempt to start the SCR from the local control unit after the vessel departs Savannah, USA, as the Main Engine needs approximately two (2) to three (3) hours to reach the operating temperature required for the SCR.\nThe following documentary evidence was submitted by the owner's representative in support of their request:\n\n- \nSigned Master's and Chief Engineer's Attestation;\n\n- \nMaster's Statement of Facts;\n\n- \nVessel's report with photographs of the alarms on the SCR control panels and troubleshooting attempts;\n\n- \nEngine logbook entries recording the Main Engine SCR malfunction and Tier II status at 1042 LT, and entry into the North American ECA at 1110 LT on 27 November 2026;\n\n- \nMaster-reviewed Risk Assessment;\n\n- \nVessel schedule for the next two (2) months; and\n\n- \nCorrespondence between the owner's representative and the manufacturer, HD Hyundai Marine Solution, requesting technical assistance.\n\nThe documentary evidence, submitted via DEV, was satisfactorily reviewed by the undersigned Surveyor, and a Condition of Class was raised, valid until 27 January 2027.",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : The owner's representative approached the Global Operations Center on 28 November 2026 to report the malfunction of the Main Engine Selective Catalytic Reduction (SCR) System via Data Enabled Verification (DEV).\nThe client reported that on 27 November 2026 at 1042 LT, while the vessel was en route to Savannah, USA, the Main Engine SCR could not be started before the vessel entered the North American Emission Control Area (ECA). The SCR control panel in the Engine Control Room reportedly displayed \"CAN 1 & 2 failure LDU LOCAL / CAN communication failure\" alarms, and the remaining SCR control panels were reportedly unresponsive or indicating a failure.\nSince then, the Main Engine has been operated in Tier II status. The manufacturer has been contacted, and the client reported that the crew will attempt to start the SCR from the local control unit after the vessel departs Savannah, USA, as the Main Engine needs approximately two (2) to three (3) hours to reach the operating temperature required for the SCR.\nABS is duly authorized by the subject vessel's Flag Administration, MPA Singapore, under Shipping Circular No. 10 of 2025, to report on the malfunction, raise a Statutory Condition and issue a Short-Term certificate via DEV.\nThe following documentary evidence was submitted by the owner's representative in support of their request:\n\n- \nSigned Master's and Chief Engineer's Attestation;\n\n- \nMaster's Statement of Facts;\n\n- \nVessel's report with photographs of the alarms on the SCR control panels and troubleshooting attempts;\n\n- \nEngine logbook entries recording the Main Engine SCR malfunction and Tier II status at 1042 LT, and entry into the North American ECA at 1110 LT on 27 November 2026;\n\n- \nMaster-reviewed Risk Assessment;\n\n- \nVessel schedule for the next two (2) months; and\n\n- \nCorrespondence between the owner's representative and the manufacturer, HD Hyundai Marine Solution, requesting technical assistance.\n\nThe documentary evidence, submitted via DEV, was satisfactorily reviewed by the undersigned Surveyor, and, as authorized by the subject vessel's Flag Administration, a Statutory Condition was raised and a Short-Term International Air Pollution Prevention Certificate was issued, both valid until 27 January 2027, subject to the following conditions:\n\n- \nThe Main Engine is operated within the Tier II NOx emission limit while the SCR is inoperative;\n\n- \nA risk assessment has been carried out, reviewed by the Master, and the control measures implemented onboard;\n\n- \nRelevant crew are aware that the SCR is inoperative and that the Main Engine cannot meet the Tier III NOx limit;\n\n- \nThe malfunction and the Tier status at entry into, exit from and changes within NOx ECAs are recorded in the engine logbook per MARPOL Annex VI Regulation 13.5.3;\n\n- \nThe relevant coastal State and port State authorities are to be notified of the SCR malfunction while the vessel operates within the North American ECA, and prior to entering any other NOx ECA, and any conditions imposed by them are to be complied with;\n\n- \nCompetent port State authorities are notified at each port call per MARPOL Annex VI Regulation 5.6;\n\n- \nThe Main Engine SCR is to be started and operated from the local control unit at the earliest opportunity after departure from Savannah, USA, and, if successful, operated in Tier III status while within NOx ECAs;\n\n- \nThe manufacturer has been consulted and repairs are being actively pursued; and\n\n- \nAll other MARPOL Annex VI equipment is in good working order.",
+      "CODE": "CA19"
     }
   ]
 }

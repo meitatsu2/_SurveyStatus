@@ -1,7 +1,7 @@
 {
   "vessel_name": "UNI-ADROIT",
-  "last_updated": "2026-11-29",
-  "total_records": 21,
+  "last_updated": "2026-12-03",
+  "total_records": 29,
   "records": [
     {
       "DUE_DATE": "2026/12/31",
@@ -49,6 +49,54 @@
       "DUE_DATE": "2027/01/31",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - NO.8 HYDR. PUMP FOR WINDLASS, MOOR.WINCH",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E SUPER CHARGER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - AUX INT COMB ENG FOR EMERG GENERATOR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - FUEL OIL SUPPLY PUMP FOR G/E NO.2",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - LUB. OIL PUMP FOR CROSSHEAD, NO.2",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - DRAIN COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - WINDLASS",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - NO. 1 LINE SHAFT & BEARING",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

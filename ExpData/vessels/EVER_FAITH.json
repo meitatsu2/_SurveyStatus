@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER FAITH",
-  "last_updated": "2026-11-29",
-  "total_records": 9,
+  "last_updated": "2026-12-03",
+  "total_records": 26,
   "records": [
     {
       "DUE_DATE": "2027/02/18",
@@ -13,6 +13,108 @@
       "DUE_DATE": "2027/05/18",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Survey - Elevator 2Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Automation Survey 2Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Ballast Water Management Survey 2Dual ModeRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Carriage of Dangerous Goods Survey 2Dual ModeRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Hull Survey 2Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual IAPP Annex VI Survey 2Dual ModeRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual IOPP Annex I Survey 2Dual ModeRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Load Line Survey 2Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Machinery Survey 2Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Safety Construction Survey 2Dual ModeRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Safety Equipment Survey 2Dual ModeRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate Ballast Water Management Survey 3Dual Mode",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate Carriage of Dangerous Goods Survey 2Dual Mode",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate IAPP Annex VI Survey 2Dual Mode",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate IOPP Annex I Survey 3Dual Mode",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate Safety Construction Survey 2Dual Mode",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Periodical Safety Equipment Survey 2Dual ModeRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Periodical Safety Radio Survey 2Remote",
       "CODE": ""
     },
     {

@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LIVEN",
-  "last_updated": "2026-11-29",
-  "total_records": 77,
+  "last_updated": "2026-12-03",
+  "total_records": 78,
   "records": [
     {
       "DUE_DATE": "2027/02/28",
@@ -409,6 +409,12 @@
       "DUE_DATE": "2027/04/21",
       "CLASS": "LR",
       "DESCRIPTION": "CMS - PRESSURE EQUIPMENT GROUP // 1108 CONTROL SERVICE AIR COMPRESSOR AND SAFETY DEVICES // Examine And Test Including Drive Type And Safety Devices",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

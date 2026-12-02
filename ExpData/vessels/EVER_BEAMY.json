@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BEAMY",
-  "last_updated": "2026-11-29",
-  "total_records": 24,
+  "last_updated": "2026-12-03",
+  "total_records": 34,
   "records": [
     {
       "DUE_DATE": "2026/12/05",
@@ -67,6 +67,66 @@
       "DUE_DATE": "2027/04/30",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - NO.2 STERN TUBE L.O. PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 MAIN GENERATOR DIESEL ENGINE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 MAIN COOL. S.W. PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 BOILER WATER CIRC. PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 F.O. CIRCULATING PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 F.O. SUPPLY PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 F.O. HEATER FOR PURIFIER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.4 F.O. HEATER FOR PURIFIER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - M.G.O. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - AUX. AIR RESERVOIR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

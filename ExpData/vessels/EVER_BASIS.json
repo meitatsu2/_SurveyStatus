@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BASIS",
-  "last_updated": "2026-11-29",
-  "total_records": 94,
+  "last_updated": "2026-12-03",
+  "total_records": 112,
   "records": [
     {
       "DUE_DATE": "2027/01/11",
@@ -499,6 +499,114 @@
       "DUE_DATE": "2027/03/31",
       "CLASS": "CR",
       "DESCRIPTION": "CMS - E/R REMOTE CONTROL QUICK CLOSING V.FOR F.O.TANK",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Class Annual Survey of Hull",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Class Annual Survey of Machinery",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Class Annual Survey of Auto. & Rem. System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Propeller Shaft Condition Monitoring Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Auxiliary Boiler Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Exhaust Gas Boiler Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Load Line Annual Survey (1)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Safety Construction Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Safety Equipment Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Safety Radio Periodical Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - I.O.P.P. Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - I.A.P.P. Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Ballast Water Management Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Dangerous Goods Carriage Annual Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/01",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Additional Survey Requested by flag State",
       "CODE": ""
     },
     {

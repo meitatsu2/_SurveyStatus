@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER MASS",
-  "last_updated": "2026-11-29",
-  "total_records": 5,
+  "last_updated": "2026-12-03",
+  "total_records": 6,
   "records": [
+    {
+      "DUE_DATE": "2027/02/10",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - NO.1 (FORWARD STBD SIDE) WINDLASS",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/05/27",
       "CLASS": "LR",

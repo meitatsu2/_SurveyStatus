@@ -1,7 +1,7 @@
 {
   "vessel_name": "UNI-ACTIVE",
-  "last_updated": "2026-11-29",
-  "total_records": 94,
+  "last_updated": "2026-12-03",
+  "total_records": 95,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
@@ -499,6 +499,12 @@
       "DUE_DATE": "2027/04/15",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Additional Survey Requested by flag State",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

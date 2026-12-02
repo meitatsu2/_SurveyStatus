@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER CREATE",
-  "last_updated": "2026-11-29",
-  "total_records": 20,
+  "last_updated": "2026-12-03",
+  "total_records": 56,
   "records": [
     {
       "DUE_DATE": "2026/12/16",
@@ -37,6 +37,222 @@
       "DUE_DATE": "2027/03/11",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Lifting Appliances Thorough Examination\nSWL:0.5 tons at Fr.21(S)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E CYL. 6 CYLINDER COVER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E CYL. 6 CYLINDER LINER PISTON & ROD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E CYL. 6 CROSSHEAD/GUIDE/CONNECT.ROD & BEARG",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E CYL. 6 CRANK-PIN & BEARING",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E CYL. 6 CRANK-CASE EXPLOSION RELIEF VALVE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E CYL. 6 VALVE & VALVE CONTROL UNIT",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E JOURNAL & BEARING NO. 6",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E JOURNAL & BEARING NO. 7",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - NO.1 AUX. BLOWER OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E FWD AIR COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E DEFLECTION OF CRANK SHAFT",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E HOLDING DOWN BOLTS AND CHOCKS",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - NO.1 HYDR. PUMP ATT. TO M/E(CRANK SHAFT DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - NO.1 HYDR. PUMP ATT. TO M/E(ELECT. MOTOR DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - MAIN AIR COMPRESSOR NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - MAIN SEA WATER COOLING PUMP, NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - EGCS S.W. PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - FRESH WATER PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - L.T.F.W PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - MAIN L.O. PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - H.C.O. L.O. PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - S/T L.O. HAND PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E FUEL OIL SUPPLY PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - G/E FUEL OIL SUPPLY PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - M/E FUEL OIL CIRCULATING PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - G/E FUEL OIL CIRCULATING PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - BOILER WATER FEED PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - MAIN L.O. PURIFIER SUPPLY PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - H.F.O. PURIFIER SUPPLY PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - V.L.S.F.O. PURIFIER SUPPLY PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - BALLAST PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - FIRE/BILGE/G.S. PUMP NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - COOLER FOR CENTRAL COOLING F.W. NO.1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - BILGE SYSTEM",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "CMS - PIPING SYSTEM",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

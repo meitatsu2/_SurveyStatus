@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER SIGMA",
-  "last_updated": "2026-11-29",
-  "total_records": 4,
+  "last_updated": "2026-12-03",
+  "total_records": 5,
   "records": [
+    {
+      "DUE_DATE": "2027/01/23",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - PORT NO2 MOORING WINCH MOTOR DEFECT",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/02/03",
       "CLASS": "LR",

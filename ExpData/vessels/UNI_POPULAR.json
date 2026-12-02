@@ -1,7 +1,7 @@
 {
   "vessel_name": "UNI-POPULAR",
-  "last_updated": "2026-11-29",
-  "total_records": 14,
+  "last_updated": "2026-12-03",
+  "total_records": 19,
   "records": [
     {
       "DUE_DATE": "2027/04/30",
@@ -55,6 +55,36 @@
       "DUE_DATE": "2027/04/30",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - NO.1 MAIN AIR COMPRESSOR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.6 CYLINDER COVER OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 CROSSHEAD PIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 CRANKPIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.4 CRANKPIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.4 CRANKJOURNAL & BEARING OF M/E",
       "CODE": ""
     },
     {

@@ -1,7 +1,7 @@
 {
   "vessel_name": "UNI-PROBITY",
-  "last_updated": "2026-11-29",
-  "total_records": 18,
+  "last_updated": "2026-12-03",
+  "total_records": 19,
   "records": [
     {
       "DUE_DATE": "2027/01/10",
@@ -44,6 +44,12 @@
       "CLASS": "NK",
       "DESCRIPTION": "NK - The damaged outboard stern tube bearing is to be renewed not later than the due date below, further\nextension of the due date maybe considered subject to L.O. analysis report and temperature record verified\nby the attending surveyor in accordance with SVD instruction (Ref: TZ #601627-2 and Ref:TZ #645432-3).",
       "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2029/07/14",

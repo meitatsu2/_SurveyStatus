@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LIBRA",
-  "last_updated": "2026-11-29",
-  "total_records": 12,
+  "last_updated": "2026-12-03",
+  "total_records": 13,
   "records": [
     {
       "DUE_DATE": "2026/12/09",
@@ -14,6 +14,12 @@
       "CLASS": "CR",
       "DESCRIPTION": "CR - The weld beads of the studs on the first three shots of the port-side anchor chain were found to be defective.\nIt is recommended that the above-mentioned deficiency to be dealt with as soon as possible but not later than 09 December 2026.",
       "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2027/10/21",

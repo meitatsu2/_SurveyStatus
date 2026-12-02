@@ -1,60 +1,12 @@
 {
   "vessel_name": "EVER LAWFUL",
-  "last_updated": "2026-11-29",
-  "total_records": 18,
+  "last_updated": "2026-12-03",
+  "total_records": 9,
   "records": [
-    {
-      "DUE_DATE": "2026/11/15",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Survey - Elevator 4RemoteIn Progress",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2026/12/14",
       "CLASS": "AB",
       "DESCRIPTION": "Cert - Cargo Ship Safety Construction CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Ballast Water Management Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Carriage of Dangerous Goods Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Hull Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual IOPP Annex I Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Load Line Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Machinery Survey 4RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Safety Construction Survey 4RemoteIn Progress",
       "CODE": ""
     },
     {
@@ -92,12 +44,6 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Tail Shaft",
       "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2099/12/31",
-      "CLASS": "AB",
-      "DESCRIPTION": "ABS Outstanding : It was found that the bearing parts of No. 2 Sea Water Cooling Pump were damaged, and the pump was unable to build up the required pressure.",
-      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2099/12/31",

@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER CONVEY",
-  "last_updated": "2026-11-29",
-  "total_records": 17,
+  "last_updated": "2026-12-03",
+  "total_records": 18,
   "records": [
     {
       "DUE_DATE": "2027/03/27",
@@ -37,6 +37,12 @@
       "DUE_DATE": "2027/03/27",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Maritime Labour Certificate Renewal Inspection",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

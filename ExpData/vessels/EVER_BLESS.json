@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BLESS",
-  "last_updated": "2026-11-29",
-  "total_records": 32,
+  "last_updated": "2026-12-03",
+  "total_records": 34,
   "records": [
     {
       "DUE_DATE": "2027/03/31",
@@ -139,6 +139,18 @@
       "DUE_DATE": "2027/04/30",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - STERN TUBE L.O. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 MAIN L.O. PUMP",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

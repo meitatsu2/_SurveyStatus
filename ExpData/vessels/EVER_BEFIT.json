@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BEFIT",
-  "last_updated": "2026-11-29",
-  "total_records": 16,
+  "last_updated": "2026-12-03",
+  "total_records": 20,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
@@ -25,6 +25,30 @@
       "DUE_DATE": "2027/04/30",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - NO.3 MAIN GENERATOR DIESEL ENGINE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 AUX. BLOWER OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 MAIN AIR RESERVOIR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - AUX. AIR RESERVOIR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

@@ -1,85 +1,13 @@
 {
   "vessel_name": "EVER CAREER",
-  "last_updated": "2026-11-29",
-  "total_records": 31,
+  "last_updated": "2026-12-03",
+  "total_records": 19,
   "records": [
     {
-      "DUE_DATE": "2026/11/29",
+      "DUE_DATE": "2027/01/23",
       "CLASS": "NK",
-      "DESCRIPTION": "NK - Physical survey to ascertain the extent of the hull damage sustained as a consequence of grounding and to verify the rectification of steering gear system failure is to be carried out at next port of call at Panama but not than the due date below.",
+      "DESCRIPTION": "NK - Internal Inspection i.w.o. Double Bottom W.B.T No.3(P) and Double Bottom W.B.T No.4(P) have to be carried out due to possible internal damages to bottom shell plating and members attached to and deal by attending Surveyor as necessary by due date below.",
       "CODE": "CA19"
-    },
-    {
-      "DUE_DATE": "2027/03/26",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - Safety Equipment",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/26",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - DOC of Dangerous Goods",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/26",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - DOC of G.P.P.",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/26",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - I.A.P.P.",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - Load Line",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - Safety Construction",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - Safety Radio",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - I.O.P.P.",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - I.S.P.P.",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - Ballast Water Management",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - Ship Recycling",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/04/01",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - Ship Recycling(EU) (SoC)",
-      "CODE": ""
     },
     {
       "DUE_DATE": "2027/04/14",
@@ -118,9 +46,9 @@
       "CODE": ""
     },
     {
-      "DUE_DATE": "2027/05/01",
+      "DUE_DATE": "2027/05/31",
       "CLASS": "CR",
-      "DESCRIPTION": "Cert - Classification",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {
