@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER MAGIC",
   "VSL_CODE": "MGIC",
-  "last_updated": "2026-11-29",
-  "total_records": 9,
+  "last_updated": "2026-12-02",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2027/01/25",
@@ -72,6 +72,30 @@
       "DUE_DATE": "2027/02/17",
       "CODE": "CE02",
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE06",
+      "NAME": "VDR FLOAT-FREE BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE07",
+      "NAME": "VDR FLOAT-FREE HRU",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE10",
+      "NAME": "EPIRB HRU",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

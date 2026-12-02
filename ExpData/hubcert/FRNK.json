@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER FRANK",
   "VSL_CODE": "FRNK",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 7,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "FIXED CO2 ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/01/30",
@@ -26,7 +26,7 @@
       "NAME": "EEBD ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/01/30",
@@ -34,7 +34,7 @@
       "NAME": "P.F.E. FOAM ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/01/30",
@@ -42,7 +42,7 @@
       "NAME": "P.F.E. DP ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",

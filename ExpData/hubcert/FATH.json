@@ -1,9 +1,17 @@
 {
   "VESSEL": "EVER FAITH",
   "VSL_CODE": "FATH",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 10,
   "records": [
+    {
+      "DUE_DATE": "2027/01/15",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "2026/12/23",
+      "PLANNED_PORT": "SGSGP",
+      "REMARK": "發電機凸輪已修復但尚未排除，目前擬安排亞洲返航登輪檢修"
+    },
     {
       "DUE_DATE": "2027/01/15",
       "CODE": "CD01",
@@ -11,14 +19,6 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/27",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "2026/12/23",
-      "PLANNED_PORT": "SGSGP",
-      "REMARK": "發電機凸輪已修復但尚未排除，目前擬安排亞洲返航登輪檢修"
     },
     {
       "DUE_DATE": "2027/02/01",

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER USEFUL",
   "VSL_CODE": "USFL",
-  "last_updated": "2026-11-29",
-  "total_records": 1,
+  "last_updated": "2026-12-02",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/01/16",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "2027/01/10",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "已寫信向巴拿馬辦事處申請更換"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CB07",
+      "NAME": "C.M.S.",
+      "SCHEDULE_DATE": "2026/12/23",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排年檢一併施作"
     }
   ]
 }

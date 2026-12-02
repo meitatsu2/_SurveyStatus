@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER STEADY",
   "VSL_CODE": "STDY",
-  "last_updated": "2026-11-29",
-  "total_records": 1,
+  "last_updated": "2026-12-02",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/01/05",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "2026/12/10",
       "PLANNED_PORT": "CNYYT",
       "REMARK": "已提醒船端到期前30日提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE10",
+      "NAME": "EPIRB HRU",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "9/30 已安排高雄港檢驗"
     }
   ]
 }

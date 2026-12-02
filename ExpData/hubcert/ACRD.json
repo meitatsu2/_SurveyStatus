@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-ACCORD",
   "VSL_CODE": "ACRD",
-  "last_updated": "2026-11-29",
-  "total_records": 6,
+  "last_updated": "2026-12-02",
+  "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2026/12/07",
@@ -49,6 +49,22 @@
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "2025/02/25",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "預計安排"
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CF14",
+      "NAME": "P.F.E. CO2 ANNUAL",
+      "SCHEDULE_DATE": "2025/01/26",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "預計安排"
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "2025/01/26",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排"
     }

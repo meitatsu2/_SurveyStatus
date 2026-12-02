@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BEAMY",
   "VSL_CODE": "BEMY",
-  "last_updated": "2026-11-29",
-  "total_records": 13,
+  "last_updated": "2026-12-02",
+  "total_records": 14,
   "records": [
     {
       "DUE_DATE": "2026/12/05",
@@ -11,14 +11,6 @@
       "SCHEDULE_DATE": "2026/12/03",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "豁免到期日展延至12/05，目前備品交期較長，將持續追蹤，修復後將立即安排檢驗並結案。"
-    },
-    {
-      "DUE_DATE": "2026/12/06",
-      "CODE": "CE02",
-      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
-      "SCHEDULE_DATE": "2026/11/16",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排2026/11/16 高雄校正"
     },
     {
       "DUE_DATE": "2027/01/30",
@@ -104,6 +96,22 @@
       "DUE_DATE": "2027/02/27",
       "CODE": "CF07",
       "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CF04",
+      "NAME": "IMMERSION SUIT INSP (<10Y)",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CF09",
+      "NAME": "FIXED CO2 10Y HYD. TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

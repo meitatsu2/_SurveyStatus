@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER GENTLE",
   "VSL_CODE": "GENT",
-  "last_updated": "2026-11-29",
-  "total_records": 8,
+  "last_updated": "2026-12-02",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
@@ -10,7 +10,7 @@
       "NAME": "FIXED CO2 ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -64,6 +64,14 @@
       "DUE_DATE": "2027/02/14",
       "CODE": "CB18",
       "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE11",
+      "NAME": "SART BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

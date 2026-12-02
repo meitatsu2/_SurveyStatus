@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER PEARL",
   "VSL_CODE": "PERL",
-  "last_updated": "2026-11-29",
-  "total_records": 31,
+  "last_updated": "2026-12-02",
+  "total_records": 32,
   "records": [
     {
       "DUE_DATE": "2026/11/12",
@@ -10,7 +10,7 @@
       "NAME": "LIFEBOAT 5Y LOAD TEST",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "Keep Watching!// 安排進廠由船廠施工。"
+      "REMARK": "Please Update Record / Rearrange Work// 安排進廠由船廠施工。"
     },
     {
       "DUE_DATE": "2026/11/12",
@@ -18,7 +18,7 @@
       "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "Keep Watching!// 安排進廠由船廠施工。"
+      "REMARK": "Please Update Record / Rearrange Work// 安排進廠由船廠施工。"
     },
     {
       "DUE_DATE": "2026/11/30",
@@ -26,7 +26,7 @@
       "NAME": "C.M.S.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202 塢修進廠"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202 塢修進廠"
     },
     {
       "DUE_DATE": "2026/12/09",
@@ -34,7 +34,7 @@
       "NAME": "T/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202 塢修進廠"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202 塢修進廠"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -42,7 +42,7 @@
       "NAME": "CLASS CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -50,7 +50,7 @@
       "NAME": "L/L CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -58,7 +58,7 @@
       "NAME": "S/C CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -66,7 +66,7 @@
       "NAME": "S/E CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -74,7 +74,7 @@
       "NAME": "S/R CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -82,7 +82,7 @@
       "NAME": "DG CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -90,7 +90,7 @@
       "NAME": "IOPP CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -98,7 +98,7 @@
       "NAME": "ISPP CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -106,7 +106,7 @@
       "NAME": "IAPP CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -114,7 +114,7 @@
       "NAME": "IAFS CERT.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -122,7 +122,7 @@
       "NAME": "BWMS CERT",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -130,7 +130,7 @@
       "NAME": "CLASS A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -138,7 +138,7 @@
       "NAME": "S/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -154,7 +154,7 @@
       "NAME": "B/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -162,7 +162,7 @@
       "NAME": "L/L A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -170,7 +170,7 @@
       "NAME": "S/C A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -178,7 +178,7 @@
       "NAME": "S/E A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -186,7 +186,7 @@
       "NAME": "S/R A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -194,7 +194,7 @@
       "NAME": "IOPP A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -202,7 +202,7 @@
       "NAME": "IAPP A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -210,7 +210,7 @@
       "NAME": "BWMS A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "20261202進廠特檢"
+      "REMARK": "Please Update Record / Rearrange Work// 20261202進廠特檢"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -218,7 +218,7 @@
       "NAME": "VDR ANNUAL INSP.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "安排進廠特檢一併檢查。"
+      "REMARK": "Please Update Record / Rearrange Work// 安排進廠特檢一併檢查。"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -226,7 +226,7 @@
       "NAME": "EPIRB ANNUAL INSP.",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "安排進廠特檢一併檢查。"
+      "REMARK": "Please Update Record / Rearrange Work// 安排進廠特檢一併檢查。"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -234,7 +234,7 @@
       "NAME": "LIFEBOAT A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "安排進廠特檢一併檢查。"
+      "REMARK": "Please Update Record / Rearrange Work// 安排進廠特檢一併檢查。"
     },
     {
       "DUE_DATE": "2026/12/22",
@@ -242,7 +242,7 @@
       "NAME": "LIFEBOAT DAVIT & WINCH A/S",
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
-      "REMARK": "安排進廠特檢一併檢查。"
+      "REMARK": "Please Update Record / Rearrange Work// 安排進廠特檢一併檢查。"
     },
     {
       "DUE_DATE": "2027/01/11",
@@ -251,6 +251,14 @@
       "SCHEDULE_DATE": "2026/12/30",
       "PLANNED_PORT": "PHMJJ",
       "REMARK": "預計塢修離場進行安排"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CC03",
+      "NAME": "RADIO STATION",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

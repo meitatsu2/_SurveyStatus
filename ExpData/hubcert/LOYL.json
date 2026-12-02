@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LOYAL",
   "VSL_CODE": "LOYL",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 9,
   "records": [
     {
@@ -74,7 +74,7 @@
       "NAME": "VDR FLOAT-FREE HRU",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

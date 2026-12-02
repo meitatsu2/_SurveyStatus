@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ECHO",
   "VSL_CODE": "ECHO",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 9,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "2026/11/19",
       "PLANNED_PORT": "NLRDM",
-      "REMARK": "Please Update Record / Arrange Work// 預計安排更換之港口及日期。"
+      "REMARK": "Please Update Record / Rearrange Work// 預計安排更換之港口及日期。"
     },
     {
       "DUE_DATE": "2027/01/25",

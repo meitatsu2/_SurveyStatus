@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER MAGUS",
   "VSL_CODE": "MGUS",
-  "last_updated": "2026-11-29",
-  "total_records": 2,
+  "last_updated": "2026-12-02",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/01/27",
@@ -16,6 +16,14 @@
       "DUE_DATE": "2027/01/29",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CF02",
+      "NAME": "LIFERAFT HRU",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

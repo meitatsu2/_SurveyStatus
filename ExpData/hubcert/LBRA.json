@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LIBRA",
   "VSL_CODE": "LBRA",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "total_records": 3,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "排定 20260731 MYPKL 換新"
+      "REMARK": "Please Schedule / Arrange Work// 排定 20260731 MYPKL 換新"
     }
   ]
 }

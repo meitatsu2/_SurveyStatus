@@ -1,17 +1,9 @@
 {
   "VESSEL": "UNI-ADROIT",
   "VSL_CODE": "ADRT",
-  "last_updated": "2026-11-29",
-  "total_records": 9,
+  "last_updated": "2026-12-02",
+  "total_records": 8,
   "records": [
-    {
-      "DUE_DATE": "2026/12/14",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "2026/12/02",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "到期前安排展延"
-    },
     {
       "DUE_DATE": "2027/01/01",
       "CODE": "CE04",
