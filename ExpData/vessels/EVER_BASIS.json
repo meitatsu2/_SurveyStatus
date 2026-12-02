@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BASIS",
-  "last_updated": "2026-11-29",
-  "total_records": 94,
+  "last_updated": "2026-12-02",
+  "total_records": 95,
   "records": [
     {
       "DUE_DATE": "2027/01/11",
@@ -499,6 +499,12 @@
       "DUE_DATE": "2027/03/31",
       "CLASS": "CR",
       "DESCRIPTION": "CMS - E/R REMOTE CONTROL QUICK CLOSING V.FOR F.O.TANK",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

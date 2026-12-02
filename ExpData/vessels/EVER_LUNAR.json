@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER LUNAR",
-  "last_updated": "2026-11-29",
-  "total_records": 11,
+  "last_updated": "2026-12-02",
+  "total_records": 12,
   "records": [
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2027/11/27",
       "CLASS": "NK",

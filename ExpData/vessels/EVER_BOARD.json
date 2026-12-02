@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BOARD",
-  "last_updated": "2026-11-29",
-  "total_records": 29,
+  "last_updated": "2026-12-02",
+  "total_records": 30,
   "records": [
     {
       "DUE_DATE": "2026/12/31",
@@ -109,6 +109,12 @@
       "DUE_DATE": "2027/05/28",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Maritime Labour Certificate Intermediate Inspection",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {

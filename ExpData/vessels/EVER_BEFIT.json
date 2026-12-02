@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BEFIT",
-  "last_updated": "2026-11-29",
-  "total_records": 16,
+  "last_updated": "2026-12-02",
+  "total_records": 20,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
@@ -28,6 +28,30 @@
       "CODE": ""
     },
     {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 AUX. BLOWER OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 MAIN AIR RESERVOIR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - AUX. AIR RESERVOIR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
+      "CODE": ""
+    },
+    {
       "DUE_DATE": "2028/06/26",
       "CLASS": "NK",
       "DESCRIPTION": "Class - Prop. Shaft Survey",
@@ -50,12 +74,6 @@
       "CLASS": "NK",
       "DESCRIPTION": "Class - Special Survey",
       "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2028/06/27",
-      "CLASS": "NK",
-      "DESCRIPTION": "NK - The leaking distance piece for COOL.S.W. & CENT.C.F.W.COOLER OUT B.D. (10K-500A, 011VPH, S-Side) is to be permanently repaired at the earliest practicable opportunity, but no later than the next drydock, subject to satisfactory verification at the Class periodical survey.",
-      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2028/06/27",
@@ -86,6 +104,12 @@
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Propeller Shaft Condition Monitoring Special Survey",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2028/06/27",
+      "CLASS": "NK",
+      "DESCRIPTION": "NK - The leaking distance piece for COOL.S.W. & CENT.C.F.W.COOLER OUT B.D. (10K-500A, 011VPH, S-Side) is to be permanently repaired at the earliest practicable opportunity, but no later than the next drydock, subject to satisfactory verification at the Class periodical survey.",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2033/06/27",

@@ -1,12 +1,18 @@
 {
   "vessel_name": "EVER BEADY",
-  "last_updated": "2026-11-29",
-  "total_records": 12,
+  "last_updated": "2026-12-02",
+  "total_records": 13,
   "records": [
     {
       "DUE_DATE": "2027/02/28",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - NO.6 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
     },
     {
