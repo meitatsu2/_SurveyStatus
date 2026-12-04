@@ -1,25 +1,9 @@
 {
   "VESSEL": "EVER MACRO",
   "VSL_CODE": "MRCO",
-  "last_updated": "2026-12-02",
-  "total_records": 3,
+  "last_updated": "2026-12-04",
+  "total_records": 1,
   "records": [
-    {
-      "DUE_DATE": "2027/01/31",
-      "CODE": "CE07",
-      "NAME": "VDR FLOAT-FREE HRU",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/31",
-      "CODE": "CE10",
-      "NAME": "EPIRB HRU",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2027/02/12",
       "CODE": "CB18",

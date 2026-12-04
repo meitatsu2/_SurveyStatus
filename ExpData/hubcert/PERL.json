@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER PEARL",
   "VSL_CODE": "PERL",
-  "last_updated": "2026-12-02",
-  "total_records": 32,
+  "last_updated": "2026-12-04",
+  "total_records": 31,
   "records": [
     {
       "DUE_DATE": "2026/11/12",
@@ -243,14 +243,6 @@
       "SCHEDULE_DATE": "2026/12/02",
       "PLANNED_PORT": "CNFZU",
       "REMARK": "Please Update Record / Rearrange Work// 安排進廠特檢一併檢查。"
-    },
-    {
-      "DUE_DATE": "2027/01/11",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/12/30",
-      "PLANNED_PORT": "PHMJJ",
-      "REMARK": "預計塢修離場進行安排"
     },
     {
       "DUE_DATE": "2027/02/28",

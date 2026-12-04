@@ -1,25 +1,9 @@
 {
   "VESSEL": "EVER TOP",
   "VSL_CODE": "TOPP",
-  "last_updated": "2026-12-02",
-  "total_records": 7,
+  "last_updated": "2026-12-04",
+  "total_records": 5,
   "records": [
-    {
-      "DUE_DATE": "2026/11/16",
-      "CODE": "CF07",
-      "NAME": "FIXED CO2 2Y WEIGHTING",
-      "SCHEDULE_DATE": "2026/11/21",
-      "PLANNED_PORT": "CNNBO",
-      "REMARK": "Please Update Record / Rearrange Work// 20261207CNNBO，TOPP26S13101R1"
-    },
-    {
-      "DUE_DATE": "2026/12/12",
-      "CODE": "CB18",
-      "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "2026/11/10",
-      "PLANNED_PORT": "SGSGP",
-      "REMARK": "Please Update Record / Rearrange Work//"
-    },
     {
       "DUE_DATE": "2026/12/16",
       "CODE": "CE02",

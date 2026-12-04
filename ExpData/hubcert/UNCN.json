@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER UNICORN",
   "VSL_CODE": "UNCN",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "total_records": 2,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/12/04",
       "PLANNED_PORT": "CNXHK",
-      "REMARK": "將通知船端於到期前安排適當碼頭受檢換證"
+      "REMARK": "Please Update Record / Rearrange Work// 將通知船端於到期前安排適當碼頭受檢換證"
     },
     {
       "DUE_DATE": "2027/02/01",

@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER VOW",
   "VSL_CODE": "VOWW",
-  "last_updated": "2026-12-02",
-  "total_records": 11,
+  "last_updated": "2026-12-04",
+  "total_records": 10,
   "records": [
-    {
-      "DUE_DATE": "2026/12/28",
-      "CODE": "CF04",
-      "NAME": "IMMERSION SUIT INSP (<10Y)",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2026/12/31",
       "CODE": "CF19",

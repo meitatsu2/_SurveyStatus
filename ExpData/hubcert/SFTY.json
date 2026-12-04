@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER SAFETY",
   "VSL_CODE": "SFTY",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "total_records": 5,
   "records": [
     {
@@ -34,7 +34,7 @@
       "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -42,7 +42,7 @@
       "NAME": "VDR FLOAT-FREE BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

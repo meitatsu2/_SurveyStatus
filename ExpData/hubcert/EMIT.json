@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER EMIT",
+  "VSL_CODE": "EMIT",
+  "last_updated": "2026-12-04",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/25",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "2026/12/15",
+      "PLANNED_PORT": "NLRDM",
+      "REMARK": ""
+    }
+  ]
+}

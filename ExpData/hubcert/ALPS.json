@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ALP",
   "VSL_CODE": "ALPS",
-  "last_updated": "2026-12-02",
-  "total_records": 35,
+  "last_updated": "2026-12-04",
+  "total_records": 36,
   "records": [
     {
       "DUE_DATE": "2026/11/23",
@@ -280,6 +280,14 @@
       "DUE_DATE": "2027/03/01",
       "CODE": "CF02",
       "NAME": "LIFERAFT HRU",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/03",
+      "CODE": "CC03",
+      "NAME": "RADIO STATION",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

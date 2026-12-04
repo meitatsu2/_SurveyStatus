@@ -1,21 +1,13 @@
 {
   "VESSEL": "EVER LIVEN",
   "VSL_CODE": "LIVN",
-  "last_updated": "2026-12-02",
-  "total_records": 11,
+  "last_updated": "2026-12-04",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2026/12/20",
       "CODE": "CE02",
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
-    },
-    {
-      "DUE_DATE": "2026/12/20",
-      "CODE": "CF05",
-      "NAME": "IMMERSION SUIT INSP (>10Y) (UK & PANAMA FLAG 1 YEAR, OTHER FLAG 2 YEAR)",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"

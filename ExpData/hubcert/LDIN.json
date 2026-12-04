@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LEADING",
   "VSL_CODE": "LDIN",
-  "last_updated": "2026-12-02",
-  "total_records": 6,
+  "last_updated": "2026-12-04",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2027/02/28",
@@ -51,6 +51,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "船端尚未提出申請，請船端要提出工單。"
+    },
+    {
+      "DUE_DATE": "2027/03/04",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/09/13",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": "預計20260914 CNNBO"
     }
   ]
 }

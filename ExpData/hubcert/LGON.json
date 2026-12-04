@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LEGION",
   "VSL_CODE": "LGON",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "total_records": 3,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "SART BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/27",

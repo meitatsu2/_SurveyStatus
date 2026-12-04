@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ECHO",
   "VSL_CODE": "ECHO",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "total_records": 9,
   "records": [
     {
@@ -34,7 +34,7 @@
       "NAME": "EEBD ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -42,7 +42,7 @@
       "NAME": "P.F.E. CO2 ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -50,7 +50,7 @@
       "NAME": "P.F.E. FOAM ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -58,7 +58,7 @@
       "NAME": "P.F.E. DP ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/11",

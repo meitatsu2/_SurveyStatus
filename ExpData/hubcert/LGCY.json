@@ -1,25 +1,9 @@
 {
   "VESSEL": "EVER LEGACY",
   "VSL_CODE": "LGCY",
-  "last_updated": "2026-12-02",
-  "total_records": 15,
+  "last_updated": "2026-12-04",
+  "total_records": 13,
   "records": [
-    {
-      "DUE_DATE": "2026/11/21",
-      "CODE": "CB18",
-      "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work// 20261128 SHG A/S"
-    },
-    {
-      "DUE_DATE": "2026/11/30",
-      "CODE": "CB07",
-      "NAME": "C.M.S.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work// 20261115 SHG A/S"
-    },
     {
       "DUE_DATE": "2027/02/26",
       "CODE": "CB01",

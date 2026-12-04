@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER WEB",
   "VSL_CODE": "WEBB",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "total_records": 2,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER LOVELY",
   "VSL_CODE": "LOVY",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "total_records": 5,
   "records": [
-    {
-      "DUE_DATE": "2026/12/03",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2026/12/08",
       "CODE": "CG01",
@@ -19,6 +11,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work// 已採購備品"
+    },
+    {
+      "DUE_DATE": "2027/01/03",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/01/10",

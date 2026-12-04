@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BIRTH",
   "VSL_CODE": "BRTH",
-  "last_updated": "2026-12-02",
-  "total_records": 3,
+  "last_updated": "2026-12-04",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2026/12/18",
@@ -13,20 +13,12 @@
       "REMARK": "20261022 已通知船端，1127船端回覆，安排2026/12/13 IDSUB 施作"
     },
     {
-      "DUE_DATE": "2027/01/13",
-      "CODE": "CE09",
-      "NAME": "EPIRB 5Y SHOP TEST",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
       "DUE_DATE": "2027/02/27",
       "CODE": "CB18",
       "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "2024/11/23",
+      "SCHEDULE_DATE": "2026/12/20",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Plan on 1123 KSG"
+      "REMARK": "Plan on 1220 KSG"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LUCKY",
   "VSL_CODE": "LUKY",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "total_records": 3,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "CLASS OUTSTANDING ITEMS",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2026/12/31",

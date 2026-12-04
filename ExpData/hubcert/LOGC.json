@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LOGIC",
   "VSL_CODE": "LOGC",
-  "last_updated": "2026-12-02",
-  "total_records": 2,
+  "last_updated": "2026-12-04",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/02/02",
@@ -10,7 +10,7 @@
       "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/28",
@@ -19,6 +19,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "20261201提醒船端"
+    },
+    {
+      "DUE_DATE": "2027/03/03",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2024/10/22",
+      "PLANNED_PORT": "USLAX",
+      "REMARK": ""
     }
   ]
 }
