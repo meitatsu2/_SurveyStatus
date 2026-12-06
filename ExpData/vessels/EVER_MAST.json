@@ -1,13 +1,31 @@
 {
   "vessel_name": "EVER MAST",
-  "last_updated": "2026-12-03",
-  "total_records": 6,
+  "last_updated": "2026-12-06",
+  "total_records": 9,
   "records": [
+    {
+      "DUE_DATE": "2027/06/02",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Boiler Survey",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/02",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Boiler Survey",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2027/06/02",
       "CLASS": "NK",
       "DESCRIPTION": "Class - Docking Survey",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/06/02",
+      "CLASS": "NK",
+      "DESCRIPTION": "Anti-Fouling Systems - Periodical Survey",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2029/06/02",

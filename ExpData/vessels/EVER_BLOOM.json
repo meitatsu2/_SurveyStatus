@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER BLOOM",
-  "last_updated": "2026-12-03",
-  "total_records": 12,
+  "last_updated": "2026-12-06",
+  "total_records": 13,
   "records": [
+    {
+      "DUE_DATE": "2027/03/02",
+      "CLASS": "CR",
+      "DESCRIPTION": "CR - The permanent repair for the leaking distance piece of the scrubber piping system shall be carried out as soon as possible, but not later than 02 March 2027.",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/05/31",
       "CLASS": "CR",
@@ -14,24 +20,6 @@
       "CLASS": "NK",
       "DESCRIPTION": "Class - Prop. Shaft Survey",
       "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2028/07/26",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2028/07/26",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Docking Survey",
-      "CODE": "CB04"
-    },
-    {
-      "DUE_DATE": "2028/07/26",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
     },
     {
       "DUE_DATE": "2028/07/26",
@@ -64,15 +52,33 @@
       "CODE": "CB06"
     },
     {
-      "DUE_DATE": "2033/07/26",
+      "DUE_DATE": "2028/07/26",
       "CLASS": "NK",
-      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
-      "CODE": "CB06"
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2028/07/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Docking Survey",
+      "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2028/07/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
     },
     {
       "DUE_DATE": "2033/07/26",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
+      "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2033/07/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
       "CODE": "CB06"
     }
   ]

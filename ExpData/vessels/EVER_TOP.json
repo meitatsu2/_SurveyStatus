@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER TOP",
-  "last_updated": "2026-12-03",
-  "total_records": 20,
+  "last_updated": "2026-12-06",
+  "total_records": 21,
   "records": [
+    {
+      "DUE_DATE": "2027/03/01",
+      "CLASS": "NK",
+      "DESCRIPTION": "NK - The malfunctioned No.1 Bow thruster to be permanently repaired at owner's earliest convenience but not later than due date below.",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/04/14",
       "CLASS": "NK",

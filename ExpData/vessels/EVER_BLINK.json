@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER BLINK",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-06",
   "total_records": 12,
   "records": [
     {
@@ -11,14 +11,14 @@
     },
     {
       "DUE_DATE": "2027/08/11",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Docking Survey",
+      "CLASS": "CR",
+      "DESCRIPTION": "Surv - Bottom Survey",
       "CODE": "CB04"
     },
     {
       "DUE_DATE": "2027/08/11",
-      "CLASS": "CR",
-      "DESCRIPTION": "Surv - Bottom Survey",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Docking Survey",
       "CODE": "CB04"
     },
     {
@@ -26,18 +26,6 @@
       "CLASS": "NK",
       "DESCRIPTION": "Class - Prop. Shaft Survey",
       "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2029/09/19",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2029/09/19",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
     },
     {
       "DUE_DATE": "2029/09/19",
@@ -64,15 +52,27 @@
       "CODE": "CB06"
     },
     {
-      "DUE_DATE": "2034/09/19",
+      "DUE_DATE": "2029/09/19",
       "CLASS": "NK",
-      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
-      "CODE": "CB06"
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2029/09/19",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
     },
     {
       "DUE_DATE": "2034/09/19",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
+      "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2034/09/19",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
       "CODE": "CB06"
     }
   ]

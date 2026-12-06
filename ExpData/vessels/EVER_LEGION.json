@@ -1,8 +1,170 @@
 {
   "vessel_name": "EVER LEGION",
-  "last_updated": "2026-12-03",
-  "total_records": 6,
+  "last_updated": "2026-12-06",
+  "total_records": 33,
   "records": [
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Ballast Pump // MACHINERY > Ballast System > Ballast Pump",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Chain Stopper Port // MACHINERY > Mooring System > Chain Stopper Port",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Chain Stopper Starboard // MACHINERY > Mooring System > Chain Stopper Starboard",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Electro/Hydraulic Oil Piping // MACHINERY > Main Engine Electro/Hydraulic Control System > Electro/Hydraulic Oil Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Electro/Hydraulic Pump No.01 // MACHINERY > Main Engine Electro/Hydraulic Control System > Electro/Hydraulic Pump No.01",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Electro/Hydraulic Pump No.02 // MACHINERY > Main Engine Electro/Hydraulic Control System > Electro/Hydraulic Pump No.02",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Emergency Air Compressor // MACHINERY > Starting Air System > Emergency Air Compressor",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Engine Interface Control Units // MACHINERY > Main Engine Electro/Hydraulic Control System > Engine Interface Control Units",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - General Alarm System // MACHINERY > General Alarm System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Gravity Drain System // MACHINERY > Gravity Drain System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Hydraulic Pump Fuel Oil Piping // MACHINERY > Main Engine Electro/Hydraulic Control System > Hydraulic Pump Fuel Oil Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Hydraulic Pump No.01, ME // MACHINERY > Main Engine Electro/Hydraulic Control System > Hydraulic Pump No.01, ME",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Hydraulic Pump No.02, ME // MACHINERY > Main Engine Electro/Hydraulic Control System > Hydraulic Pump No.02, ME",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Hydraulic Pump No.03, ME // MACHINERY > Main Engine Electro/Hydraulic Control System > Hydraulic Pump No.03, ME",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Lighting Distribution System // MACHINERY > Lighting Distribution System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Main Air Compressor No.02 // MACHINERY > Starting Air System > Main Air Compressor No.02",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Main Engine Electro/Hydraulic Control System // MACHINERY > Main Engine Electro/Hydraulic Control System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Power Transformer No.01, Main (3600KVA) // MACHINERY > Main Power Distribution System > Power Transformer No.01, Main (3600KVA)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Power Transformer No.02, Main (3600KVA) // MACHINERY > Main Power Distribution System > Power Transformer No.02, Main (3600KVA)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Reefer Container Transformer (2200KVA) // MACHINERY > Main Power Distribution System > Reefer Container Transformer (2200KVA)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Reefer Container Transformer No.01 (1800KVA) // MACHINERY > Main Power Distribution System > Reefer Container Transformer No.01 (1800KVA)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Reefer Container Transformer No.02 (1800KVA) // MACHINERY > Main Power Distribution System > Reefer Container Transformer No.02 (1800KVA)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Reefer Container Transformer No.03 (1800KVA) // MACHINERY > Main Power Distribution System > Reefer Container Transformer No.03 (1800KVA)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Reefer Container Transformer No.04 (1800KVA) // MACHINERY > Main Power Distribution System > Reefer Container Transformer No.04 (1800KVA)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Stern Tube Lube Oil Pump NO.01 // MACHINERY > Stern Tube Lubricating Oil System > Stern Tube Lube Oil Pump NO.01",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Stern Tube Lube Oil Pump NO.02 // MACHINERY > Stern Tube Lubricating Oil System > Stern Tube Lube Oil Pump NO.02",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/04",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Stern Tube Lubricating Oil System Piping // MACHINERY > Stern Tube Lubricating Oil System > Stern Tube Lubricating Oil System Piping",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2028/06/27",
       "CLASS": "AB",

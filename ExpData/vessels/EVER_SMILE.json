@@ -1,8 +1,20 @@
 {
   "vessel_name": "EVER SMILE",
-  "last_updated": "2026-12-03",
-  "total_records": 4,
+  "last_updated": "2026-12-06",
+  "total_records": 6,
   "records": [
+    {
+      "DUE_DATE": "2027/01/04",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - Main Engine Lubricating Oil Cooler no-2 defect",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2027/02/04",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - AUX. ENGINE NO-2 DEFECT",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/04/05",
       "CLASS": "LR",

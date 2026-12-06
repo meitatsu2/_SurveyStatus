@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER LISSOME",
-  "last_updated": "2026-12-03",
-  "total_records": 11,
+  "last_updated": "2026-12-06",
+  "total_records": 12,
   "records": [
+    {
+      "DUE_DATE": "2027/02/01",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - NO.1 STEERING GEAR PUMP MOTOR MALFUNCTION",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/03/12",
       "CLASS": "LR",

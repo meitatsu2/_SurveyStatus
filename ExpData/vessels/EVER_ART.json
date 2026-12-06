@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER ART",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-06",
   "total_records": 175,
   "records": [
     {
@@ -43,66 +43,6 @@
       "DUE_DATE": "2027/03/19",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Lifting Appliances Thorough Examination\nSWL:13.0 tons at E/Casing B-Dk Fr.65",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Cert - Class",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Boiler Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Boiler Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Docking Survey",
-      "CODE": "CB04"
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Prop. Shaft Survey",
-      "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Cert - Inventory of Hazardous Materials",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/18",
-      "CLASS": "NK",
-      "DESCRIPTION": "Inventory of Hazardous Materials - Renewal Survey",
       "CODE": ""
     },
     {
@@ -340,273 +280,63 @@
       "CODE": ""
     },
     {
-      "DUE_DATE": "2027/05/31",
+      "DUE_DATE": "2027/05/18",
       "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "DESCRIPTION": "Cert - Class",
       "CODE": ""
     },
     {
-      "DUE_DATE": "2027/05/31",
+      "DUE_DATE": "2027/05/18",
       "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2027/05/18",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Boiler Survey",
       "CODE": ""
     },
     {
-      "DUE_DATE": "2027/05/31",
+      "DUE_DATE": "2027/05/18",
       "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.3 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "DESCRIPTION": "Class - Boiler Survey",
       "CODE": ""
     },
     {
-      "DUE_DATE": "2027/05/31",
+      "DUE_DATE": "2027/05/18",
       "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.4 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "DESCRIPTION": "Class - Docking Survey",
+      "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/05/18",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Prop. Shaft Survey",
+      "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2027/05/18",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2027/05/18",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2027/05/18",
+      "CLASS": "NK",
+      "DESCRIPTION": "Cert - Inventory of Hazardous Materials",
       "CODE": ""
     },
     {
-      "DUE_DATE": "2027/05/31",
+      "DUE_DATE": "2027/05/18",
       "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.6 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.7 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.8 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.9 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.10 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.11 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.7 CROSSHEAD PIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.8 CROSSHEAD PIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.10 CROSSHEAD PIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.4 CRANKPIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.7 CRANKPIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.10 CRANKPIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.6 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.9 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.10 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.11 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.13 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - DRIVING GEAR FOR ELECT. CONT. SYSTEM OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.3 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - THRUST SHAFT & BEARING",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 INTERMEDIATE SHAFT",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 INTERMEDIATE SHAFT",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 INTERMEDIATE SHAFT BEARING",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 INTERMEDIATE SHAFT BEARING",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 MAIN GENERATOR DIESEL ENGINE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 MAIN GENERATOR DIESEL ENGINE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.3 MAIN GENERATOR DIESEL ENGINE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.4 MAIN GENERATOR DIESEL ENGINE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.5 MAIN GENERATOR DIESEL ENGINE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - JACKET COOL. F.W. COOLER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - ATMOSPHERIC CONDENSER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 MAIN L.O. COOLER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 MAIN L.O. COOLER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - TURBO CHARGER L.O. COOLER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - CAM SHAFT L.O. COOLER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - STERN TUBE L.O. COOLER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 MAIN AIR RESERVOIR",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 MAIN AIR RESERVOIR",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - AUX. AIR RESERVOIR",
+      "DESCRIPTION": "Inventory of Hazardous Materials - Renewal Survey",
       "CODE": ""
     },
     {
@@ -1042,15 +772,285 @@
       "CODE": ""
     },
     {
-      "DUE_DATE": "2037/05/18",
+      "DUE_DATE": "2027/05/31",
       "CLASS": "NK",
-      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
-      "CODE": "CB06"
+      "DESCRIPTION": "CMS - NO.1 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.4 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.6 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.7 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.8 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.9 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.10 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.11 CYL. ASSY. (COVER/LINER/PISTON) OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.7 CROSSHEAD PIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.8 CROSSHEAD PIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.10 CROSSHEAD PIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.4 CRANKPIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.7 CRANKPIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.10 CRANKPIN & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.6 CRANKJOURNAL & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.9 CRANKJOURNAL & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.10 CRANKJOURNAL & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.11 CRANKJOURNAL & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.13 CRANKJOURNAL & BEARING OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - DRIVING GEAR FOR ELECT. CONT. SYSTEM OF M/E",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 HYD. OIL PUMP ATT. TO M/E (ENG. DRIVEN)",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - THRUST SHAFT & BEARING",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 INTERMEDIATE SHAFT",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 INTERMEDIATE SHAFT",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 INTERMEDIATE SHAFT BEARING",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 INTERMEDIATE SHAFT BEARING",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 MAIN GENERATOR DIESEL ENGINE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 MAIN GENERATOR DIESEL ENGINE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.3 MAIN GENERATOR DIESEL ENGINE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.4 MAIN GENERATOR DIESEL ENGINE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.5 MAIN GENERATOR DIESEL ENGINE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - JACKET COOL. F.W. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - ATMOSPHERIC CONDENSER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 MAIN L.O. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 MAIN L.O. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - TURBO CHARGER L.O. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - CAM SHAFT L.O. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - STERN TUBE L.O. COOLER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.1 MAIN AIR RESERVOIR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - NO.2 MAIN AIR RESERVOIR",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "NK",
+      "DESCRIPTION": "CMS - AUX. AIR RESERVOIR",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2037/05/18",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
+      "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2037/05/18",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
       "CODE": "CB06"
     }
   ]
