@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LIBERAL",
   "VSL_CODE": "LBRL",
-  "last_updated": "2026-12-04",
-  "total_records": 1,
+  "last_updated": "2026-12-06",
+  "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2027/02/24",
@@ -11,6 +11,62 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CB17",
+      "NAME": "BWMS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Audit by CE"
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2025/04/05",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "已安排2025/04/05 SHG"
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CF04",
+      "NAME": "IMMERSION SUIT INSP (<10Y)",
+      "SCHEDULE_DATE": "2025/04/05",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "已安排2025/04/05 SHG"
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CF05",
+      "NAME": "IMMERSION SUIT INSP (>10Y) (UK & PANAMA FLAG 1 YEAR, OTHER FLAG 2 YEAR)",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2025/04/05",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "已安排2025/04/05 SHG"
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2025/04/05",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "已安排2025/04/05 SHG"
     }
   ]
 }

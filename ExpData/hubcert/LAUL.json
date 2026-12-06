@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER LAUREL",
   "VSL_CODE": "LAUL",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-06",
   "total_records": 1,
   "records": [
     {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF06",
-      "NAME": "FIXED CO2 ANNUAL",
+      "DUE_DATE": "2027/03/06",
+      "CODE": "CE09",
+      "NAME": "EPIRB 5Y SHOP TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
+      "REMARK": ""
     }
   ]
 }

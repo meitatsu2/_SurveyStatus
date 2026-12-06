@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER CHAMP",
   "VSL_CODE": "CHMP",
-  "last_updated": "2026-12-04",
-  "total_records": 6,
+  "last_updated": "2026-12-06",
+  "total_records": 5,
   "records": [
-    {
-      "DUE_DATE": "2026/12/02",
-      "CODE": "CB18",
-      "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "2026/12/14",
-      "PLANNED_PORT": "GRPIR",
-      "REMARK": "Keep Watching!//"
-    },
     {
       "DUE_DATE": "2026/12/13",
       "CODE": "CA08",

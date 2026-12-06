@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ACT",
   "VSL_CODE": "ACTS",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-06",
   "total_records": 3,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "2025/12/20",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Arrange Work// 2025/10/13 check無誤"
+      "REMARK": "Please Update Record / Rearrange Work// 2025/10/13 check無誤"
     },
     {
       "DUE_DATE": "2027/01/13",

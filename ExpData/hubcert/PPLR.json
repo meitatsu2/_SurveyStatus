@@ -1,17 +1,9 @@
 {
   "VESSEL": "UNI-POPULAR",
   "VSL_CODE": "PPLR",
-  "last_updated": "2026-12-04",
-  "total_records": 3,
+  "last_updated": "2026-12-06",
+  "total_records": 2,
   "records": [
-    {
-      "DUE_DATE": "2026/12/30",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2027/01/12",
       "CODE": "CE01",

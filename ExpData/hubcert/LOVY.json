@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LOVELY",
   "VSL_CODE": "LOVY",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-06",
   "total_records": 5,
   "records": [
     {
@@ -34,7 +34,7 @@
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/03",
@@ -42,7 +42,7 @@
       "NAME": "FIXED CO2 ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

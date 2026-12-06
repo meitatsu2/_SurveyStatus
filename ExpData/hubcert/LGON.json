@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LEGION",
   "VSL_CODE": "LGON",
-  "last_updated": "2026-12-04",
-  "total_records": 3,
+  "last_updated": "2026-12-06",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/01/25",
@@ -27,6 +27,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/06",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2024/12/28",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "已安排DEC/27/2024-TWKSG進行檢驗"
     }
   ]
 }

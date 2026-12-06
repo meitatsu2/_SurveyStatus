@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER LAWFUL",
   "VSL_CODE": "LWFL",
-  "last_updated": "2026-12-04",
-  "total_records": 18,
+  "last_updated": "2026-12-06",
+  "total_records": 17,
   "records": [
-    {
-      "DUE_DATE": "2026/12/01",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work// 2026/09/29 remove control completed"
-    },
     {
       "DUE_DATE": "2026/12/23",
       "CODE": "CG01",

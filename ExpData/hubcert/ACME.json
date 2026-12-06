@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ACME",
   "VSL_CODE": "ACME",
-  "last_updated": "2026-12-04",
-  "total_records": 2,
+  "last_updated": "2026-12-06",
+  "total_records": 1,
   "records": [
     {
       "DUE_DATE": "2026/12/16",
@@ -11,14 +11,6 @@
       "SCHEDULE_DATE": "2026/11/26",
       "PLANNED_PORT": "SGSGP",
       "REMARK": "Please Update Record / Rearrange Work// 安排遠東碼頭20261216"
-    },
-    {
-      "DUE_DATE": "2027/02/02",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/07/16",
-      "PLANNED_PORT": "SGSGP",
-      "REMARK": "Please Update Record / Arrange Work// SGP 換新"
     }
   ]
 }
