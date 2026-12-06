@@ -1,122 +1,122 @@
 {
   "scode": "SFTY",
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-06",
   "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "201.0",
+      "O/B": "219.0",
       "Name": "呂　鵬"
     },
     {
+      "Rank": "MS",
+      "O/B": "6.0",
+      "Name": "欒金鑾"
+    },
+    {
       "Rank": "1O",
-      "O/B": "85.0",
+      "O/B": "103.0",
       "Name": "鐘宗耀"
     },
     {
       "Rank": "2O",
-      "O/B": "78.0",
+      "O/B": "96.0",
       "Name": "VERGARA,VICTOR TRIVILLA"
     },
     {
       "Rank": "2O",
-      "O/B": "183.0",
+      "O/B": "201.0",
       "Name": "崔子江"
     },
     {
       "Rank": "3O",
-      "O/B": "85.0",
+      "O/B": "103.0",
       "Name": "孟祥印"
     },
     {
       "Rank": "DC",
-      "O/B": "85.0",
+      "O/B": "103.0",
       "Name": "武　勍"
     },
     {
       "Rank": "CE",
-      "O/B": "118.0",
+      "O/B": "136.0",
       "Name": "CABINGAN,GENARO GUEVARRA"
     },
     {
       "Rank": "2E",
-      "O/B": "34.0",
+      "O/B": "52.0",
       "Name": "TAGUINOD,JAMES BATANG"
     },
     {
       "Rank": "3E",
-      "O/B": "118.0",
+      "O/B": "136.0",
       "Name": "MERCADO,PAUL-ERWIN ALVAREZ"
     },
     {
       "Rank": "4E",
-      "O/B": "118.0",
+      "O/B": "136.0",
       "Name": "BAWANTA,GEENARD OGA-OY"
     },
     {
       "Rank": "J4E",
-      "O/B": "118.0",
+      "O/B": "136.0",
       "Name": "MATIN,VINCENT NIKKO MENOR"
     },
     {
-      "Rank": "J4E",
-      "O/B": "260.0",
-      "Name": "PAGLINGAYEN,SHAWN AARON EBDANE"
-    },
-    {
       "Rank": "BS",
-      "O/B": "111.0",
+      "O/B": "129.0",
       "Name": "RODRIGUEZ,EMILIO GONGON"
     },
     {
       "Rank": "AB",
-      "O/B": "254.0",
-      "Name": "RABANERA,RAYMOND ESPINAS"
+      "O/B": "6.0",
+      "Name": "PINGOL, JESRIL DARAY"
     },
     {
       "Rank": "AB",
-      "O/B": "183.0",
-      "Name": "閆　辰"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "111.0",
+      "O/B": "129.0",
       "Name": "ALBARICO,KEVIN TEMPLA"
     },
     {
       "Rank": "AB",
-      "O/B": "254.0",
-      "Name": "LUNA,ELMY JAY GUTIB"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "111.0",
+      "O/B": "129.0",
       "Name": "SUAYBAGUIO,NESTOR JR. SANDA"
     },
     {
       "Rank": "AB",
-      "O/B": "181.0",
+      "O/B": "201.0",
+      "Name": "閆　辰"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "199.0",
       "Name": "LITORJA,NEIL ADAM RICAFRENTE"
     },
     {
+      "Rank": "AB",
+      "O/B": "11.0",
+      "Name": "BATAUSA, GLENN SOLMERON"
+    },
+    {
       "Rank": "FT",
-      "O/B": "111.0",
+      "O/B": "129.0",
       "Name": "ALBARADO,ORVIN BEDASUA"
     },
     {
       "Rank": "MM",
-      "O/B": "181.0",
-      "Name": "ESTACION,CHARLES BACAL"
+      "O/B": "11.0",
+      "Name": "ARELLANO, RYAN BUAG"
     },
     {
       "Rank": "JMM",
-      "O/B": "181.0",
-      "Name": "SALMONE,PAUL MICHEL AGANA"
+      "O/B": "11.0",
+      "Name": "ANDRADE, KIAN ROYCE HILARIO"
     },
     {
       "Rank": "CA",
-      "O/B": "181.0",
-      "Name": "PENAFIEL,JEYSON SALUBA"
+      "O/B": "11.0",
+      "Name": "LAOAAN, JEFFREY GANITANO"
     }
   ]
 }

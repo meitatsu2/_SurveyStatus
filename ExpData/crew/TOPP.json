@@ -1,146 +1,141 @@
 {
   "scode": "TOPP",
-  "last_updated": "2026-11-27",
-  "total_records": 28,
+  "last_updated": "2026-12-06",
+  "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "8.0",
+      "O/B": "25.0",
       "Name": "TORREVERDE,EDUARD POLLENTES"
     },
     {
-      "Rank": "MS",
-      "O/B": "219.0",
-      "Name": "方如森"
-    },
-    {
       "Rank": "1O",
-      "O/B": "100.0",
+      "O/B": "117.0",
       "Name": "王金平"
     },
     {
       "Rank": "2O",
-      "O/B": "94.0",
+      "O/B": "111.0",
       "Name": "CERILLO,RAMEL LANGRES"
     },
     {
       "Rank": "2O",
-      "O/B": "100.0",
+      "O/B": "117.0",
       "Name": "王鵬舉"
     },
     {
       "Rank": "3O",
-      "O/B": "219.0",
-      "Name": "尚　柯"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "8.0",
+      "O/B": "25.0",
       "Name": "SALAZAR,VANDOLF REIEL MACUHA"
     },
     {
+      "Rank": "3O",
+      "O/B": "236.0",
+      "Name": "尚　柯"
+    },
+    {
       "Rank": "DC",
-      "O/B": "100.0",
+      "O/B": "117.0",
       "Name": "趙耀柯"
     },
     {
       "Rank": "DC",
-      "O/B": "100.0",
+      "O/B": "117.0",
       "Name": "王子晨"
     },
     {
       "Rank": "CE",
-      "O/B": "113.0",
+      "O/B": "130.0",
       "Name": "駱光明"
     },
     {
       "Rank": "2E",
-      "O/B": "123.0",
+      "O/B": "140.0",
       "Name": "畢思巍"
     },
     {
       "Rank": "3E",
-      "O/B": "8.0",
+      "O/B": "25.0",
       "Name": "劉建軍"
     },
     {
       "Rank": "4E",
-      "O/B": "8.0",
+      "O/B": "25.0",
       "Name": "李其燊"
     },
     {
       "Rank": "4E",
-      "O/B": "228.0",
+      "O/B": "245.0",
       "Name": "李嘉輝"
     },
     {
       "Rank": "BS",
-      "O/B": "100.0",
+      "O/B": "117.0",
       "Name": "潘紅偉"
     },
     {
       "Rank": "AB",
-      "O/B": "100.0",
-      "Name": "閆　偉"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "100.0",
-      "Name": "王忠龍"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "123.0",
-      "Name": "SALAYO,JELMAR OBLENA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "85.0",
+      "O/B": "102.0",
       "Name": "DUMRIGUE,MARK ALVIN SIMANGAN"
     },
     {
       "Rank": "AB",
-      "O/B": "85.0",
+      "O/B": "102.0",
       "Name": "SASING,MARIXON JOHN PEPITO"
     },
     {
-      "Rank": "OS",
-      "O/B": "100.0",
-      "Name": "劉　祥"
+      "Rank": "AB",
+      "O/B": "140.0",
+      "Name": "SALAYO,JELMAR OBLENA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "117.0",
+      "Name": "王忠龍"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "117.0",
+      "Name": "閆　偉"
     },
     {
       "Rank": "OS",
-      "O/B": "123.0",
+      "O/B": "140.0",
       "Name": "DELLA,JUSTINE GIBERTAS"
     },
     {
+      "Rank": "OS",
+      "O/B": "117.0",
+      "Name": "劉　祥"
+    },
+    {
       "Rank": "FT",
-      "O/B": "100.0",
+      "O/B": "117.0",
       "Name": "郭秋林"
     },
     {
       "Rank": "MM",
-      "O/B": "100.0",
-      "Name": "曹　釗"
+      "O/B": "6.0",
+      "Name": "李金朋"
     },
     {
       "Rank": "MM",
-      "O/B": "100.0",
+      "O/B": "117.0",
       "Name": "張　劍"
     },
     {
       "Rank": "MM",
-      "O/B": "212.0",
-      "Name": "張乾龍"
+      "O/B": "117.0",
+      "Name": "曹　釗"
     },
     {
-      "Rank": "MM",
-      "O/B": "212.0",
-      "Name": "焦漢書"
+      "Rank": "JMM",
+      "O/B": "6.0",
+      "Name": "駱敬東"
     },
     {
       "Rank": "CA",
-      "O/B": "8.0",
+      "O/B": "25.0",
       "Name": "王安安"
     }
   ]

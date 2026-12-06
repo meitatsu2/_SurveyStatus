@@ -1,8 +1,134 @@
 {
   "scode": "PRSP",
-  "last_updated": "2026-11-27",
-  "total_records": 44,
+  "last_updated": "2026-12-06",
+  "total_records": 62,
   "records": [
+    {
+      "Line": "TBS",
+      "Voyage": "0745-529A",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20260907/1315 (一)",
+      "ETD Date/Time": "20260908/0340"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0745-529B",
+      "Port Calling": "TWTPE A",
+      "ETA Date/Time": "20260909/1218 (三)",
+      "ETD Date/Time": "20260909/2100"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0745-529B",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20260910/1820 (四)",
+      "ETD Date/Time": "20260911/0542"
+    },
+    {
+      "Line": "WFS",
+      "Voyage": "1275-530S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20260912/1000 (六)",
+      "ETD Date/Time": "20261011/2200"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0750-531B",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20261018/2015 (日)",
+      "ETD Date/Time": "20261019/1415"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0751-532A",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20261020/0618 (二)",
+      "ETD Date/Time": "20261020/1036"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0751-532A",
+      "Port Calling": "TWTCG",
+      "ETA Date/Time": "20261025/1710 (日)",
+      "ETD Date/Time": "20261026/0718"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0751-532B",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20261026/1810 (一)",
+      "ETD Date/Time": "20261027/1718"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0751-532B",
+      "Port Calling": "TWTCG",
+      "ETA Date/Time": "20261028/0948 (三)",
+      "ETD Date/Time": "20261029/0254"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0752-533A",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20261029/1224 (四)",
+      "ETD Date/Time": "20261029/2030"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0752-533A",
+      "Port Calling": "TWTCG",
+      "ETA Date/Time": "20261030/0342 (五)",
+      "ETD Date/Time": "20261030/2112"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0752-533B",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20261031/1310 (六)",
+      "ETD Date/Time": "20261101/1545"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0752-533B",
+      "Port Calling": "TWTCG",
+      "ETA Date/Time": "20261102/0453 (一)",
+      "ETD Date/Time": "20261102/1554"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0753-534A",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20261103/0630 (二)",
+      "ETD Date/Time": "20261103/1342"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0753-534A",
+      "Port Calling": "TWTCG",
+      "ETA Date/Time": "20261103/2042 (二)",
+      "ETD Date/Time": "20261104/1218"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0753-534B",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20261105/0215 (四)",
+      "ETD Date/Time": "20261105/2240"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0753-534B",
+      "Port Calling": "TWTCG",
+      "ETA Date/Time": "20261106/1055 (五)",
+      "ETD Date/Time": "20261107/0200"
+    },
+    {
+      "Line": "TBS",
+      "Voyage": "0754-535A",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20261110/0906 (二)",
+      "ETD Date/Time": "20261110/1548"
+    },
     {
       "Line": "TBS",
       "Voyage": "0754-535A",
@@ -42,71 +168,71 @@
       "Line": "TBS",
       "Voyage": "0755-536B",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261118/2100 (三)",
-      "ETD Date/Time": "20261119/0300"
+      "ETA Date/Time": "20261119/0040 (四)",
+      "ETD Date/Time": "20261119/2242"
     },
     {
       "Line": "TBS",
       "Voyage": "0755-536B",
       "Port Calling": "TWTCG",
-      "ETA Date/Time": "20261121/2100 (六)",
-      "ETD Date/Time": "20261122/1300"
+      "ETA Date/Time": "20261120/1118 (五)",
+      "ETD Date/Time": "20261120/2200"
     },
     {
       "Line": "TBS",
       "Voyage": "0756-537A",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20261124/0600 (二)",
-      "ETD Date/Time": "20261124/1400"
+      "ETA Date/Time": "20261124/0706 (二)",
+      "ETD Date/Time": "20261124/1236"
     },
     {
       "Line": "TBS",
       "Voyage": "0756-537A",
       "Port Calling": "TWTCG",
-      "ETA Date/Time": "20261124/2200 (二)",
-      "ETD Date/Time": "20261125/1400"
+      "ETA Date/Time": "20261125/0818 (三)",
+      "ETD Date/Time": "20261126/0724"
     },
     {
       "Line": "TBS",
       "Voyage": "0756-537B",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261126/0000 (四)",
-      "ETD Date/Time": "20261126/2000"
+      "ETA Date/Time": "20261126/1855 (四)",
+      "ETD Date/Time": "20261128/0305"
     },
     {
       "Line": "TBS",
       "Voyage": "0756-537B",
       "Port Calling": "TWTCG",
-      "ETA Date/Time": "20261128/2100 (六)",
-      "ETD Date/Time": "20261129/1300"
+      "ETA Date/Time": "20261128/1400 (六)",
+      "ETD Date/Time": "20261129/0654"
     },
     {
       "Line": "TBS",
       "Voyage": "0757-538A",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20261201/0600 (二)",
-      "ETD Date/Time": "20261201/1400"
+      "ETA Date/Time": "20261201/0912 (二)",
+      "ETD Date/Time": "20261201/1954"
     },
     {
       "Line": "TBS",
       "Voyage": "0757-538A",
       "Port Calling": "TWTCG",
-      "ETA Date/Time": "20261201/2200 (二)",
-      "ETD Date/Time": "20261202/1400"
+      "ETA Date/Time": "20261202/0335 (三)",
+      "ETD Date/Time": "20261202/2215"
     },
     {
       "Line": "TBS",
       "Voyage": "0757-538B",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261203/0000 (四)",
-      "ETD Date/Time": "20261203/2000"
+      "ETA Date/Time": "20261203/0955 (四)",
+      "ETD Date/Time": "20261204/0732"
     },
     {
       "Line": "TBS",
       "Voyage": "0757-538B",
       "Port Calling": "TWTCG",
-      "ETA Date/Time": "20261205/2100 (六)",
-      "ETD Date/Time": "20261206/1300"
+      "ETA Date/Time": "20261204/1948 (五)",
+      "ETD Date/Time": "20261205/1200"
     },
     {
       "Line": "TBS",

@@ -1,126 +1,106 @@
 {
   "scode": "SUPB",
-  "last_updated": "2026-11-27",
-  "total_records": 24,
+  "last_updated": "2026-12-06",
+  "total_records": 20,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "113.0",
+      "O/B": "131.0",
       "Name": "龔　豪"
     },
     {
       "Rank": "1O",
-      "O/B": "7.0",
+      "O/B": "25.0",
       "Name": "陳錦才"
     },
     {
-      "Rank": "1O",
-      "O/B": "183.0",
-      "Name": "屈明哲"
-    },
-    {
       "Rank": "2O",
-      "O/B": "183.0",
-      "Name": "曹文楓"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "203.0",
-      "Name": "孟慶峰"
+      "O/B": "17.0",
+      "Name": "SANTOS, GLENN TRAJERAS"
     },
     {
       "Rank": "3O",
-      "O/B": "56.0",
+      "O/B": "5.0",
+      "Name": "VITUG,JOHN PAUL MANLANGIT"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "74.0",
       "Name": "陳奕鑫"
     },
     {
-      "Rank": "DC",
-      "O/B": "122.0",
-      "Name": "林旭陽"
-    },
-    {
       "Rank": "CE",
-      "O/B": "56.0",
+      "O/B": "74.0",
       "Name": "鄭玉山"
     },
     {
       "Rank": "2E",
-      "O/B": "200.0",
-      "Name": "楚軼楠"
+      "O/B": "9.0",
+      "Name": "李新騰"
     },
     {
       "Rank": "3E",
-      "O/B": "196.0",
+      "O/B": "214.0",
       "Name": "丁世鴻"
     },
     {
       "Rank": "4E",
-      "O/B": "56.0",
+      "O/B": "74.0",
       "Name": "厲　鵬"
     },
     {
-      "Rank": "EC",
-      "O/B": "131.0",
-      "Name": "王立佳"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "48.0",
-      "Name": "滕超訓"
-    },
-    {
       "Rank": "BS",
-      "O/B": "162.0",
+      "O/B": "180.0",
       "Name": "李洪兵"
     },
     {
       "Rank": "AB",
-      "O/B": "204.0",
-      "Name": "ESTELLORE,LOWIE PACA"
+      "O/B": "17.0",
+      "Name": "SALVADOR, BERNABE FAUSTINO"
     },
     {
       "Rank": "AB",
-      "O/B": "135.0",
+      "O/B": "153.0",
       "Name": "BELONIO,RAYMART DE LA TORRE"
     },
     {
       "Rank": "AB",
-      "O/B": "204.0",
-      "Name": "VILLACORTE,VINCENT VILLANUEVA"
+      "O/B": "17.0",
+      "Name": "AMAZONA, ARLEN JON MAGBANUA"
     },
     {
       "Rank": "AB",
-      "O/B": "196.0",
-      "Name": "張　茂"
+      "O/B": "17.0",
+      "Name": "TABOGON, KIM LUCENO"
     },
     {
       "Rank": "OS",
-      "O/B": "122.0",
+      "O/B": "140.0",
       "Name": "陳新興"
     },
     {
       "Rank": "OS",
-      "O/B": "135.0",
+      "O/B": "153.0",
       "Name": "GENOVA,MARC LOUISE ESTEVA"
     },
     {
       "Rank": "FT",
-      "O/B": "151.0",
-      "Name": "張亞磊"
-    },
-    {
-      "Rank": "FT",
-      "O/B": "4.0",
+      "O/B": "22.0",
       "Name": "郭煌森"
     },
     {
+      "Rank": "FT",
+      "O/B": "169.0",
+      "Name": "張亞磊"
+    },
+    {
       "Rank": "MM",
-      "O/B": "196.0",
-      "Name": "鄭裕新"
+      "O/B": "17.0",
+      "Name": "遲宏國"
     },
     {
       "Rank": "CA",
-      "O/B": "4.0",
+      "O/B": "22.0",
       "Name": "郭雲祥"
     }
   ]

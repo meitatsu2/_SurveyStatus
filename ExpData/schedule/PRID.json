@@ -1,8 +1,211 @@
 {
   "scode": "PRID",
-  "last_updated": "2026-11-27",
-  "total_records": 62,
+  "last_updated": "2026-12-06",
+  "total_records": 92,
   "records": [
+    {
+      "Line": "IAS",
+      "Voyage": "0159-430W",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20260907/1720 (一)",
+      "ETD Date/Time": "20260909/0645"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0159-430W",
+      "Port Calling": "GRTKI",
+      "ETA Date/Time": "20260911/1155 (五)",
+      "ETD Date/Time": "20260912/2000"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0159-430W",
+      "Port Calling": "TRIST",
+      "ETA Date/Time": "20260914/0050 (一)",
+      "ETD Date/Time": "20260915/0335"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0159-430W",
+      "Port Calling": "TRIVG",
+      "ETA Date/Time": "20260916/0001 (三)",
+      "ETD Date/Time": "20260916/1245"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0159-430W",
+      "Port Calling": "TRGMK",
+      "ETA Date/Time": "20260916/1955 (三)",
+      "ETD Date/Time": "20260917/0455"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0159-430W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20260918/0210 (五)",
+      "ETD Date/Time": "20260918/0905"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0161-431W",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20260921/1515 (一)",
+      "ETD Date/Time": "20260923/1310"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0161-431W",
+      "Port Calling": "GRTKI",
+      "ETA Date/Time": "20260925/1230 (五)",
+      "ETD Date/Time": "20260926/1500"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0161-431W",
+      "Port Calling": "TRIST",
+      "ETA Date/Time": "20260929/0100 (二)",
+      "ETD Date/Time": "20260930/0425"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0161-431W",
+      "Port Calling": "TRIVG",
+      "ETA Date/Time": "20260930/1000 (三)",
+      "ETD Date/Time": "20260930/1945"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0161-431W",
+      "Port Calling": "TRGMK",
+      "ETA Date/Time": "20261001/0220 (四)",
+      "ETD Date/Time": "20261001/1245"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0161-431W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20261002/1025 (五)",
+      "ETD Date/Time": "20261002/1730"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0163-432W",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20261004/1735 (日)",
+      "ETD Date/Time": "20261006/0035"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0163-432W",
+      "Port Calling": "GRTKI",
+      "ETA Date/Time": "20261009/1115 (五)",
+      "ETD Date/Time": "20261010/1400"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0163-432W",
+      "Port Calling": "TRIST",
+      "ETA Date/Time": "20261011/1720 (日)",
+      "ETD Date/Time": "20261013/0410"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0163-432W",
+      "Port Calling": "TRIVG",
+      "ETA Date/Time": "20261014/0120 (三)",
+      "ETD Date/Time": "20261014/1340"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0163-432W",
+      "Port Calling": "TRGMK",
+      "ETA Date/Time": "20261014/2000 (三)",
+      "ETD Date/Time": "20261015/0330"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0163-432W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20261016/0230 (五)",
+      "ETD Date/Time": "20261016/0710"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0165-433W",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20261019/2220 (一)",
+      "ETD Date/Time": "20261021/0840"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0165-433W",
+      "Port Calling": "GRTKI",
+      "ETA Date/Time": "20261023/1630 (五)",
+      "ETD Date/Time": "20261024/2020"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0165-433W",
+      "Port Calling": "TRIST",
+      "ETA Date/Time": "20261026/0625 (一)",
+      "ETD Date/Time": "20261029/0425"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0165-433W",
+      "Port Calling": "TRIVG",
+      "ETA Date/Time": "20261029/1025 (四)",
+      "ETD Date/Time": "20261029/2045"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0165-433W",
+      "Port Calling": "TRGMK",
+      "ETA Date/Time": "20261030/0240 (五)",
+      "ETD Date/Time": "20261030/1230"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0165-433W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20261031/1000 (六)",
+      "ETD Date/Time": "20261031/1515"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0167-434W",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20261102/0930 (一)",
+      "ETD Date/Time": "20261104/0640"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0167-434W",
+      "Port Calling": "GRTKI",
+      "ETA Date/Time": "20261106/0900 (五)",
+      "ETD Date/Time": "20261107/0940"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0167-434W",
+      "Port Calling": "TRIST",
+      "ETA Date/Time": "20261108/1500 (日)",
+      "ETD Date/Time": "20261109/0750"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0167-434W",
+      "Port Calling": "TRIVG",
+      "ETA Date/Time": "20261109/1720 (一)",
+      "ETD Date/Time": "20261110/1530"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0167-434W",
+      "Port Calling": "TRGMK",
+      "ETA Date/Time": "20261110/2240 (二)",
+      "ETD Date/Time": "20261111/0700"
+    },
     {
       "Line": "IAS",
       "Voyage": "0167-434W",
@@ -21,85 +224,85 @@
       "Line": "IAS",
       "Voyage": "0169-435W",
       "Port Calling": "GRTKI",
-      "ETA Date/Time": "20261120/0700 (五)",
-      "ETD Date/Time": "20261121/1200"
-    },
-    {
-      "Line": "IAS",
-      "Voyage": "0169-435W",
-      "Port Calling": "TRIST",
-      "ETA Date/Time": "20261122/1400 (日)",
-      "ETD Date/Time": "20261123/1000"
-    },
-    {
-      "Line": "IAS",
-      "Voyage": "0169-435W",
-      "Port Calling": "TRIVG",
-      "ETA Date/Time": "20261123/1500 (一)",
-      "ETD Date/Time": "20261124/0200"
+      "ETA Date/Time": "20261119/1820 (四)",
+      "ETD Date/Time": "20261120/1415"
     },
     {
       "Line": "IAS",
       "Voyage": "0169-435W",
       "Port Calling": "TRGMK",
-      "ETA Date/Time": "20261124/0700 (二)",
-      "ETD Date/Time": "20261124/1800"
+      "ETA Date/Time": "20261121/1835 (六)",
+      "ETD Date/Time": "20261122/0630"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0169-435W",
+      "Port Calling": "TRIVG",
+      "ETA Date/Time": "20261123/1820 (一)",
+      "ETD Date/Time": "20261124/0645"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0169-435W",
+      "Port Calling": "TRIST",
+      "ETA Date/Time": "20261124/1855 (二)",
+      "ETD Date/Time": "20261127/0525"
     },
     {
       "Line": "IAS",
       "Voyage": "0169-435W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20261125/1500 (三)",
-      "ETD Date/Time": "20261126/0100"
+      "ETA Date/Time": "20261128/0630 (六)",
+      "ETD Date/Time": "20261128/1205"
     },
     {
       "Line": "IAS",
       "Voyage": "0171-436W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261130/0700 (一)",
-      "ETD Date/Time": "20261201/2300"
+      "ETA Date/Time": "20261201/0150 (二)",
+      "ETD Date/Time": "20261203/0300"
     },
     {
       "Line": "IAS",
       "Voyage": "0171-436W",
       "Port Calling": "GRTKI",
-      "ETA Date/Time": "20261204/0400 (五)",
-      "ETD Date/Time": "20261205/2300"
+      "ETA Date/Time": "20261204/1400 (五)",
+      "ETD Date/Time": "20261205/1750"
     },
     {
       "Line": "IAS",
       "Voyage": "0171-436W",
       "Port Calling": "TRIST",
-      "ETA Date/Time": "20261207/0100 (一)",
-      "ETD Date/Time": "20261208/1800"
+      "ETA Date/Time": "20261206/2100 (日)",
+      "ETD Date/Time": "20261209/0800"
     },
     {
       "Line": "IAS",
       "Voyage": "0171-436W",
       "Port Calling": "TRIVG",
-      "ETA Date/Time": "20261208/2300 (二)",
-      "ETD Date/Time": "20261209/2000"
+      "ETA Date/Time": "20261209/1300 (三)",
+      "ETD Date/Time": "20261209/2100"
     },
     {
       "Line": "IAS",
       "Voyage": "0171-436W",
       "Port Calling": "TRGMK",
-      "ETA Date/Time": "20261210/0100 (四)",
-      "ETD Date/Time": "20261210/2200"
+      "ETA Date/Time": "20261210/0200 (四)",
+      "ETD Date/Time": "20261210/0900"
     },
     {
       "Line": "IAS",
       "Voyage": "0171-436W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20261211/2300 (五)",
-      "ETD Date/Time": "20261213/0100"
+      "ETA Date/Time": "20261211/0700 (五)",
+      "ETD Date/Time": "20261211/1400"
     },
     {
       "Line": "IAS",
       "Voyage": "0173-437W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261214/1500 (一)",
-      "ETD Date/Time": "20261217/0200"
+      "ETA Date/Time": "20261214/0700 (一)",
+      "ETD Date/Time": "20261216/0100"
     },
     {
       "Line": "IAS",
@@ -138,17 +341,24 @@
     },
     {
       "Line": "IAS",
-      "Voyage": "0175-438W",
+      "Voyage": "0175-438E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261228/1500 (一)",
-      "ETD Date/Time": "20261231/0200"
+      "ETA Date/Time": "20261228/0600 (一)",
+      "ETD Date/Time": "20261231/2000"
+    },
+    {
+      "Line": "IAS",
+      "Voyage": "0175-438E",
+      "Port Calling": "GRTKI",
+      "ETA Date/Time": "20270101/0100 (五)",
+      "ETD Date/Time": "20270102/1000"
     },
     {
       "Line": "IAS",
       "Voyage": "0175-438W",
-      "Port Calling": "GRTKI",
-      "ETA Date/Time": "20270101/0400 (五)",
-      "ETD Date/Time": "20270102/2300"
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20270102/1500 (六)",
+      "ETD Date/Time": "20270103/0200"
     },
     {
       "Line": "IAS",

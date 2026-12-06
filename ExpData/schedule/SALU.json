@@ -1,8 +1,57 @@
 {
   "scode": "SALU",
-  "last_updated": "2026-11-27",
-  "total_records": 15,
+  "last_updated": "2026-12-06",
+  "total_records": 22,
   "records": [
+    {
+      "Line": "TPN",
+      "Voyage": "0494-129E",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20260925/1455 (五)",
+      "ETD Date/Time": "20260927/0350"
+    },
+    {
+      "Line": "TPN",
+      "Voyage": "0494-129E",
+      "Port Calling": "HKHKG",
+      "ETA Date/Time": "20260928/0800 (一)",
+      "ETD Date/Time": "20260928/1216"
+    },
+    {
+      "Line": "TPN",
+      "Voyage": "0494-129E",
+      "Port Calling": "CNYYT",
+      "ETA Date/Time": "20260929/1524 (二)",
+      "ETD Date/Time": "20261001/0040"
+    },
+    {
+      "Line": "TPN",
+      "Voyage": "0494-129E",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20261007/1700 (三)",
+      "ETD Date/Time": "20261008/0200"
+    },
+    {
+      "Line": "TPN",
+      "Voyage": "0494-129E",
+      "Port Calling": "CNNBO",
+      "ETA Date/Time": "20261008/1945 (四)",
+      "ETD Date/Time": "20261009/0800"
+    },
+    {
+      "Line": "TPN",
+      "Voyage": "0494-129W",
+      "Port Calling": "USTCM",
+      "ETA Date/Time": "20261027/0430 (二)",
+      "ETD Date/Time": "20261030/0517"
+    },
+    {
+      "Line": "TPN",
+      "Voyage": "0494-129W",
+      "Port Calling": "CAVCR",
+      "ETA Date/Time": "20261101/2136 (日)",
+      "ETD Date/Time": "20261104/0600"
+    },
     {
       "Line": "TPN",
       "Voyage": "0494-129W",
@@ -14,85 +63,85 @@
       "Line": "TPN",
       "Voyage": "0494-129W",
       "Port Calling": "JPOSK",
-      "ETA Date/Time": "20261118/1500 (三)",
-      "ETD Date/Time": "20261119/1100"
+      "ETA Date/Time": "20261118/1742 (三)",
+      "ETD Date/Time": "20261119/0330"
     },
     {
       "Line": "TPN",
       "Voyage": "0494-129W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261122/1700 (日)",
-      "ETD Date/Time": "20261123/1700"
+      "ETA Date/Time": "20261122/1300 (日)",
+      "ETD Date/Time": "20261123/1548"
     },
     {
       "Line": "TPN",
       "Voyage": "0494-129W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261124/2000 (二)",
-      "ETD Date/Time": "20261125/2200"
+      "ETA Date/Time": "20261126/1924 (四)",
+      "ETD Date/Time": "20261127/2250"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261207/1200 (一)",
-      "ETD Date/Time": "20261208/1200"
+      "ETA Date/Time": "20261202/1800 (三)",
+      "ETD Date/Time": "20261203/0236"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261210/0400 (四)",
-      "ETD Date/Time": "20261211/0400"
+      "ETA Date/Time": "20261205/0830 (六)",
+      "ETD Date/Time": "20261206/0900"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261211/2100 (五)",
-      "ETD Date/Time": "20261212/2000"
+      "ETA Date/Time": "20261207/0200 (一)",
+      "ETD Date/Time": "20261208/0100"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130W",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20261215/0200 (二)",
-      "ETD Date/Time": "20261215/2200"
+      "ETA Date/Time": "20261210/0700 (四)",
+      "ETD Date/Time": "20261211/0300"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261220/0300 (日)",
-      "ETD Date/Time": "20261220/2300"
+      "ETA Date/Time": "20261215/0800 (二)",
+      "ETD Date/Time": "20261216/0400"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130W",
       "Port Calling": "SAJED",
-      "ETA Date/Time": "20270102/0400 (六)",
-      "ETD Date/Time": "20270103/1600"
+      "ETA Date/Time": "20261228/0900 (一)",
+      "ETD Date/Time": "20261229/2100"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130E",
       "Port Calling": "EGSOK",
-      "ETA Date/Time": "20270105/1300 (二)",
-      "ETD Date/Time": "20270107/0100"
+      "ETA Date/Time": "20261231/1800 (四)",
+      "ETD Date/Time": "20270102/0600"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130E",
       "Port Calling": "JOAQB",
-      "ETA Date/Time": "20270108/0100 (五)",
-      "ETD Date/Time": "20270109/0700"
+      "ETA Date/Time": "20270103/0600 (日)",
+      "ETD Date/Time": "20270104/1200"
     },
     {
       "Line": "OGRD",
       "Voyage": "0018-130E",
       "Port Calling": "SAJED",
-      "ETA Date/Time": "20270111/0200 (一)",
-      "ETD Date/Time": "20270111/2200"
+      "ETA Date/Time": "20270106/0700 (三)",
+      "ETD Date/Time": "20270107/0300"
     },
     {
       "Line": "OGRD",
