@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER ECO",
-  "last_updated": "2026-12-06",
-  "total_records": 6,
+  "last_updated": "2026-12-09",
+  "total_records": 8,
   "records": [
+    {
+      "DUE_DATE": "2027/02/03",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Construction CertificateECC",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2028/10/27",
       "CLASS": "AB",
@@ -38,6 +44,12 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Propeller Shaft",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : The owner's representatives submitted the following documentary evidence via the ABS MyFreedom Client Portal, reporting the malfunctioning of the Starboard Side Pilot Ladder.\nAccording to the Statement of Facts, the Master indicated that on 27 November 2026, the starboard-side pilot ladder slipped into the water during adjustment while preparing for the disembarkation of the deep-sea pilot. Investigation revealed that a fractured pilot ladder reel shaft sleeve caused the motor to lose control of the reel shaft. No injuries or casualties were reported. The port-side combination pilot ladder and the remaining pilot ladder were confirmed to be operating in accordance with the manufacturer's recommendations.\nAs authorized by the vessel’s Flag Administration, the Republic of Singapore, through Maritime and Port Authority of Singapore Shipping Circular No. 10 of 2025, the following documentation was reviewed by the undersigned Surveyor and deemed satisfactory using the ABS Remote Survey platform:\n1.\tMaster’s Attestation, signed and stamped by the Master and Chief Engineer, dated 05 December 2026.\n2.\tRisk Assessment.\n3.\tShipboard Meeting Minutes. \n4.\tPhotos of the Starboard Side Combination Ladder\n5.\tStatement of Facts.\n6.\tPhoto of the Tagout of the Starboard Side Pilot Ladder.\n7.\tCorrespondence with the Service Supplier.\n8.\tAccommodation Ladder/Pilot Ladder Prior to Use Checklist.\n9.\tVessel Itinerary. \nBased on the documentation provided by the owner’s representatives, and on behalf of the Flag Administration, the undersigned ABS Surveyor proceeded to Raise Statutory Condition Finding No. 28.0 and issue Short-Term Cargo Ship Safety Construction Certificate, valid until 03 February 2026, pending the repair or replacement of the Starboard Side Pilot Ladder.",
+      "CODE": "CA19"
     }
   ]
 }

@@ -1,13 +1,25 @@
 {
   "vessel_name": "EVER LIBERAL",
-  "last_updated": "2026-12-06",
-  "total_records": 3,
+  "last_updated": "2026-12-09",
+  "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2027/06/05",
       "CLASS": "LR",
       "DESCRIPTION": "Surv - BTMS - BOTTOM SURVEY",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "LR",
+      "DESCRIPTION": "Surv - ABS1 - AUXILIARY BOILER",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "LR",
+      "DESCRIPTION": "Surv - ABS2 - AUXILIARY BOILER",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2029/05/13",

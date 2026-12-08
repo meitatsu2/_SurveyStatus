@@ -1,97 +1,13 @@
 {
   "vessel_name": "EVER BOARD",
-  "last_updated": "2026-12-06",
-  "total_records": 30,
+  "last_updated": "2026-12-09",
+  "total_records": 16,
   "records": [
     {
-      "DUE_DATE": "2026/12/31",
+      "DUE_DATE": "2027/02/20",
       "CLASS": "CR",
-      "DESCRIPTION": "CMS - M/E CYL. 1 CROSSHEAD/GUIDE/CONNECT.ROD & BEARG",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "CR",
-      "DESCRIPTION": "CMS - M/E CYL. 1 CRANK-PIN & BEARING",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "CR",
-      "DESCRIPTION": "CMS - M/E CYL. 2 CROSSHEAD/GUIDE/CONNECT.ROD & BEARG",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "CR",
-      "DESCRIPTION": "CMS - M/E CYL. 2 CRANK-PIN & BEARING",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "CR",
-      "DESCRIPTION": "CMS - M/E CYL. 3 CROSSHEAD/GUIDE/CONNECT.ROD & BEARG",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "CR",
-      "DESCRIPTION": "CMS - M/E CYL. 3 CRANK-PIN & BEARING",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 CROSSHEAD PIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 CROSSHEAD PIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.3 CROSSHEAD PIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 CRANKPIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 CRANKPIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.3 CRANKPIN & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.1 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.2 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.3 CRANKJOURNAL & BEARING OF M/E",
-      "CODE": ""
+      "DESCRIPTION": "CR - 1. It is recommended that the malfunctioned Ballast Water Treatment System should be dealt with as soon as possible, but not later than 20/02/2027, as per the Dispensation Application (DOC. No. ES-2026-0797 dated 20/11/2026) granted by the Flag Administration.\nThe Dispensation Application, which is valid until 20/02/2027, must be kept on board at all times together with the International Ballast Water Management Certificate.",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2027/05/28",
@@ -125,6 +41,24 @@
     },
     {
       "DUE_DATE": "2028/12/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2028/12/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Docking Survey",
+      "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2028/12/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2028/12/26",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Class Special Survey of Hull (No.2)",
       "CODE": "CB03"
@@ -154,33 +88,15 @@
       "CODE": "CB06"
     },
     {
-      "DUE_DATE": "2028/12/26",
+      "DUE_DATE": "2033/12/26",
       "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2028/12/26",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Docking Survey",
-      "CODE": "CB04"
-    },
-    {
-      "DUE_DATE": "2028/12/26",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
+      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
+      "CODE": "CB06"
     },
     {
       "DUE_DATE": "2033/12/26",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
-      "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2033/12/26",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
       "CODE": "CB06"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER EXCEL",
-  "last_updated": "2026-12-06",
-  "total_records": 181,
+  "last_updated": "2026-12-09",
+  "total_records": 254,
   "records": [
     {
       "DUE_DATE": "2027/01/08",
@@ -1056,8 +1056,176 @@
     {
       "DUE_DATE": "2027/06/06",
       "CLASS": "AB",
+      "DESCRIPTION": "Cert - Statement of Compliance for Inventory of Hazardous Materials Certificate (EU)ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Inventory of Hazardous Materials Certificate-7492307-587ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Oil Pollution Prevention Certificate (Annex I)-7207192-082ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Document of Compliance for Ships Carrying Dangerous GoodsECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Air Pollution Prevention CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Equipment CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Radio CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Ballast Water Management CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Inventory of Hazardous Materials CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Class CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Load Line Certificate-75801.0000 MT-1ECCActive",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Sewage Pollution Prevention Certificate (Annex IV)ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Construction CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Automation Survey 5Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Hull Survey 5Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Machinery Survey 5Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Boiler Survey - Aux.Waste Heat BoilerRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Boiler Survey - Aux.Water-Tube BoilerRemote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
       "DESCRIPTION": "Surv - Drydocking SurveyRemote",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal Ballast Water Management Survey 5",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal Carriage of Dangerous Goods Survey 4",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal IAPP Annex VI Survey 4Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal IOPP Annex I Survey 4",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal ISPP Annex IV Survey 4",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal Load Line Survey 4",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal Safety Construction Survey 4",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal Safety Equipment Survey 4",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal Safety Radio Survey 4Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal Survey IHM 2Remote",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/06",
@@ -1076,6 +1244,276 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Special Periodical Survey - Hull 5",
       "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - 1- Fuel Pipe // MACHINERY > Lubricating Oil Service System > -1- Fuel Pipe",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - 1- Fuel Pipe // MACHINERY > Fuel Oil Service System > -1- Fuel Pipe",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - AMP Control Panel // MACHINERY > Emergency Power Distribution System > AMP Control Panel",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Cargo Area Bilge System - 1 // MACHINERY > Cargo Area Bilge System - 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Cargo Area Mechanical Ventilation System - 1 // MACHINERY > Cargo Area Mechanical Ventilation System - 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Co2 Bottles // MACHINERY > Fixed gas fire extinguishing system > Co2 Bottles",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Co2 Bottles // MACHINERY > Fixed gas fire extinguishing system > Co2 Bottles",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Co2 Nozzles // MACHINERY > Fixed gas fire extinguishing system > Co2 Nozzles",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Co2 Piping // MACHINERY > Fixed gas fire extinguishing system > Co2 Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Emergency Generator Reverse Power Protection // MACHINERY > Emergency Power Distribution System > Emergency Generator Reverse Power Protection",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Thrust Blocks Foundation // STRUCTURE > Thrust Blocks Foundation",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Steering Gear System Foundation // STRUCTURE > Steering Gear System Foundation",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Generator // MACHINERY > Potable Water System > Fresh Water Generator",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Oil Drain Shift Pump // MACHINERY > Fuel Oil Service System > Fuel Oil Drain Shift Pump",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Oil Puirifier Supply Pump No.01, OTBD // MACHINERY > Fuel Oil Storage and Transfer System > Fuel Oil Puirifier Supply Pump No.01, OTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - H.F.O. Settling Circulation Pump // MACHINERY > Fuel Oil Service System > H.F.O. Settling Circulation Pump",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Hydrostatic Test of Valves // MACHINERY > Boiler feed water System > Hydrostatic Test of Valves",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Make Up Fresh Water Cooling Pump // MACHINERY > Fresh Water Cooling System > Make Up Fresh Water Cooling Pump",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Navigation Light System // MACHINERY > Navigation Light System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Oil Sensor // MACHINERY > Oily Water System > Oil Sensor",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - One (1) Piece of Fuel Oil Injection Pipe // MACHINERY > Fuel Oil Service System > One (1) Piece of Fuel Oil Injection Pipe",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Operation and Maintenance Manual // OUTFITTING > Operation and Maintenance Manual",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Oxygen Acetylene System - 1 // MACHINERY > Oxygen Acetylene System - 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Port 6.6kV Socket Box // MACHINERY > Emergency Power Distribution System > Port 6.6kV Socket Box",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Portable Foam Applicator // OUTFITTING > Portable Foam Applicator",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Potable Water Heaters // MACHINERY > Potable Water System > Potable Water Heaters",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Potable Water Heaters // MACHINERY > Potable Water System > Potable Water Heaters",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Potable Water Piping // MACHINERY > Potable Water System > Potable Water Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Potable Water Pump // MACHINERY > Potable Water System > Potable Water Pump",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Potable Water System // MACHINERY > Potable Water System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Release Device // MACHINERY > Remote Fire Safety Shutdown System > Release Device",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Release Devices // MACHINERY > Fixed gas fire extinguishing system > Release Devices",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Remote Fire Safety Shutdown System // MACHINERY > Remote Fire Safety Shutdown System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Remote Fire Safety Shutdown System // MACHINERY > Remote Fire Safety Shutdown System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Sample Extraction Smoke Detection System - 1 // MACHINERY > Sample Extraction Smoke Detection System - 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Sample Extraction Smoke Detection System - 1 // MACHINERY > Sample Extraction Smoke Detection System - 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Steam Piping // MACHINERY > Steam Piping System > Steam Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Turbo Charger Lube Oil Cooler // MACHINERY > Lubricating Oil Service System > Turbo Charger Lube Oil Cooler",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Turbo Charger Lube Oil Cooler // MACHINERY > Lubricating Oil Service System > Turbo Charger Lube Oil Cooler",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Turbocharger // MACHINERY > Main Power Distribution System > Main Generator Engine No.01 > Turbocharger",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Two(2) pcs. of Fuel Oil Injection Pipe // MACHINERY > Fuel Oil Service System > Two(2) pcs. of Fuel Oil Injection Pipe",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Valve // MACHINERY > Fire main system > Valve",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Watch Monitoring and Alarm Transfer System // MACHINERY > Watch Monitoring and Alarm Transfer System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Watch Monitoring and Alarm Transfer System // MACHINERY > Watch Monitoring and Alarm Transfer System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Ballast Water Management System // MACHINERY > Ballast Water Management System",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2030/04/07",

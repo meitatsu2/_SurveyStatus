@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER ULYSSES",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-09",
   "total_records": 6,
   "records": [
     {
@@ -18,7 +18,7 @@
     {
       "DUE_DATE": "2030/06/30",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 6Remote",
+      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 6RemoteIn Progress",
       "CODE": "CB03"
     },
     {

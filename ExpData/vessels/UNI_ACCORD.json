@@ -1,56 +1,8 @@
 {
   "vessel_name": "UNI-ACCORD",
-  "last_updated": "2026-12-06",
-  "total_records": 14,
+  "last_updated": "2026-12-09",
+  "total_records": 6,
   "records": [
-    {
-      "DUE_DATE": "2026/12/07",
-      "CLASS": "NK",
-      "DESCRIPTION": "NK - Malfunctioned resetting mechanism of breaker of Emergency Generator Switchboard to be repaired not later than the specified due date.",
-      "CODE": "CA19"
-    },
-    {
-      "DUE_DATE": "2026/12/07",
-      "CLASS": "NK",
-      "DESCRIPTION": "NK - Overhauling by shore or replacement of freefall lifeboat davit winch motor, followed with operational test to be completed not later than the specified due date.",
-      "CODE": "CA19"
-    },
-    {
-      "DUE_DATE": "2026/12/07",
-      "CLASS": "NK",
-      "DESCRIPTION": "NK - Locally wasted bottom portions of the rescue boat davit are to be permanently cropped and renewed no later than the specified due date, followed by an operational test upon completion.",
-      "CODE": "CA19"
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CLASS": "NK",
-      "DESCRIPTION": "CMS - NO.3 MAIN AIR COMPRESSOR",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/14",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/14",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/14",
-      "CLASS": "NK",
-      "DESCRIPTION": "Load Line - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/01/14",
-      "CLASS": "NK",
-      "DESCRIPTION": "Safety Construction - Annual Survey",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2027/10/14",
       "CLASS": "NK",

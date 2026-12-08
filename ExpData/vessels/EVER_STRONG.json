@@ -1,20 +1,8 @@
 {
   "vessel_name": "EVER STRONG",
-  "last_updated": "2026-12-06",
-  "total_records": 82,
+  "last_updated": "2026-12-09",
+  "total_records": 79,
   "records": [
-    {
-      "DUE_DATE": "2027/03/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Safety Management CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Ship Security Certificate (ISSC)ECC",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2027/03/06",
       "CLASS": "AB",
@@ -25,12 +13,6 @@
       "DUE_DATE": "2027/03/06",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - ISPS Renewal Verification 2 - Part A & BRemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/08",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Maritime Labour CertificateECC",
       "CODE": ""
     },
     {
@@ -108,13 +90,13 @@
     {
       "DUE_DATE": "2027/03/26",
       "CLASS": "AB",
-      "DESCRIPTION": "Cert - Statement of Compliance for Inventory of Hazardous Materials Certificate (EU)ECC",
+      "DESCRIPTION": "Cert - Statement of Voluntary Compliance for Inventory of Hazardous MaterialsECC",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/26",
       "CLASS": "AB",
-      "DESCRIPTION": "Cert - Statement of Voluntary Compliance for Inventory of Hazardous MaterialsECC",
+      "DESCRIPTION": "Cert - Statement of Compliance for Inventory of Hazardous Materials Certificate (EU)ECC",
       "CODE": ""
     },
     {

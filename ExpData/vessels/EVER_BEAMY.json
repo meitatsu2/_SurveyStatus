@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER BEAMY",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-09",
   "total_records": 34,
   "records": [
     {
@@ -71,12 +71,6 @@
     },
     {
       "DUE_DATE": "2027/05/31",
-      "CLASS": "CR",
-      "DESCRIPTION": "Cert - SoC - FOC Reporting",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/31",
       "CLASS": "NK",
       "DESCRIPTION": "CMS - NO.3 MAIN GENERATOR DIESEL ENGINE",
       "CODE": ""
@@ -130,10 +124,34 @@
       "CODE": ""
     },
     {
+      "DUE_DATE": "2027/05/31",
+      "CLASS": "CR",
+      "DESCRIPTION": "Cert - SoC - FOC Reporting",
+      "CODE": ""
+    },
+    {
       "DUE_DATE": "2028/06/06",
       "CLASS": "NK",
       "DESCRIPTION": "Class - Prop. Shaft Survey",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2028/06/07",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
+    },
+    {
+      "DUE_DATE": "2028/06/07",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Docking Survey",
+      "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2028/06/07",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Special Survey",
+      "CODE": "CB03"
     },
     {
       "DUE_DATE": "2028/06/07",
@@ -178,33 +196,15 @@
       "CODE": "CA19"
     },
     {
-      "DUE_DATE": "2028/06/07",
+      "DUE_DATE": "2033/06/07",
       "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2028/06/07",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Docking Survey",
-      "CODE": "CB04"
-    },
-    {
-      "DUE_DATE": "2028/06/07",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Special Survey",
-      "CODE": "CB03"
+      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
+      "CODE": "CB06"
     },
     {
       "DUE_DATE": "2033/06/07",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Propeller Shaft Survey with maximum intervals of 15 years C (M1/M2)",
-      "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2033/06/07",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Prop. Shaft Survey once every 15 years",
       "CODE": "CB06"
     }
   ]
