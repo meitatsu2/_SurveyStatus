@@ -1,116 +1,121 @@
 {
   "scode": "UNIV",
-  "last_updated": "2026-12-06",
-  "total_records": 22,
+  "last_updated": "2026-12-08",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "74.0",
+      "O/B": "93.0",
       "Name": "RUOCCO,ANTONIO"
     },
     {
       "Rank": "1O",
-      "O/B": "24.0",
+      "O/B": "43.0",
       "Name": "DE SANTIS, GABRIELE"
     },
     {
       "Rank": "2O",
-      "O/B": "250.0",
+      "O/B": "269.0",
       "Name": "ZAPANTA,ALVIN RAMA"
     },
     {
       "Rank": "3O",
-      "O/B": "45.0",
-      "Name": "BOSCAROL, MATTEO"
+      "O/B": "65.0",
+      "Name": "BOSCAROL,MATTEO"
     },
     {
       "Rank": "DC",
-      "O/B": "158.0",
+      "O/B": "177.0",
       "Name": "BALLARIN,GABRIELE"
     },
     {
       "Rank": "CE",
-      "O/B": "96.0",
+      "O/B": "115.0",
       "Name": "BRONZINO,AMILCARE"
     },
     {
+      "Rank": "CE",
+      "O/B": "14.0",
+      "Name": "FORMENTO, VLADIMIR FALLARIA"
+    },
+    {
       "Rank": "2E",
-      "O/B": "24.0",
+      "O/B": "43.0",
       "Name": "TULANG, FRANZ GABRIEL LUMAN-AG"
     },
     {
       "Rank": "3E",
-      "O/B": "24.0",
+      "O/B": "43.0",
       "Name": "ROSALES, LEO LUMITAO"
     },
     {
       "Rank": "4E",
-      "O/B": "241.0",
+      "O/B": "260.0",
       "Name": "YUCADA,MARK ANTHONY LUNA"
     },
     {
       "Rank": "EE",
-      "O/B": "167.0",
+      "O/B": "186.0",
       "Name": "QUINO,RAYMUNDO PACUBAS"
     },
     {
       "Rank": "BS",
-      "O/B": "278.0",
-      "Name": "LOVIJE,ORVEN JARDIN"
+      "O/B": "14.0",
+      "Name": "SAN JUAN, GILBERT OBLENA"
     },
     {
       "Rank": "AB",
-      "O/B": "278.0",
-      "Name": "REQUINA,JULIUS GADIA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "96.0",
-      "Name": "DE GUZMAN,KEVIN TED PANGAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "167.0",
+      "O/B": "186.0",
       "Name": "OSANA,WENON BELARMINO"
     },
     {
       "Rank": "AB",
-      "O/B": "159.0",
+      "O/B": "178.0",
       "Name": "SALINAS,ALLAN MANGYAO"
     },
     {
-      "Rank": "FT",
-      "O/B": "24.0",
-      "Name": "MENDOZA, RYAN JAY JARABE"
+      "Rank": "AB",
+      "O/B": "14.0",
+      "Name": "SABENORIO, CLIFF LEOVIC SABOCOHAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "115.0",
+      "Name": "DE GUZMAN,KEVIN TED PANGAN"
     },
     {
       "Rank": "FT",
-      "O/B": "167.0",
+      "O/B": "186.0",
       "Name": "RESTOR,ARIEL-RODGIE HORE"
     },
     {
       "Rank": "FT",
-      "O/B": "126.0",
+      "O/B": "145.0",
       "Name": "ENCINA,JENNAR PAMATMAT"
     },
     {
+      "Rank": "FT",
+      "O/B": "43.0",
+      "Name": "MENDOZA, RYAN JAY JARABE"
+    },
+    {
       "Rank": "MM",
-      "O/B": "126.0",
+      "O/B": "145.0",
       "Name": "CASA,MILBEN PEDROSO"
     },
     {
       "Rank": "MM",
-      "O/B": "167.0",
+      "O/B": "186.0",
       "Name": "SOLDEVILLA,MARK SOLMEO"
     },
     {
       "Rank": "CC",
-      "O/B": "45.0",
+      "O/B": "64.0",
       "Name": "ROSALES,EDWIN MACATANE"
     },
     {
       "Rank": "MB",
-      "O/B": "96.0",
+      "O/B": "115.0",
       "Name": "NAPITAN,ALVIN GABAO"
     }
   ]

@@ -1,117 +1,112 @@
 {
   "scode": "USFL",
-  "last_updated": "2026-12-06",
-  "total_records": 22,
+  "last_updated": "2026-12-08",
+  "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "87.0",
+      "O/B": "106.0",
       "Name": "蘇　航"
     },
     {
       "Rank": "1O",
-      "O/B": "87.0",
+      "O/B": "106.0",
       "Name": "張彥濤"
     },
     {
       "Rank": "2O",
-      "O/B": "91.0",
+      "O/B": "110.0",
       "Name": "BLAS,RONEVIL  OSIBA"
     },
     {
       "Rank": "3O",
-      "O/B": "114.0",
-      "Name": "CANAL,JOELREY FLORENOSOS"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "160.0",
+      "O/B": "179.0",
       "Name": "GAGAN,RALPH JOSEPH GUERRA"
     },
     {
+      "Rank": "3O",
+      "O/B": "133.0",
+      "Name": "CANAL,JOELREY FLORENOSOS"
+    },
+    {
       "Rank": "DC",
-      "O/B": "158.0",
+      "O/B": "177.0",
       "Name": "周寶德"
     },
     {
       "Rank": "CE",
-      "O/B": "90.0",
+      "O/B": "109.0",
       "Name": "黃榮全"
     },
     {
       "Rank": "2E",
-      "O/B": "20.0",
+      "O/B": "39.0",
       "Name": "吳　峰"
     },
     {
       "Rank": "3E",
-      "O/B": "83.0",
-      "Name": "DACO,BERNICE  JESTER SABINO"
+      "O/B": "133.0",
+      "Name": "BORROMEO,ALVIN  OROSA"
     },
     {
       "Rank": "3E",
-      "O/B": "160.0",
+      "O/B": "179.0",
       "Name": "SALVADOR,JOHN VINCENT TUMALINAN"
     },
     {
       "Rank": "3E",
-      "O/B": "114.0",
-      "Name": "BORROMEO,ALVIN  OROSA"
+      "O/B": "102.0",
+      "Name": "DACO,BERNICE  JESTER SABINO"
     },
     {
       "Rank": "BS",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "PARI-AN,AGUSTIN  RIOS"
     },
     {
       "Rank": "AB",
-      "O/B": "20.0",
-      "Name": "GATIN, LORENZ EDLOR RIVERA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "SUAREZ,RENZ  CARYL AGUSTIN"
     },
     {
       "Rank": "AB",
-      "O/B": "20.0",
+      "O/B": "133.0",
+      "Name": "FELONGCO,JUSTIN  CHRISTIAN URBINO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "39.0",
       "Name": "ESCOBANEZ, REMARK GACHO"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
-      "Name": "BACANI,PAULO  ALEJANDRINO"
+      "O/B": "39.0",
+      "Name": "GATIN, LORENZ EDLOR RIVERA"
     },
     {
       "Rank": "AB",
-      "O/B": "114.0",
-      "Name": "FELONGCO,JUSTIN  CHRISTIAN URBINO"
+      "O/B": "102.0",
+      "Name": "BACANI,PAULO  ALEJANDRINO"
     },
     {
       "Rank": "OS",
-      "O/B": "114.0",
+      "O/B": "133.0",
       "Name": "VILLADAREZ,ADREL  LACQUIO"
     },
     {
       "Rank": "FT",
-      "O/B": "153.0",
+      "O/B": "172.0",
       "Name": "DONAIRE,JECK  FAUSTINO"
     },
     {
       "Rank": "MM",
-      "O/B": "20.0",
+      "O/B": "39.0",
       "Name": "CERVANTES, JO VINCENT ALONZO"
     },
     {
       "Rank": "CA",
-      "O/B": "6.0",
+      "O/B": "25.0",
       "Name": "卓鳳飛"
-    },
-    {
-      "Rank": "CA",
-      "O/B": "158.0",
-      "Name": "李　勇"
     }
   ]
 }

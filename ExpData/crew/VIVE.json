@@ -1,121 +1,121 @@
 {
   "scode": "VIVE",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "106.0",
+      "O/B": "125.0",
       "Name": "ROMPAH,YURRI  FREDGARD UMBONUSA"
     },
     {
       "Rank": "1O",
-      "O/B": "54.0",
+      "O/B": "73.0",
       "Name": "盧俊榮"
     },
     {
       "Rank": "2O",
-      "O/B": "76.0",
+      "O/B": "95.0",
       "Name": "HUTAURUK,OVER GRAND"
     },
     {
       "Rank": "3O",
-      "O/B": "200.0",
+      "O/B": "219.0",
       "Name": "ASRI,MUHAMMAD FAJRI"
     },
     {
       "Rank": "3O",
-      "O/B": "38.0",
+      "O/B": "57.0",
       "Name": "張慈樵"
     },
     {
       "Rank": "DC",
-      "O/B": "86.0",
+      "O/B": "105.0",
       "Name": "穆仕遠"
     },
     {
       "Rank": "CE",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "陳開坤"
     },
     {
       "Rank": "2E",
-      "O/B": "31.0",
+      "O/B": "52.0",
       "Name": "李江輝"
     },
     {
       "Rank": "3E",
-      "O/B": "113.0",
+      "O/B": "132.0",
       "Name": "TANDISAU,CHANDRA  GUNAWAN"
     },
     {
       "Rank": "4E",
-      "O/B": "173.0",
+      "O/B": "192.0",
       "Name": "NUGRAHA,HENDRA NOVAN"
     },
     {
       "Rank": "EC",
-      "O/B": "73.0",
+      "O/B": "92.0",
       "Name": "王亞超"
     },
     {
       "Rank": "EC",
-      "O/B": "270.0",
+      "O/B": "289.0",
       "Name": "SODA,GABRIEL AFRISYEN"
     },
     {
       "Rank": "BS",
-      "O/B": "3.0",
-      "Name": "LOSARIA,MELVIN GIALOGO"
+      "O/B": "21.0",
+      "Name": "LOSARIA, MELVIN GIALOGO"
     },
     {
       "Rank": "AB",
-      "O/B": "3.0",
-      "Name": "QUEZADA,MICHAEL RENIDO"
+      "O/B": "10.0",
+      "Name": "SITANGGANG, RISMAN JAYA"
     },
     {
       "Rank": "AB",
-      "O/B": "3.0",
-      "Name": "MAGHANOY,MYREL PASCO"
+      "O/B": "21.0",
+      "Name": "QUEZADA, MICHAEL RENIDO"
     },
     {
       "Rank": "AB",
-      "O/B": "200.0",
-      "Name": "SAMIADI,RUSDIANTO DIDIK"
+      "O/B": "21.0",
+      "Name": "MAGHANOY, MYREL PASCO"
     },
     {
       "Rank": "AB",
-      "O/B": "200.0",
-      "Name": "MAULANA,BUDI SEPTIAN"
+      "O/B": "10.0",
+      "Name": "AWAFDAN, MOH"
     },
     {
       "Rank": "OS",
-      "O/B": "180.0",
+      "O/B": "199.0",
       "Name": "岳穩浩"
     },
     {
       "Rank": "OS",
-      "O/B": "193.0",
-      "Name": "LE,MINH TUAN"
+      "O/B": "10.0",
+      "Name": "PURNAMA, RAFI"
     },
     {
       "Rank": "FT",
-      "O/B": "130.0",
+      "O/B": "149.0",
       "Name": "蔣邦耀"
     },
     {
       "Rank": "MM",
-      "O/B": "198.0",
-      "Name": "NGUYEN,VU HAI NAM"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "20.0",
+      "O/B": "39.0",
       "Name": "MARPAUNG,PRISNOMBER"
     },
     {
+      "Rank": "MM",
+      "O/B": "10.0",
+      "Name": "NGUYEN, QUOC TRUNG"
+    },
+    {
       "Rank": "CA",
-      "O/B": "56.0",
+      "O/B": "75.0",
       "Name": "楊文軍"
     }
   ]

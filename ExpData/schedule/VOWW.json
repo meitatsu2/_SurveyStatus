@@ -1,35 +1,77 @@
 {
   "scode": "VOWW",
-  "last_updated": "2026-12-06",
-  "total_records": 16,
+  "last_updated": "2026-12-08",
+  "total_records": 22,
   "records": [
+    {
+      "Line": "AEF",
+      "Voyage": "018E",
+      "Port Calling": "KEMWA",
+      "ETA Date/Time": "20260920/0348 (日)",
+      "ETD Date/Time": "20260923/2330"
+    },
+    {
+      "Line": "AEF",
+      "Voyage": "018E",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20261004/0900 (日)",
+      "ETD Date/Time": "20261004/1930"
+    },
+    {
+      "Line": "AEF",
+      "Voyage": "019W",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20261010/1100 (六)",
+      "ETD Date/Time": "20261011/1300"
+    },
+    {
+      "Line": "AEF",
+      "Voyage": "019W",
+      "Port Calling": "CNXTH",
+      "ETA Date/Time": "20261014/1225 (三)",
+      "ETD Date/Time": "20261015/0750"
+    },
+    {
+      "Line": "AEF",
+      "Voyage": "019W",
+      "Port Calling": "SGSGP B",
+      "ETA Date/Time": "20261019/1338 (一)",
+      "ETD Date/Time": "20261020/0215"
+    },
+    {
+      "Line": "AEF",
+      "Voyage": "019E",
+      "Port Calling": "KEMWA",
+      "ETA Date/Time": "20261103/1654 (二)",
+      "ETD Date/Time": "20261107/2205"
+    },
     {
       "Line": "AEF",
       "Voyage": "019E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261121/0800 (六)",
-      "ETD Date/Time": "20261121/2000"
+      "ETA Date/Time": "20261120/2000 (五)",
+      "ETD Date/Time": "20261121/0800"
     },
     {
       "Line": "AEF",
       "Voyage": "020W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261130/0600 (一)",
-      "ETD Date/Time": "20261201/0200"
+      "ETA Date/Time": "20261201/2354 (二)",
+      "ETD Date/Time": "20261202/1827"
     },
     {
       "Line": "AEF",
       "Voyage": "020W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261204/0500 (五)",
-      "ETD Date/Time": "20261205/0300"
+      "ETA Date/Time": "20261204/0545 (五)",
+      "ETD Date/Time": "20261204/1730"
     },
     {
       "Line": "AEF",
       "Voyage": "020W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261212/0300 (六)",
-      "ETD Date/Time": "20261212/1900"
+      "ETA Date/Time": "20261213/0100 (日)",
+      "ETD Date/Time": "20261213/1700"
     },
     {
       "Line": "AEF",
