@@ -1,0 +1,32 @@
+{
+  "VESSEL": "EVER ART",
+  "VSL_CODE": "ARTX",
+  "last_updated": "2026-12-09",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/29",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/12/16",
+      "PLANNED_PORT": "NLRDM",
+      "REMARK": "安排20261216 NLRDM"
+    },
+    {
+      "DUE_DATE": "2027/02/21",
+      "CODE": "CF04",
+      "NAME": "IMMERSION SUIT INSP (<10Y)",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/09",
+      "CODE": "CF20",
+      "NAME": "P.F.E. DP HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

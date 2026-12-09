@@ -1,0 +1,56 @@
+{
+  "VESSEL": "EVER BREED",
+  "VSL_CODE": "BRED",
+  "last_updated": "2026-12-09",
+  "total_records": 6,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/31",
+      "CODE": "CE05",
+      "NAME": "VDR RESERVE BATTERY",
+      "SCHEDULE_DATE": "2026/12/20",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CB01",
+      "NAME": "CLASS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CB02",
+      "NAME": "I/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CB10",
+      "NAME": "L/L A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CF08",
+      "NAME": "FIXED CO2 5Y VALVE CHECK",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/08",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

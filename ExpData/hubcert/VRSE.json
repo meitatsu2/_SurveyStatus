@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER VERSE",
+  "VSL_CODE": "VRSE",
+  "last_updated": "2026-12-09",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/03/09",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2026/03/21",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排檢驗"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "VESSEL": "UNI-POPULAR",
+  "VSL_CODE": "PPLR",
+  "last_updated": "2026-12-09",
+  "total_records": 2,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/12",
+      "CODE": "CE01",
+      "NAME": "GMDSS SHOREBASE",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/02/06",
+      "CODE": "CC01",
+      "NAME": "COR (CERT. OF REGISTER)",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    }
+  ]
+}

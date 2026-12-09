@@ -1,0 +1,32 @@
+{
+  "VESSEL": "EVER BIRTH",
+  "VSL_CODE": "BRTH",
+  "last_updated": "2026-12-09",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/18",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/12/09",
+      "PLANNED_PORT": "IDSUB",
+      "REMARK": "Please Update Record / Rearrange Work// 20261022 已通知船端，1127船端回覆，安排2026/12/13 IDSUB 施作"
+    },
+    {
+      "DUE_DATE": "2027/02/27",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "2026/12/20",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "Plan on 1220 KSG"
+    },
+    {
+      "DUE_DATE": "2027/03/06",
+      "CODE": "CF11",
+      "NAME": "EEBD CYL. HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

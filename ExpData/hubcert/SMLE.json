@@ -1,0 +1,32 @@
+{
+  "VESSEL": "EVER SMILE",
+  "VSL_CODE": "SMLE",
+  "last_updated": "2026-12-09",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/08",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 到港前1個月安排"
+    },
+    {
+      "DUE_DATE": "2027/01/01",
+      "CODE": "CE04",
+      "NAME": "VDR BEACON BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work// 安排上海港12/7"
+    },
+    {
+      "DUE_DATE": "2027/01/04",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work// 已安排12/7上海港M/E LO Cooler更換"
+    }
+  ]
+}

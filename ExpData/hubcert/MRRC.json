@@ -1,0 +1,24 @@
+{
+  "VESSEL": "EVER MERCY",
+  "VSL_CODE": "MRRC",
+  "last_updated": "2026-12-09",
+  "total_records": 2,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/02",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2027/01/02",
+      "PLANNED_PORT": "HKHKG",
+      "REMARK": "預計明年一月申請"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE04",
+      "NAME": "VDR BEACON BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

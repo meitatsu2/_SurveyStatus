@@ -1,0 +1,32 @@
+{
+  "VESSEL": "EVER LYRIC",
+  "VSL_CODE": "LRIC",
+  "last_updated": "2026-12-09",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/21",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work// 安排於2027年底塢修時作永久性修復。"
+    },
+    {
+      "DUE_DATE": "2027/01/23",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/01/31",
+      "CODE": "CB07",
+      "NAME": "C.M.S.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    }
+  ]
+}

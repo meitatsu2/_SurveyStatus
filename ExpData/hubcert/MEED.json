@@ -1,0 +1,24 @@
+{
+  "VESSEL": "EVER MEED",
+  "VSL_CODE": "MEED",
+  "last_updated": "2026-12-09",
+  "total_records": 2,
+  "records": [
+    {
+      "DUE_DATE": "2027/02/06",
+      "CODE": "CG01",
+      "NAME": "CALIBRATION CHECK CERTIFICATE FOR BWS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/02/06",
+      "CODE": "CG02",
+      "NAME": "CALIBRATION CHECK CERTIFICATE FOR CD TANK",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    }
+  ]
+}

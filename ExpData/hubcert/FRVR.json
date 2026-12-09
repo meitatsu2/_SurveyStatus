@@ -1,0 +1,32 @@
+{
+  "VESSEL": "EVER FOREVER",
+  "VSL_CODE": "FRVR",
+  "last_updated": "2026-12-09",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/30",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "2027/01/04",
+      "PLANNED_PORT": "PACCT",
+      "REMARK": "已申請展延至20270105"
+    },
+    {
+      "DUE_DATE": "2027/01/06",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "2026/11/15",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "Please Update Record / Rearrange Work// 預計亞洲安排施工"
+    },
+    {
+      "DUE_DATE": "2027/03/05",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/04/19",
+      "PLANNED_PORT": "PACCT",
+      "REMARK": "20260329 於PACCT完成換證"
+    }
+  ]
+}
