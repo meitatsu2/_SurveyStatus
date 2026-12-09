@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER BOARD",
+  "VSL_CODE": "BORD",
+  "last_updated": "2026-12-09",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "2027/01/11",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "已安排修工，廠商告知相關備件將於2026/12/25寄出，預計2027/1/11，安排廠商登輪連工帶料登輪進行修復工作，一併安排驗船師等輪檢驗結案。"
+    }
+  ]
+}

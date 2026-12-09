@@ -1,0 +1,72 @@
+{
+  "VESSEL": "EVER CHART",
+  "VSL_CODE": "CRTT",
+  "last_updated": "2026-12-09",
+  "total_records": 8,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/13",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/02/09",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/07",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2025/02/13",
+      "PLANNED_PORT": "MYPTP",
+      "REMARK": "20250213.0"
+    },
+    {
+      "DUE_DATE": "2027/03/07",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2025/02/13",
+      "PLANNED_PORT": "MYPTP",
+      "REMARK": "20250213.0"
+    },
+    {
+      "DUE_DATE": "2027/03/07",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2025/02/13",
+      "PLANNED_PORT": "MYPTP",
+      "REMARK": "20250213.0"
+    },
+    {
+      "DUE_DATE": "2027/03/07",
+      "CODE": "CF14",
+      "NAME": "P.F.E. CO2 ANNUAL",
+      "SCHEDULE_DATE": "2025/02/13",
+      "PLANNED_PORT": "MYPTP",
+      "REMARK": "20250213.0"
+    },
+    {
+      "DUE_DATE": "2027/03/07",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "2025/02/13",
+      "PLANNED_PORT": "MYPTP",
+      "REMARK": "20250213.0"
+    },
+    {
+      "DUE_DATE": "2027/03/09",
+      "CODE": "CF07",
+      "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

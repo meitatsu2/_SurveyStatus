@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER ARIA",
+  "VSL_CODE": "ARIA",
+  "last_updated": "2026-12-09",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/03/09",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

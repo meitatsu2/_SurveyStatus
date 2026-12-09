@@ -1,0 +1,64 @@
+{
+  "VESSEL": "EVER LEADING",
+  "VSL_CODE": "LDIN",
+  "last_updated": "2026-12-09",
+  "total_records": 7,
+  "records": [
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "20250304 CNSHG校驗，已去信船端維護"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CF14",
+      "NAME": "P.F.E. CO2 ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "船端尚未提出申請，請船端要提出工單。"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CF16",
+      "NAME": "P.F.E. FOAM ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "船端尚未提出申請，請船端要提出工單。"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "船端尚未提出申請，請船端要提出工單。"
+    },
+    {
+      "DUE_DATE": "2027/03/04",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/09/13",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": "預計20260914 CNNBO"
+    }
+  ]
+}

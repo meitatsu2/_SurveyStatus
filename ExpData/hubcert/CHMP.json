@@ -1,0 +1,24 @@
+{
+  "VESSEL": "EVER CHAMP",
+  "VSL_CODE": "CHMP",
+  "last_updated": "2026-12-09",
+  "total_records": 2,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/28",
+      "CODE": "CA11",
+      "NAME": "IAFS CERT.",
+      "SCHEDULE_DATE": "2026/12/08",
+      "PLANNED_PORT": "GRPIR",
+      "REMARK": "Please Update Record / Rearrange Work//"
+    },
+    {
+      "DUE_DATE": "2026/12/28",
+      "CODE": "CB04",
+      "NAME": "D/S",
+      "SCHEDULE_DATE": "2026/12/14",
+      "PLANNED_PORT": "GRPIR",
+      "REMARK": ""
+    }
+  ]
+}

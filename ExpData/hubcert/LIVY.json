@@ -1,0 +1,80 @@
+{
+  "VESSEL": "EVER LIVELY",
+  "VSL_CODE": "LIVY",
+  "last_updated": "2026-12-09",
+  "total_records": 9,
+  "records": [
+    {
+      "DUE_DATE": "2026/10/05",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計安排11月與年檢一併檢驗"
+    },
+    {
+      "DUE_DATE": "2027/02/23",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/25",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2025/03/16",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/26",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "2025/03/11",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "船端尚未提出申請，請船端要提出工單。"
+    },
+    {
+      "DUE_DATE": "2027/02/26",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/26",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/26",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CF11",
+      "NAME": "EEBD CYL. HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

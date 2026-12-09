@@ -1,0 +1,40 @@
+{
+  "VESSEL": "EVER OCEAN",
+  "VSL_CODE": "OEAN",
+  "last_updated": "2026-12-09",
+  "total_records": 4,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/01",
+      "CODE": "CC03",
+      "NAME": "RADIO STATION",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/01/01",
+      "CODE": "CE12",
+      "NAME": "VHF BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/01/25",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/02/08",
+      "CODE": "CF04",
+      "NAME": "IMMERSION SUIT INSP (<10Y)",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

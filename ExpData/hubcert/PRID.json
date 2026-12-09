@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER PRIDE",
+  "VSL_CODE": "PRID",
+  "last_updated": "2026-12-09",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/01",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "2026/12/07",
+      "PLANNED_PORT": "TRIST",
+      "REMARK": "Please Update Record / Rearrange Work// 預計安排廠商登輪檢修PRID26S07801R1"
+    }
+  ]
+}

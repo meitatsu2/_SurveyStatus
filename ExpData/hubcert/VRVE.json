@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER VERVE",
+  "VSL_CODE": "VRVE",
+  "last_updated": "2026-12-09",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/03/06",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2026/03/04",
+      "PLANNED_PORT": "PHMNL",
+      "REMARK": "證書廠商提供錯誤 預計 20260304換新"
+    }
+  ]
+}

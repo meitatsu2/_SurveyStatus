@@ -1,0 +1,24 @@
+{
+  "VESSEL": "EVER CAREER",
+  "VSL_CODE": "CRER",
+  "last_updated": "2026-12-09",
+  "total_records": 2,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/23",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work// 預計安排12/21 PACCT驗船師登輪檢驗水艙狀況"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

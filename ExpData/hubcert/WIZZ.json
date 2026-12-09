@@ -1,0 +1,112 @@
+{
+  "VESSEL": "EVER WIZ",
+  "VSL_CODE": "WIZZ",
+  "last_updated": "2026-12-09",
+  "total_records": 13,
+  "records": [
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB01",
+      "NAME": "CLASS A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB10",
+      "NAME": "L/L A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB11",
+      "NAME": "S/C A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB12",
+      "NAME": "S/E A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "PO:WIZZ26P12701R1"
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB13",
+      "NAME": "S/R A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "PO:WIZZ26P12801R1"
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB14",
+      "NAME": "IOPP A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB15",
+      "NAME": "IAPP A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB16",
+      "NAME": "DG A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CB17",
+      "NAME": "BWMS A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CE03",
+      "NAME": "VDR ANNUAL INSP.",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "WIZZ26P12802R1"
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CE08",
+      "NAME": "EPIRB ANNUAL INSP.",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "WIZZ26P12802R1"
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CF21",
+      "NAME": "LIFEBOAT A/S",
+      "SCHEDULE_DATE": "2026/11/13",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "WIZZ26P12701R1"
+    },
+    {
+      "DUE_DATE": "2027/02/20",
+      "CODE": "CF23",
+      "NAME": "LIFEBOAT DAVIT & WINCH A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "VESSEL": "EVER MEGA",
+  "VSL_CODE": "MEGA",
+  "last_updated": "2026-12-09",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/08",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/02/06",
+      "CODE": "CG02",
+      "NAME": "CALIBRATION CHECK CERTIFICATE FOR CD TANK",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CE04",
+      "NAME": "VDR BEACON BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

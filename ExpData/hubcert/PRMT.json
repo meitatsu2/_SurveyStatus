@@ -1,0 +1,64 @@
+{
+  "VESSEL": "UNI-PROMOTE",
+  "VSL_CODE": "PRMT",
+  "last_updated": "2026-12-09",
+  "total_records": 7,
+  "records": [
+    {
+      "DUE_DATE": "2026/10/31",
+      "CODE": "CB07",
+      "NAME": "C.M.S.",
+      "SCHEDULE_DATE": "2026/11/30",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "Please Update Record / Rearrange Work// 安排年檢一併施作"
+    },
+    {
+      "DUE_DATE": "2027/01/18",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "2026/12/04",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "Please Update Record / Arrange Work// 預計與年檢一同安排"
+    },
+    {
+      "DUE_DATE": "2027/01/26",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2027/01/04",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "已提醒船端到期前30日提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CF02",
+      "NAME": "LIFERAFT HRU",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2025/02/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/09",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2025/02/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/09",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2025/02/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
+    }
+  ]
+}

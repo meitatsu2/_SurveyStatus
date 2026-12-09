@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER LIVING",
+  "VSL_CODE": "LVNG",
+  "last_updated": "2026-12-09",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/03/03",
+      "CODE": "CF16",
+      "NAME": "P.F.E. FOAM ANNUAL",
+      "SCHEDULE_DATE": "2025/05/28",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "預計 CNSHG 20250528"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "VESSEL": "EVER CREATE",
+  "VSL_CODE": "CRTE",
+  "last_updated": "2026-12-09",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/16",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "2026/12/18",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排12/09 高雄港CR登輪複檢"
+    },
+    {
+      "DUE_DATE": "2027/02/10",
+      "CODE": "CE07",
+      "NAME": "VDR FLOAT-FREE HRU",
+      "SCHEDULE_DATE": "2025/02/17",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "20250217 TWKSG"
+    },
+    {
+      "DUE_DATE": "2027/02/10",
+      "CODE": "CE10",
+      "NAME": "EPIRB HRU",
+      "SCHEDULE_DATE": "2025/02/17",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "20250217 TWKSG"
+    }
+  ]
+}

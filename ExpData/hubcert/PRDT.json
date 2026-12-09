@@ -1,0 +1,40 @@
+{
+  "VESSEL": "UNI-PRUDENT",
+  "VSL_CODE": "PRDT",
+  "last_updated": "2026-12-09",
+  "total_records": 4,
+  "records": [
+    {
+      "DUE_DATE": "2027/02/03",
+      "CODE": "CE13",
+      "NAME": "LRIT ANNUAL CONFORMANCE TEST (FOR PANAMA FLAG ONLY)",
+      "SCHEDULE_DATE": "2027/01/15",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "通知船端提出申請 PRDT26S09101"
+    },
+    {
+      "DUE_DATE": "2027/02/14",
+      "CODE": "CC01",
+      "NAME": "COR (CERT. OF REGISTER)",
+      "SCHEDULE_DATE": "2027/02/05",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "PRDT26S08901R1 安排202701 進行換證"
+    },
+    {
+      "DUE_DATE": "2027/02/14",
+      "CODE": "CC11",
+      "NAME": "CREW ACCOMMODATE CERT.",
+      "SCHEDULE_DATE": "2027/02/05",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "PRDT26S09001R1 安排202701 進行換證"
+    },
+    {
+      "DUE_DATE": "2027/03/02",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2025/04/07",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排廠商登輪檢驗"
+    }
+  ]
+}

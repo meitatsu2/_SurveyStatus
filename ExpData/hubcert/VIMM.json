@@ -1,0 +1,24 @@
+{
+  "VESSEL": "EVER VIM",
+  "VSL_CODE": "VIMM",
+  "last_updated": "2026-12-09",
+  "total_records": 2,
+  "records": [
+    {
+      "DUE_DATE": "2027/01/06",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/12/05",
+      "PLANNED_PORT": "MYPKL",
+      "REMARK": "Please Update Record / Rearrange Work// 到期前通知船上聯繫代理申請"
+    },
+    {
+      "DUE_DATE": "2027/02/28",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

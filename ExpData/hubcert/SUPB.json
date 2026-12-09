@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER SUPERB",
+  "VSL_CODE": "SUPB",
+  "last_updated": "2026-12-09",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/31",
+      "CODE": "CE06",
+      "NAME": "VDR FLOAT-FREE BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    }
+  ]
+}
