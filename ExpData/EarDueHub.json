@@ -96,13 +96,10 @@
     "due_date": "2027/02/23"
   },
   {
-<<<<<<< HEAD
     "vessel_name": "EVER BOARD",
     "due_date": "9999/12/30"
   },
   {
-=======
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     "vessel_name": "EVER BOOMY",
     "due_date": "9999/12/30"
   },
@@ -395,13 +392,10 @@
     "due_date": "2027/02/20"
   },
   {
-<<<<<<< HEAD
-=======
     "vessel_name": "EVER MAX",
     "due_date": "2027/02/18"
   },
   {
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     "vessel_name": "EVER MEED",
     "due_date": "2027/02/06"
   },
@@ -479,11 +473,7 @@
   },
   {
     "vessel_name": "EVER SMILE",
-<<<<<<< HEAD
     "due_date": "2027/01/01"
-=======
-    "due_date": "2026/12/08"
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
   },
   {
     "vessel_name": "EVER STEADY",
@@ -547,11 +537,7 @@
   },
   {
     "vessel_name": "EVER VISTA",
-<<<<<<< HEAD
-    "due_date": "9999/12/30"
-=======
-    "due_date": "2027/03/02"
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
+    "due_date": "9999/12/30"    
   },
   {
     "vessel_name": "EVER VIVE",
