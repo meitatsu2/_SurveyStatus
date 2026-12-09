@@ -2,7 +2,11 @@
   "VESSEL": "EVER TOP",
   "VSL_CODE": "TOPP",
   "last_updated": "2026-12-09",
+<<<<<<< HEAD
   "total_records": 6,
+=======
+  "total_records": 5,
+>>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
   "records": [
     {
       "DUE_DATE": "2026/12/16",
@@ -43,6 +47,7 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+<<<<<<< HEAD
     },
     {
       "DUE_DATE": "2027/03/02",
@@ -51,6 +56,8 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "預計安排更換之港口及日期。"
+=======
+>>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     }
   ]
 }

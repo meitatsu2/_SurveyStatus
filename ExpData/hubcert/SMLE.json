@@ -2,9 +2,23 @@
   "VESSEL": "EVER SMILE",
   "VSL_CODE": "SMLE",
   "last_updated": "2026-12-09",
+<<<<<<< HEAD
   "total_records": 2,
   "records": [
     {
+=======
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2026/12/08",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 到港前1個月安排"
+    },
+    {
+>>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
       "DUE_DATE": "2027/01/01",
       "CODE": "CE04",
       "NAME": "VDR BEACON BATTERY",
