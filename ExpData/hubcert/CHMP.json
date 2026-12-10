@@ -1,26 +1,11 @@
 {
   "VESSEL": "EVER CHAMP",
   "VSL_CODE": "CHMP",
-  "last_updated": "2026-12-09",
-<<<<<<< HEAD
+  "last_updated": "2026-12-10",
   "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2026/12/28",
-=======
-  "total_records": 5,
-  "records": [
-    {
-      "DUE_DATE": "2026/12/28",
-      "CODE": "CA10",
-      "NAME": "IAPP CERT.",
-      "SCHEDULE_DATE": "2026/12/14",
-      "PLANNED_PORT": "GRPIR",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2026/12/28",
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
       "CODE": "CA11",
       "NAME": "IAFS CERT.",
       "SCHEDULE_DATE": "2026/12/08",
@@ -34,25 +19,6 @@
       "SCHEDULE_DATE": "2026/12/14",
       "PLANNED_PORT": "GRPIR",
       "REMARK": ""
-<<<<<<< HEAD
-=======
-    },
-    {
-      "DUE_DATE": "2026/12/28",
-      "CODE": "CB05",
-      "NAME": "B/S",
-      "SCHEDULE_DATE": "2026/12/14",
-      "PLANNED_PORT": "GRPIR",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2026/12/28",
-      "CODE": "CB15",
-      "NAME": "IAPP A/S",
-      "SCHEDULE_DATE": "2026/12/14",
-      "PLANNED_PORT": "GRPIR",
-      "REMARK": ""
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     }
   ]
 }

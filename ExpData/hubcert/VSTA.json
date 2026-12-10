@@ -1,22 +1,16 @@
 {
   "VESSEL": "EVER VISTA",
   "VSL_CODE": "VSTA",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "total_records": 1,
   "records": [
     {
       "DUE_DATE": "2027/03/02",
       "CODE": "CD01",
       "NAME": "SSCEC",
-<<<<<<< HEAD
       "SCHEDULE_DATE": "2027/02/27",
       "PLANNED_PORT": "MYJHR",
       "REMARK": "預計安排換證。"
-=======
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     }
   ]
 }

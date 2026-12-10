@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER WAFT",
   "VSL_CODE": "WAFT",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "total_records": 2,
   "records": [
     {
@@ -16,13 +16,8 @@
       "DUE_DATE": "2027/03/04",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
-<<<<<<< HEAD
       "SCHEDULE_DATE": "2027/01/04",
       "PLANNED_PORT": "TWKSG",
-=======
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
       "REMARK": "預計安排更換之港口及日期。"
     }
   ]

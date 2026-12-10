@@ -1,12 +1,8 @@
 {
   "VESSEL": "EVER ETHIC",
   "VSL_CODE": "ETIC",
-  "last_updated": "2026-12-09",
-<<<<<<< HEAD
+  "last_updated": "2026-12-10",
   "total_records": 1,
-=======
-  "total_records": 3,
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
   "records": [
     {
       "DUE_DATE": "2027/01/15",
@@ -15,25 +11,6 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
-<<<<<<< HEAD
-=======
-    },
-    {
-      "DUE_DATE": "2027/02/06",
-      "CODE": "CF22",
-      "NAME": "LIFEBOAT 5Y LOAD TEST",
-      "SCHEDULE_DATE": "2026/12/01",
-      "PLANNED_PORT": "SGSGP",
-      "REMARK": "Please Update Record / Arrange Work// 計畫新加坡安排"
-    },
-    {
-      "DUE_DATE": "2027/02/06",
-      "CODE": "CF24",
-      "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
-      "SCHEDULE_DATE": "2026/12/01",
-      "PLANNED_PORT": "SGSGP",
-      "REMARK": "Please Update Record / Arrange Work// 計畫新加坡安排"
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     }
   ]
 }

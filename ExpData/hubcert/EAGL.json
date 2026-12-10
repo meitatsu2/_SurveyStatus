@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER EAGLE",
   "VSL_CODE": "EAGL",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "total_records": 8,
   "records": [
     {
@@ -24,13 +24,8 @@
       "DUE_DATE": "2027/02/20",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
-<<<<<<< HEAD
       "SCHEDULE_DATE": "2027/01/15",
       "PLANNED_PORT": "CNQND",
-=======
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
       "REMARK": "預計安排更換之港口及日期。"
     },
     {

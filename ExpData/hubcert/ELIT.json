@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ELITE",
   "VSL_CODE": "ELIT",
-  "last_updated": "2026-12-09",
-  "total_records": 7,
+  "last_updated": "2026-12-10",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2026/12/29",
@@ -56,6 +56,22 @@
       "DUE_DATE": "2027/02/11",
       "CODE": "CF18",
       "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/10",
+      "CODE": "CF22",
+      "NAME": "LIFEBOAT 5Y LOAD TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/10",
+      "CODE": "CF24",
+      "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

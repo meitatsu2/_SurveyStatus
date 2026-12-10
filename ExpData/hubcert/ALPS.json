@@ -1,12 +1,8 @@
 {
   "VESSEL": "EVER ALP",
   "VSL_CODE": "ALPS",
-  "last_updated": "2026-12-09",
-<<<<<<< HEAD
+  "last_updated": "2026-12-10",
   "total_records": 15,
-=======
-  "total_records": 25,
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
   "records": [
     {
       "DUE_DATE": "2026/12/08",
@@ -34,17 +30,6 @@
     },
     {
       "DUE_DATE": "2026/12/08",
-<<<<<<< HEAD
-=======
-      "CODE": "CB05",
-      "NAME": "B/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2026/12/08",
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
       "CODE": "CB06",
       "NAME": "T/S",
       "SCHEDULE_DATE": "2026/11/12",
@@ -52,33 +37,6 @@
       "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
     },
     {
-<<<<<<< HEAD
-=======
-      "DUE_DATE": "2026/12/08",
-      "CODE": "CB14",
-      "NAME": "IOPP A/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2026/12/08",
-      "CODE": "CE01",
-      "NAME": "GMDSS SHOREBASE",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2026/12/09",
-      "CODE": "CB08",
-      "NAME": "CARGO GEAR 5Y LOAD TEST",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
-    },
-    {
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
       "DUE_DATE": "2026/12/25",
       "CODE": "CD01",
       "NAME": "SSCEC",
@@ -124,11 +82,7 @@
       "NAME": "RADIO STATION",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-<<<<<<< HEAD
       "REMARK": "將與旗國申請"
-=======
-      "REMARK": ""
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     },
     {
       "DUE_DATE": "2027/03/06",
@@ -136,59 +90,7 @@
       "NAME": "COR (CERT. OF REGISTER)",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-<<<<<<< HEAD
       "REMARK": "將與旗國申請更新"
-=======
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/03/08",
-      "CODE": "CB01",
-      "NAME": "CLASS A/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2027/03/08",
-      "CODE": "CB10",
-      "NAME": "L/L A/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2027/03/08",
-      "CODE": "CB11",
-      "NAME": "S/C A/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2027/03/08",
-      "CODE": "CB12",
-      "NAME": "S/E A/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2027/03/08",
-      "CODE": "CB13",
-      "NAME": "S/R A/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2027/03/08",
-      "CODE": "CB15",
-      "NAME": "IAPP A/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "塢修期間進行換證"
->>>>>>> cec2a0802edc162e7fcafdac43567ae661e3f74d
     },
     {
       "DUE_DATE": "2027/03/08",

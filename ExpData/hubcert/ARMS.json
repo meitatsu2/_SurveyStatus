@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ARM",
   "VSL_CODE": "ARMS",
-  "last_updated": "2026-12-09",
-  "total_records": 24,
+  "last_updated": "2026-12-10",
+  "total_records": 25,
   "records": [
     {
       "DUE_DATE": "2027/01/20",
@@ -192,6 +192,14 @@
       "DUE_DATE": "2027/03/09",
       "CODE": "CB07",
       "NAME": "C.M.S.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/10",
+      "CODE": "CB08",
+      "NAME": "CARGO GEAR 5Y LOAD TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

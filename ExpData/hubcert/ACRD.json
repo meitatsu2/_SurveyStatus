@@ -1,17 +1,9 @@
 {
   "VESSEL": "UNI-ACCORD",
   "VSL_CODE": "ACRD",
-  "last_updated": "2026-12-09",
-  "total_records": 7,
+  "last_updated": "2026-12-10",
+  "total_records": 6,
   "records": [
-    {
-      "DUE_DATE": "2026/12/07",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
     {
       "DUE_DATE": "2027/01/14",
       "CODE": "CB10",
