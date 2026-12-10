@@ -1,8 +1,162 @@
 {
   "scode": "WISE",
-  "last_updated": "2026-12-08",
-  "total_records": 53,
+  "last_updated": "2026-12-10",
+  "total_records": 75,
   "records": [
+    {
+      "Line": "CVM",
+      "Voyage": "0489-038S",
+      "Port Calling": "MYQAM",
+      "ETA Date/Time": "20260910/1200 (四)",
+      "ETD Date/Time": "20260911/0400"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0489-038N",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20260912/1030 (六)",
+      "ETD Date/Time": "20260913/0235"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0489-038N",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20260914/1255 (一)",
+      "ETD Date/Time": "20260915/1445"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0491-039S",
+      "Port Calling": "VNHPG",
+      "ETA Date/Time": "20260919/0930 (六)",
+      "ETD Date/Time": "20260920/1430"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0491-039S",
+      "Port Calling": "VNDNG",
+      "ETA Date/Time": "20260921/1830 (一)",
+      "ETD Date/Time": "20260921/2200"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0491-039S",
+      "Port Calling": "MYQAM",
+      "ETA Date/Time": "20260924/0840 (四)",
+      "ETD Date/Time": "20260925/0400"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0491-039N",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20260926/0725 (六)",
+      "ETD Date/Time": "20260927/0225"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0491-039N",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20260927/2300 (日)",
+      "ETD Date/Time": "20260928/1730"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0493-040S",
+      "Port Calling": "VNHPG",
+      "ETA Date/Time": "20261003/0930 (六)",
+      "ETD Date/Time": "20261004/1130"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0493-040S",
+      "Port Calling": "VNDNG",
+      "ETA Date/Time": "20261005/1200 (一)",
+      "ETD Date/Time": "20261005/1600"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0493-040S",
+      "Port Calling": "MYQAM",
+      "ETA Date/Time": "20261008/0000 (四)",
+      "ETD Date/Time": "20261008/1200"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0493-040N",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20261009/1925 (五)",
+      "ETD Date/Time": "20261011/0500"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0493-040N",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20261012/2150 (一)",
+      "ETD Date/Time": "20261013/1610"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0495-041S",
+      "Port Calling": "VNHPG",
+      "ETA Date/Time": "20261017/1330 (六)",
+      "ETD Date/Time": "20261019/0630"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0495-041S",
+      "Port Calling": "VNDNG",
+      "ETA Date/Time": "20261020/1645 (二)",
+      "ETD Date/Time": "20261020/2045"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0495-041S",
+      "Port Calling": "MYQAM",
+      "ETA Date/Time": "20261023/0830 (五)",
+      "ETD Date/Time": "20261024/0045"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0495-041N",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20261025/0115 (日)",
+      "ETD Date/Time": "20261025/1655"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0495-041N",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20261027/2130 (二)",
+      "ETD Date/Time": "20261028/2330"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0497-042S",
+      "Port Calling": "VNHPG",
+      "ETA Date/Time": "20261102/0530 (一)",
+      "ETD Date/Time": "20261103/1030"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0497-042S",
+      "Port Calling": "VNDNG",
+      "ETA Date/Time": "20261104/1115 (三)",
+      "ETD Date/Time": "20261104/1445"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0497-042S",
+      "Port Calling": "MYQAM",
+      "ETA Date/Time": "20261106/2350 (五)",
+      "ETD Date/Time": "20261107/1530"
+    },
+    {
+      "Line": "CVM",
+      "Voyage": "0497-042N",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20261108/1235 (日)",
+      "ETD Date/Time": "20261109/1110"
+    },
     {
       "Line": "CVM",
       "Voyage": "0497-042N",
@@ -21,344 +175,344 @@
       "Line": "CVM",
       "Voyage": "0499-043S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20261119/1330 (四)",
-      "ETD Date/Time": "20261119/1800"
+      "ETA Date/Time": "20261119/1800 (四)",
+      "ETD Date/Time": "20261119/2230"
     },
     {
       "Line": "CVM",
       "Voyage": "0499-043S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20261122/0000 (日)",
+      "ETA Date/Time": "20261122/0150 (日)",
       "ETD Date/Time": "20261122/1500"
     },
     {
       "Line": "CVM",
       "Voyage": "0499-043N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261123/1000 (一)",
-      "ETD Date/Time": "20261124/0700"
+      "ETA Date/Time": "20261125/0805 (三)",
+      "ETD Date/Time": "20261125/2150"
     },
     {
       "Line": "CVM",
       "Voyage": "0499-043N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261124/2100 (二)",
-      "ETD Date/Time": "20261125/1900"
+      "ETA Date/Time": "20261129/1100 (日)",
+      "ETD Date/Time": "20261130/0530"
     },
     {
       "Line": "CVM",
       "Voyage": "0501-044S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20261129/1200 (日)",
-      "ETD Date/Time": "20261130/1000"
+      "ETA Date/Time": "20261204/0330 (五)",
+      "ETD Date/Time": "20261205/0630"
     },
     {
       "Line": "CVM",
       "Voyage": "0501-044S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20261201/0900 (二)",
-      "ETD Date/Time": "20261201/1300"
+      "ETA Date/Time": "20261206/0445 (日)",
+      "ETD Date/Time": "20261206/0845"
     },
     {
       "Line": "CVM",
       "Voyage": "0501-044S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20261203/2000 (四)",
-      "ETD Date/Time": "20261204/1100"
+      "ETA Date/Time": "20261208/1800 (二)",
+      "ETD Date/Time": "20261209/1045"
     },
     {
       "Line": "CVM",
       "Voyage": "0501-044N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261205/0500 (六)",
-      "ETD Date/Time": "20261206/0200"
+      "ETA Date/Time": "20261211/0200 (五)",
+      "ETD Date/Time": "20261212/0000"
     },
     {
       "Line": "CVM",
       "Voyage": "0501-044N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261206/1500 (日)",
-      "ETD Date/Time": "20261207/1300"
+      "ETA Date/Time": "20261212/1400 (六)",
+      "ETD Date/Time": "20261213/1200"
     },
     {
       "Line": "CVM",
       "Voyage": "0503-045S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20261211/0600 (五)",
-      "ETD Date/Time": "20261212/0400"
+      "ETA Date/Time": "20261217/1000 (四)",
+      "ETD Date/Time": "20261218/0800"
     },
     {
       "Line": "CVM",
       "Voyage": "0503-045S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20261213/1500 (日)",
-      "ETD Date/Time": "20261213/1900"
+      "ETA Date/Time": "20261219/0700 (六)",
+      "ETD Date/Time": "20261219/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0503-045S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20261218/1400 (五)",
-      "ETD Date/Time": "20261219/1600"
+      "ETA Date/Time": "20261221/1800 (一)",
+      "ETD Date/Time": "20261222/0900"
     },
     {
       "Line": "CVM",
       "Voyage": "0503-045N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261220/0900 (日)",
-      "ETD Date/Time": "20261221/1100"
+      "ETA Date/Time": "20261223/0300 (三)",
+      "ETD Date/Time": "20261224/0000"
     },
     {
       "Line": "CVM",
       "Voyage": "0503-045N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261222/0200 (二)",
-      "ETD Date/Time": "20261222/1600"
+      "ETA Date/Time": "20261224/1300 (四)",
+      "ETD Date/Time": "20261225/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0505-046S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20261225/1300 (五)",
-      "ETD Date/Time": "20261226/1500"
+      "ETA Date/Time": "20261229/0400 (二)",
+      "ETD Date/Time": "20261230/0200"
     },
     {
       "Line": "CVM",
       "Voyage": "0505-046S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20261227/1330 (日)",
-      "ETD Date/Time": "20261228/0130"
+      "ETA Date/Time": "20261231/0100 (四)",
+      "ETD Date/Time": "20261231/0500"
     },
     {
       "Line": "CVM",
       "Voyage": "0505-046S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20261230/1400 (三)",
-      "ETD Date/Time": "20261231/1600"
+      "ETA Date/Time": "20270102/1200 (六)",
+      "ETD Date/Time": "20270103/0300"
     },
     {
       "Line": "CVM",
       "Voyage": "0505-046N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270101/0900 (五)",
-      "ETD Date/Time": "20270102/1100"
+      "ETA Date/Time": "20270103/2100 (日)",
+      "ETD Date/Time": "20270104/1800"
     },
     {
       "Line": "CVM",
       "Voyage": "0505-046N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270103/0200 (日)",
-      "ETD Date/Time": "20270103/1600"
+      "ETA Date/Time": "20270105/0700 (二)",
+      "ETD Date/Time": "20270106/0500"
     },
     {
       "Line": "CVM",
       "Voyage": "0507-047S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270108/1300 (五)",
-      "ETD Date/Time": "20270109/1500"
+      "ETA Date/Time": "20270109/2200 (六)",
+      "ETD Date/Time": "20270110/2000"
     },
     {
       "Line": "CVM",
       "Voyage": "0507-047S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20270110/1330 (日)",
-      "ETD Date/Time": "20270111/0130"
+      "ETA Date/Time": "20270111/1330 (一)",
+      "ETD Date/Time": "20270112/0130"
     },
     {
       "Line": "CVM",
       "Voyage": "0507-047S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20270113/1400 (三)",
-      "ETD Date/Time": "20270114/1600"
+      "ETA Date/Time": "20270114/1400 (四)",
+      "ETD Date/Time": "20270115/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0507-047N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270115/0900 (五)",
-      "ETD Date/Time": "20270116/1100"
+      "ETA Date/Time": "20270116/0900 (六)",
+      "ETD Date/Time": "20270117/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0507-047N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270117/0200 (日)",
-      "ETD Date/Time": "20270117/1600"
+      "ETA Date/Time": "20270118/0200 (一)",
+      "ETD Date/Time": "20270118/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0509-048S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270122/1300 (五)",
-      "ETD Date/Time": "20270123/1500"
+      "ETA Date/Time": "20270123/1300 (六)",
+      "ETD Date/Time": "20270124/1500"
     },
     {
       "Line": "CVM",
       "Voyage": "0509-048S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20270124/1330 (日)",
-      "ETD Date/Time": "20270125/0130"
+      "ETA Date/Time": "20270125/1330 (一)",
+      "ETD Date/Time": "20270126/0130"
     },
     {
       "Line": "CVM",
       "Voyage": "0509-048S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20270127/1400 (三)",
-      "ETD Date/Time": "20270128/1600"
+      "ETA Date/Time": "20270128/1400 (四)",
+      "ETD Date/Time": "20270129/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0509-048N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270129/0900 (五)",
-      "ETD Date/Time": "20270130/1100"
+      "ETA Date/Time": "20270130/0900 (六)",
+      "ETD Date/Time": "20270131/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0509-048N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270131/0200 (日)",
-      "ETD Date/Time": "20270131/1600"
+      "ETA Date/Time": "20270201/0200 (一)",
+      "ETD Date/Time": "20270201/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0511-049S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270205/1300 (五)",
-      "ETD Date/Time": "20270206/1500"
+      "ETA Date/Time": "20270206/1300 (六)",
+      "ETD Date/Time": "20270207/1500"
     },
     {
       "Line": "CVM",
       "Voyage": "0511-049S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20270207/1330 (日)",
-      "ETD Date/Time": "20270208/0130"
+      "ETA Date/Time": "20270208/1330 (一)",
+      "ETD Date/Time": "20270209/0130"
     },
     {
       "Line": "CVM",
       "Voyage": "0511-049S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20270210/1400 (三)",
-      "ETD Date/Time": "20270211/1600"
+      "ETA Date/Time": "20270211/1400 (四)",
+      "ETD Date/Time": "20270212/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0511-049N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270212/0900 (五)",
-      "ETD Date/Time": "20270213/1100"
+      "ETA Date/Time": "20270213/0900 (六)",
+      "ETD Date/Time": "20270214/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0511-049N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270214/0200 (日)",
-      "ETD Date/Time": "20270214/1600"
+      "ETA Date/Time": "20270215/0200 (一)",
+      "ETD Date/Time": "20270215/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0513-050S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270219/1300 (五)",
-      "ETD Date/Time": "20270220/1500"
+      "ETA Date/Time": "20270220/1300 (六)",
+      "ETD Date/Time": "20270221/1500"
     },
     {
       "Line": "CVM",
       "Voyage": "0513-050S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20270221/1330 (日)",
-      "ETD Date/Time": "20270222/0130"
+      "ETA Date/Time": "20270222/1330 (一)",
+      "ETD Date/Time": "20270223/0130"
     },
     {
       "Line": "CVM",
       "Voyage": "0513-050S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20270224/1400 (三)",
-      "ETD Date/Time": "20270225/1600"
+      "ETA Date/Time": "20270225/1400 (四)",
+      "ETD Date/Time": "20270226/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0513-050N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270226/0900 (五)",
-      "ETD Date/Time": "20270227/1100"
+      "ETA Date/Time": "20270227/0900 (六)",
+      "ETD Date/Time": "20270228/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0513-050N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270228/0200 (日)",
-      "ETD Date/Time": "20270228/1600"
+      "ETA Date/Time": "20270301/0200 (一)",
+      "ETD Date/Time": "20270301/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0515-051S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270305/1300 (五)",
-      "ETD Date/Time": "20270306/1500"
+      "ETA Date/Time": "20270306/1300 (六)",
+      "ETD Date/Time": "20270307/1500"
     },
     {
       "Line": "CVM",
       "Voyage": "0515-051S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20270307/1330 (日)",
-      "ETD Date/Time": "20270308/0130"
+      "ETA Date/Time": "20270308/1330 (一)",
+      "ETD Date/Time": "20270309/0130"
     },
     {
       "Line": "CVM",
       "Voyage": "0515-051S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20270310/1400 (三)",
-      "ETD Date/Time": "20270311/1600"
+      "ETA Date/Time": "20270311/1400 (四)",
+      "ETD Date/Time": "20270312/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0515-051N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270312/0900 (五)",
-      "ETD Date/Time": "20270313/1100"
+      "ETA Date/Time": "20270313/0900 (六)",
+      "ETD Date/Time": "20270314/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0515-051N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270314/0200 (日)",
-      "ETD Date/Time": "20270314/1600"
+      "ETA Date/Time": "20270315/0200 (一)",
+      "ETD Date/Time": "20270315/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0517-052S",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270319/1300 (五)",
-      "ETD Date/Time": "20270320/1500"
+      "ETA Date/Time": "20270320/1300 (六)",
+      "ETD Date/Time": "20270321/1500"
     },
     {
       "Line": "CVM",
       "Voyage": "0517-052S",
       "Port Calling": "VNDNG",
-      "ETA Date/Time": "20270321/1330 (日)",
-      "ETD Date/Time": "20270322/0130"
+      "ETA Date/Time": "20270322/1330 (一)",
+      "ETD Date/Time": "20270323/0130"
     },
     {
       "Line": "CVM",
       "Voyage": "0517-052S",
       "Port Calling": "MYQAM",
-      "ETA Date/Time": "20270324/1400 (三)",
-      "ETD Date/Time": "20270325/1600"
+      "ETA Date/Time": "20270325/1400 (四)",
+      "ETD Date/Time": "20270326/1600"
     },
     {
       "Line": "CVM",
       "Voyage": "0517-052N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270326/0900 (五)",
-      "ETD Date/Time": "20270327/1100"
+      "ETA Date/Time": "20270327/0900 (六)",
+      "ETD Date/Time": "20270328/1100"
     },
     {
       "Line": "CVM",
       "Voyage": "0517-052N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270328/0200 (日)",
-      "ETD Date/Time": "20270328/1600"
+      "ETA Date/Time": "20270329/0200 (一)",
+      "ETD Date/Time": "20270329/1600"
     },
     {
       "Line": "CVM",

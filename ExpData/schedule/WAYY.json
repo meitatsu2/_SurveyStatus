@@ -1,8 +1,176 @@
 {
   "scode": "WAYY",
-  "last_updated": "2026-12-08",
-  "total_records": 54,
+  "last_updated": "2026-12-10",
+  "total_records": 102,
   "records": [
+    {
+      "Line": "LEV",
+      "Voyage": "0708-042E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20260914/1720 (一)",
+      "ETD Date/Time": "20260917/0715"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0708-042W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20260917/2200 (四)",
+      "ETD Date/Time": "20260918/0230"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0708-042W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20260919/2315 (六)",
+      "ETD Date/Time": "20260921/0325"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0708-042W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20260921/1035 (一)",
+      "ETD Date/Time": "20260922/0045"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0708-042W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20260922/2023 (二)",
+      "ETD Date/Time": "20260923/1938"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0708-042W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20260924/1854 (四)",
+      "ETD Date/Time": "20260927/1840"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0710-043E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20260929/2355 (二)",
+      "ETD Date/Time": "20261001/1825"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0710-043W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20261002/1520 (五)",
+      "ETD Date/Time": "20261003/0330"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0710-043W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20261005/0720 (一)",
+      "ETD Date/Time": "20261005/1520"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0710-043W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20261005/2305 (一)",
+      "ETD Date/Time": "20261006/1135"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0710-043W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20261007/0606 (三)",
+      "ETD Date/Time": "20261007/2100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0710-043W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20261008/1425 (四)",
+      "ETD Date/Time": "20261009/1055"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0712-044E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20261018/0910 (日)",
+      "ETD Date/Time": "20261020/0020"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0712-044W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20261020/1710 (二)",
+      "ETD Date/Time": "20261021/0600"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0712-044W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20261023/0925 (五)",
+      "ETD Date/Time": "20261023/1845"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0712-044W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20261024/0245 (六)",
+      "ETD Date/Time": "20261024/2230"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0712-044W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20261025/1100 (日)",
+      "ETD Date/Time": "20261028/2200"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0712-044W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20261029/0730 (四)",
+      "ETD Date/Time": "20261029/1824"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0714-045E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20261101/0240 (日)",
+      "ETD Date/Time": "20261104/0725"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0714-045W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20261105/0030 (四)",
+      "ETD Date/Time": "20261105/1000"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0714-045W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20261107/1305 (六)",
+      "ETD Date/Time": "20261107/2240"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0714-045W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20261108/0640 (日)",
+      "ETD Date/Time": "20261108/1615"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0714-045W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20261109/1924 (一)",
+      "ETD Date/Time": "20261110/1520"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0714-045W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20261110/2350 (二)",
+      "ETD Date/Time": "20261111/1640"
+    },
     {
       "Line": "LEV",
       "Voyage": "0716-046E",
@@ -14,372 +182,540 @@
       "Line": "LEV",
       "Voyage": "0716-046W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20261118/1500 (三)",
-      "ETD Date/Time": "20261118/2200"
+      "ETA Date/Time": "20261118/1520 (三)",
+      "ETD Date/Time": "20261118/2340"
     },
     {
       "Line": "LEV",
       "Voyage": "0716-046W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20261120/2300 (五)",
-      "ETD Date/Time": "20261121/0900"
+      "ETA Date/Time": "20261121/0135 (六)",
+      "ETD Date/Time": "20261121/1610"
     },
     {
       "Line": "LEV",
       "Voyage": "0716-046W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20261121/2300 (六)",
-      "ETD Date/Time": "20261122/2300"
+      "ETA Date/Time": "20261122/0710 (日)",
+      "ETD Date/Time": "20261123/0050"
     },
     {
       "Line": "LEV",
       "Voyage": "0716-046W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20261123/2100 (一)",
-      "ETD Date/Time": "20261124/2300"
+      "ETA Date/Time": "20261125/0636 (三)",
+      "ETD Date/Time": "20261126/0255"
     },
     {
       "Line": "LEV",
       "Voyage": "0716-046W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20261126/0600 (四)",
-      "ETD Date/Time": "20261126/2300"
+      "ETA Date/Time": "20261126/1115 (四)",
+      "ETD Date/Time": "20261126/2230"
     },
     {
       "Line": "LEV",
       "Voyage": "0718-047E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261128/2300 (六)",
-      "ETD Date/Time": "20261130/2300"
+      "ETA Date/Time": "20261201/0340 (二)",
+      "ETD Date/Time": "20261204/0240"
     },
     {
       "Line": "LEV",
       "Voyage": "0718-047W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20261201/1600 (二)",
-      "ETD Date/Time": "20261202/0900"
+      "ETA Date/Time": "20261205/0100 (六)",
+      "ETD Date/Time": "20261205/1015"
     },
     {
       "Line": "LEV",
       "Voyage": "0718-047W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20261204/0800 (五)",
-      "ETD Date/Time": "20261204/1900"
+      "ETA Date/Time": "20261207/1305 (一)",
+      "ETD Date/Time": "20261207/2350"
     },
     {
       "Line": "LEV",
       "Voyage": "0718-047W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20261205/1500 (六)",
-      "ETD Date/Time": "20261206/1500"
-    },
-    {
-      "Line": "LEV",
-      "Voyage": "0718-047W",
-      "Port Calling": "ILASH",
-      "ETA Date/Time": "20261207/1500 (一)",
-      "ETD Date/Time": "20261208/1500"
+      "ETA Date/Time": "20261208/1135 (二)",
+      "ETD Date/Time": "20261209/1850"
     },
     {
       "Line": "LEV",
       "Voyage": "0718-047W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20261209/0600 (三)",
-      "ETD Date/Time": "20261209/2300"
+      "ETA Date/Time": "20261209/1400 (三)",
+      "ETD Date/Time": "20261210/1500"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0718-047W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20261210/2300 (四)",
+      "ETD Date/Time": "20261213/1500"
     },
     {
       "Line": "LEV",
       "Voyage": "0720-048E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261212/1500 (六)",
-      "ETD Date/Time": "20261214/1500"
+      "ETA Date/Time": "20261217/1500 (四)",
+      "ETD Date/Time": "20261219/1500"
     },
     {
       "Line": "LEV",
       "Voyage": "0720-048W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20261215/0800 (二)",
-      "ETD Date/Time": "20261215/2300"
+      "ETA Date/Time": "20261220/2100 (日)",
+      "ETD Date/Time": "20261221/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0720-048W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20261219/0600 (六)",
-      "ETD Date/Time": "20261219/1600"
+      "ETA Date/Time": "20261223/0800 (三)",
+      "ETD Date/Time": "20261223/2300"
     },
     {
       "Line": "LEV",
       "Voyage": "0720-048W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20261220/2200 (日)",
-      "ETD Date/Time": "20261221/1400"
+      "ETA Date/Time": "20261226/0700 (六)",
+      "ETD Date/Time": "20261227/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0720-048W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20261222/1400 (二)",
-      "ETD Date/Time": "20261223/2200"
+      "ETA Date/Time": "20261228/0600 (一)",
+      "ETD Date/Time": "20261229/0800"
     },
     {
       "Line": "LEV",
       "Voyage": "0720-048W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20261224/0500 (四)",
-      "ETD Date/Time": "20261225/0600"
+      "ETA Date/Time": "20261230/0700 (三)",
+      "ETD Date/Time": "20261231/0600"
     },
     {
       "Line": "LEV",
       "Voyage": "0722-049E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261227/1500 (日)",
-      "ETD Date/Time": "20261229/1900"
+      "ETA Date/Time": "20270103/0700 (日)",
+      "ETD Date/Time": "20270105/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0722-049W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20261230/1100 (三)",
-      "ETD Date/Time": "20261231/0200"
+      "ETA Date/Time": "20270105/2300 (二)",
+      "ETD Date/Time": "20270106/1500"
     },
     {
       "Line": "LEV",
       "Voyage": "0722-049W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20270102/0600 (六)",
-      "ETD Date/Time": "20270102/1600"
+      "ETA Date/Time": "20270108/1600 (五)",
+      "ETD Date/Time": "20270109/0000"
     },
     {
       "Line": "LEV",
       "Voyage": "0722-049W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20270103/2200 (日)",
-      "ETD Date/Time": "20270104/1400"
+      "ETA Date/Time": "20270110/2200 (日)",
+      "ETD Date/Time": "20270111/1400"
     },
     {
       "Line": "LEV",
       "Voyage": "0722-049W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20270105/1400 (二)",
-      "ETD Date/Time": "20270106/2200"
+      "ETA Date/Time": "20270112/1400 (二)",
+      "ETD Date/Time": "20270113/2200"
     },
     {
       "Line": "LEV",
       "Voyage": "0722-049W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20270107/0500 (四)",
-      "ETD Date/Time": "20270108/0600"
+      "ETA Date/Time": "20270114/0500 (四)",
+      "ETD Date/Time": "20270115/0600"
     },
     {
       "Line": "LEV",
       "Voyage": "0724-050E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270110/1500 (日)",
-      "ETD Date/Time": "20270112/1900"
+      "ETA Date/Time": "20270117/1500 (日)",
+      "ETD Date/Time": "20270119/1900"
     },
     {
       "Line": "LEV",
       "Voyage": "0724-050W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20270114/1400 (四)",
-      "ETD Date/Time": "20270115/1400"
+      "ETA Date/Time": "20270121/1400 (四)",
+      "ETD Date/Time": "20270122/1400"
     },
     {
       "Line": "LEV",
       "Voyage": "0724-050W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20270116/0600 (六)",
-      "ETD Date/Time": "20270117/0700"
+      "ETA Date/Time": "20270123/0600 (六)",
+      "ETD Date/Time": "20270124/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0724-050W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20270118/0600 (一)",
-      "ETD Date/Time": "20270119/0100"
+      "ETA Date/Time": "20270125/0600 (一)",
+      "ETD Date/Time": "20270126/0100"
     },
     {
       "Line": "LEV",
       "Voyage": "0724-050W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20270119/2200 (二)",
-      "ETD Date/Time": "20270120/1700"
+      "ETA Date/Time": "20270126/2200 (二)",
+      "ETD Date/Time": "20270127/1700"
     },
     {
       "Line": "LEV",
       "Voyage": "0724-050W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20270122/2100 (五)",
-      "ETD Date/Time": "20270123/1600"
+      "ETA Date/Time": "20270129/2100 (五)",
+      "ETD Date/Time": "20270130/1600"
     },
     {
       "Line": "LEV",
       "Voyage": "0726-051E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270124/0600 (日)",
-      "ETD Date/Time": "20270125/2100"
+      "ETA Date/Time": "20270131/0600 (日)",
+      "ETD Date/Time": "20270201/2100"
     },
     {
       "Line": "LEV",
       "Voyage": "0726-051W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20270128/1400 (四)",
-      "ETD Date/Time": "20270129/1400"
+      "ETA Date/Time": "20270204/1400 (四)",
+      "ETD Date/Time": "20270205/1400"
     },
     {
       "Line": "LEV",
       "Voyage": "0726-051W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20270130/0600 (六)",
-      "ETD Date/Time": "20270131/0700"
+      "ETA Date/Time": "20270206/0600 (六)",
+      "ETD Date/Time": "20270207/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0726-051W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20270201/0600 (一)",
-      "ETD Date/Time": "20270202/0100"
+      "ETA Date/Time": "20270208/0600 (一)",
+      "ETD Date/Time": "20270209/0100"
     },
     {
       "Line": "LEV",
       "Voyage": "0726-051W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20270202/2200 (二)",
-      "ETD Date/Time": "20270203/1700"
+      "ETA Date/Time": "20270209/2200 (二)",
+      "ETD Date/Time": "20270210/1700"
     },
     {
       "Line": "LEV",
       "Voyage": "0726-051W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20270205/2100 (五)",
-      "ETD Date/Time": "20270206/1600"
+      "ETA Date/Time": "20270212/2100 (五)",
+      "ETD Date/Time": "20270213/1600"
     },
     {
       "Line": "LEV",
       "Voyage": "0728-052E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270207/0600 (日)",
-      "ETD Date/Time": "20270208/2100"
+      "ETA Date/Time": "20270214/0600 (日)",
+      "ETD Date/Time": "20270215/2100"
     },
     {
       "Line": "LEV",
       "Voyage": "0728-052W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20270211/1400 (四)",
-      "ETD Date/Time": "20270212/1400"
+      "ETA Date/Time": "20270218/1400 (四)",
+      "ETD Date/Time": "20270219/1400"
     },
     {
       "Line": "LEV",
       "Voyage": "0728-052W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20270213/0600 (六)",
-      "ETD Date/Time": "20270214/0700"
+      "ETA Date/Time": "20270220/0600 (六)",
+      "ETD Date/Time": "20270221/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0728-052W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20270215/0600 (一)",
-      "ETD Date/Time": "20270216/0100"
+      "ETA Date/Time": "20270222/0600 (一)",
+      "ETD Date/Time": "20270223/0100"
     },
     {
       "Line": "LEV",
       "Voyage": "0728-052W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20270216/2200 (二)",
-      "ETD Date/Time": "20270217/1700"
+      "ETA Date/Time": "20270223/2200 (二)",
+      "ETD Date/Time": "20270224/1700"
     },
     {
       "Line": "LEV",
       "Voyage": "0728-052W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20270219/2100 (五)",
-      "ETD Date/Time": "20270220/1600"
+      "ETA Date/Time": "20270226/2100 (五)",
+      "ETD Date/Time": "20270227/1600"
     },
     {
       "Line": "LEV",
       "Voyage": "0730-053E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270221/0600 (日)",
-      "ETD Date/Time": "20270222/2100"
+      "ETA Date/Time": "20270228/0600 (日)",
+      "ETD Date/Time": "20270301/2100"
     },
     {
       "Line": "LEV",
       "Voyage": "0730-053W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20270225/1400 (四)",
-      "ETD Date/Time": "20270226/1400"
+      "ETA Date/Time": "20270304/1400 (四)",
+      "ETD Date/Time": "20270305/1400"
     },
     {
       "Line": "LEV",
       "Voyage": "0730-053W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20270227/0600 (六)",
-      "ETD Date/Time": "20270228/0700"
+      "ETA Date/Time": "20270306/0600 (六)",
+      "ETD Date/Time": "20270307/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0730-053W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20270301/0600 (一)",
-      "ETD Date/Time": "20270302/0100"
+      "ETA Date/Time": "20270308/0600 (一)",
+      "ETD Date/Time": "20270309/0100"
     },
     {
       "Line": "LEV",
       "Voyage": "0730-053W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20270302/2200 (二)",
-      "ETD Date/Time": "20270303/1700"
+      "ETA Date/Time": "20270309/2200 (二)",
+      "ETD Date/Time": "20270310/1700"
     },
     {
       "Line": "LEV",
       "Voyage": "0730-053W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20270305/2100 (五)",
-      "ETD Date/Time": "20270306/1600"
+      "ETA Date/Time": "20270312/2100 (五)",
+      "ETD Date/Time": "20270313/1600"
     },
     {
       "Line": "LEV",
       "Voyage": "0732-054E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270307/0600 (日)",
-      "ETD Date/Time": "20270308/2100"
+      "ETA Date/Time": "20270314/0600 (日)",
+      "ETD Date/Time": "20270315/2100"
     },
     {
       "Line": "LEV",
       "Voyage": "0732-054W",
       "Port Calling": "ILASH",
-      "ETA Date/Time": "20270311/1400 (四)",
-      "ETD Date/Time": "20270312/1400"
+      "ETA Date/Time": "20270318/1400 (四)",
+      "ETD Date/Time": "20270319/1400"
     },
     {
       "Line": "LEV",
       "Voyage": "0732-054W",
       "Port Calling": "ILHFA",
-      "ETA Date/Time": "20270313/0600 (六)",
-      "ETD Date/Time": "20270314/0700"
+      "ETA Date/Time": "20270320/0600 (六)",
+      "ETD Date/Time": "20270321/0700"
     },
     {
       "Line": "LEV",
       "Voyage": "0732-054W",
       "Port Calling": "TRISK",
-      "ETA Date/Time": "20270315/0600 (一)",
-      "ETD Date/Time": "20270316/0100"
+      "ETA Date/Time": "20270322/0600 (一)",
+      "ETD Date/Time": "20270323/0100"
     },
     {
       "Line": "LEV",
       "Voyage": "0732-054W",
       "Port Calling": "TRMIR",
-      "ETA Date/Time": "20270316/2200 (二)",
-      "ETD Date/Time": "20270317/1700"
+      "ETA Date/Time": "20270323/2200 (二)",
+      "ETD Date/Time": "20270324/1700"
     },
     {
       "Line": "LEV",
       "Voyage": "0732-054W",
       "Port Calling": "TRALI",
-      "ETA Date/Time": "20270319/2100 (五)",
-      "ETD Date/Time": "20270320/1600"
+      "ETA Date/Time": "20270326/2100 (五)",
+      "ETD Date/Time": "20270327/1600"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0734-055E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20270328/0600 (日)",
+      "ETD Date/Time": "20270329/2100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0734-055W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20270401/1400 (四)",
+      "ETD Date/Time": "20270402/1400"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0734-055W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20270403/0600 (六)",
+      "ETD Date/Time": "20270404/0700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0734-055W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20270405/0600 (一)",
+      "ETD Date/Time": "20270406/0100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0734-055W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20270406/2200 (二)",
+      "ETD Date/Time": "20270407/1700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0734-055W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20270409/2100 (五)",
+      "ETD Date/Time": "20270410/1600"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0736-056E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20270411/0600 (日)",
+      "ETD Date/Time": "20270412/2100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0736-056W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20270415/1400 (四)",
+      "ETD Date/Time": "20270416/1400"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0736-056W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20270417/0600 (六)",
+      "ETD Date/Time": "20270418/0700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0736-056W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20270419/0600 (一)",
+      "ETD Date/Time": "20270420/0100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0736-056W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20270420/2200 (二)",
+      "ETD Date/Time": "20270421/1700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0736-056W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20270423/2100 (五)",
+      "ETD Date/Time": "20270424/1600"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0738-057E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20270425/0600 (日)",
+      "ETD Date/Time": "20270426/2100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0738-057W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20270429/1400 (四)",
+      "ETD Date/Time": "20270430/1400"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0738-057W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20270501/0600 (六)",
+      "ETD Date/Time": "20270502/0700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0738-057W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20270503/0600 (一)",
+      "ETD Date/Time": "20270504/0100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0738-057W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20270504/2200 (二)",
+      "ETD Date/Time": "20270505/1700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0738-057W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20270507/2100 (五)",
+      "ETD Date/Time": "20270508/1600"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0740-058E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20270509/0600 (日)",
+      "ETD Date/Time": "20270510/2100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0740-058W",
+      "Port Calling": "ILASH",
+      "ETA Date/Time": "20270513/1400 (四)",
+      "ETD Date/Time": "20270514/1400"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0740-058W",
+      "Port Calling": "ILHFA",
+      "ETA Date/Time": "20270515/0600 (六)",
+      "ETD Date/Time": "20270516/0700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0740-058W",
+      "Port Calling": "TRISK",
+      "ETA Date/Time": "20270517/0600 (一)",
+      "ETD Date/Time": "20270518/0100"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0740-058W",
+      "Port Calling": "TRMIR",
+      "ETA Date/Time": "20270518/2200 (二)",
+      "ETD Date/Time": "20270519/1700"
+    },
+    {
+      "Line": "LEV",
+      "Voyage": "0740-058W",
+      "Port Calling": "TRALI",
+      "ETA Date/Time": "20270521/2100 (五)",
+      "ETD Date/Time": "20270522/1600"
     }
   ]
 }
