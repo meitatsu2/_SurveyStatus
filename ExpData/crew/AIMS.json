@@ -1,131 +1,131 @@
 {
   "scode": "AIMS",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "21.0",
+      "O/B": "39.0",
       "Name": "SOLA, ROGER CASUMPANG"
     },
     {
       "Rank": "1O",
-      "O/B": "64.0",
+      "O/B": "82.0",
       "Name": "林群翔"
     },
     {
       "Rank": "2O",
-      "O/B": "64.0",
+      "O/B": "82.0",
       "Name": "郭榆浩"
     },
     {
       "Rank": "3O",
-      "O/B": "21.0",
+      "O/B": "39.0",
       "Name": "陳義雄"
     },
     {
       "Rank": "3O",
-      "O/B": "192.0",
+      "O/B": "210.0",
       "Name": "李宗晏"
     },
     {
       "Rank": "DC",
-      "O/B": "182.0",
-      "Name": "程奕晨"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "182.0",
+      "O/B": "200.0",
       "Name": "鄧天雄"
     },
     {
+      "Rank": "DC",
+      "O/B": "200.0",
+      "Name": "程奕晨"
+    },
+    {
       "Rank": "CE",
-      "O/B": "25.0",
+      "O/B": "43.0",
       "Name": "吳德珂"
     },
     {
       "Rank": "2E",
-      "O/B": "170.0",
+      "O/B": "188.0",
       "Name": "賀鑫鋼"
     },
     {
       "Rank": "3E",
-      "O/B": "113.0",
+      "O/B": "131.0",
       "Name": "孫朝陽"
     },
     {
       "Rank": "4E",
-      "O/B": "56.0",
+      "O/B": "74.0",
       "Name": "韓偉龍"
     },
     {
       "Rank": "4E",
-      "O/B": "21.0",
+      "O/B": "39.0",
       "Name": "鄭仕敏"
     },
     {
       "Rank": "BS",
-      "O/B": "186.0",
+      "O/B": "204.0",
       "Name": "陶　浩"
     },
     {
       "Rank": "AB",
-      "O/B": "64.0",
+      "O/B": "82.0",
       "Name": "DAAN,DEMETRIO JR. ANOBLING"
     },
     {
       "Rank": "AB",
-      "O/B": "186.0",
-      "Name": "陳加陽"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "64.0",
-      "Name": "REYES,JAY MATIAS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "170.0",
+      "O/B": "188.0",
       "Name": "HICAP,SONNY ANGANA"
     },
     {
       "Rank": "AB",
-      "O/B": "56.0",
+      "O/B": "74.0",
       "Name": "門光杰"
     },
     {
       "Rank": "AB",
-      "O/B": "186.0",
+      "O/B": "204.0",
       "Name": "許彥吉"
     },
     {
+      "Rank": "AB",
+      "O/B": "82.0",
+      "Name": "REYES,JAY MATIAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "204.0",
+      "Name": "陳加陽"
+    },
+    {
       "Rank": "OS",
-      "O/B": "56.0",
+      "O/B": "74.0",
       "Name": "姜恩澤"
     },
     {
       "Rank": "FT",
-      "O/B": "21.0",
+      "O/B": "39.0",
       "Name": "廖宏銘"
     },
     {
       "Rank": "MM",
-      "O/B": "64.0",
+      "O/B": "82.0",
+      "Name": "吳正豪"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "82.0",
       "Name": "徐維強"
     },
     {
       "Rank": "MM",
-      "O/B": "71.0",
+      "O/B": "89.0",
       "Name": "李鵬龍"
     },
     {
-      "Rank": "MM",
-      "O/B": "64.0",
-      "Name": "吳正豪"
-    },
-    {
       "Rank": "CA",
-      "O/B": "78.0",
+      "O/B": "96.0",
       "Name": "BELO,CEZAR RYAN PAMOSO"
     }
   ]

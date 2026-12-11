@@ -1,15 +1,8 @@
 {
   "scode": "ARIA",
-  "last_updated": "2026-12-10",
-  "total_records": 28,
+  "last_updated": "2026-12-11",
+  "total_records": 27,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1410-015W",
-      "Port Calling": "NLRDM",
-      "ETA Date/Time": "20260910/0324 (四)",
-      "ETD Date/Time": "20260914/0120"
-    },
     {
       "Line": "CEM",
       "Voyage": "1410-015E",
@@ -56,99 +49,99 @@
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261123/1000 (一)",
-      "ETD Date/Time": "20261124/1200"
+      "ETA Date/Time": "20261124/1655 (二)",
+      "ETD Date/Time": "20261126/0200"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261125/1800 (三)",
-      "ETD Date/Time": "20261127/0200"
+      "ETA Date/Time": "20261127/1230 (五)",
+      "ETD Date/Time": "20261129/0000"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261127/1700 (五)",
-      "ETD Date/Time": "20261128/2100"
+      "ETA Date/Time": "20261201/1735 (二)",
+      "ETD Date/Time": "20261202/1800"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261130/0900 (一)",
-      "ETD Date/Time": "20261201/0500"
+      "ETA Date/Time": "20261204/1520 (五)",
+      "ETD Date/Time": "20261205/2238"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20261202/0900 (三)",
-      "ETD Date/Time": "20261203/0500"
+      "ETA Date/Time": "20261207/1000 (一)",
+      "ETD Date/Time": "20261208/0842"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261203/1400 (四)",
-      "ETD Date/Time": "20261204/1400"
+      "ETA Date/Time": "20261213/1200 (日)",
+      "ETD Date/Time": "20261214/1200"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261208/1000 (二)",
-      "ETD Date/Time": "20261209/1000"
+      "ETA Date/Time": "20261217/2300 (四)",
+      "ETD Date/Time": "20261218/2300"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016W",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20261227/0600 (日)",
-      "ETD Date/Time": "20261227/2300"
+      "ETA Date/Time": "20261227/2200 (日)",
+      "ETD Date/Time": "20261228/1500"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261231/0500 (四)",
-      "ETD Date/Time": "20270103/1900"
+      "ETA Date/Time": "20270102/2300 (六)",
+      "ETD Date/Time": "20270106/1500"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016E",
       "Port Calling": "ITGNA",
-      "ETA Date/Time": "20270106/0400 (三)",
-      "ETD Date/Time": "20270108/0600"
+      "ETA Date/Time": "20270109/1200 (六)",
+      "ETD Date/Time": "20270111/1200"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016E",
       "Port Calling": "ITLSP",
-      "ETA Date/Time": "20270108/1700 (五)",
-      "ETD Date/Time": "20270110/0100"
+      "ETA Date/Time": "20270111/1900 (一)",
+      "ETD Date/Time": "20270113/1900"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016E",
       "Port Calling": "FRFOS",
-      "ETA Date/Time": "20270111/1700 (一)",
-      "ETD Date/Time": "20270113/1100"
+      "ETA Date/Time": "20270114/1300 (四)",
+      "ETD Date/Time": "20270116/0300"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016E",
       "Port Calling": "ESVLC",
-      "ETA Date/Time": "20270114/1300 (四)",
-      "ETD Date/Time": "20270116/0600"
+      "ETA Date/Time": "20270117/0800 (日)",
+      "ETD Date/Time": "20270119/0800"
     },
     {
       "Line": "MD2",
       "Voyage": "0780-016E",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20270121/2200 (四)",
-      "ETD Date/Time": "20270122/2200"
+      "ETA Date/Time": "20270123/2200 (六)",
+      "ETD Date/Time": "20270124/1500"
     },
     {
       "Line": "MD2",

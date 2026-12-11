@@ -1,29 +1,8 @@
 {
   "scode": "ACRD",
-  "last_updated": "2026-12-10",
-  "total_records": 29,
+  "last_updated": "2026-12-11",
+  "total_records": 25,
   "records": [
-    {
-      "Line": "SYS",
-      "Voyage": "0407S",
-      "Port Calling": "MMYQT",
-      "ETA Date/Time": "20260828/0645 (五)",
-      "ETD Date/Time": "20260830/1135"
-    },
-    {
-      "Line": "SYS",
-      "Voyage": "0407S",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20260903/0854 (四)",
-      "ETD Date/Time": "20260904/0518"
-    },
-    {
-      "Line": "SYS",
-      "Voyage": "0407E",
-      "Port Calling": "MMYQT",
-      "ETA Date/Time": "20260907/0800 (一)",
-      "ETD Date/Time": "20260909/0915"
-    },
     {
       "Line": "SYS",
       "Voyage": "0410N",
@@ -112,71 +91,64 @@
       "Line": "SYS",
       "Voyage": "0419N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261125/0330 (三)",
-      "ETD Date/Time": "20261125/1930"
+      "ETA Date/Time": "20261125/1930 (三)",
+      "ETD Date/Time": "20261126/1620"
     },
     {
       "Line": "SYS",
       "Voyage": "0419S",
       "Port Calling": "MMYQT",
-      "ETA Date/Time": "20261130/0800 (一)",
-      "ETD Date/Time": "20261202/2000"
+      "ETA Date/Time": "20261130/1200 (一)",
+      "ETD Date/Time": "20261202/1615"
     },
     {
       "Line": "SYS",
       "Voyage": "0419S",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261204/2300 (五)",
-      "ETD Date/Time": "20261205/1500"
-    },
-    {
-      "Line": "SYS",
-      "Voyage": "0419W",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261206/0400 (日)",
-      "ETD Date/Time": "20261206/2000"
+      "ETA Date/Time": "20261206/0515 (日)",
+      "ETD Date/Time": "20261207/0740"
     },
     {
       "Line": "SYS",
       "Voyage": "0419E",
       "Port Calling": "MMYQT",
-      "ETA Date/Time": "20261210/0500 (四)",
-      "ETD Date/Time": "20261212/1700"
+      "ETA Date/Time": "20261210/0700 (四)",
+      "ETD Date/Time": "20261212/1200"
     },
     {
       "Line": "SYS",
       "Voyage": "0422N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261216/2200 (三)",
-      "ETD Date/Time": "20261217/1400"
+      "ETA Date/Time": "20261216/1700 (三)",
+      "ETD Date/Time": "20261217/0900"
     },
     {
       "Line": "SYS",
       "Voyage": "0422S",
       "Port Calling": "MMYQT",
-      "ETA Date/Time": "20261222/0230 (二)",
-      "ETD Date/Time": "20261224/1430"
+      "ETA Date/Time": "20261221/2130 (一)",
+      "ETD Date/Time": "20261224/0930"
     },
     {
       "Line": "SYS",
       "Voyage": "0422S",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261227/2330 (日)",
-      "ETD Date/Time": "20261228/1530"
+      "ETA Date/Time": "20261227/1830 (日)",
+      "ETD Date/Time": "20261228/1030"
     },
     {
       "Line": "SYS",
       "Voyage": "0422E",
       "Port Calling": "MMYQT",
-      "ETA Date/Time": "20270101/0000 (五)",
-      "ETD Date/Time": "20270103/1200"
+      "ETA Date/Time": "20261231/1900 (四)",
+      "ETD Date/Time": "20270103/0700"
     },
     {
       "Line": "SYS",
       "Voyage": "0425N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270104/1000 (一)",
-      "ETD Date/Time": "20270105/0600"
+      "ETA Date/Time": "20270106/2100 (三)",
+      "ETD Date/Time": "20270107/1300"
     },
     {
       "Line": "SYS",

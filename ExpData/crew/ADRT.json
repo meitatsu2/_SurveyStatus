@@ -1,116 +1,111 @@
 {
   "scode": "ADRT",
-  "last_updated": "2026-12-10",
-  "total_records": 22,
+  "last_updated": "2026-12-11",
+  "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "157.0",
+      "O/B": "175.0",
       "Name": "張春水"
     },
     {
       "Rank": "1O",
-      "O/B": "25.0",
+      "O/B": "43.0",
       "Name": "許志豪"
     },
     {
       "Rank": "2O",
-      "O/B": "172.0",
-      "Name": "黃　婕"
+      "O/B": "5.0",
+      "Name": "賴仁傑"
     },
     {
       "Rank": "3O",
-      "O/B": "179.0",
+      "O/B": "197.0",
       "Name": "梁英序"
     },
     {
       "Rank": "3O",
-      "O/B": "157.0",
+      "O/B": "175.0",
       "Name": "黎丞軒"
     },
     {
       "Rank": "CE",
-      "O/B": "205.0",
+      "O/B": "223.0",
       "Name": "蔡常康"
     },
     {
       "Rank": "2E",
-      "O/B": "37.0",
+      "O/B": "55.0",
       "Name": "陳文宗"
     },
     {
       "Rank": "3E",
-      "O/B": "54.0",
+      "O/B": "72.0",
       "Name": "BAUTISTA,CHRISTOPHER MICHAEL FELICIANO"
     },
     {
       "Rank": "4E",
-      "O/B": "41.0",
+      "O/B": "59.0",
       "Name": "YUSORES,NEIL FRANCIS TADIQUE"
     },
     {
       "Rank": "4E",
-      "O/B": "31.0",
+      "O/B": "49.0",
       "Name": "PARILLAS,JON CARLO BRIZA"
     },
     {
       "Rank": "5E",
-      "O/B": "154.0",
+      "O/B": "172.0",
       "Name": "林城旭"
     },
     {
       "Rank": "BS",
-      "O/B": "188.0",
-      "Name": "夏士倫"
+      "O/B": "9.0",
+      "Name": "賴集福"
     },
     {
       "Rank": "AB",
-      "O/B": "172.0",
-      "Name": "蔣宗成"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "188.0",
-      "Name": "劉忠明"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "98.0",
+      "O/B": "116.0",
       "Name": "顏正賢"
     },
     {
       "Rank": "AB",
-      "O/B": "37.0",
-      "Name": "MARASIGAN,JULIUS ALCAZAR"
+      "O/B": "153.0",
+      "Name": "ORENDAIN,ALEXIS MATIAS"
     },
     {
       "Rank": "AB",
-      "O/B": "135.0",
+      "O/B": "153.0",
       "Name": "ABELLO,ROBERT JOSHUA PLAUS"
     },
     {
       "Rank": "AB",
-      "O/B": "135.0",
-      "Name": "ORENDAIN,ALEXIS MATIAS"
+      "O/B": "55.0",
+      "Name": "MARASIGAN,JULIUS ALCAZAR"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "190.0",
+      "Name": "蔣宗成"
     },
     {
       "Rank": "FT",
-      "O/B": "156.0",
+      "O/B": "174.0",
       "Name": "PELARIN,GLENN EVANGELISTA"
     },
     {
       "Rank": "MM",
-      "O/B": "82.0",
-      "Name": "翁育弘"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "60.0",
+      "O/B": "78.0",
       "Name": "鄭嘉進"
     },
     {
+      "Rank": "MM",
+      "O/B": "100.0",
+      "Name": "翁育弘"
+    },
+    {
       "Rank": "CA",
-      "O/B": "74.0",
+      "O/B": "92.0",
       "Name": "黃秉傑"
     }
   ]

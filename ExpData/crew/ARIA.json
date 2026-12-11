@@ -1,151 +1,141 @@
 {
   "scode": "ARIA",
-  "last_updated": "2026-12-10",
-  "total_records": 29,
+  "last_updated": "2026-12-11",
+  "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "135.0",
+      "O/B": "153.0",
       "Name": "李嘉寬"
     },
     {
       "Rank": "1O",
-      "O/B": "194.0",
-      "Name": "鄒雨航"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "5.0",
-      "Name": "潘延圻"
-    },
-    {
-      "Rank": "2O",
       "O/B": "15.0",
+      "Name": "劉保超"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "33.0",
       "Name": "肖　磊"
     },
     {
+      "Rank": "2O",
+      "O/B": "23.0",
+      "Name": "潘延圻"
+    },
+    {
       "Rank": "3O",
-      "O/B": "15.0",
+      "O/B": "33.0",
       "Name": "陳孟森"
     },
     {
       "Rank": "DC",
-      "O/B": "240.0",
-      "Name": "王　寵"
+      "O/B": "15.0",
+      "Name": "孫廣鵬"
+    },
+    {
+      "Rank": "DC",
+      "O/B": "15.0",
+      "Name": "李浩龍"
     },
     {
       "Rank": "CE",
-      "O/B": "135.0",
+      "O/B": "153.0",
       "Name": "左孝德"
     },
     {
       "Rank": "2E",
-      "O/B": "1.0",
+      "O/B": "18.0",
       "Name": "鄭　俊"
     },
     {
-      "Rank": "2E",
-      "O/B": "254.0",
-      "Name": "孫維新"
-    },
-    {
       "Rank": "3E",
-      "O/B": "230.0",
-      "Name": "韓帥奇"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "15.0",
+      "O/B": "33.0",
       "Name": "李物恒"
     },
     {
       "Rank": "4E",
-      "O/B": "5.0",
+      "O/B": "23.0",
       "Name": "梁　政"
     },
     {
       "Rank": "4E",
-      "O/B": "15.0",
+      "O/B": "33.0",
       "Name": "邱景奐"
     },
     {
       "Rank": "EC",
-      "O/B": "240.0",
-      "Name": "李仁源"
+      "O/B": "15.0",
+      "Name": "李越新"
     },
     {
       "Rank": "EC",
-      "O/B": "240.0",
-      "Name": "馬　超"
+      "O/B": "15.0",
+      "Name": "王志闖"
     },
     {
       "Rank": "BS",
-      "O/B": "243.0",
-      "Name": "陳茂向"
-    },
-    {
-      "Rank": "BS",
-      "O/B": "5.0",
+      "O/B": "23.0",
       "Name": "張天尹"
     },
     {
       "Rank": "AB",
-      "O/B": "15.0",
+      "O/B": "33.0",
       "Name": "MINA, JOREN NALLA"
     },
     {
       "Rank": "AB",
-      "O/B": "15.0",
-      "Name": "DOMANILLO, GLAY ORTEGA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "5.0",
-      "Name": "張良智"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "15.0",
+      "O/B": "33.0",
       "Name": "AMAR, MARLO PORRAS"
     },
     {
       "Rank": "AB",
-      "O/B": "5.0",
+      "O/B": "23.0",
+      "Name": "張良智"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "23.0",
       "Name": "AGUSPINA,MARX BENEDICT SERIDA"
     },
     {
-      "Rank": "OS",
-      "O/B": "5.0",
-      "Name": "BACOLOR,CARL ASTER RAMOS"
+      "Rank": "AB",
+      "O/B": "33.0",
+      "Name": "DOMANILLO, GLAY ORTEGA"
     },
     {
       "Rank": "OS",
-      "O/B": "122.0",
+      "O/B": "140.0",
       "Name": "劉安帝"
     },
     {
+      "Rank": "OS",
+      "O/B": "23.0",
+      "Name": "BACOLOR,CARL ASTER RAMOS"
+    },
+    {
       "Rank": "FT",
-      "O/B": "15.0",
+      "O/B": "33.0",
       "Name": "黃宗虎"
     },
     {
       "Rank": "MM",
-      "O/B": "129.0",
-      "Name": "張永洪"
+      "O/B": "23.0",
+      "Name": "龍致中"
     },
     {
       "Rank": "MM",
-      "O/B": "5.0",
+      "O/B": "23.0",
       "Name": "陳冠言"
     },
     {
       "Rank": "MM",
-      "O/B": "5.0",
-      "Name": "龍致中"
+      "O/B": "147.0",
+      "Name": "張永洪"
     },
     {
       "Rank": "CA",
-      "O/B": "5.0",
+      "O/B": "23.0",
       "Name": "黃郁勝"
     }
   ]

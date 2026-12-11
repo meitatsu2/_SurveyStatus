@@ -1,15 +1,8 @@
 {
   "scode": "ALPS",
-  "last_updated": "2026-12-10",
-  "total_records": 20,
+  "last_updated": "2026-12-11",
+  "total_records": 19,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1409-017W",
-      "Port Calling": "NLRDM",
-      "ETA Date/Time": "20260903/0842 (四)",
-      "ETD Date/Time": "20260909/1924"
-    },
     {
       "Line": "CEM",
       "Voyage": "1409-017E",
@@ -62,44 +55,44 @@
     {
       "Line": "CEM",
       "Voyage": "1431-019W",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261205/0400 (六)",
-      "ETD Date/Time": "20261205/2000"
-    },
-    {
-      "Line": "CEM",
-      "Voyage": "1431-019W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261210/0000 (四)",
-      "ETD Date/Time": "20261211/0000"
+      "ETA Date/Time": "20261213/0200 (日)",
+      "ETD Date/Time": "20261213/2000"
     },
     {
       "Line": "CEM",
       "Voyage": "1431-019W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261213/0000 (日)",
-      "ETD Date/Time": "20261214/0000"
+      "ETA Date/Time": "20261215/0100 (二)",
+      "ETD Date/Time": "20261216/0300"
     },
     {
       "Line": "CEM",
       "Voyage": "1431-019W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261215/0200 (二)",
-      "ETD Date/Time": "20261216/0200"
+      "ETA Date/Time": "20261216/1600 (三)",
+      "ETD Date/Time": "20261217/1800"
+    },
+    {
+      "Line": "CEM",
+      "Voyage": "1431-019W",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20261219/0200 (六)",
+      "ETD Date/Time": "20261219/1400"
     },
     {
       "Line": "CEM",
       "Voyage": "1431-019W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261219/0600 (六)",
-      "ETD Date/Time": "20261220/0600"
+      "ETA Date/Time": "20261220/1200 (日)",
+      "ETD Date/Time": "20261221/1400"
     },
     {
       "Line": "CEM",
       "Voyage": "1431-019W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261224/1200 (四)",
-      "ETD Date/Time": "20261225/0800"
+      "ETA Date/Time": "20261225/0500 (五)",
+      "ETD Date/Time": "20261226/0100"
     },
     {
       "Line": "CEM",

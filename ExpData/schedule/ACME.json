@@ -1,29 +1,8 @@
 {
   "scode": "ACME",
-  "last_updated": "2026-12-10",
-  "total_records": 23,
+  "last_updated": "2026-12-11",
+  "total_records": 20,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1408-013W",
-      "Port Calling": "NLRDM",
-      "ETA Date/Time": "20260826/1445 (三)",
-      "ETD Date/Time": "20260829/2300"
-    },
-    {
-      "Line": "CEM",
-      "Voyage": "1408-013E",
-      "Port Calling": "GBFLX",
-      "ETA Date/Time": "20260902/2203 (三)",
-      "ETD Date/Time": "20260905/0018"
-    },
-    {
-      "Line": "CEM",
-      "Voyage": "1408-013E",
-      "Port Calling": "NLRDM",
-      "ETA Date/Time": "20260905/1344 (六)",
-      "ETD Date/Time": "20260909/0430"
-    },
     {
       "Line": "CEM",
       "Voyage": "1408-013E",
@@ -77,92 +56,92 @@
       "Line": "CEM",
       "Voyage": "1427-014W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261127/0100 (五)",
-      "ETD Date/Time": "20261128/2300"
+      "ETA Date/Time": "20261128/1449 (六)",
+      "ETD Date/Time": "20261130/0039"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261202/1300 (三)",
-      "ETD Date/Time": "20261203/1100"
+      "ETA Date/Time": "20261204/1100 (五)",
+      "ETD Date/Time": "20261205/1715"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014W",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20270109/2100 (六)",
-      "ETD Date/Time": "20270112/1100"
+      "ETA Date/Time": "20270108/1400 (五)",
+      "ETD Date/Time": "20270111/0400"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "GBFLX",
-      "ETA Date/Time": "20270113/1800 (三)",
-      "ETD Date/Time": "20270116/0400"
+      "ETA Date/Time": "20270112/1100 (二)",
+      "ETD Date/Time": "20270114/2100"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "DEHBG",
-      "ETA Date/Time": "20270117/1400 (日)",
-      "ETD Date/Time": "20270120/0200"
+      "ETA Date/Time": "20270116/0700 (六)",
+      "ETD Date/Time": "20270118/1900"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20270121/1200 (四)",
-      "ETD Date/Time": "20270124/0400"
+      "ETA Date/Time": "20270120/0500 (三)",
+      "ETD Date/Time": "20270122/2100"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20270222/1400 (一)",
-      "ETD Date/Time": "20270223/1600"
+      "ETA Date/Time": "20270215/2200 (一)",
+      "ETD Date/Time": "20270217/0400"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270228/0800 (日)",
-      "ETD Date/Time": "20270301/1000"
+      "ETA Date/Time": "20270220/2300 (六)",
+      "ETD Date/Time": "20270222/0500"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270306/0200 (六)",
-      "ETD Date/Time": "20270307/2000"
+      "ETA Date/Time": "20270227/0400 (六)",
+      "ETD Date/Time": "20270228/1500"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270310/2200 (三)",
-      "ETD Date/Time": "20270312/1200"
+      "ETA Date/Time": "20270304/0000 (四)",
+      "ETD Date/Time": "20270305/1100"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270313/2200 (六)",
-      "ETD Date/Time": "20270315/1300"
+      "ETA Date/Time": "20270307/0000 (日)",
+      "ETD Date/Time": "20270308/0800"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270316/0000 (二)",
-      "ETD Date/Time": "20270317/0800"
+      "ETA Date/Time": "20270309/0200 (二)",
+      "ETD Date/Time": "20270310/1000"
     },
     {
       "Line": "CEM",
       "Voyage": "1427-014E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270320/0400 (六)",
-      "ETD Date/Time": "20270321/1800"
+      "ETA Date/Time": "20270313/0600 (六)",
+      "ETD Date/Time": "20270314/1600"
     }
   ]
 }

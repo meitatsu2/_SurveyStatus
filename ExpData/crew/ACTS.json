@@ -1,141 +1,131 @@
 {
   "scode": "ACTS",
-  "last_updated": "2026-12-10",
-  "total_records": 27,
+  "last_updated": "2026-12-11",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "212.0",
+      "O/B": "230.0",
       "Name": "李　民"
     },
     {
       "Rank": "1O",
-      "O/B": "212.0",
-      "Name": "余秉霖"
+      "O/B": "15.0",
+      "Name": "韓　笑"
     },
     {
       "Rank": "2O",
-      "O/B": "212.0",
+      "O/B": "15.0",
+      "Name": "陳烜霖"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "230.0",
       "Name": "柯詠泓"
     },
     {
-      "Rank": "2O",
-      "O/B": "206.0",
-      "Name": "胡　睿"
-    },
-    {
       "Rank": "3O",
-      "O/B": "99.0",
+      "O/B": "117.0",
       "Name": "林俊佑"
     },
     {
       "Rank": "DC",
-      "O/B": "27.0",
+      "O/B": "45.0",
       "Name": "趙偉燁"
     },
     {
       "Rank": "DC",
-      "O/B": "27.0",
+      "O/B": "45.0",
       "Name": "羅方杰"
     },
     {
       "Rank": "CE",
-      "O/B": "27.0",
+      "O/B": "45.0",
       "Name": "陳俊龍"
     },
     {
       "Rank": "2E",
-      "O/B": "84.0",
+      "O/B": "102.0",
       "Name": "林志軒"
     },
     {
       "Rank": "3E",
-      "O/B": "212.0",
-      "Name": "蔡秉彥"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "27.0",
+      "O/B": "45.0",
       "Name": "肖歡喜"
     },
     {
       "Rank": "4E",
-      "O/B": "31.0",
-      "Name": "單佳成"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "99.0",
+      "O/B": "117.0",
       "Name": "孫華健"
     },
     {
+      "Rank": "4E",
+      "O/B": "49.0",
+      "Name": "單佳成"
+    },
+    {
       "Rank": "BS",
-      "O/B": "212.0",
-      "Name": "馬忠雄"
+      "O/B": "15.0",
+      "Name": "張金澮"
     },
     {
       "Rank": "AB",
-      "O/B": "99.0",
-      "Name": "PALETE,JERSON VILLARUZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "206.0",
-      "Name": "黃啟明"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "219.0",
-      "Name": "王健霖"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "99.0",
-      "Name": "ALINGASA,ARVIN JOWELL JANCILAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "99.0",
+      "O/B": "117.0",
       "Name": "BUHAYANG,JUMARLOU MABALA"
     },
     {
       "Rank": "AB",
-      "O/B": "206.0",
+      "O/B": "15.0",
+      "Name": "杜劍鑫"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "224.0",
       "Name": "劉金清"
     },
     {
+      "Rank": "AB",
+      "O/B": "117.0",
+      "Name": "ALINGASA,ARVIN JOWELL JANCILAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "117.0",
+      "Name": "PALETE,JERSON VILLARUZ"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "224.0",
+      "Name": "黃啟明"
+    },
+    {
       "Rank": "OS",
-      "O/B": "83.0",
+      "O/B": "101.0",
       "Name": "王勝博"
     },
     {
       "Rank": "FT",
-      "O/B": "27.0",
+      "O/B": "45.0",
       "Name": "陳文發"
     },
     {
       "Rank": "MM",
-      "O/B": "99.0",
-      "Name": "AGUILAR,KENNETH JONH FERNANDEZ"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "212.0",
-      "Name": "蘇榮得"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "99.0",
+      "O/B": "117.0",
       "Name": "柯建名"
     },
     {
       "Rank": "MM",
-      "O/B": "99.0",
+      "O/B": "117.0",
       "Name": "劉忠健"
     },
     {
+      "Rank": "MM",
+      "O/B": "117.0",
+      "Name": "AGUILAR,KENNETH JONH FERNANDEZ"
+    },
+    {
       "Rank": "CA",
-      "O/B": "212.0",
+      "O/B": "230.0",
       "Name": "林峻弘"
     }
   ]

@@ -1,141 +1,141 @@
 {
   "scode": "ACME",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "17.0",
+      "O/B": "35.0",
       "Name": "葉篤志"
     },
     {
       "Rank": "1O",
-      "O/B": "17.0",
+      "O/B": "35.0",
       "Name": "王　偉"
     },
     {
       "Rank": "2O",
-      "O/B": "156.0",
-      "Name": "林柏丞"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "120.0",
+      "O/B": "138.0",
       "Name": "羅元煌"
     },
     {
       "Rank": "2O",
-      "O/B": "156.0",
+      "O/B": "174.0",
+      "Name": "林柏丞"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "174.0",
       "Name": "王靖元"
     },
     {
       "Rank": "DC",
-      "O/B": "8.0",
-      "Name": "李永軒"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "8.0",
+      "O/B": "26.0",
       "Name": "張　嘯"
     },
     {
+      "Rank": "DC",
+      "O/B": "26.0",
+      "Name": "李永軒"
+    },
+    {
       "Rank": "CE",
-      "O/B": "74.0",
+      "O/B": "92.0",
       "Name": "吳根旺"
     },
     {
       "Rank": "2E",
-      "O/B": "25.0",
+      "O/B": "43.0",
       "Name": "朱國富"
     },
     {
       "Rank": "3E",
-      "O/B": "134.0",
+      "O/B": "152.0",
       "Name": "呂政益"
     },
     {
       "Rank": "4E",
-      "O/B": "25.0",
-      "Name": "金寶帥"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "25.0",
+      "O/B": "43.0",
       "Name": "周　穎"
     },
     {
+      "Rank": "4E",
+      "O/B": "43.0",
+      "Name": "金寶帥"
+    },
+    {
       "Rank": "EC",
-      "O/B": "133.0",
+      "O/B": "151.0",
       "Name": "郝博垚"
     },
     {
       "Rank": "BS",
-      "O/B": "145.0",
+      "O/B": "163.0",
       "Name": "張明濱"
     },
     {
       "Rank": "AB",
-      "O/B": "133.0",
-      "Name": "崔　偉"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "145.0",
-      "Name": "劉雨康"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "120.0",
-      "Name": "NONESCO,JOHN PAUL SARABIA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "133.0",
-      "Name": "劉彥軍"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "120.0",
+      "O/B": "138.0",
       "Name": "FRANCISCO,JOSHUA RICARDO HONRUBIA"
     },
     {
       "Rank": "AB",
-      "O/B": "156.0",
+      "O/B": "151.0",
+      "Name": "崔　偉"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "174.0",
       "Name": "CANSANCIO,JUBIE NOMO"
     },
     {
+      "Rank": "AB",
+      "O/B": "138.0",
+      "Name": "NONESCO,JOHN PAUL SARABIA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "151.0",
+      "Name": "劉彥軍"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "163.0",
+      "Name": "劉雨康"
+    },
+    {
       "Rank": "OS",
-      "O/B": "156.0",
+      "O/B": "174.0",
       "Name": "RENTORIA,MARK JOSEPH SERRA"
     },
     {
       "Rank": "FT",
-      "O/B": "25.0",
+      "O/B": "43.0",
       "Name": "鄭開洋"
     },
     {
       "Rank": "MM",
-      "O/B": "17.0",
+      "O/B": "35.0",
       "Name": "劉主平"
     },
     {
       "Rank": "MM",
-      "O/B": "156.0",
-      "Name": "CANO,MARCK PHIL FLANDEZ"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "149.0",
+      "O/B": "167.0",
       "Name": "黃富貴"
     },
     {
       "Rank": "MM",
-      "O/B": "149.0",
+      "O/B": "167.0",
       "Name": "林思篁"
     },
     {
+      "Rank": "MM",
+      "O/B": "174.0",
+      "Name": "CANO,MARCK PHIL FLANDEZ"
+    },
+    {
       "Rank": "CA",
-      "O/B": "17.0",
+      "O/B": "35.0",
       "Name": "蔡保全"
     }
   ]

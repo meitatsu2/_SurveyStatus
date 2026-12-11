@@ -1,141 +1,136 @@
 {
   "scode": "ARMS",
-  "last_updated": "2026-12-10",
-  "total_records": 27,
+  "last_updated": "2026-12-11",
+  "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "2.0",
+      "O/B": "20.0",
       "Name": "潘忠揚"
     },
     {
       "Rank": "1O",
-      "O/B": "240.0",
-      "Name": "黃相仁"
-    },
-    {
-      "Rank": "1O",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "陳聰府"
     },
     {
       "Rank": "2O",
-      "O/B": "121.0",
-      "Name": "林擇正"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "陳郁濱"
     },
     {
+      "Rank": "2O",
+      "O/B": "139.0",
+      "Name": "林擇正"
+    },
+    {
       "Rank": "3O",
-      "O/B": "9.0",
+      "O/B": "27.0",
       "Name": "王昱筌"
     },
     {
       "Rank": "5O(T5O)",
-      "O/B": "240.0",
+      "O/B": "258.0",
       "Name": "蔡曜全"
     },
     {
       "Rank": "T5O",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "陳佐文"
     },
     {
       "Rank": "CE",
-      "O/B": "68.0",
+      "O/B": "86.0",
       "Name": "張君豪"
     },
     {
       "Rank": "2E",
-      "O/B": "233.0",
+      "O/B": "251.0",
       "Name": "陳家豪"
     },
     {
       "Rank": "3E",
-      "O/B": "9.0",
+      "O/B": "27.0",
       "Name": "林俞佑"
     },
     {
       "Rank": "3E",
-      "O/B": "121.0",
+      "O/B": "139.0",
       "Name": "劉顯漢"
     },
     {
       "Rank": "3E",
-      "O/B": "9.0",
-      "Name": "城　薪"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "高偉睿"
     },
     {
+      "Rank": "3E",
+      "O/B": "27.0",
+      "Name": "城　薪"
+    },
+    {
       "Rank": "BS",
-      "O/B": "248.0",
+      "O/B": "266.0",
       "Name": "陳韋德"
     },
     {
       "Rank": "AB",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "黃盅壹"
     },
     {
       "Rank": "AB",
-      "O/B": "233.0",
-      "Name": "VILLANUEVA,ALFREDO JR. BISCOCHO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "121.0",
-      "Name": "鄭棋鴻"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "233.0",
-      "Name": "CARPILA,CHRISTIAN KARL MONTERDE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "陳子儀"
     },
     {
       "Rank": "AB",
-      "O/B": "121.0",
+      "O/B": "139.0",
       "Name": "陳志豪"
     },
     {
+      "Rank": "AB",
+      "O/B": "139.0",
+      "Name": "鄭棋鴻"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "251.0",
+      "Name": "CARPILA,CHRISTIAN KARL MONTERDE"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "251.0",
+      "Name": "VILLANUEVA,ALFREDO JR. BISCOCHO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "233.0",
+      "O/B": "251.0",
       "Name": "BAYSON,LAURENCE JOHN JALECO"
     },
     {
       "Rank": "FT",
-      "O/B": "9.0",
+      "O/B": "27.0",
       "Name": "謝明雄"
     },
     {
       "Rank": "MM",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "吳政坤"
     },
     {
       "Rank": "MM",
-      "O/B": "121.0",
+      "O/B": "139.0",
       "Name": "潘承佑"
     },
     {
       "Rank": "MM",
-      "O/B": "121.0",
+      "O/B": "139.0",
       "Name": "鄭俊謀"
     },
     {
       "Rank": "CA",
-      "O/B": "3.0",
+      "O/B": "21.0",
       "Name": "郭慶祥"
     }
   ]

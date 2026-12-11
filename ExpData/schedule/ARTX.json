@@ -1,29 +1,8 @@
 {
   "scode": "ARTX",
-  "last_updated": "2026-12-10",
-  "total_records": 24,
+  "last_updated": "2026-12-11",
+  "total_records": 21,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1407-015E",
-      "Port Calling": "GBFLX",
-      "ETA Date/Time": "20260826/2300 (三)",
-      "ETD Date/Time": "20260829/0505"
-    },
-    {
-      "Line": "CEM",
-      "Voyage": "1407-015E",
-      "Port Calling": "NLRDM",
-      "ETA Date/Time": "20260829/1730 (六)",
-      "ETD Date/Time": "20260831/1851"
-    },
-    {
-      "Line": "CEM",
-      "Voyage": "1407-015E",
-      "Port Calling": "DEHBG",
-      "ETA Date/Time": "20260902/2200 (三)",
-      "ETD Date/Time": "20260910/2045"
-    },
     {
       "Line": "CEM",
       "Voyage": "1407-015E",
@@ -77,50 +56,50 @@
       "Line": "CEM",
       "Voyage": "1426-016W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261123/0800 (一)",
-      "ETD Date/Time": "20261124/1200"
+      "ETA Date/Time": "20261123/0842 (一)",
+      "ETD Date/Time": "20261124/1300"
     },
     {
       "Line": "CEM",
       "Voyage": "1426-016W",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20261124/1700 (二)",
-      "ETD Date/Time": "20261125/1100"
+      "ETA Date/Time": "20261124/2000 (二)",
+      "ETD Date/Time": "20261125/0943"
     },
     {
       "Line": "CEM",
       "Voyage": "1426-016W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261128/2300 (六)",
-      "ETD Date/Time": "20261129/1900"
+      "ETA Date/Time": "20261130/2020 (一)",
+      "ETD Date/Time": "20261201/1415"
     },
     {
       "Line": "CEM",
       "Voyage": "1426-016W",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20270102/0000 (六)",
-      "ETD Date/Time": "20270104/1400"
+      "ETA Date/Time": "20270104/1900 (一)",
+      "ETD Date/Time": "20270107/0900"
     },
     {
       "Line": "CEM",
       "Voyage": "1426-016E",
       "Port Calling": "GBFLX",
-      "ETA Date/Time": "20270105/2100 (二)",
-      "ETD Date/Time": "20270108/0700"
+      "ETA Date/Time": "20270108/1600 (五)",
+      "ETD Date/Time": "20270111/0200"
     },
     {
       "Line": "CEM",
       "Voyage": "1426-016E",
       "Port Calling": "DEHBG",
-      "ETA Date/Time": "20270109/1700 (六)",
-      "ETD Date/Time": "20270112/0500"
+      "ETA Date/Time": "20270112/1200 (二)",
+      "ETD Date/Time": "20270115/0000"
     },
     {
       "Line": "CEM",
       "Voyage": "1426-016E",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20270113/1500 (三)",
-      "ETD Date/Time": "20270116/0700"
+      "ETA Date/Time": "20270116/1000 (六)",
+      "ETD Date/Time": "20270119/0200"
     },
     {
       "Line": "CEM",
@@ -161,15 +140,15 @@
       "Line": "CEM",
       "Voyage": "1426-016E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270223/0000 (二)",
+      "ETA Date/Time": "20270223/0200 (二)",
       "ETD Date/Time": "20270224/0800"
     },
     {
       "Line": "CEM",
       "Voyage": "1426-016E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270227/0400 (六)",
-      "ETD Date/Time": "20270228/1800"
+      "ETA Date/Time": "20270227/0600 (六)",
+      "ETD Date/Time": "20270228/1400"
     }
   ]
 }
