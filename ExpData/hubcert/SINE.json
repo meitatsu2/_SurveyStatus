@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER SHINE",
   "VSL_CODE": "SINE",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 13,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 到期前1個月安排"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 到期前1個月安排"
     },
     {
       "DUE_DATE": "2026/12/31",

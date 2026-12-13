@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BUILD",
   "VSL_CODE": "BULD",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 5,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "20261211 已發信提醒船端"
     },
     {
       "DUE_DATE": "2027/02/27",
@@ -24,25 +24,25 @@
       "DUE_DATE": "2027/02/27",
       "CODE": "CB04",
       "NAME": "D/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/01/22",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排水下檢驗"
     },
     {
       "DUE_DATE": "2027/02/27",
       "CODE": "CB05",
       "NAME": "B/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/01/22",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "20270122 TWKSG"
     },
     {
       "DUE_DATE": "2027/03/01",
       "CODE": "CB18",
       "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/01/22",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "20270122 安排"
     }
   ]
 }

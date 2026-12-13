@@ -1,24 +1,16 @@
 {
   "VESSEL": "EVER LIVEN",
   "VSL_CODE": "LIVN",
-  "last_updated": "2026-12-10",
-  "total_records": 10,
+  "last_updated": "2026-12-13",
+  "total_records": 9,
   "records": [
-    {
-      "DUE_DATE": "2026/12/20",
-      "CODE": "CE02",
-      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
-    },
     {
       "DUE_DATE": "2027/02/10",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/10",
@@ -26,7 +18,7 @@
       "NAME": "LIFEJACKET ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/10",
@@ -34,7 +26,7 @@
       "NAME": "FIXED CO2 ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/10",
@@ -42,7 +34,7 @@
       "NAME": "EEBD ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/10",
@@ -50,7 +42,7 @@
       "NAME": "SCBA ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/10",
@@ -58,7 +50,7 @@
       "NAME": "P.F.E. CO2 ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/10",
@@ -66,7 +58,7 @@
       "NAME": "P.F.E. FOAM ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/10",
@@ -74,7 +66,7 @@
       "NAME": "P.F.E. DP ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/02/20",

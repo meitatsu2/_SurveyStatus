@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ULYSSES",
   "VSL_CODE": "ULYS",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 4,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/12/13",
       "PLANNED_PORT": "SGSGP",
-      "REMARK": "已發信請船端提出申請"
+      "REMARK": "Please Update Record / Rearrange Work// 已發信請船端提出申請"
     },
     {
       "DUE_DATE": "2027/03/04",

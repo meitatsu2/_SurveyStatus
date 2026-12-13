@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BEFIT",
   "VSL_CODE": "BEFT",
-  "last_updated": "2026-12-10",
-  "total_records": 11,
+  "last_updated": "2026-12-13",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2026/12/16",
@@ -91,6 +91,14 @@
       "SCHEDULE_DATE": "2027/01/11",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排1/16高雄港施作。"
+    },
+    {
+      "DUE_DATE": "2027/03/11",
+      "CODE": "CF08",
+      "NAME": "FIXED CO2 5Y VALVE CHECK",
+      "SCHEDULE_DATE": "2026/12/16",
+      "PLANNED_PORT": "IDSRG",
+      "REMARK": "預計安排12/16高雄港施作。"
     }
   ]
 }

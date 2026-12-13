@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BRACE",
   "VSL_CODE": "BRAC",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 11,
   "records": [
     {
@@ -90,7 +90,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2027/01/23",
       "PLANNED_PORT": "INMUN",
-      "REMARK": ""
+      "REMARK": "預計安排20270123 INMUN"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER EAGLE",
   "VSL_CODE": "EAGL",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2026/12/30",
       "CODE": "CE02",
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/12",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": "Please Update Record / Rearrange Work// EAGL26S17101R1"
     },
     {
       "DUE_DATE": "2027/02/12",
@@ -42,7 +42,7 @@
       "NAME": "SCBA ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "2023/04/02 更換"
+      "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/21",

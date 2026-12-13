@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ECHO",
   "VSL_CODE": "ECHO",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 9,
   "records": [
     {
@@ -66,7 +66,7 @@
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/26",

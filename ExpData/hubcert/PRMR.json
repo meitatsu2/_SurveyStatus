@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PREMIER",
   "VSL_CODE": "PRMR",
-  "last_updated": "2026-12-10",
-  "total_records": 5,
+  "last_updated": "2026-12-13",
+  "total_records": 6,
   "records": [
     {
       "DUE_DATE": "2026/12/25",
@@ -43,6 +43,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/11",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2025/03/09",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
     }
   ]
 }

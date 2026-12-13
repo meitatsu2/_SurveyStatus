@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BEAMY",
   "VSL_CODE": "BEMY",
-  "last_updated": "2026-12-10",
-  "total_records": 14,
+  "last_updated": "2026-12-13",
+  "total_records": 15,
   "records": [
     {
       "DUE_DATE": "2027/01/30",
@@ -112,6 +112,14 @@
       "DUE_DATE": "2027/03/01",
       "CODE": "CF09",
       "NAME": "FIXED CO2 10Y HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/12",
+      "CODE": "CF02",
+      "NAME": "LIFERAFT HRU",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

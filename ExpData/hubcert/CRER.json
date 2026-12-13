@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER CAREER",
   "VSL_CODE": "CRER",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 2,
   "records": [
     {
@@ -16,9 +16,9 @@
       "DUE_DATE": "2027/02/28",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/02/15",
+      "PLANNED_PORT": "PACCT",
+      "REMARK": "預計安排20270215 PACCT"
     }
   ]
 }

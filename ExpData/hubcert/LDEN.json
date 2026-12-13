@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LADEN",
   "VSL_CODE": "LDEN",
-  "last_updated": "2026-12-10",
-  "total_records": 2,
+  "last_updated": "2026-12-13",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2026/12/30",
@@ -19,6 +19,14 @@
       "SCHEDULE_DATE": "2025/09/10",
       "PLANNED_PORT": "CNNBO",
       "REMARK": "更換窗口20250824~20250924，請船端提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/01",
+      "CODE": "CE09",
+      "NAME": "EPIRB 5Y SHOP TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

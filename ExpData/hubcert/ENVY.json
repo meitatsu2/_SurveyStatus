@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ENVOY",
   "VSL_CODE": "ENVY",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 7,
   "records": [
     {
@@ -24,9 +24,9 @@
       "DUE_DATE": "2027/01/02",
       "CODE": "CF08",
       "NAME": "FIXED CO2 5Y VALVE CHECK",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "ENVY26C09801R1"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -40,7 +40,7 @@
       "DUE_DATE": "2027/02/03",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
-      "SCHEDULE_DATE": "2026/12/25",
+      "SCHEDULE_DATE": "2027/01/06",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排年檢之港口及日期"
     },

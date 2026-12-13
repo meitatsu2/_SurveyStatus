@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LUCID",
   "VSL_CODE": "LUCD",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 7,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "IAFS CERT.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 預計202611~202612塢修更換"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計202611~202612塢修更換"
     },
     {
       "DUE_DATE": "2026/12/12",
@@ -26,7 +26,7 @@
       "NAME": "D/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 預計202611~202612塢修更換"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計202611~202612塢修更換"
     },
     {
       "DUE_DATE": "2026/12/12",
@@ -34,7 +34,7 @@
       "NAME": "B/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 預計202611~202612塢修更換"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計202611~202612塢修更換"
     },
     {
       "DUE_DATE": "2026/12/27",

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ARM",
   "VSL_CODE": "ARMS",
-  "last_updated": "2026-12-10",
-  "total_records": 25,
+  "last_updated": "2026-12-13",
+  "total_records": 22,
   "records": [
     {
       "DUE_DATE": "2027/01/20",
@@ -21,22 +21,6 @@
       "REMARK": "Please Schedule / Arrange Work//"
     },
     {
-      "DUE_DATE": "2027/02/01",
-      "CODE": "CE11",
-      "NAME": "SART BATTERY",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/02/01",
-      "CODE": "CE12",
-      "NAME": "VHF BATTERY",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
       "DUE_DATE": "2027/02/14",
       "CODE": "CF22",
       "NAME": "LIFEBOAT 5Y LOAD TEST",
@@ -48,14 +32,6 @@
       "DUE_DATE": "2027/02/14",
       "CODE": "CF24",
       "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/02/20",
-      "CODE": "CE06",
-      "NAME": "VDR FLOAT-FREE BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

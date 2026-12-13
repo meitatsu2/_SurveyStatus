@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER SUMMIT",
   "VSL_CODE": "SUMM",
-  "last_updated": "2026-12-10",
-  "total_records": 9,
+  "last_updated": "2026-12-13",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2026/12/23",
@@ -66,7 +66,7 @@
       "NAME": "P.F.E. FOAM HYD. TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/03/02",
@@ -75,6 +75,22 @@
       "SCHEDULE_DATE": "2027/02/02",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "安排高雄港2027/2/2"
+    },
+    {
+      "DUE_DATE": "2027/03/12",
+      "CODE": "CF22",
+      "NAME": "LIFEBOAT 5Y LOAD TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/12",
+      "CODE": "CF24",
+      "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

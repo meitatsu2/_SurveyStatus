@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LOGIC",
   "VSL_CODE": "LOGC",
-  "last_updated": "2026-12-10",
-  "total_records": 3,
+  "last_updated": "2026-12-13",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/02/02",
@@ -26,6 +26,14 @@
       "NAME": "EEBD ANNUAL",
       "SCHEDULE_DATE": "2024/10/22",
       "PLANNED_PORT": "USLAX",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/11",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
       "REMARK": ""
     }
   ]

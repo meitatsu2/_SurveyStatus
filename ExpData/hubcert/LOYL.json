@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LOYAL",
   "VSL_CODE": "LOYL",
-  "last_updated": "2026-12-10",
-  "total_records": 9,
+  "last_updated": "2026-12-13",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2027/01/08",
@@ -75,6 +75,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/11",
+      "CODE": "CF19",
+      "NAME": "P.F.E. DP CHARGE",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

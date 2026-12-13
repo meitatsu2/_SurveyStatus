@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BEADY",
   "VSL_CODE": "BEDY",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 6,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "CLASS OUTSTANDING ITEMS",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2027/01/18",
@@ -48,8 +48,8 @@
       "DUE_DATE": "2027/03/09",
       "CODE": "CF09",
       "NAME": "FIXED CO2 10Y HYD. TEST",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/25",
+      "PLANNED_PORT": "TWTPE",
       "REMARK": ""
     }
   ]

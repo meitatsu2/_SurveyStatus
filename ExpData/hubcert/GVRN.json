@@ -1,21 +1,21 @@
 {
   "VESSEL": "EVER GOVERN",
   "VSL_CODE": "GVRN",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "total_records": 2,
   "records": [
-    {
-      "DUE_DATE": "2027/02/06",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2027/02/27",
       "CODE": "CD01",
       "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/13",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

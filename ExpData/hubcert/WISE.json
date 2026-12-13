@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER WISE",
   "VSL_CODE": "WISE",
-  "last_updated": "2026-12-10",
-  "total_records": 11,
+  "last_updated": "2026-12-13",
+  "total_records": 12,
   "records": [
     {
       "DUE_DATE": "2027/01/20",
@@ -74,7 +74,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "20261211 已發信提醒船端"
     },
     {
       "DUE_DATE": "2027/02/27",
@@ -88,6 +88,14 @@
       "DUE_DATE": "2027/03/01",
       "CODE": "CE04",
       "NAME": "VDR BEACON BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/11",
+      "CODE": "CF07",
+      "NAME": "FIXED CO2 2Y WEIGHTING",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
