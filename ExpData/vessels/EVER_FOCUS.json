@@ -1,12 +1,102 @@
 {
   "vessel_name": "EVER FOCUS",
-  "last_updated": "2026-12-09",
-  "total_records": 7,
+  "last_updated": "2026-12-13",
+  "total_records": 22,
   "records": [
     {
       "DUE_DATE": "2027/05/24",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 2Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Connecting Rod No.08 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.08 ME > Connecting Rod...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Cylinder Head No.08 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.08 ME > Cylinder Head ...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Cylinder Liner No.08 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.08 ME > Cylinder Liner...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Exhaust Valve No.06 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.06 ME > Exhaust Valve ...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Exhaust Valve No.08 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.08 ME > Exhaust Valve ...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Injection Valve No.08 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.08 ME > Fuel Injection...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Lubricating Oil Purifier No.01 ME // MACHINERY > Lubricating Oil Storage & Transfer System > Lubricating Oil Purifier No.01 ME",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Lubricating Oil Purifier No.02 ME // MACHINERY > Lubricating Oil Storage & Transfer System > Lubricating Oil Purifier No.02 ME",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Piston Assembly No.08 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.08 ME > Piston Assembl...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Valve No.01 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.01 ME > Starting Air V...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Valve No.02 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.02 ME > Starting Air V...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Valve No.04 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.04 ME > Starting Air V...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Valve No.05 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.05 ME > Starting Air V...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Valve No.08 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.08 ME > Starting Air V...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Valve No.09 ME // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.09 ME > Starting Air V...",
       "CODE": ""
     },
     {

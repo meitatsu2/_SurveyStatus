@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER VERA",
-  "last_updated": "2026-12-09",
-  "total_records": 6,
+  "last_updated": "2026-12-13",
+  "total_records": 7,
   "records": [
+    {
+      "DUE_DATE": "2026/12/25",
+      "CLASS": "NK",
+      "DESCRIPTION": "NK - 1. Inoperative No.2 DG is to be permanently restoration by 25 Dec 2026.\n2. Loading reefer container is prohibited until the condition is cleared.",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/08/26",
       "CLASS": "NK",

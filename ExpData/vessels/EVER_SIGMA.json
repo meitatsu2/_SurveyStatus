@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER SIGMA",
-  "last_updated": "2026-12-09",
-  "total_records": 5,
+  "last_updated": "2026-12-13",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/01/23",
@@ -10,28 +10,22 @@
       "CODE": "CA19"
     },
     {
-      "DUE_DATE": "2027/02/03",
+      "DUE_DATE": "2027/10/21",
       "CLASS": "LR",
-      "DESCRIPTION": "Surv - LAAC - LIFTING APPLIANCES ANNUAL\n*",
-      "CODE": ""
+      "DESCRIPTION": "Surv - SS - SPECIAL",
+      "CODE": "CB03"
     },
     {
-      "DUE_DATE": "2028/03/14",
+      "DUE_DATE": "2027/10/21",
       "CLASS": "LR",
       "DESCRIPTION": "Surv - BTMS - BOTTOM SURVEY",
       "CODE": "CB04"
     },
     {
-      "DUE_DATE": "2030/04/27",
+      "DUE_DATE": "2027/10/31",
       "CLASS": "LR",
       "DESCRIPTION": "Surv - TS1 - SCREWSHAFT",
       "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2030/11/13",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - SS - SPECIAL",
-      "CODE": "CB03"
     }
   ]
 }

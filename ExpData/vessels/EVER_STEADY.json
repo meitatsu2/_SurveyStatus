@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER STEADY",
-  "last_updated": "2026-12-09",
-  "total_records": 7,
+  "last_updated": "2026-12-13",
+  "total_records": 9,
   "records": [
+    {
+      "DUE_DATE": "2027/02/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Equipment CertificateECC",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2029/11/15",
       "CLASS": "AB",
@@ -38,6 +44,12 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Tail Shaft",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : At the request of the Owner, a Data-Enabled Verification Survey was carried out to report the failure of the No.4 Exhaust Fan of Cargo Hold No.5 and No.2 Supply Fan of the 2nd Deck Passage.\nThe survey report was prepared using the digital evidence package submitted by the Owner and the vessel. The following was verified through information and communication technology:\n1. Based on the submitted fan capacities and listed empty-hold volume, the remaining fans of the Cargo Hold No.5 provide at least 6 air changes per hour.\n2. The cargo stowage plan and DG manifest confirming that no dangerous goods and no \n3. SP188 lithium-ion batteries (UN3480, UN3481) are stowed in the Cargo Hold No.5.\n4. The risk control measures identified in the Owner's risk assessment were implemented onboard, and the crew were made aware of the defect.\n5. The defective fans are safely isolated.  \nThe Master was advised that the following measures were to be maintained pending permanent rectification:\n1. The defective fans were to remain positively isolated.\n2. The remaining cargo hold and passageway fans were to be inspected and tested regularly to confirm satisfactory operation, with the results recorded.\n3. No dangerous goods, including lithium-ion batteries under United Nations numbers 3480 and 3481, and no such batteries carried under Special Provision 188 of the International Maritime Dangerous Goods Code were to be stowed in Cargo Hold No.5, in accordance with the Surveyor’s correspondence.\n4. Natural ventilators serving the affected hold were to be kept open when permitted by weather conditions and the applicable operating and fire-safety arrangements, as determined by the Master.\n5. Entry into the affected cargo hold and second deck passageway was to be restricted to the Master’s authorization and controlled under the vessel’s enclosed-space entry procedures, including ventilation and atmosphere testing before entry.\n6. Portable ventilation fans could be used where available and considered necessary by the Master.\n7. Applicable ventilation-failure, differential-pressure and door-status alarms were to remain operative and were not to be bypassed.\n8. The crew were to be briefed on the defects, restrictions and emergency arrangements. Portable radios were to be available for communication during controlled entry.\n9. The relevant port authorities were to be notified of the defects at each port call.\nThe following evidence was reviewed or recorded as provided:\n1. Master’s and Chief Engineer’s attestations.\n2. Defect notification and related survey correspondence.\n3. Ventilation air volume list, fan schedules, fan performance test sheet and cargo hold ventilation arrangement extracts.\n4. Photos of defective fan isolation, natural ventilators and portable radios.\n5. Shipboard risk assessment and crew familiarization records.\n6. General and dangerous goods stowage plans and dangerous goods list.\n7. The repair company’s permanent repair plan.\n8. Approved General Arrangement Plan.\n9. Ship's log book entry covering the defect.\nIn view of the above, and in accordance with Singapore MPA Shipping Circular No. 10 of 2025, a Statutory Condition was imposed. Accordingly, a Short-Term Cargo Ship Safety Equipment Certificate was issued, valid until 06 February 2027, pending satisfactory rectification of the defective cargo hold fans.",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2099/12/31",

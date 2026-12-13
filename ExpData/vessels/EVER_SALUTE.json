@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER SALUTE",
-  "last_updated": "2026-12-09",
-  "total_records": 15,
+  "last_updated": "2026-12-13",
+  "total_records": 56,
   "records": [
     {
       "DUE_DATE": "2026/11/28",
@@ -49,6 +49,252 @@
       "DUE_DATE": "2026/11/28",
       "CLASS": "AB",
       "DESCRIPTION": "CMS - Main Bearing No.04 // MACHINERY > Main Propulsion System > MAIN ENGINE > Main Bearing No.04",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator Diesel No 03 With Attachments S OUTBD // MACHINERY > Main Power Distribution System > Aux Generator Diesel No 03 With Attachments S OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator Diesel No 04 With Attachments P OUTBD // MACHINERY > Main Power Distribution System > Aux Generator Diesel No 04 With Attachments P OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator No 03 S OUTBD // MACHINERY > Main Power Distribution System > Aux Generator No 03 S OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator No 03 S OUTBD // MACHINERY > Main Power Distribution System > Aux Generator No 03 S OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator No 03 S OUTBD // MACHINERY > Main Power Distribution System > Aux Generator No 03 S OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator No 04 P OUTBD // MACHINERY > Main Power Distribution System > Aux Generator No 04 P OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator No 04 P OUTBD // MACHINERY > Main Power Distribution System > Aux Generator No 04 P OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Aux Generator No 04 P OUTBD // MACHINERY > Main Power Distribution System > Aux Generator No 04 P OUTBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Ballast Piping // MACHINERY > Ballast System > Ballast Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Bilge Piping // MACHINERY > Bilge System > Bilge Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Bosun Stores Eductor // MACHINERY > Chain Locker & Fwd Spaces Bilge System > Bosun Stores Eductor",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Bow Thruster Room Eductor // MACHINERY > Chain Locker & Fwd Spaces Bilge System > Bow Thruster Room Eductor",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Crankcase Ventilation and Drainage System // MACHINERY > Crankcase Ventilation and Drainage System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Crosshead Lube Oil Pump No.02 AFT // MACHINERY > Lubricating Oil Service System > Crosshead Lube Oil Pump No.02 AFT",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Cyl Oil Circ.Pump No.02 INBD // MACHINERY > Lubricating Oil Service System > Cyl Oil Circ.Pump No.02 INBD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Exhaust Gas Piping System // MACHINERY > Exhaust Gas Piping System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Cooling Piping // MACHINERY > Fresh Water Cooling System > Fresh Water Cooling Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Cooling System // MACHINERY > Fresh Water Cooling System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Oil Service Piping // MACHINERY > Fuel Oil Service System > Fuel Oil Service Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Oil Storage And Transfer System // MACHINERY > Fuel Oil Storage And Transfer System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Oil Storage and Transfer Piping // MACHINERY > Fuel Oil Storage And Transfer System > Fuel Oil Storage and Transfer Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - G/E FO Heater No.02 LWR Relief Valve // MACHINERY > Fuel Oil Service System > G/E FO Heater No.02 LWR > G/E FO Heater No.02 LWR Relief Valve",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - G/E FO Heater No.02 LWR Relief Valve // MACHINERY > Fuel Oil Service System > G/E FO Heater No.02 LWR > G/E FO Heater No.02 LWR Relief Valve",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Heater For Fuel Oil Purifier #3 UPPER Relief Valve // MACHINERY > Fuel Oil Storage And Transfer System > Heater For Fuel Oil Purifier #3 UPPER > Heater...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Heater For Fuel Oil Purifier #3 UPPER Relief Valve // MACHINERY > Fuel Oil Storage And Transfer System > Heater For Fuel Oil Purifier #3 UPPER > Heater...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Heater For Fuel Oil Purifier #4 LOWER Relief Valve // MACHINERY > Fuel Oil Storage And Transfer System > Heater For Fuel Oil Purifier #4 LOWER > Heater...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Heater For Fuel Oil Purifier #4 LOWER Relief Valve // MACHINERY > Fuel Oil Storage And Transfer System > Heater For Fuel Oil Purifier #4 LOWER > Heater...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Hold Bilge Eductor #4 HOLD // MACHINERY > Bilge System > Hold Bilge Eductor #4 HOLD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Lubricating Oil Service Piping // MACHINERY > Lubricating Oil Service System > Lubricating Oil Service Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Lubricating Oil Service System // MACHINERY > Lubricating Oil Service System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - M/E Lube Oil Pump No.02 PORT // MACHINERY > Lubricating Oil Service System > M/E Lube Oil Pump No.02 PORT",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - M/E Purifier LO Heater No.02 LWR Relief Valve // MACHINERY > Lubricating Oil Storage And Transfer System > M/E Purifier LO Heater No.02 LWR > M/E ...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - M/E Purifier LO Heater No.02 LWR Relief Valve // MACHINERY > Lubricating Oil Storage And Transfer System > M/E Purifier LO Heater No.02 LWR > M/E ...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Pressure/Temperature Control and Monitoring Systems // MACHINERY > Pressure/Temperature Control and Monitoring Systems",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Sludge Pump FWD // MACHINERY > Oily Water Handling System > Sludge Pump FWD",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air System // MACHINERY > Starting Air System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Tank 2AFT MAIN // MACHINERY > Starting Air System > Starting Air Tank 2AFT MAIN",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Tank 2AFT MAIN // MACHINERY > Starting Air System > Starting Air Tank 2AFT MAIN",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Tank Relief Valve 2AFT MAIN // MACHINERY > Starting Air System > Starting Air Tank 2AFT MAIN > Starting Air Tank Relief Valve 2A...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Tank Relief Valve 2AFT MAIN // MACHINERY > Starting Air System > Starting Air Tank 2AFT MAIN > Starting Air Tank Relief Valve 2A...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/08",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Tank Vents And Overflow System // MACHINERY > Tank Vents And Overflow System",
       "CODE": ""
     },
     {

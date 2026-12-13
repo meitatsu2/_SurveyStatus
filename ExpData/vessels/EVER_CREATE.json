@@ -1,14 +1,8 @@
 {
   "vessel_name": "EVER CREATE",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-13",
   "total_records": 56,
   "records": [
-    {
-      "DUE_DATE": "2026/12/16",
-      "CLASS": "CR",
-      "DESCRIPTION": "CR - 1. Temporary repairs were carried out on the hatch cover seal rubber and the surrounding structure of No.1F (S) to keep it weather-tight.\n2. Before permanent repair, the containers were prohibited from being loaded on top of the No.1F cargo hold hatch cover.\n3. It is recommended that the defective hatch covers be permanently repaired and hose tested or equivalent to the satisfaction of the attending surveyor as soon as possible but not later than 16 December, 2026 subject to the granting of by the administration",
-      "CODE": "CA19"
-    },
     {
       "DUE_DATE": "2027/03/11",
       "CLASS": "CR",
@@ -257,12 +251,6 @@
     },
     {
       "DUE_DATE": "2027/06/24",
-      "CLASS": "CR",
-      "DESCRIPTION": "CR - In way of No. 1F (S) Cargo Hold Hatch Cover\nThe internal structures in way of the forward, outboard stacking position were found deformed, buckled and twisted.\nHatch cover top plating was found deformed between transverse beam Nos. T14 and T16, and between longitudinal beam Nos. L13 and L14.\nIt is recommended that the above defective items be repaired and dealt with to the satisfaction of the attending surveyor prior to crediting vessel’s next Annual Survey, but not later than 24 June 2027.",
-      "CODE": "CA19"
-    },
-    {
-      "DUE_DATE": "2027/06/24",
       "CLASS": "NK",
       "DESCRIPTION": "NK - The following damage in way of No.1F(S) hatch cover shall be repaired to the satisfaction of the attending surveyor prior to crediting vessel's next Annual Survey, but not later than the due date below.\n1. The internal structures in way of the forward, outboard stacking position were found deformed, buckled and twisted. \n2. Hatch cover top plating was found deformed between transverse beam Nos. T14 and T16, and between longitudinal beam Nos. L13 and L14. \nAbove damage shall be subject to regular examination of ship crew for verification of progress of damage, and report to Class if any serious progress.",
       "CODE": "CA19"
@@ -271,6 +259,18 @@
       "DUE_DATE": "2027/06/24",
       "CLASS": "NK",
       "DESCRIPTION": "NK - The temporarily repaired No.1F (P/S) hatch covers is be permanent repaired but not later than the due date below, and subjected to following:\na. The affected cargo hold space is daily monitored and relevant entries should be recorded in the vessel's official log book.\nb. A risk assessment is carried out as per Company's SMS procedure and appropriate control measures are implemented on board.\nc. All the officers in charge of a navigational watch are aware of the said deficiency and of the measures implemented to compensate it.",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2027/06/24",
+      "CLASS": "CR",
+      "DESCRIPTION": "CR - In way of No. 1F (S) Cargo Hold Hatch Cover\nThe internal structures in way of the forward, outboard stacking position were found deformed, buckled and twisted.\nHatch cover top plating was found deformed between transverse beam Nos. T14 and T16, and between longitudinal beam Nos. L13 and L14.\nIt is recommended that the above defective items be repaired and dealt with to the satisfaction of the attending surveyor prior to crediting vessel’s next Annual Survey, but not later than 24 June 2027.",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2027/06/24",
+      "CLASS": "CR",
+      "DESCRIPTION": "CR - This outstanding recommendation is a continuation of outstanding recommendation No. E26572CoC01 concerning the defective No.1F(S) hatch cover and reported as follows:\n1. Loading of containers on top of the No. 1F cargo hold hatch covers is prohibited until permanent repairs have been satisfactorily completed.\n2. It is recommended that the defective hatch covers be permanently repaired and hose tested or equivalent to the satisfaction of the attending surveyor as soon as possible but not later than 24 June 2027.",
       "CODE": "CA19"
     },
     {

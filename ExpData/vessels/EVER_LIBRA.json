@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LIBRA",
-  "last_updated": "2026-12-09",
-  "total_records": 13,
+  "last_updated": "2026-12-13",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2027/03/09",
@@ -14,18 +14,6 @@
       "CLASS": "CR",
       "DESCRIPTION": "Cert - SoC - FOC Reporting",
       "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/10/21",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - SS - SPECIAL",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2027/10/21",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - BTMS - BOTTOM SURVEY",
-      "CODE": "CB04"
     },
     {
       "DUE_DATE": "2027/10/21",
@@ -67,12 +55,6 @@
       "DUE_DATE": "2027/10/21",
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Propeller Shaft Condition Monitoring Special Survey",
-      "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2027/10/31",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - TS1 - SCREWSHAFT",
       "CODE": "CB06"
     },
     {

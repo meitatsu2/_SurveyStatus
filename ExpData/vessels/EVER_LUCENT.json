@@ -1,12 +1,78 @@
 {
   "vessel_name": "EVER LUCENT",
-  "last_updated": "2026-12-09",
-  "total_records": 9,
+  "last_updated": "2026-12-13",
+  "total_records": 20,
   "records": [
     {
       "DUE_DATE": "2027/03/21",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 4Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Automation Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Ballast Water Management Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Carriage of Dangerous Goods Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Hull Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual IAPP Annex VI Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual IOPP Annex I Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Load Line Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Machinery Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Safety Construction Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Safety Equipment Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/10",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Periodical Safety Radio Survey 3Remote",
       "CODE": ""
     },
     {

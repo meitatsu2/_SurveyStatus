@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER LIFTING",
-  "last_updated": "2026-12-09",
-  "total_records": 3,
+  "last_updated": "2026-12-13",
+  "total_records": 4,
   "records": [
+    {
+      "DUE_DATE": "2027/06/11",
+      "CLASS": "LR",
+      "DESCRIPTION": "Surv - LAAC - LIFTING APPLIANCES ANNUAL\n*",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2028/06/09",
       "CLASS": "LR",
