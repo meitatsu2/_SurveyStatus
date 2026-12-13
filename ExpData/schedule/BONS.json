@@ -1,43 +1,8 @@
 {
   "scode": "BONS",
-  "last_updated": "2026-12-11",
-  "total_records": 55,
+  "last_updated": "2026-12-13",
+  "total_records": 50,
   "records": [
-    {
-      "Line": "CIM",
-      "Voyage": "N124",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260825/1835 (二)",
-      "ETD Date/Time": "20260826/0333"
-    },
-    {
-      "Line": "CIM",
-      "Voyage": "S125",
-      "Port Calling": "CNDLI",
-      "ETA Date/Time": "20260830/1150 (日)",
-      "ETD Date/Time": "20260830/2140"
-    },
-    {
-      "Line": "CIM",
-      "Voyage": "S125",
-      "Port Calling": "CNXGA",
-      "ETA Date/Time": "20260831/1900 (一)",
-      "ETD Date/Time": "20260901/0800"
-    },
-    {
-      "Line": "CIM",
-      "Voyage": "S125",
-      "Port Calling": "CNQND",
-      "ETA Date/Time": "20260903/0618 (四)",
-      "ETD Date/Time": "20260903/1506"
-    },
-    {
-      "Line": "CIM",
-      "Voyage": "S125",
-      "Port Calling": "CNNBO",
-      "ETA Date/Time": "20260910/2315 (四)",
-      "ETD Date/Time": "20260911/0930"
-    },
     {
       "Line": "CIM",
       "Voyage": "N125",
@@ -168,99 +133,99 @@
       "Line": "CIM",
       "Voyage": "N127",
       "Port Calling": "IDSUB",
-      "ETA Date/Time": "20261124/1700 (二)",
-      "ETD Date/Time": "20261125/1700"
+      "ETA Date/Time": "20261124/1610 (二)",
+      "ETD Date/Time": "20261125/1812"
     },
     {
       "Line": "CIM",
       "Voyage": "N127",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20261126/2230 (四)",
-      "ETD Date/Time": "20261127/2230"
+      "ETA Date/Time": "20261127/0747 (五)",
+      "ETD Date/Time": "20261128/2334"
     },
     {
       "Line": "CIM",
       "Voyage": "N127",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261130/0000 (一)",
-      "ETD Date/Time": "20261201/0000"
+      "ETA Date/Time": "20261201/0535 (二)",
+      "ETD Date/Time": "20261202/0425"
     },
     {
       "Line": "CIM",
       "Voyage": "N127",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261201/1430 (二)",
-      "ETD Date/Time": "20261202/1030"
+      "ETA Date/Time": "20261206/0001 (日)",
+      "ETD Date/Time": "20261206/1900"
     },
     {
       "Line": "CIM",
       "Voyage": "N127",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261207/0800 (一)",
-      "ETD Date/Time": "20261207/2200"
+      "ETA Date/Time": "20261211/1218 (五)",
+      "ETD Date/Time": "20261212/0109"
     },
     {
       "Line": "CIM",
       "Voyage": "S128",
       "Port Calling": "CNDLI",
-      "ETA Date/Time": "20261211/1500 (五)",
-      "ETD Date/Time": "20261212/0300"
+      "ETA Date/Time": "20261214/2100 (一)",
+      "ETD Date/Time": "20261215/0900"
     },
     {
       "Line": "CIM",
       "Voyage": "S128",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20261213/1200 (日)",
-      "ETD Date/Time": "20261214/0000"
+      "ETA Date/Time": "20261216/0130 (三)",
+      "ETD Date/Time": "20261216/1330"
     },
     {
       "Line": "CIM",
       "Voyage": "S128",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261216/0300 (三)",
-      "ETD Date/Time": "20261216/1500"
+      "ETA Date/Time": "20261217/2000 (四)",
+      "ETD Date/Time": "20261218/1200"
     },
     {
       "Line": "CIM",
       "Voyage": "S128",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261219/0800 (六)",
-      "ETD Date/Time": "20261219/1600"
+      "ETA Date/Time": "20261219/2230 (六)",
+      "ETD Date/Time": "20261220/0630"
     },
     {
       "Line": "CIM",
       "Voyage": "N128",
       "Port Calling": "IDSUB",
-      "ETA Date/Time": "20261227/2100 (日)",
+      "ETA Date/Time": "20261228/0100 (一)",
       "ETD Date/Time": "20261229/0100"
     },
     {
       "Line": "CIM",
       "Voyage": "N128",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20261230/1000 (三)",
+      "ETA Date/Time": "20261230/1200 (三)",
       "ETD Date/Time": "20261231/1200"
     },
     {
       "Line": "CIM",
       "Voyage": "N128",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270103/2200 (日)",
-      "ETD Date/Time": "20270104/1600"
+      "ETA Date/Time": "20270104/0000 (一)",
+      "ETD Date/Time": "20270105/0000"
     },
     {
       "Line": "CIM",
       "Voyage": "N128",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270105/0600 (二)",
-      "ETD Date/Time": "20270106/0800"
+      "ETA Date/Time": "20270105/1430 (二)",
+      "ETD Date/Time": "20270106/1030"
     },
     {
       "Line": "CIM",
       "Voyage": "N128",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270111/2000 (一)",
-      "ETD Date/Time": "20270112/1000"
+      "ETA Date/Time": "20270111/0800 (一)",
+      "ETD Date/Time": "20270112/0000"
     },
     {
       "Line": "CIM",

@@ -1,122 +1,127 @@
 {
   "scode": "BONS",
-  "last_updated": "2026-12-11",
-  "total_records": 23,
+  "last_updated": "2026-12-13",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "62.0",
-      "Name": "BRICHETTO,MANLIO RICCARDO"
+      "O/B": "3.0",
+      "Name": "MARINI,PIERO"
     },
     {
       "Rank": "1O",
-      "O/B": "104.0",
+      "O/B": "124.0",
       "Name": "RIMVYDAS,PAULAUSKAS"
     },
     {
       "Rank": "2O",
-      "O/B": "41.0",
-      "Name": "PRATICO, VANESSA"
+      "O/B": "65.0",
+      "Name": "PRATICO,VANESSA"
     },
     {
       "Rank": "3O",
-      "O/B": "207.0",
-      "Name": "SORIANO,ZALDY MALANA"
+      "O/B": "13.0",
+      "Name": "GOTTARDI,NICOLO"
     },
     {
       "Rank": "3O",
-      "O/B": "165.0",
+      "O/B": "185.0",
       "Name": "ACASO,ALVIN MILLANGUE"
     },
     {
-      "Rank": "DC",
-      "O/B": "28.0",
-      "Name": "DE CESARIS, DANIEL"
+      "Rank": "3O",
+      "O/B": "227.0",
+      "Name": "SORIANO,ZALDY MALANA"
     },
     {
       "Rank": "DC",
-      "O/B": "166.0",
+      "O/B": "186.0",
       "Name": "MORETTI,EVA"
     },
     {
       "Rank": "DC",
-      "O/B": "166.0",
+      "O/B": "50.0",
+      "Name": "DE CESARIS,DANIEL"
+    },
+    {
+      "Rank": "DC",
+      "O/B": "186.0",
       "Name": "SPAGNOLI,FEDERICO"
     },
     {
       "Rank": "CE",
-      "O/B": "78.0",
+      "O/B": "98.0",
       "Name": "GOLOUCHOV,ALEKSANDR"
     },
     {
       "Rank": "CEA",
-      "O/B": "246.0",
+      "O/B": "266.0",
       "Name": "SISON,AMIN NORTE"
     },
     {
       "Rank": "3E",
-      "O/B": "136.0",
+      "O/B": "156.0",
       "Name": "CAPILLANO,JUVENIL CAPARDO"
     },
     {
       "Rank": "4E",
-      "O/B": "65.0",
+      "O/B": "85.0",
       "Name": "DEWANDANA,RICO FAHMI NABIH SURYA"
     },
     {
       "Rank": "EE",
-      "O/B": "61.0",
+      "O/B": "156.0",
+      "Name": "DE LAS ALAS,JOHN CHRISTIAN BRIONES"
+    },
+    {
+      "Rank": "EE",
+      "O/B": "81.0",
       "Name": "AMANTE,RICK ALLEN ALLAMADO"
     },
     {
       "Rank": "EE",
-      "O/B": "61.0",
+      "O/B": "81.0",
       "Name": "SOLANO,LEE MARVIN PADEL"
     },
     {
-      "Rank": "EE",
-      "O/B": "136.0",
-      "Name": "DE LAS ALAS,JOHN CHRISTIAN BRIONES"
-    },
-    {
       "Rank": "BS",
-      "O/B": "165.0",
+      "O/B": "185.0",
       "Name": "DE SAGON,ROMULO GATO"
     },
     {
       "Rank": "AB",
-      "O/B": "246.0",
-      "Name": "VEGA,MELANIO BILLONES"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "165.0",
+      "O/B": "185.0",
       "Name": "BARNES,CHARLES BRYAN SALUDES"
     },
     {
       "Rank": "AB",
-      "O/B": "246.0",
-      "Name": "SALUDES,ARISTEDES REMOLONA"
+      "O/B": "16.0",
+      "Name": "MASKIN, TAOFAN"
     },
     {
       "Rank": "AB",
-      "O/B": "246.0",
-      "Name": "MAYOLA,DENNIS ABANDULA"
+      "O/B": "16.0",
+      "Name": "MASYHURI"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "266.0",
+      "Name": "VEGA,MELANIO BILLONES"
     },
     {
       "Rank": "FT",
-      "O/B": "32.0",
+      "O/B": "52.0",
       "Name": "ABDULLAH,MASSE"
     },
     {
       "Rank": "CC",
-      "O/B": "207.0",
+      "O/B": "227.0",
       "Name": "PAGUE,GODWIN-JR LLENOS"
     },
     {
       "Rank": "MB",
-      "O/B": "246.0",
-      "Name": "ARAMBALA,JOHN LLOYD NEBRES"
+      "O/B": "16.0",
+      "Name": "WAFIR, MOHAMAD"
     }
   ]
 }

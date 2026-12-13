@@ -1,137 +1,132 @@
 {
   "scode": "BULD",
-  "last_updated": "2026-12-11",
-  "total_records": 26,
+  "last_updated": "2026-12-13",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "28.0",
+      "O/B": "48.0",
       "Name": "劉宥呈"
     },
     {
       "Rank": "1O",
-      "O/B": "61.0",
+      "O/B": "81.0",
       "Name": "NURAFANDI,MUHAMMAD"
     },
     {
       "Rank": "2O",
-      "O/B": "109.0",
+      "O/B": "129.0",
       "Name": "NGUYEN,HONG TU"
     },
     {
       "Rank": "3O",
-      "O/B": "101.0",
+      "O/B": "121.0",
       "Name": "羅　雲"
     },
     {
       "Rank": "3O",
-      "O/B": "50.0",
+      "O/B": "70.0",
       "Name": "蔣興才"
     },
     {
       "Rank": "DC",
-      "O/B": "101.0",
-      "Name": "葛子臣"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "101.0",
+      "O/B": "121.0",
       "Name": "譚高杰"
     },
     {
+      "Rank": "DC",
+      "O/B": "121.0",
+      "Name": "葛子臣"
+    },
+    {
       "Rank": "CE",
-      "O/B": "10.0",
+      "O/B": "30.0",
       "Name": "王立軍"
     },
     {
-      "Rank": "CE",
-      "O/B": "203.0",
-      "Name": "林志昀"
-    },
-    {
       "Rank": "2E",
-      "O/B": "23.0",
-      "Name": "李　朋"
+      "O/B": "10.0",
+      "Name": "陳潁璋"
     },
     {
       "Rank": "3E",
-      "O/B": "179.0",
+      "O/B": "199.0",
       "Name": "MAJID,MAZHAR ABD"
     },
     {
       "Rank": "4E",
-      "O/B": "39.0",
+      "O/B": "59.0",
       "Name": "KONOR,USMAN SALEH MUHAMMAD MK. ADIMAN"
     },
     {
       "Rank": "EC",
-      "O/B": "70.0",
-      "Name": "馬江林"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "287.0",
+      "O/B": "307.0",
       "Name": "RANDONGKIR,ANDREAN VALENTINO"
     },
     {
+      "Rank": "EC",
+      "O/B": "90.0",
+      "Name": "馬江林"
+    },
+    {
       "Rank": "BS",
-      "O/B": "106.0",
+      "O/B": "126.0",
       "Name": "CAGA-ANAN,ELMER EFONDO"
     },
     {
       "Rank": "AB",
-      "O/B": "49.0",
-      "Name": "ROFIQ,MOHAMMAD AINUL ROFIK"
+      "O/B": "137.0",
+      "Name": "HARIRI"
     },
     {
       "Rank": "AB",
-      "O/B": "61.0",
-      "Name": "TRANG,HOANG THO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
+      "O/B": "59.0",
       "Name": "RACHMAN,FATHUR"
     },
     {
       "Rank": "AB",
-      "O/B": "117.0",
-      "Name": "HARIRI"
+      "O/B": "81.0",
+      "Name": "TRANG,HOANG THO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "69.0",
+      "Name": "ROFIQ,MOHAMMAD AINUL ROFIK"
     },
     {
       "Rank": "OS",
-      "O/B": "61.0",
+      "O/B": "81.0",
       "Name": "LE,QUANG THUC"
     },
     {
       "Rank": "OS",
-      "O/B": "49.0",
+      "O/B": "69.0",
       "Name": "ADHI,MAULANA HENDRA"
     },
     {
       "Rank": "FT",
-      "O/B": "45.0",
+      "O/B": "65.0",
       "Name": "徐海笑"
     },
     {
       "Rank": "MM",
-      "O/B": "94.0",
-      "Name": "KAMALANI,AHMAD"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "45.0",
+      "O/B": "65.0",
       "Name": "李夢琪"
     },
     {
+      "Rank": "MM",
+      "O/B": "114.0",
+      "Name": "KAMALANI,AHMAD"
+    },
+    {
       "Rank": "JMM",
-      "O/B": "61.0",
+      "O/B": "81.0",
       "Name": "ARENO,NEMARK DIEZ"
     },
     {
       "Rank": "CA",
-      "O/B": "188.0",
-      "Name": "安利軍"
+      "O/B": "10.0",
+      "Name": "王勝德"
     }
   ]
 }

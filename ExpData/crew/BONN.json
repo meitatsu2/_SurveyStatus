@@ -1,126 +1,121 @@
 {
   "scode": "BONN",
-  "last_updated": "2026-12-11",
-  "total_records": 24,
+  "last_updated": "2026-12-13",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "95.0",
+      "O/B": "115.0",
       "Name": "CICERO SANTALENA,GIORGIO"
     },
     {
       "Rank": "1O",
-      "O/B": "115.0",
+      "O/B": "135.0",
       "Name": "CARINO,RAYMAR RED"
     },
     {
       "Rank": "2O",
-      "O/B": "218.0",
+      "O/B": "238.0",
       "Name": "DAAMO,JEFFREY BELZA"
     },
     {
       "Rank": "3O",
-      "O/B": "127.0",
+      "O/B": "147.0",
       "Name": "鄭萬明"
     },
     {
       "Rank": "3O",
-      "O/B": "66.0",
+      "O/B": "86.0",
       "Name": "吳維偉"
     },
     {
       "Rank": "DC",
-      "O/B": "43.0",
-      "Name": "ZIVANOVIC, MARKO"
+      "O/B": "64.0",
+      "Name": "PIGNATELLI,NIKOLAS"
     },
     {
       "Rank": "DC",
-      "O/B": "150.0",
+      "O/B": "170.0",
       "Name": "CERALDI,GENNARO GINO"
     },
     {
       "Rank": "DC",
-      "O/B": "43.0",
-      "Name": "PIGNATELLI, NIKOLAS"
+      "O/B": "64.0",
+      "Name": "ZIVANOVIC,MARKO"
     },
     {
       "Rank": "CE",
-      "O/B": "97.0",
+      "O/B": "117.0",
       "Name": "委　剛"
     },
     {
       "Rank": "2E",
-      "O/B": "97.0",
+      "O/B": "117.0",
       "Name": "王西偉"
     },
     {
       "Rank": "3E",
-      "O/B": "140.0",
+      "O/B": "160.0",
       "Name": "TREVISAN,SALVATORE"
     },
     {
       "Rank": "4E",
-      "O/B": "30.0",
+      "O/B": "50.0",
       "Name": "LAGATUZ,EL-JOWIL BAUTISTA"
     },
     {
       "Rank": "EE",
-      "O/B": "291.0",
-      "Name": "RICASIO,JOSEPHUS DEL MUNDO"
-    },
-    {
-      "Rank": "EE",
-      "O/B": "4.0",
+      "O/B": "24.0",
       "Name": "XU,LICHAN"
     },
     {
       "Rank": "BS",
-      "O/B": "127.0",
+      "O/B": "147.0",
       "Name": "陸　聖"
     },
     {
       "Rank": "AB",
-      "O/B": "165.0",
+      "O/B": "2.0",
+      "Name": "徐澤宏"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "2.0",
+      "Name": "ZHANG,YADONG"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "45.0",
+      "Name": "HAN,TAO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "185.0",
       "Name": "趙軍興"
     },
     {
       "Rank": "AB",
-      "O/B": "259.0",
-      "Name": "JASPE,GLENN JUAREZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "165.0",
-      "Name": "曾竹龍"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "259.0",
-      "Name": "PERSIGAS,KENT SERENIO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "25.0",
-      "Name": "HAN,TAO"
+      "O/B": "2.0",
+      "Name": "LIU,WEI"
     },
     {
       "Rank": "FT",
-      "O/B": "115.0",
+      "O/B": "135.0",
       "Name": "ALAJAS,ANDRES JR. POBLETE"
     },
     {
       "Rank": "FT",
-      "O/B": "4.0",
+      "O/B": "24.0",
       "Name": "VENTABAL,ALBERT DELA CRUZ"
     },
     {
       "Rank": "CC",
-      "O/B": "4.0",
+      "O/B": "24.0",
       "Name": "MONSALE,RAYMOND BALGOS"
     },
     {
       "Rank": "MB",
-      "O/B": "25.0",
+      "O/B": "45.0",
       "Name": "MAO,XIANJIN"
     }
   ]

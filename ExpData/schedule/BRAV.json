@@ -1,36 +1,8 @@
 {
   "scode": "BRAV",
-  "last_updated": "2026-12-11",
-  "total_records": 52,
+  "last_updated": "2026-12-13",
+  "total_records": 48,
   "records": [
-    {
-      "Line": "CIX7",
-      "Voyage": "103E",
-      "Port Calling": "INCEN",
-      "ETA Date/Time": "20260825/1112 (二)",
-      "ETD Date/Time": "20260826/1830"
-    },
-    {
-      "Line": "CIX7",
-      "Voyage": "103E",
-      "Port Calling": "INVPH",
-      "ETA Date/Time": "20260828/1110 (五)",
-      "ETD Date/Time": "20260829/1210"
-    },
-    {
-      "Line": "CIX7",
-      "Voyage": "103E",
-      "Port Calling": "MYLPK",
-      "ETA Date/Time": "20260904/0330 (五)",
-      "ETD Date/Time": "20260904/2330"
-    },
-    {
-      "Line": "CIX7",
-      "Voyage": "103E",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260906/0630 (日)",
-      "ETD Date/Time": "20260907/0745"
-    },
     {
       "Line": "CIX7",
       "Voyage": "104W",
@@ -168,92 +140,92 @@
       "Line": "CIX7",
       "Voyage": "106W",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20261123/0800 (一)",
-      "ETD Date/Time": "20261123/2100"
+      "ETA Date/Time": "20261124/0330 (二)",
+      "ETD Date/Time": "20261124/1830"
     },
     {
       "Line": "CIX7",
       "Voyage": "106E",
       "Port Calling": "INCEN",
-      "ETA Date/Time": "20261129/0000 (日)",
-      "ETD Date/Time": "20261130/0800"
+      "ETA Date/Time": "20261203/0748 (四)",
+      "ETD Date/Time": "20261205/0545"
     },
     {
       "Line": "CIX7",
       "Voyage": "106E",
       "Port Calling": "INVPH",
-      "ETA Date/Time": "20261201/0700 (二)",
-      "ETD Date/Time": "20261202/0700"
+      "ETA Date/Time": "20261206/0850 (日)",
+      "ETD Date/Time": "20261207/0820"
     },
     {
       "Line": "CIX7",
       "Voyage": "106E",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20261207/0800 (一)",
-      "ETD Date/Time": "20261208/0100"
+      "ETA Date/Time": "20261211/1400 (五)",
+      "ETD Date/Time": "20261212/1200"
     },
     {
       "Line": "CIX7",
       "Voyage": "106E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261209/1200 (三)",
-      "ETD Date/Time": "20261210/0000"
+      "ETA Date/Time": "20261213/0500 (日)",
+      "ETD Date/Time": "20261213/1700"
     },
     {
       "Line": "CIX7",
       "Voyage": "107W",
       "Port Calling": "VNHCM",
-      "ETA Date/Time": "20261213/0000 (日)",
-      "ETD Date/Time": "20261213/1600"
+      "ETA Date/Time": "20261215/2300 (二)",
+      "ETD Date/Time": "20261216/1500"
     },
     {
       "Line": "CIX7",
       "Voyage": "107W",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20261215/1000 (二)",
-      "ETD Date/Time": "20261216/0300"
+      "ETA Date/Time": "20261218/0900 (五)",
+      "ETD Date/Time": "20261219/0200"
     },
     {
       "Line": "CIX7",
       "Voyage": "107W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261219/0800 (六)",
-      "ETD Date/Time": "20261219/2000"
+      "ETA Date/Time": "20261221/2200 (一)",
+      "ETD Date/Time": "20261222/1000"
     },
     {
       "Line": "CIX7",
       "Voyage": "107W",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20261221/0800 (一)",
-      "ETD Date/Time": "20261221/2100"
+      "ETA Date/Time": "20261223/0400 (三)",
+      "ETD Date/Time": "20261223/1700"
     },
     {
       "Line": "CIX7",
       "Voyage": "107E",
       "Port Calling": "INCEN",
-      "ETA Date/Time": "20261227/0000 (日)",
-      "ETD Date/Time": "20261228/0800"
+      "ETA Date/Time": "20261228/0700 (一)",
+      "ETD Date/Time": "20261229/1500"
     },
     {
       "Line": "CIX7",
       "Voyage": "107E",
       "Port Calling": "INVPH",
-      "ETA Date/Time": "20261229/0700 (二)",
-      "ETD Date/Time": "20261230/0700"
+      "ETA Date/Time": "20261230/1400 (三)",
+      "ETD Date/Time": "20261231/1400"
     },
     {
       "Line": "CIX7",
       "Voyage": "107E",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20270104/0600 (一)",
-      "ETD Date/Time": "20270105/0100"
+      "ETA Date/Time": "20270105/0800 (二)",
+      "ETD Date/Time": "20270106/0100"
     },
     {
       "Line": "CIX7",
       "Voyage": "107E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270106/1000 (三)",
-      "ETD Date/Time": "20270107/0000"
+      "ETA Date/Time": "20270106/1900 (三)",
+      "ETD Date/Time": "20270107/0700"
     },
     {
       "Line": "CIX7",

@@ -1,121 +1,121 @@
 {
   "scode": "BEFT",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "40.0",
+      "O/B": "60.0",
       "Name": "陳聖助"
     },
     {
       "Rank": "1O",
-      "O/B": "99.0",
+      "O/B": "119.0",
       "Name": "陳顥予"
     },
     {
       "Rank": "2O",
-      "O/B": "19.0",
+      "O/B": "39.0",
       "Name": "黃煜超"
     },
     {
       "Rank": "3O",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "謝宗軒"
     },
     {
       "Rank": "3O",
-      "O/B": "99.0",
+      "O/B": "119.0",
       "Name": "陳方岳"
     },
     {
-      "Rank": "T5O",
-      "O/B": "40.0",
-      "Name": "林峻鋒"
-    },
-    {
       "Rank": "5O(T5O)",
-      "O/B": "134.0",
+      "O/B": "154.0",
       "Name": "詹子賢"
     },
     {
+      "Rank": "T5O",
+      "O/B": "60.0",
+      "Name": "林峻鋒"
+    },
+    {
       "Rank": "CE",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "李偲豪"
     },
     {
       "Rank": "2E",
-      "O/B": "120.0",
+      "O/B": "140.0",
       "Name": "林子欽"
     },
     {
       "Rank": "3E",
-      "O/B": "134.0",
+      "O/B": "154.0",
       "Name": "陳傳材"
     },
     {
       "Rank": "4E",
-      "O/B": "79.0",
+      "O/B": "99.0",
       "Name": "趙榮晧"
     },
     {
-      "Rank": "T5E",
-      "O/B": "177.0",
-      "Name": "陳英振"
-    },
-    {
       "Rank": "5E(T5E)",
-      "O/B": "177.0",
+      "O/B": "197.0",
       "Name": "李政賢"
     },
     {
+      "Rank": "T5E",
+      "O/B": "197.0",
+      "Name": "陳英振"
+    },
+    {
       "Rank": "BS",
-      "O/B": "40.0",
+      "O/B": "60.0",
       "Name": "羅耕甫"
     },
     {
       "Rank": "AB",
-      "O/B": "40.0",
-      "Name": "BARNES, KIRBY BRYAN JARDIN"
+      "O/B": "61.0",
+      "Name": "FRONDA,ZAIREL FLORES"
     },
     {
       "Rank": "AB",
-      "O/B": "40.0",
-      "Name": "趙宸右"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "19.0",
-      "Name": "CARAMELO,EDWARD DUCAY"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "62.0",
+      "O/B": "82.0",
       "Name": "盧少勤"
     },
     {
       "Rank": "AB",
-      "O/B": "19.0",
+      "O/B": "61.0",
+      "Name": "BARNES,KIRBY BRYAN JARDIN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "39.0",
       "Name": "陳銘豪"
     },
     {
       "Rank": "AB",
-      "O/B": "40.0",
-      "Name": "FRONDA, ZAIREL FLORES"
+      "O/B": "39.0",
+      "Name": "CARAMELO,EDWARD DUCAY"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "60.0",
+      "Name": "趙宸右"
     },
     {
       "Rank": "FT",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "王達成"
     },
     {
       "Rank": "MM",
-      "O/B": "19.0",
+      "O/B": "39.0",
       "Name": "陳子靜"
     },
     {
       "Rank": "CA",
-      "O/B": "62.0",
+      "O/B": "82.0",
       "Name": "林昱成"
     }
   ]

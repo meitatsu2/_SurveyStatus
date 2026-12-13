@@ -1,29 +1,8 @@
 {
   "scode": "BRAC",
-  "last_updated": "2026-12-11",
-  "total_records": 14,
+  "last_updated": "2026-12-13",
+  "total_records": 16,
   "records": [
-    {
-      "Line": "AEF4",
-      "Voyage": "120E",
-      "Port Calling": "KEMWA",
-      "ETA Date/Time": "20260823/0942 (日)",
-      "ETD Date/Time": "20260824/2300"
-    },
-    {
-      "Line": "AEF4",
-      "Voyage": "120E",
-      "Port Calling": "TZDFQ",
-      "ETA Date/Time": "20260829/2130 (六)",
-      "ETD Date/Time": "20260830/2110"
-    },
-    {
-      "Line": "AEF4",
-      "Voyage": "120E",
-      "Port Calling": "MZUVC",
-      "ETA Date/Time": "20260904/0612 (五)",
-      "ETD Date/Time": "20260905/0754"
-    },
     {
       "Line": "AEF4",
       "Voyage": "122W",
@@ -56,50 +35,85 @@
       "Line": "AEF4",
       "Voyage": "123E",
       "Port Calling": "OMSOH",
-      "ETA Date/Time": "20261215/0800 (二)",
-      "ETD Date/Time": "20261215/0800"
+      "ETA Date/Time": "20261204/0000 (五)",
+      "ETD Date/Time": "20261204/2300"
+    },
+    {
+      "Line": "AEF4",
+      "Voyage": "123E",
+      "Port Calling": "AEFJA",
+      "ETA Date/Time": "20261208/1018 (二)",
+      "ETD Date/Time": "20261211/0424"
     },
     {
       "Line": "AEF4",
       "Voyage": "127W",
       "Port Calling": "INNXV",
-      "ETA Date/Time": "20261218/0230 (五)",
-      "ETD Date/Time": "20261219/0230"
+      "ETA Date/Time": "20261216/0700 (三)",
+      "ETD Date/Time": "20261217/0700"
     },
     {
       "Line": "AEF4",
       "Voyage": "127W",
       "Port Calling": "INMUN",
-      "ETA Date/Time": "20261220/0730 (日)",
-      "ETD Date/Time": "20261220/2330"
+      "ETA Date/Time": "20261219/0100 (六)",
+      "ETD Date/Time": "20261219/1700"
     },
     {
       "Line": "AEF4",
       "Voyage": "127E",
       "Port Calling": "KEMWA",
-      "ETA Date/Time": "20270103/1100 (日)",
-      "ETD Date/Time": "20270106/1500"
+      "ETA Date/Time": "20270103/1300 (日)",
+      "ETD Date/Time": "20270105/1300"
     },
     {
       "Line": "AEF4",
       "Voyage": "127E",
       "Port Calling": "TZDFQ",
-      "ETA Date/Time": "20270109/0400 (六)",
-      "ETD Date/Time": "20270112/0100"
+      "ETA Date/Time": "20270107/0400 (四)",
+      "ETD Date/Time": "20270108/1000"
     },
     {
       "Line": "AEF4",
-      "Voyage": "127E",
+      "Voyage": "128W",
       "Port Calling": "INNXV",
-      "ETA Date/Time": "20270120/0500 (三)",
+      "ETA Date/Time": "20270120/0700 (三)",
       "ETD Date/Time": "20270121/0700"
     },
     {
       "Line": "AEF4",
-      "Voyage": "127E",
+      "Voyage": "128W",
       "Port Calling": "INMUN",
       "ETA Date/Time": "20270123/0000 (六)",
       "ETD Date/Time": "20270123/1800"
+    },
+    {
+      "Line": "AEF4",
+      "Voyage": "128E",
+      "Port Calling": "KEMWA",
+      "ETA Date/Time": "20270207/1100 (日)",
+      "ETD Date/Time": "20270210/1500"
+    },
+    {
+      "Line": "AEF4",
+      "Voyage": "128E",
+      "Port Calling": "TZDFQ",
+      "ETA Date/Time": "20270213/0400 (六)",
+      "ETD Date/Time": "20270216/0100"
+    },
+    {
+      "Line": "AEF4",
+      "Voyage": "128E",
+      "Port Calling": "INNXV",
+      "ETA Date/Time": "20270224/0500 (三)",
+      "ETD Date/Time": "20270225/0700"
+    },
+    {
+      "Line": "AEF4",
+      "Voyage": "128E",
+      "Port Calling": "INMUN",
+      "ETA Date/Time": "20270227/0000 (六)",
+      "ETD Date/Time": "20270227/1800"
     }
   ]
 }
