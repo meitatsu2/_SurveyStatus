@@ -1,36 +1,8 @@
 {
   "scode": "EDTT",
-  "last_updated": "2026-12-13",
-  "total_records": 28,
+  "last_updated": "2026-12-14",
+  "total_records": 24,
   "records": [
-    {
-      "Line": "CES",
-      "Voyage": "0827-002W",
-      "Port Calling": "CNNBO",
-      "ETA Date/Time": "20260828/2350 (五)",
-      "ETD Date/Time": "20260830/0500"
-    },
-    {
-      "Line": "CES",
-      "Voyage": "0827-002W",
-      "Port Calling": "CNSHG",
-      "ETA Date/Time": "20260906/2300 (日)",
-      "ETD Date/Time": "20260908/1000"
-    },
-    {
-      "Line": "CES",
-      "Voyage": "0827-002W",
-      "Port Calling": "TWTPE",
-      "ETA Date/Time": "20260910/0142 (四)",
-      "ETD Date/Time": "20260910/1542"
-    },
-    {
-      "Line": "CES",
-      "Voyage": "0827-002W",
-      "Port Calling": "CNYYT",
-      "ETA Date/Time": "20260913/0600 (日)",
-      "ETD Date/Time": "20260914/0754"
-    },
     {
       "Line": "CES",
       "Voyage": "0827-002W",
@@ -77,85 +49,85 @@
       "Line": "CES",
       "Voyage": "0827-002E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261125/0630 (三)",
-      "ETD Date/Time": "20261127/2100"
+      "ETA Date/Time": "20261125/1415 (三)",
+      "ETD Date/Time": "20261127/1950"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003W",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20261204/1100 (五)",
-      "ETD Date/Time": "20261205/1700"
+      "ETA Date/Time": "20261208/0430 (二)",
+      "ETD Date/Time": "20261209/1230"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261207/2000 (一)",
-      "ETD Date/Time": "20261208/2200"
+      "ETA Date/Time": "20261212/1845 (六)",
+      "ETD Date/Time": "20261214/0330"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261209/1200 (三)",
-      "ETD Date/Time": "20261210/1200"
+      "ETA Date/Time": "20261215/2000 (二)",
+      "ETD Date/Time": "20261216/2000"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003W",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20261211/2000 (五)",
-      "ETD Date/Time": "20261212/1200"
+      "ETA Date/Time": "20261217/2200 (四)",
+      "ETD Date/Time": "20261218/1400"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261214/0000 (一)",
-      "ETD Date/Time": "20261215/0000"
+      "ETA Date/Time": "20261219/2000 (六)",
+      "ETD Date/Time": "20261220/2000"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261218/2000 (五)",
-      "ETD Date/Time": "20261219/1800"
+      "ETA Date/Time": "20261224/1200 (四)",
+      "ETD Date/Time": "20261225/1000"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003W",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20261224/1700 (四)",
-      "ETD Date/Time": "20261225/1100"
+      "ETA Date/Time": "20261229/0800 (二)",
+      "ETD Date/Time": "20261230/0200"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003E",
       "Port Calling": "GBFLX",
-      "ETA Date/Time": "20270119/1530 (二)",
-      "ETD Date/Time": "20270120/1900"
+      "ETA Date/Time": "20270122/0700 (五)",
+      "ETD Date/Time": "20270123/0700"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003E",
       "Port Calling": "BEANW",
-      "ETA Date/Time": "20270121/1500 (四)",
-      "ETD Date/Time": "20270123/1600"
+      "ETA Date/Time": "20270124/0600 (日)",
+      "ETD Date/Time": "20270126/0600"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003E",
       "Port Calling": "DEHBG",
-      "ETA Date/Time": "20270124/1700 (日)",
-      "ETD Date/Time": "20270127/1400"
+      "ETA Date/Time": "20270127/1200 (三)",
+      "ETD Date/Time": "20270130/0000"
     },
     {
       "Line": "CES",
       "Voyage": "0842-003E",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20270128/1200 (四)",
-      "ETD Date/Time": "20270131/1500"
+      "ETA Date/Time": "20270131/0700 (日)",
+      "ETD Date/Time": "20270202/1900"
     },
     {
       "Line": "CES",

@@ -1,117 +1,117 @@
 {
   "scode": "ETIC",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "133.0",
+      "O/B": "152.0",
       "Name": "聶　杰"
     },
     {
       "Rank": "1O",
-      "O/B": "34.0",
-      "Name": "MARASIGAN, ARVIN MENDOZA"
+      "O/B": "54.0",
+      "Name": "MARASIGAN,ARVIN MENDOZA"
     },
     {
       "Rank": "2O",
-      "O/B": "159.0",
+      "O/B": "178.0",
       "Name": "ESPEJO,JOHN PHILIP BUMAGAT"
     },
     {
       "Rank": "3O",
-      "O/B": "118.0",
-      "Name": "CANSANCIO,RECHIE ARADO"
+      "O/B": "13.0",
+      "Name": "朱萌程"
     },
     {
       "Rank": "3O",
-      "O/B": "217.0",
-      "Name": "時　昊"
+      "O/B": "137.0",
+      "Name": "CANSANCIO,RECHIE ARADO"
     },
     {
       "Rank": "CE",
-      "O/B": "71.0",
+      "O/B": "90.0",
       "Name": "張孟軍"
     },
     {
       "Rank": "2E",
-      "O/B": "79.0",
+      "O/B": "98.0",
       "Name": "李少棟"
     },
     {
       "Rank": "3E",
-      "O/B": "119.0",
+      "O/B": "138.0",
       "Name": "孫　濤"
     },
     {
       "Rank": "4E",
-      "O/B": "119.0",
-      "Name": "張林濤"
-    },
-    {
-      "Rank": "5E",
-      "O/B": "159.0",
+      "O/B": "178.0",
       "Name": "王釋玉"
     },
     {
+      "Rank": "4E",
+      "O/B": "138.0",
+      "Name": "張林濤"
+    },
+    {
       "Rank": "EC",
-      "O/B": "34.0",
+      "O/B": "54.0",
       "Name": "席　斌"
     },
     {
       "Rank": "BS",
-      "O/B": "119.0",
+      "O/B": "138.0",
       "Name": "吳佃波"
     },
     {
       "Rank": "AB",
-      "O/B": "44.0",
-      "Name": "MACASIEB, DARWIN JR. MINDORO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "34.0",
+      "O/B": "54.0",
       "Name": "楊承森"
     },
     {
       "Rank": "AB",
-      "O/B": "159.0",
+      "O/B": "178.0",
       "Name": "ALIPIN,MELQUISEDECH TIPAC-TIPAC"
     },
     {
       "Rank": "AB",
-      "O/B": "34.0",
-      "Name": "鄭樂樂"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "159.0",
+      "O/B": "178.0",
       "Name": "RASALAN,DENIS RARANGOL"
     },
     {
+      "Rank": "AB",
+      "O/B": "64.0",
+      "Name": "MACASIEB,DARWIN JR. MINDORO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "54.0",
+      "Name": "鄭樂樂"
+    },
+    {
       "Rank": "OS",
-      "O/B": "34.0",
+      "O/B": "54.0",
       "Name": "胡若涵"
     },
     {
       "Rank": "FT",
-      "O/B": "118.0",
+      "O/B": "137.0",
       "Name": "高志旺"
     },
     {
       "Rank": "MM",
-      "O/B": "119.0",
+      "O/B": "138.0",
       "Name": "劉小強"
     },
     {
       "Rank": "MM",
-      "O/B": "207.0",
-      "Name": "DARIAGAN,REYMAN CASIPLE"
+      "O/B": "13.0",
+      "Name": "SAGUISI,LORDWIN RESPICIO"
     },
     {
       "Rank": "CA",
-      "O/B": "34.0",
-      "Name": "BUENO, JANSSEN HERRADURA"
+      "O/B": "54.0",
+      "Name": "BUENO,JANSSEN HERRADURA"
     }
   ]
 }

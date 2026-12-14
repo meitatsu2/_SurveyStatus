@@ -1,146 +1,116 @@
 {
   "scode": "ELIT",
-  "last_updated": "2026-12-13",
-  "total_records": 28,
+  "last_updated": "2026-12-14",
+  "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "簡誌岑"
     },
     {
-      "Rank": "MS",
-      "O/B": "288.0",
-      "Name": "BUOT,BARNNY YAMBING"
-    },
-    {
       "Rank": "1O",
-      "O/B": "224.0",
-      "Name": "秦興波"
-    },
-    {
-      "Rank": "1O",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "BARUC,BRAIAN LUCERNAS"
     },
     {
       "Rank": "2O",
-      "O/B": "232.0",
-      "Name": "SUMALINOG,DONALD OLAVER"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "CASTANO,JADE PAUL BUCAYAN"
     },
     {
       "Rank": "3O",
-      "O/B": "107.0",
+      "O/B": "126.0",
       "Name": "GENILO,MYKEL ANGELO ILAGAN"
     },
     {
       "Rank": "J3O",
-      "O/B": "177.0",
+      "O/B": "196.0",
       "Name": "MASMILA,MICHAEL VINCENT MENDEZ"
     },
     {
       "Rank": "CE",
-      "O/B": "9.0",
+      "O/B": "28.0",
       "Name": "高　嶺"
     },
     {
-      "Rank": "CE",
-      "O/B": "25.0",
-      "Name": "姜豐生"
-    },
-    {
       "Rank": "2E",
-      "O/B": "9.0",
+      "O/B": "28.0",
       "Name": "樊　凌"
     },
     {
-      "Rank": "2E",
-      "O/B": "175.0",
-      "Name": "羅　虎"
-    },
-    {
       "Rank": "3E",
-      "O/B": "177.0",
+      "O/B": "196.0",
       "Name": "BERMUDO,EDWARD ONOD"
     },
     {
       "Rank": "4E",
-      "O/B": "177.0",
+      "O/B": "196.0",
       "Name": "TORRES,RYAN JAY SEBEDIA"
     },
     {
-      "Rank": "EC",
-      "O/B": "232.0",
-      "Name": "MARTIREZ,CHARLES NATHANIEL LAURIO"
+      "Rank": "J4E",
+      "O/B": "9.0",
+      "Name": "OYANDO, LEO NEIL BUEN"
     },
     {
       "Rank": "BS",
-      "O/B": "226.0",
-      "Name": "BARANDOC,DARWIN RIVERA"
-    },
-    {
-      "Rank": "BS",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "JUSTO,JOEFREY DELA CRUZ"
     },
     {
       "Rank": "AB",
-      "O/B": "59.0",
-      "Name": "ALOOT,JEFFREY SEMIC"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "72.0",
-      "Name": "MANUEL,DANIEL OCTAVIANO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "72.0",
-      "Name": "NAZAL,ROBERTO DE-JESUS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "72.0",
+      "O/B": "91.0",
       "Name": "LAPUZ,CHUKIE MAGLASANG"
     },
     {
       "Rank": "AB",
-      "O/B": "59.0",
+      "O/B": "91.0",
+      "Name": "NAZAL,ROBERTO DE-JESUS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "78.0",
       "Name": "LABRO,KENTH JUSTINE PEREZ"
     },
     {
+      "Rank": "AB",
+      "O/B": "78.0",
+      "Name": "ALOOT,JEFFREY SEMIC"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "91.0",
+      "Name": "MANUEL,DANIEL OCTAVIANO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "177.0",
+      "O/B": "196.0",
       "Name": "PENULIAR,AARON CHARLES MIRAL"
     },
     {
       "Rank": "FT",
-      "O/B": "171.0",
-      "Name": "SIVA,JUNE REY PERERO"
-    },
-    {
-      "Rank": "FT",
-      "O/B": "54.0",
+      "O/B": "73.0",
       "Name": "唐　劍"
     },
     {
+      "Rank": "FT",
+      "O/B": "190.0",
+      "Name": "SIVA,JUNE REY PERERO"
+    },
+    {
       "Rank": "MM",
-      "O/B": "209.0",
-      "Name": "ANDRADE,RONNEL EWICAN"
+      "O/B": "9.0",
+      "Name": "OCTAVIANO, KARL JOHN PINUELA"
     },
     {
       "Rank": "JMM",
-      "O/B": "54.0",
+      "O/B": "73.0",
       "Name": "王裕兵"
     },
     {
       "Rank": "CA",
-      "O/B": "171.0",
+      "O/B": "190.0",
       "Name": "GUBALLA,ANGELO DE JESUS"
     }
   ]

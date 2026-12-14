@@ -1,172 +1,127 @@
 {
   "scode": "EDTT",
-  "last_updated": "2026-12-13",
-  "total_records": 33,
+  "last_updated": "2026-12-14",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "39.0",
-      "Name": "曾憲志"
-    },
-    {
-      "Rank": "MS",
-      "O/B": "143.0",
+      "O/B": "162.0",
       "Name": "黃雲鵬"
     },
     {
       "Rank": "1O",
-      "O/B": "74.0",
+      "O/B": "93.0",
       "Name": "邵詩聖"
     },
     {
       "Rank": "2O",
-      "O/B": "259.0",
-      "Name": "謝燿亨"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "3.0",
+      "O/B": "20.0",
       "Name": "李金偉"
     },
     {
       "Rank": "2O",
-      "O/B": "77.0",
+      "O/B": "96.0",
       "Name": "李俊廷"
     },
     {
       "Rank": "3O",
-      "O/B": "77.0",
+      "O/B": "96.0",
       "Name": "黃致皓"
     },
     {
       "Rank": "CE",
-      "O/B": "143.0",
+      "O/B": "162.0",
       "Name": "駱明章"
     },
     {
       "Rank": "CE",
-      "O/B": "3.0",
+      "O/B": "20.0",
       "Name": "陳賽磊"
     },
     {
       "Rank": "2E",
-      "O/B": "80.0",
+      "O/B": "99.0",
       "Name": "胡祿裕"
     },
     {
       "Rank": "3E",
-      "O/B": "143.0",
+      "O/B": "162.0",
       "Name": "崔世朋"
     },
     {
       "Rank": "3E",
-      "O/B": "143.0",
-      "Name": "賴奕勲"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "39.0",
+      "O/B": "59.0",
       "Name": "茅雁集"
     },
     {
       "Rank": "4E",
-      "O/B": "143.0",
+      "O/B": "162.0",
       "Name": "熊　彪"
     },
     {
       "Rank": "BS",
-      "O/B": "80.0",
+      "O/B": "99.0",
       "Name": "余志權"
     },
     {
       "Rank": "AB",
-      "O/B": "220.0",
+      "O/B": "239.0",
       "Name": "鄭石正"
     },
     {
       "Rank": "AB",
-      "O/B": "220.0",
+      "O/B": "20.0",
+      "Name": "SALUDES, JIM HENSON CONDE"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "239.0",
       "Name": "周俊翰"
     },
     {
       "Rank": "AB",
-      "O/B": "107.0",
-      "Name": "朱冠羽"
+      "O/B": "20.0",
+      "Name": "DAVASOL, ARNEL DIVIDA"
     },
     {
       "Rank": "AB",
-      "O/B": "2.0",
-      "Name": "IGOT,RAYMUNDO DAITOL"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "220.0",
-      "Name": "徐國議"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "220.0",
-      "Name": "王仁賢"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "2.0",
-      "Name": "SALUDES,JIM HENSON CONDE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "220.0",
-      "Name": "鄭維揚"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "195.0",
+      "O/B": "214.0",
       "Name": "曾珦鈞"
     },
     {
       "Rank": "AB",
-      "O/B": "2.0",
-      "Name": "DAVASOL,ARNEL DIVIDA"
+      "O/B": "20.0",
+      "Name": "IGOT, RAYMUNDO DAITOL"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "126.0",
+      "Name": "朱冠羽"
     },
     {
       "Rank": "FT",
-      "O/B": "80.0",
+      "O/B": "99.0",
       "Name": "郭學平"
     },
     {
       "Rank": "MM",
-      "O/B": "220.0",
-      "Name": "陳柏佑"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "3.0",
-      "Name": "吳育仁"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "78.0",
-      "Name": "付家糧"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "3.0",
+      "O/B": "20.0",
       "Name": "李建興"
     },
     {
       "Rank": "MM",
-      "O/B": "220.0",
-      "Name": "楊程淯"
+      "O/B": "97.0",
+      "Name": "付家糧"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "20.0",
+      "Name": "吳育仁"
     },
     {
       "Rank": "CA",
-      "O/B": "3.0",
+      "O/B": "20.0",
       "Name": "杜金泉"
-    },
-    {
-      "Rank": "CA",
-      "O/B": "220.0",
-      "Name": "劉清文"
     }
   ]
 }

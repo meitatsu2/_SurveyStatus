@@ -1,116 +1,111 @@
 {
   "scode": "CRTE",
-  "last_updated": "2026-12-13",
-  "total_records": 22,
+  "last_updated": "2026-12-14",
+  "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "28.0",
+      "O/B": "47.0",
       "Name": "楊忠徽"
     },
     {
       "Rank": "1O",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "蔡宗甫"
     },
     {
       "Rank": "2O",
-      "O/B": "50.0",
+      "O/B": "69.0",
       "Name": "邱國誠"
     },
     {
       "Rank": "3O",
-      "O/B": "97.0",
-      "Name": "林子軒"
+      "O/B": "6.0",
+      "Name": "賴奕軒"
     },
     {
       "Rank": "3O",
-      "O/B": "229.0",
-      "Name": "陳永易"
+      "O/B": "116.0",
+      "Name": "林子軒"
     },
     {
       "Rank": "DC",
-      "O/B": "28.0",
+      "O/B": "47.0",
       "Name": "蔡詠丞"
     },
     {
       "Rank": "CE",
-      "O/B": "77.0",
+      "O/B": "96.0",
       "Name": "樊先雲"
     },
     {
       "Rank": "2E",
-      "O/B": "176.0",
+      "O/B": "195.0",
       "Name": "張隆廷"
     },
     {
       "Rank": "3E",
-      "O/B": "59.0",
+      "O/B": "78.0",
       "Name": "CARATIQUET,MARK ANTHONY FRANCISCO"
     },
     {
       "Rank": "4E",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "許靖平"
     },
     {
-      "Rank": "5E(T5E)",
-      "O/B": "176.0",
-      "Name": "姜邵介"
-    },
-    {
       "Rank": "BS",
-      "O/B": "166.0",
+      "O/B": "185.0",
       "Name": "夏源成"
     },
     {
       "Rank": "AB",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "BARTOLOME,KIKO JAMES CAPARAS"
     },
     {
       "Rank": "AB",
-      "O/B": "199.0",
-      "Name": "蔡若谷"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "6.0",
+      "O/B": "25.0",
       "Name": "楊勝州"
     },
     {
       "Rank": "AB",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "AGBISIT,JOHN CARLO ASTROLOGO"
     },
     {
       "Rank": "AB",
-      "O/B": "6.0",
+      "O/B": "25.0",
       "Name": "葉明展"
     },
     {
       "Rank": "AB",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "ALAMA,JIMMY JR. LUGO"
     },
     {
+      "Rank": "OS",
+      "O/B": "14.0",
+      "Name": "浦振祐"
+    },
+    {
       "Rank": "FT",
-      "O/B": "50.0",
+      "O/B": "69.0",
       "Name": "SALVADOR,JOEL GREGORIO"
     },
     {
       "Rank": "MM",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "吳育霖"
     },
     {
       "Rank": "JMM",
-      "O/B": "28.0",
-      "Name": "RIVERA, JOEMIE BEONCIO"
+      "O/B": "48.0",
+      "Name": "RIVERA,JOEMIE BEONCIO"
     },
     {
       "Rank": "CA",
-      "O/B": "157.0",
+      "O/B": "176.0",
       "Name": "陳建民"
     }
   ]

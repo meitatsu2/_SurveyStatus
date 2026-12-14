@@ -1,7 +1,7 @@
 {
   "scode": "EDUC",
-  "last_updated": "2026-12-13",
-  "total_records": 25,
+  "last_updated": "2026-12-14",
+  "total_records": 24,
   "records": [
     {
       "Line": "CES",
@@ -55,30 +55,30 @@
     {
       "Line": "CES",
       "Voyage": "0836-001E",
-      "Port Calling": "GBFLX",
-      "ETA Date/Time": "20261215/0500 (二)",
-      "ETD Date/Time": "20261216/0500"
+      "Port Calling": "BEANW",
+      "ETA Date/Time": "20261215/2200 (二)",
+      "ETD Date/Time": "20261217/1600"
     },
     {
       "Line": "CES",
       "Voyage": "0836-001E",
-      "Port Calling": "BEANW",
-      "ETA Date/Time": "20261217/0400 (四)",
-      "ETD Date/Time": "20261219/0400"
+      "Port Calling": "GBFLX",
+      "ETA Date/Time": "20261219/0700 (六)",
+      "ETD Date/Time": "20261220/1900"
     },
     {
       "Line": "CES",
       "Voyage": "0836-001E",
       "Port Calling": "DEHBG",
-      "ETA Date/Time": "20261220/1000 (日)",
-      "ETD Date/Time": "20261222/2200"
+      "ETA Date/Time": "20261222/0200 (二)",
+      "ETD Date/Time": "20261224/1200"
     },
     {
       "Line": "CES",
       "Voyage": "0836-001E",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20261224/0500 (四)",
-      "ETD Date/Time": "20261226/1700"
+      "ETA Date/Time": "20261225/1200 (五)",
+      "ETD Date/Time": "20261229/1600"
     },
     {
       "Line": "CES",
@@ -86,13 +86,6 @@
       "Port Calling": "SGSGP",
       "ETA Date/Time": "20270119/0200 (二)",
       "ETD Date/Time": "20270120/0200"
-    },
-    {
-      "Line": "CES",
-      "Voyage": "0836-001E",
-      "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270127/1500 (三)",
-      "ETD Date/Time": "20270128/1900"
     },
     {
       "Line": "CES",

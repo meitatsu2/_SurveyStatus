@@ -1,146 +1,141 @@
 {
   "scode": "EONS",
-  "last_updated": "2026-12-13",
-  "total_records": 28,
+  "last_updated": "2026-12-14",
+  "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "王慶孝"
     },
     {
       "Rank": "1O",
-      "O/B": "200.0",
+      "O/B": "11.0",
+      "Name": "丁　翔"
+    },
+    {
+      "Rank": "1O",
+      "O/B": "219.0",
       "Name": "莊逸椽"
     },
     {
       "Rank": "2O",
-      "O/B": "5.0",
+      "O/B": "24.0",
       "Name": "洪正霖"
     },
     {
       "Rank": "2O",
-      "O/B": "204.0",
-      "Name": "趙建華"
+      "O/B": "11.0",
+      "Name": "張紅濤"
     },
     {
       "Rank": "3O",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "田志邦"
     },
     {
       "Rank": "CE",
-      "O/B": "204.0",
-      "Name": "方文廣"
-    },
-    {
-      "Rank": "CE",
-      "O/B": "37.0",
+      "O/B": "57.0",
       "Name": "葛經國"
     },
     {
       "Rank": "2E",
-      "O/B": "5.0",
-      "Name": "徐詩倫"
-    },
-    {
-      "Rank": "2E",
-      "O/B": "211.0",
+      "O/B": "230.0",
       "Name": "邱天生"
     },
     {
+      "Rank": "2E",
+      "O/B": "24.0",
+      "Name": "徐詩倫"
+    },
+    {
       "Rank": "3E",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "吳晨瑋"
     },
     {
       "Rank": "3E",
-      "O/B": "209.0",
-      "Name": "張富翔"
+      "O/B": "57.0",
+      "Name": "林仁鈞"
     },
     {
       "Rank": "3E",
-      "O/B": "95.0",
+      "O/B": "114.0",
       "Name": "張　亮"
     },
     {
       "Rank": "3E",
-      "O/B": "37.0",
-      "Name": "林仁鈞"
+      "O/B": "228.0",
+      "Name": "張富翔"
     },
     {
       "Rank": "BS",
-      "O/B": "5.0",
+      "O/B": "24.0",
       "Name": "劉德馨"
     },
     {
-      "Rank": "BS",
-      "O/B": "207.0",
-      "Name": "DESPABELADERO,FELIX MARU"
-    },
-    {
       "Rank": "AB",
-      "O/B": "5.0",
+      "O/B": "24.0",
       "Name": "CARAEL,JESSON MAKINANO"
     },
     {
       "Rank": "AB",
-      "O/B": "112.0",
-      "Name": "孫冠蘭"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "83.0",
-      "Name": "CAMALES,KARL ANGELO CANSANCIO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "112.0",
-      "Name": "劉躍東"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "ASPERO,JOEDEN DEOCERA"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
-      "Name": "戴　群"
+      "O/B": "131.0",
+      "Name": "孫冠蘭"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "SADIWA,FRANCIS MORENO"
     },
     {
       "Rank": "AB",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "莫嘉輝"
     },
     {
+      "Rank": "AB",
+      "O/B": "131.0",
+      "Name": "劉躍東"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "102.0",
+      "Name": "CAMALES,KARL ANGELO CANSANCIO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "102.0",
+      "Name": "戴　群"
+    },
+    {
       "Rank": "FT",
-      "O/B": "5.0",
+      "O/B": "24.0",
       "Name": "劉志平"
     },
     {
       "Rank": "MM",
-      "O/B": "112.0",
-      "Name": "李則明"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "田　鶴"
     },
     {
       "Rank": "MM",
-      "O/B": "5.0",
+      "O/B": "131.0",
+      "Name": "李則明"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "24.0",
       "Name": "CARBONELL,CARVE JIM VERGARA"
     },
     {
       "Rank": "CA",
-      "O/B": "112.0",
+      "O/B": "131.0",
       "Name": "林海山"
     }
   ]

@@ -1,112 +1,107 @@
 {
   "scode": "COZY",
-  "last_updated": "2026-12-13",
-  "total_records": 21,
+  "last_updated": "2026-12-14",
+  "total_records": 20,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "ANTONINO,RUSSO"
     },
     {
       "Rank": "1O",
-      "O/B": "90.0",
+      "O/B": "109.0",
       "Name": "FRANZA,FULVIO"
     },
     {
       "Rank": "2O",
-      "O/B": "65.0",
+      "O/B": "84.0",
       "Name": "BASTARECHE,EDDIE MARAMBA"
     },
     {
       "Rank": "3O",
-      "O/B": "100.0",
-      "Name": "MALINAY,ROYSON DE-VERA"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "182.0",
+      "O/B": "201.0",
       "Name": "FLORES,MARIO JR. JUNTILLA"
     },
     {
+      "Rank": "3O",
+      "O/B": "119.0",
+      "Name": "MALINAY,ROYSON DE-VERA"
+    },
+    {
       "Rank": "CE",
-      "O/B": "195.0",
+      "O/B": "214.0",
       "Name": "DARIAGAN,ALNY CASIPLE"
     },
     {
       "Rank": "2E",
-      "O/B": "24.0",
+      "O/B": "43.0",
       "Name": "LEOCARIO, VINCE ANTHONY JUSTO"
     },
     {
       "Rank": "3E",
-      "O/B": "201.0",
+      "O/B": "220.0",
       "Name": "QUEVEDO,RONALDO BALIMBING"
     },
     {
       "Rank": "4E",
-      "O/B": "195.0",
+      "O/B": "214.0",
       "Name": "BOBILES,ELDER VICENTE"
     },
     {
-      "Rank": "4E",
-      "O/B": "1.0",
-      "Name": "SARONA,RICHE VILLAMOR"
-    },
-    {
       "Rank": "EE",
-      "O/B": "5.0",
+      "O/B": "24.0",
       "Name": "TRINIDAD, MARLON CLAVO"
     },
     {
       "Rank": "BS",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "ANASTACIO,KILVEN FODRA"
     },
     {
       "Rank": "AB",
-      "O/B": "147.0",
-      "Name": "AQUE,KHALIL"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "RESPICIO,RUZENDYLL CALIVOSO"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "LIBORES,LIONEL LIMEN"
     },
     {
       "Rank": "AB",
-      "O/B": "195.0",
+      "O/B": "214.0",
       "Name": "ADALIN,GLENARD JOHN ALICOS"
     },
     {
       "Rank": "AB",
-      "O/B": "77.0",
+      "O/B": "166.0",
+      "Name": "AQUE,KHALIL"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "96.0",
       "Name": "BUENO,REHD TEEJAY SUMIRAN"
     },
     {
       "Rank": "OS",
-      "O/B": "77.0",
+      "O/B": "96.0",
       "Name": "PADUA,JAYSON SORIANO"
     },
     {
       "Rank": "FT",
-      "O/B": "83.0",
+      "O/B": "102.0",
       "Name": "YOCTE,JERSON MONLEON"
     },
     {
       "Rank": "CC",
-      "O/B": "147.0",
+      "O/B": "166.0",
       "Name": "DUREMDES,ARCHIE DIONG"
     },
     {
       "Rank": "MB",
-      "O/B": "47.0",
-      "Name": "DOCTOLERO, JOHN PAUL FRIGILLANA"
+      "O/B": "67.0",
+      "Name": "DOCTOLERO,JOHN PAUL FRIGILLANA"
     }
   ]
 }
