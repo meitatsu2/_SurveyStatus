@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER CHAMP",
   "VSL_CODE": "CHMP",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "total_records": 2,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "D/S",
       "SCHEDULE_DATE": "2026/12/14",
       "PLANNED_PORT": "GRPIR",
-      "REMARK": ""
+      "REMARK": "Please Update Record / Rearrange Work//"
     }
   ]
 }

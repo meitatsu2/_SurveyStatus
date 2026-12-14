@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER OASIS",
   "VSL_CODE": "OASI",
-  "last_updated": "2026-12-13",
-  "total_records": 11,
+  "last_updated": "2026-12-14",
+  "total_records": 10,
   "records": [
-    {
-      "DUE_DATE": "2027/01/01",
-      "CODE": "CE12",
-      "NAME": "VHF BATTERY",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2027/01/15",
       "CODE": "CF06",

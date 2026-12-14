@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER MAGI",
   "VSL_CODE": "MAGI",
-  "last_updated": "2026-12-13",
-  "total_records": 6,
+  "last_updated": "2026-12-14",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2027/01/04",
@@ -51,6 +51,38 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CA11",
+      "NAME": "IAFS CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CB04",
+      "NAME": "D/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CB05",
+      "NAME": "B/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CB17",
+      "NAME": "BWMS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

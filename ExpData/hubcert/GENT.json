@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER GENTLE",
   "VSL_CODE": "GENT",
-  "last_updated": "2026-12-13",
-  "total_records": 9,
+  "last_updated": "2026-12-14",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
@@ -72,6 +72,14 @@
       "DUE_DATE": "2027/03/01",
       "CODE": "CE11",
       "NAME": "SART BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CF19",
+      "NAME": "P.F.E. DP CHARGE",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

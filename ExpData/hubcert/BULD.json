@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BUILD",
   "VSL_CODE": "BULD",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "total_records": 5,
   "records": [
     {
@@ -16,9 +16,9 @@
       "DUE_DATE": "2027/02/27",
       "CODE": "CA11",
       "NAME": "IAFS CERT.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/01/26",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排20270126 水下檢驗"
     },
     {
       "DUE_DATE": "2027/02/27",

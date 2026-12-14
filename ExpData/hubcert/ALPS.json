@@ -1,41 +1,9 @@
 {
   "VESSEL": "EVER ALP",
   "VSL_CODE": "ALPS",
-  "last_updated": "2026-12-13",
-  "total_records": 16,
+  "last_updated": "2026-12-14",
+  "total_records": 12,
   "records": [
-    {
-      "DUE_DATE": "2026/12/08",
-      "CODE": "CA11",
-      "NAME": "IAFS CERT.",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2026/12/08",
-      "CODE": "CB03",
-      "NAME": "S/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2026/12/08",
-      "CODE": "CB04",
-      "NAME": "D/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
-    },
-    {
-      "DUE_DATE": "2026/12/08",
-      "CODE": "CB06",
-      "NAME": "T/S",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
-    },
     {
       "DUE_DATE": "2026/12/25",
       "CODE": "CD01",
@@ -43,14 +11,6 @@
       "SCHEDULE_DATE": "2026/12/05",
       "PLANNED_PORT": "CNYYT",
       "REMARK": "Please Update Record / Rearrange Work// 預計出塢後申請"
-    },
-    {
-      "DUE_DATE": "2026/12/31",
-      "CODE": "CB07",
-      "NAME": "C.M.S.",
-      "SCHEDULE_DATE": "2026/11/12",
-      "PLANNED_PORT": "CNZOS",
-      "REMARK": "Please Update Record / Rearrange Work// 塢修期間進行換證"
     },
     {
       "DUE_DATE": "2027/01/15",
@@ -128,6 +88,14 @@
       "DUE_DATE": "2027/03/13",
       "CODE": "CB18",
       "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

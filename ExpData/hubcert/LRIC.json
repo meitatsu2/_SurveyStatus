@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LYRIC",
   "VSL_CODE": "LRIC",
-  "last_updated": "2026-12-13",
-  "total_records": 3,
+  "last_updated": "2026-12-14",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/01/21",
@@ -27,6 +27,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CF19",
+      "NAME": "P.F.E. DP CHARGE",
+      "SCHEDULE_DATE": "2025/01/17",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "LRIC24S14401"
     }
   ]
 }

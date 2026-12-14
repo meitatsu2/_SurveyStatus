@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER VOW",
   "VSL_CODE": "VOWW",
-  "last_updated": "2026-12-13",
-  "total_records": 10,
+  "last_updated": "2026-12-14",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2026/12/31",
@@ -16,62 +16,6 @@
       "DUE_DATE": "2027/01/18",
       "CODE": "CE02",
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
-    },
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CF03",
-      "NAME": "LIFEJACKET ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
-    },
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CF06",
-      "NAME": "FIXED CO2 ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
-    },
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CF10",
-      "NAME": "EEBD ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
-    },
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CF12",
-      "NAME": "SCBA ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
-    },
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CF14",
-      "NAME": "P.F.E. CO2 ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
-    },
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CF16",
-      "NAME": "P.F.E. FOAM ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."
-    },
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CF18",
-      "NAME": "P.F.E. DP ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work// 20260106 Notice MS apply requisition."

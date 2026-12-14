@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER EAGLE",
   "VSL_CODE": "EAGL",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "total_records": 8,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/20",

@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER USEFUL",
   "VSL_CODE": "USFL",
-  "last_updated": "2026-12-13",
-  "total_records": 2,
+  "last_updated": "2026-12-14",
+  "total_records": 1,
   "records": [
-    {
-      "DUE_DATE": "2027/01/16",
-      "CODE": "CC01",
-      "NAME": "COR (CERT. OF REGISTER)",
-      "SCHEDULE_DATE": "2027/01/10",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "已寫信向巴拿馬辦事處申請更換"
-    },
     {
       "DUE_DATE": "2027/02/28",
       "CODE": "CB07",

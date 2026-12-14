@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BRAVE",
   "VSL_CODE": "BRAV",
-  "last_updated": "2026-12-13",
-  "total_records": 1,
+  "last_updated": "2026-12-14",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/02/15",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "2027/01/09",
       "PLANNED_PORT": "VNHCM",
       "REMARK": "預計安排年檢之港口及日期"
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "請船上挑選適當碼頭申請"
     }
   ]
 }

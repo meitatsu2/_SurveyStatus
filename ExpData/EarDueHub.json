@@ -29,7 +29,7 @@
   },
   {
     "vessel_name": "EVER ALP",
-    "due_date": "2026/12/08"
+    "due_date": "2026/12/25"
   },
   {
     "vessel_name": "EVER APEX",
@@ -81,7 +81,7 @@
   },
   {
     "vessel_name": "EVER BLESS",
-    "due_date": "2027/01/12"
+    "due_date": "9999/12/30"
   },
   {
     "vessel_name": "EVER BLINK",
@@ -109,7 +109,7 @@
   },
   {
     "vessel_name": "EVER BRAVE",
-    "due_date": "9999/12/30"
+    "due_date": "2027/03/14"
   },
   {
     "vessel_name": "EVER BREED",
@@ -174,10 +174,6 @@
   {
     "vessel_name": "EVER ENVOY",
     "due_date": "2027/02/01"
-  },
-  {
-    "vessel_name": "EVER EON",
-    "due_date": "2026/12/07"
   },
   {
     "vessel_name": "EVER ETHIC",
@@ -421,7 +417,7 @@
   },
   {
     "vessel_name": "EVER OASIS",
-    "due_date": "2027/01/01"
+    "due_date": "2027/01/15"
   },
   {
     "vessel_name": "EVER OCEAN",
@@ -493,7 +489,7 @@
   },
   {
     "vessel_name": "EVER ULYSSES",
-    "due_date": "2027/03/04"
+    "due_date": "2026/12/24"
   },
   {
     "vessel_name": "EVER UNICORN",
@@ -617,7 +613,7 @@
   },
   {
     "vessel_name": "UNI-PROSPER",
-    "due_date": "2026/12/24"
+    "due_date": "2027/02/13"
   },
   {
     "vessel_name": "UNI-PRUDENT",
