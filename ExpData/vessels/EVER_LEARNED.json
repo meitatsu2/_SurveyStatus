@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER LEARNED",
-  "last_updated": "2026-12-13",
-  "total_records": 4,
+  "last_updated": "2026-12-16",
+  "total_records": 5,
   "records": [
+    {
+      "DUE_DATE": "2026/12/31",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - Forward M/E Electro-Hydraulic Pump (No. 1)",
+      "CODE": "CA19"
+    },
     {
       "DUE_DATE": "2027/04/09",
       "CLASS": "LR",

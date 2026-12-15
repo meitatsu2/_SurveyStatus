@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER ORDER",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-16",
   "total_records": 12,
   "records": [
     {
@@ -24,19 +24,19 @@
     {
       "DUE_DATE": "2027/02/12",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - ISM Renewal Audit 1Remote",
+      "DESCRIPTION": "Surv - ISM Renewal Audit 1RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/02/12",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - ISPS Renewal Verification 1 - Part A & BRemote",
+      "DESCRIPTION": "Surv - ISPS Renewal Verification 1 - Part A & BRemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/02/12",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - MLC Renewal Inspection 1Remote",
+      "DESCRIPTION": "Surv - MLC Renewal Inspection 1RemoteIn Progress",
       "CODE": ""
     },
     {

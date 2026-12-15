@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER MAGI",
-  "last_updated": "2026-12-13",
-  "total_records": 12,
+  "last_updated": "2026-12-16",
+  "total_records": 25,
   "records": [
     {
       "DUE_DATE": "2027/01/13",
@@ -32,6 +32,84 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Drydocking SurveyRemote",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - Elevator 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Automation Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Hull Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Load Line Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Machinery Survey 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - NBLES 3Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate Ballast Water Management Survey 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate Carriage of Dangerous Goods Survey 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate IAPP Annex VI Survey 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate IOPP Annex I Survey 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Intermediate Safety Construction Survey 1",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Periodical Safety Equipment Survey 1Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/14",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Periodical Safety Radio Survey 3Remote",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2029/03/14",

@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER VERA",
-  "last_updated": "2026-12-13",
-  "total_records": 7,
+  "last_updated": "2026-12-16",
+  "total_records": 8,
   "records": [
+    {
+      "DUE_DATE": "2026/12/25",
+      "CLASS": "NK",
+      "DESCRIPTION": "Cert - Safety Construction",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2026/12/25",
       "CLASS": "NK",

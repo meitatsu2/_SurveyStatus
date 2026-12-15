@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER FOCUS",
-  "last_updated": "2026-12-13",
-  "total_records": 22,
+  "last_updated": "2026-12-16",
+  "total_records": 24,
   "records": [
+    {
+      "DUE_DATE": "2026/12/20",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Equipment CertificateECC",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2027/05/24",
       "CLASS": "AB",
@@ -134,6 +140,12 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Propeller Shaft",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : At the request of the Owner, a Data Enabled Verification Survey was carried out to report a smoke detector fault in the sample extraction smoke detection system serving No. 5 Cargo Hold.\nAs reported by the vessel:\n1. The control panel of the sample extraction smoke detection system displayed \"Fault – Missing Detector\" alarms for detectors 9-2 and 10-2. The supply voltage at the bases of the affected detectors was measured at 18.5 VDC. The associated wiring was examined, and no damaged insulation, earth fault or open circuit was identified.\n2. The bases and heads of detectors 9-2 and 10-2 were replaced with spares; however, both detectors continued to display \"Fault – Missing Detector\" alarms.\n3. Troubleshooting carried out in consultation with the manufacturer did not resolve the fault. The Owner arranged for a manufacturer's service technician to attend the vessel at Qingdao on 14 December 2026.\n4. The control panel displayed fault alarms for detectors 9-2 and 10-2 only. The vessel reported that the remaining parts of the sample extraction smoke detection system were operating normally.\n5. The risk control measures identified in the Owner's risk assessment dated 12 December 2026 were implemented on board. These included hourly fire patrols of No. 5 Cargo Hold, continuous monitoring of the sample extraction smoke detection system, and maintaining fire-fighting appliances and equipment ready for immediate use. The crew were made aware of the defect.\nThe survey was carried out using the digital evidence package provided by the Owner and the vessel. The following evidence was reviewed:\n1. Master’s and Chief Engineer’s Attestation, together with their Certificates of Competency.\n2. Owner’s defect report, the vessel’s statement and related correspondence.\n3. Risk assessment and crew awareness training record concerning the defect.\n4. Ship’s logbook entry concerning the defect.\n5. Timestamped photos of the alarms displayed on the sample extraction smoke detection system control panel and the bridge alarm panel.\n6. Photographs documenting the troubleshooting, including voltage measurements at Detector Connection Module DCM-1 and the detector bases.\n7. Documentation concerning the reported normal operation of the remaining detection loops.\n8. Fire patrol records for No. 5 Cargo Hold covering 11 to 13 December 2026.\n9. Photos of the fire-fighting appliances and equipment near No. 5 Cargo Hold.\nUpon satisfactory review of the above, a Statutory Condition was imposed pursuant to the Panama Administration Letter No. 111-01-004-DGMM-DOR/OP (dated 30 March 2026). A Conditional Cargo Ship Safety Equipment Certificate was issued accordingly, valid until 20 December 2026 pending rectification of the defective detectors.",
+      "CODE": "CA19"
     }
   ]
 }

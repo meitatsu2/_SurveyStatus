@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER LEADER",
-  "last_updated": "2026-12-13",
-  "total_records": 7,
+  "last_updated": "2026-12-16",
+  "total_records": 9,
   "records": [
+    {
+      "DUE_DATE": "2027/02/11",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Oil Pollution Prevention Certificate (Annex I)-7992206-140ECC",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2027/10/24",
       "CLASS": "AB",
@@ -38,6 +44,12 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Tail Shaft",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : The owners of M/V EVER LEADER (IMO No. 9595503), Singapore Flag, requested a remote survey through ABS Remote Survey portal to report on damages related to the Oily Water Seperator. As reported by the vessel, the OWS is currently inoperative due to the malfunction of the OMD, which fails to return to zero despite troubleshooting, including cleaning the measuring cell, replacing the desiccant, and testing alternative OMD units. Consequently, the OWS has been taken out of service pending rectification.\nThe following mitigating measures have been implemented onboard:\n1.            The OWS has been taken out of operation, and no overboard discharge through the system is permitted.\n2.            The overboard discharge valve is maintained in a locked and sealed condition.\n3.            Oily bilge water is being retained onboard, with strict bilge management and pollution prevention measures.\n4.            Regular inspections of engine-room bilge wells and associated pumps are being carried out.\n5.            The engine-room personnel have been informed of the deficiency and the necessary precautions.\nRegarding the rectification plan, the Owners have raised urgent requisition No. LDER26S12201 for replacement of the defective OMD. Spare parts and technical assistance are being arranged at one of the vessel's forthcoming Asian ports, including Port Klang, Shanghai, Ningbo, or Shekou, with an anticipated attendance window between 29 December 2026 and 11 January 2027. However, due to uncertainty in the vessel's berthing schedule, the Owners have requested the extension as a precautionary measure.\nThe undersigned surveyor has reviewed the following supporting documentation including:\n1.            MPA Application for Exemption or Dispensation from Regulation.\n2.            International Oil Pollution Prevention Certificate (IOPPC).\n3.            IOPPC Supplement, Form A.\n4.            Statement of Fact concerning the OWS malfunction.\n5.            OMD-24 Damage Report.\n6.            Risk Assessment for OWS out of order.\n7.            OMD-24 Repair Plan.\n8.            ABS China Request for Attendance (RFA), Revision 4.\n9.            Master and CE Attestation\n10.         Log book entries, photos \nBased on the documentation reviewed, the proposed rectification arrangements, and the mitigating measures implemented onboard, the undersigned surveyor has no objection to proceed with the Owners request and issue a short term International Oil Pollution Prevention Certificate (IOPPC) valid until 11 February 2026 as authorized by the Flag (Singapore).",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2099/12/31",

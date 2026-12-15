@@ -1,26 +1,8 @@
 {
   "vessel_name": "EVER BEING",
-  "last_updated": "2026-12-13",
-  "total_records": 15,
+  "last_updated": "2026-12-16",
+  "total_records": 12,
   "records": [
-    {
-      "DUE_DATE": "2027/03/13",
-      "CLASS": "CR",
-      "DESCRIPTION": "Surv - Safety Management Certificate Intermediate Verification",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/13",
-      "CLASS": "CR",
-      "DESCRIPTION": "Surv - Ship Security Certificate Intermediate Verification",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/13",
-      "CLASS": "CR",
-      "DESCRIPTION": "Surv - Maritime Labour Certificate Intermediate Inspection",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2027/05/31",
       "CLASS": "CR",
