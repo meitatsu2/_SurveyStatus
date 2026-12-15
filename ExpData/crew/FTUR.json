@@ -1,136 +1,136 @@
 {
   "scode": "FTUR",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "19.0",
+      "O/B": "39.0",
       "Name": "BANGA,MYRNARD SUSAYA"
     },
     {
       "Rank": "1O",
-      "O/B": "180.0",
-      "Name": "ILUSTRISIMO,JOHN VINCENT CAASI"
+      "O/B": "17.0",
+      "Name": "GARGAR, PROCESO ABALLE"
     },
     {
       "Rank": "2O",
-      "O/B": "180.0",
+      "O/B": "200.0",
       "Name": "ROSOS,RAYMUND ROSELL"
     },
     {
       "Rank": "3O",
-      "O/B": "19.0",
-      "Name": "ALMASA,EDMUND MONJAS"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "86.0",
+      "O/B": "106.0",
       "Name": "TUMAPANG,JOSE II GANABON"
     },
     {
-      "Rank": "DC",
-      "O/B": "86.0",
-      "Name": "ABAYARI,HEZRON QUIJANO"
+      "Rank": "3O",
+      "O/B": "39.0",
+      "Name": "ALMASA,EDMUND MONJAS"
     },
     {
       "Rank": "DC",
-      "O/B": "86.0",
+      "O/B": "106.0",
       "Name": "AQUITANIA,JERICHO AVILA"
     },
     {
+      "Rank": "DC",
+      "O/B": "106.0",
+      "Name": "ABAYARI,HEZRON QUIJANO"
+    },
+    {
       "Rank": "CE",
-      "O/B": "19.0",
+      "O/B": "39.0",
       "Name": "HABAWEL,BENJAMIN JR UMILA"
     },
     {
       "Rank": "2E",
-      "O/B": "39.0",
-      "Name": "ALORRO, ALEXIS GOMEZ"
+      "O/B": "60.0",
+      "Name": "ALORRO,ALEXIS GOMEZ"
     },
     {
       "Rank": "3E",
-      "O/B": "39.0",
-      "Name": "BARICUATRO, KENNETH IAN PIGUERO"
+      "O/B": "60.0",
+      "Name": "BARICUATRO,KENNETH IAN PIGUERO"
     },
     {
       "Rank": "4E",
-      "O/B": "180.0",
-      "Name": "QUINATADCAN,EDWARD LASOTA"
+      "O/B": "17.0",
+      "Name": "MINA, DENIEL PATRICK IGNACIO"
     },
     {
       "Rank": "4E",
-      "O/B": "180.0",
-      "Name": "CORPUZ,JOB MANGNGIC"
+      "O/B": "17.0",
+      "Name": "LADDARAN, FARREN MARK MANERA"
     },
     {
       "Rank": "J4E",
-      "O/B": "180.0",
-      "Name": "OSMA,JAILO KEAN NOTA"
+      "O/B": "17.0",
+      "Name": "RAMOS, FRANCO ROSTROLLO"
     },
     {
       "Rank": "BS",
-      "O/B": "39.0",
-      "Name": "MAGDADARO, HANS CATADMAN"
+      "O/B": "60.0",
+      "Name": "MAGDADARO,HANS CATADMAN"
     },
     {
       "Rank": "AB",
-      "O/B": "19.0",
+      "O/B": "39.0",
       "Name": "NIDEA,JEFREY MERCADERO"
     },
     {
       "Rank": "AB",
-      "O/B": "86.0",
-      "Name": "ZUNIGA,ZANDRO MIGUEL POLECINA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "19.0",
+      "O/B": "39.0",
       "Name": "MUNAR,NORMAN RAY PASCUA"
     },
     {
       "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "TIMBAS, BRENT RYAN TORDA"
+      "O/B": "106.0",
+      "Name": "RENUENA,JHON ARBEN VALENZONA"
     },
     {
       "Rank": "AB",
-      "O/B": "19.0",
+      "O/B": "39.0",
       "Name": "NICOR,MEL ALFON ESPUERTA"
     },
     {
       "Rank": "AB",
-      "O/B": "86.0",
-      "Name": "RENUENA,JHON ARBEN VALENZONA"
+      "O/B": "106.0",
+      "Name": "ZUNIGA,ZANDRO MIGUEL POLECINA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "60.0",
+      "Name": "TIMBAS,BRENT RYAN TORDA"
     },
     {
       "Rank": "OS",
-      "O/B": "39.0",
-      "Name": "RODRIGO, ERICSON ESPARDINEZ"
+      "O/B": "60.0",
+      "Name": "RODRIGO,ERICSON ESPARDINEZ"
     },
     {
       "Rank": "FT",
-      "O/B": "180.0",
+      "O/B": "200.0",
       "Name": "DOROMAL,JUDELIN MABAYAG"
     },
     {
       "Rank": "MM",
-      "O/B": "86.0",
-      "Name": "FALEJO,DICK CHRISTIAN TORRES"
+      "O/B": "106.0",
+      "Name": "ACOBERA,GLEN DELA MERCED"
     },
     {
       "Rank": "MM",
-      "O/B": "168.0",
+      "O/B": "188.0",
       "Name": "APARECE,SETH PADILLO"
     },
     {
       "Rank": "MM",
-      "O/B": "86.0",
-      "Name": "ACOBERA,GLEN DELA MERCED"
+      "O/B": "106.0",
+      "Name": "FALEJO,DICK CHRISTIAN TORRES"
     },
     {
       "Rank": "CA",
-      "O/B": "86.0",
+      "O/B": "106.0",
       "Name": "RESICO,PETER JONES IGHARAS"
     }
   ]

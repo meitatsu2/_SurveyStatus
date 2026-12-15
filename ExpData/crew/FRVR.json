@@ -1,141 +1,141 @@
 {
   "scode": "FRVR",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "105.0",
+      "O/B": "125.0",
       "Name": "王亮亮"
     },
     {
       "Rank": "1O",
-      "O/B": "96.0",
+      "O/B": "116.0",
       "Name": "ROJAS,CHESTER SOLDEVILLA"
     },
     {
       "Rank": "2O",
-      "O/B": "11.0",
+      "O/B": "31.0",
       "Name": "嚴益敏"
     },
     {
       "Rank": "3O",
-      "O/B": "95.0",
-      "Name": "劉俊義"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "11.0",
+      "O/B": "31.0",
       "Name": "VILLANUEVA, ARNEL SOLATORIO"
     },
     {
+      "Rank": "3O",
+      "O/B": "115.0",
+      "Name": "劉俊義"
+    },
+    {
       "Rank": "DC",
-      "O/B": "82.0",
+      "O/B": "102.0",
       "Name": "MORALES,ROMEO III VIADO"
     },
     {
       "Rank": "DC",
-      "O/B": "82.0",
+      "O/B": "102.0",
       "Name": "MERTO,ALBERT ANTHONY AVELLANEDA"
     },
     {
       "Rank": "CE",
-      "O/B": "106.0",
+      "O/B": "126.0",
       "Name": "CASTRO,RHOLLYSON GARCIA"
     },
     {
       "Rank": "2E",
-      "O/B": "174.0",
+      "O/B": "194.0",
       "Name": "楊博堯"
     },
     {
       "Rank": "3E",
-      "O/B": "96.0",
+      "O/B": "116.0",
       "Name": "BALONA,ALDOUS LANCE BAYHON"
     },
     {
       "Rank": "3E",
-      "O/B": "96.0",
+      "O/B": "116.0",
       "Name": "CASTILLO,MARK JEFF JOSEPH ARBITRARIO"
     },
     {
       "Rank": "4E",
-      "O/B": "96.0",
-      "Name": "DUMALASA,JONH BASTY DALIT"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "96.0",
+      "O/B": "116.0",
       "Name": "SOLOVERES,KENT ROGER BAJAO"
     },
     {
+      "Rank": "4E",
+      "O/B": "116.0",
+      "Name": "DUMALASA,JONH BASTY DALIT"
+    },
+    {
       "Rank": "EC",
-      "O/B": "96.0",
+      "O/B": "116.0",
       "Name": "SULIT,CARL STEPHEN LUISTRO"
     },
     {
       "Rank": "BS",
-      "O/B": "174.0",
+      "O/B": "194.0",
       "Name": "GALEDO,AMANDO GALLANO"
     },
     {
       "Rank": "AB",
-      "O/B": "174.0",
+      "O/B": "194.0",
       "Name": "PRESNO,JERSON CABARLES"
     },
     {
       "Rank": "AB",
-      "O/B": "186.0",
-      "Name": "GORDULA,SHERBERT FERNANDEZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "82.0",
+      "O/B": "102.0",
       "Name": "JADRAQUE,ARVIN AGUELO"
     },
     {
       "Rank": "AB",
-      "O/B": "174.0",
+      "O/B": "194.0",
       "Name": "PALMA,RASER TABARANZA"
     },
     {
       "Rank": "AB",
-      "O/B": "186.0",
-      "Name": "MARQUINEZ,RONNEL ARRIOLA"
+      "O/B": "18.0",
+      "Name": "BASA,JEROME EPIZ"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "18.0",
+      "Name": "LAZARTE,ARNOLD SARACANLAO"
     },
     {
       "Rank": "OS",
-      "O/B": "186.0",
-      "Name": "NUEVA,WILTER SON TY"
+      "O/B": "18.0",
+      "Name": "VERAN,AIRON JED RAMA"
     },
     {
       "Rank": "OS",
-      "O/B": "82.0",
+      "O/B": "102.0",
       "Name": "NALUAL,JOHN REY"
     },
     {
       "Rank": "FT",
-      "O/B": "193.0",
-      "Name": "ALLARCE,ANTHONY FUERTES"
+      "O/B": "18.0",
+      "Name": "VILLASOTO,LUIS FLOR"
     },
     {
       "Rank": "MM",
-      "O/B": "145.0",
+      "O/B": "18.0",
+      "Name": "VILLALOBOS,ARNEL HUBERO"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "165.0",
       "Name": "LAGNAS,SANDER MAE RELLORA"
     },
     {
-      "Rank": "MM",
-      "O/B": "229.0",
-      "Name": "ELEP,MARVIN VILLAZON"
-    },
-    {
       "Rank": "JMM",
-      "O/B": "145.0",
+      "O/B": "165.0",
       "Name": "FLORES,PHILORD HILARIO"
     },
     {
       "Rank": "CA",
-      "O/B": "145.0",
+      "O/B": "165.0",
       "Name": "OLARTE,ARJIE REDUCTO"
     }
   ]

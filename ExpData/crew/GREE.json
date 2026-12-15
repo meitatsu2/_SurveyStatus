@@ -1,17 +1,122 @@
 {
   "scode": "GREE",
-  "last_updated": "2026-12-14",
-  "total_records": 2,
+  "last_updated": "2026-12-15",
+  "total_records": 23,
   "records": [
     {
+      "Rank": "MS",
+      "O/B": "4.0",
+      "Name": "汪玨康"
+    },
+    {
       "Rank": "1O",
-      "O/B": "25.0",
+      "O/B": "45.0",
       "Name": "莊昌濤"
     },
     {
+      "Rank": "2O",
+      "O/B": "1.0",
+      "Name": "楊品崴"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "1.0",
+      "Name": "吳應明"
+    },
+    {
+      "Rank": "CE",
+      "O/B": "5.0",
+      "Name": "孫東偉"
+    },
+    {
       "Rank": "2E",
-      "O/B": "25.0",
+      "O/B": "45.0",
       "Name": "廖中華"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "1.0",
+      "Name": "林秋池"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "1.0",
+      "Name": "陳俊豪"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "1.0",
+      "Name": "黃龍舟"
+    },
+    {
+      "Rank": "BS",
+      "O/B": "1.0",
+      "Name": "馮　勃"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "DELOS REYES,RONALD GABAC"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "王　淼"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "SILISIGAN,BINSON BLANGGO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "姜　鵬"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "曲廷義"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "TAN,MARK PACARO"
+    },
+    {
+      "Rank": "OS",
+      "O/B": "1.0",
+      "Name": "CASAREO,MARK GABRIEL LIPIT"
+    },
+    {
+      "Rank": "FT",
+      "O/B": "1.0",
+      "Name": "李小平"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "1.0",
+      "Name": "劉曄凡"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "1.0",
+      "Name": "劉童夏"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "1.0",
+      "Name": "劉松洪"
+    },
+    {
+      "Rank": "JMM",
+      "O/B": "1.0",
+      "Name": "丁超逸"
+    },
+    {
+      "Rank": "CA",
+      "O/B": "1.0",
+      "Name": "劉宗國"
     }
   ]
 }

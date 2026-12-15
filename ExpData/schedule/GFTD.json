@@ -1,36 +1,8 @@
 {
   "scode": "GFTD",
-  "last_updated": "2026-12-14",
-  "total_records": 28,
+  "last_updated": "2026-12-15",
+  "total_records": 30,
   "records": [
-    {
-      "Line": "MD2",
-      "Voyage": "0753-029E",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260824/0820 (一)",
-      "ETD Date/Time": "20260825/1205"
-    },
-    {
-      "Line": "MD2",
-      "Voyage": "0767-030W",
-      "Port Calling": "CNSHG",
-      "ETA Date/Time": "20260902/1100 (三)",
-      "ETD Date/Time": "20260904/0100"
-    },
-    {
-      "Line": "MD2",
-      "Voyage": "0767-030W",
-      "Port Calling": "CNNBO",
-      "ETA Date/Time": "20260908/1000 (二)",
-      "ETD Date/Time": "20260910/0025"
-    },
-    {
-      "Line": "MD2",
-      "Voyage": "0767-030W",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260911/1310 (五)",
-      "ETD Date/Time": "20260912/0908"
-    },
     {
       "Line": "MD2",
       "Voyage": "0767-030W",
@@ -91,57 +63,57 @@
       "Line": "MD2",
       "Voyage": "0767-030E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261203/1300 (四)",
-      "ETD Date/Time": "20261204/1700"
+      "ETA Date/Time": "20261204/2240 (五)",
+      "ETD Date/Time": "20261206/0530"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261210/1300 (四)",
-      "ETD Date/Time": "20261211/1700"
+      "ETA Date/Time": "20261214/2000 (一)",
+      "ETD Date/Time": "20261216/0000"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261212/2200 (六)",
-      "ETD Date/Time": "20261214/0400"
+      "ETA Date/Time": "20261217/0500 (四)",
+      "ETD Date/Time": "20261218/1100"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261214/1600 (一)",
-      "ETD Date/Time": "20261215/1600"
+      "ETA Date/Time": "20261218/2300 (五)",
+      "ETD Date/Time": "20261219/2300"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261217/0000 (四)",
-      "ETD Date/Time": "20261217/2000"
+      "ETA Date/Time": "20261221/0900 (一)",
+      "ETD Date/Time": "20261222/0500"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20261218/1900 (五)",
-      "ETD Date/Time": "20261219/1300"
+      "ETA Date/Time": "20261223/0500 (三)",
+      "ETD Date/Time": "20261223/2300"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261219/2000 (六)",
-      "ETD Date/Time": "20261220/1800"
+      "ETA Date/Time": "20261224/0600 (四)",
+      "ETD Date/Time": "20261225/0400"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261224/1000 (四)",
-      "ETD Date/Time": "20261225/1000"
+      "ETA Date/Time": "20261228/2200 (一)",
+      "ETD Date/Time": "20261229/2200"
     },
     {
       "Line": "MD2",
@@ -154,50 +126,92 @@
       "Line": "MD2",
       "Voyage": "0782-031E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270122/0500 (五)",
-      "ETD Date/Time": "20270125/1900"
+      "ETA Date/Time": "20270114/0500 (四)",
+      "ETD Date/Time": "20270117/1900"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031E",
       "Port Calling": "ITGNA",
-      "ETA Date/Time": "20270128/0400 (四)",
-      "ETD Date/Time": "20270130/0600"
+      "ETA Date/Time": "20270120/0400 (三)",
+      "ETD Date/Time": "20270122/0600"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031E",
       "Port Calling": "ITLSP",
-      "ETA Date/Time": "20270130/1700 (六)",
-      "ETD Date/Time": "20270201/0100"
+      "ETA Date/Time": "20270122/1700 (五)",
+      "ETD Date/Time": "20270124/0100"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031E",
       "Port Calling": "FRFOS",
-      "ETA Date/Time": "20270202/1700 (二)",
-      "ETD Date/Time": "20270204/1100"
+      "ETA Date/Time": "20270125/1700 (一)",
+      "ETD Date/Time": "20270127/1100"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031E",
       "Port Calling": "ESVLC",
-      "ETA Date/Time": "20270205/1300 (五)",
-      "ETD Date/Time": "20270207/0600"
+      "ETA Date/Time": "20270128/1300 (四)",
+      "ETD Date/Time": "20270130/0600"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031E",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20270212/2200 (五)",
-      "ETD Date/Time": "20270213/1700"
+      "ETA Date/Time": "20270204/2200 (四)",
+      "ETD Date/Time": "20270205/1700"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270308/0500 (一)",
-      "ETD Date/Time": "20270309/1300"
+      "ETA Date/Time": "20270228/0500 (日)",
+      "ETD Date/Time": "20270301/1300"
+    },
+    {
+      "Line": "MD2",
+      "Voyage": "0782-031E",
+      "Port Calling": "CNQND",
+      "ETA Date/Time": "20270308/0800 (一)",
+      "ETD Date/Time": "20270309/1000"
+    },
+    {
+      "Line": "MD2",
+      "Voyage": "0782-031E",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20270310/1600 (三)",
+      "ETD Date/Time": "20270312/0600"
+    },
+    {
+      "Line": "MD2",
+      "Voyage": "0782-031E",
+      "Port Calling": "CNNBO",
+      "ETA Date/Time": "20270312/1500 (五)",
+      "ETD Date/Time": "20270313/1800"
+    },
+    {
+      "Line": "MD2",
+      "Voyage": "0782-031E",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270315/0700 (一)",
+      "ETD Date/Time": "20270316/0700"
+    },
+    {
+      "Line": "MD2",
+      "Voyage": "0782-031E",
+      "Port Calling": "HKHKG",
+      "ETA Date/Time": "20270317/0700 (三)",
+      "ETD Date/Time": "20270318/0500"
+    },
+    {
+      "Line": "MD2",
+      "Voyage": "0782-031E",
+      "Port Calling": "CNYYT",
+      "ETA Date/Time": "20270318/1200 (四)",
+      "ETD Date/Time": "20270319/1400"
     }
   ]
 }

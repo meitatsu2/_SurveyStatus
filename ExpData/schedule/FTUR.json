@@ -1,22 +1,8 @@
 {
   "scode": "FTUR",
-  "last_updated": "2026-12-14",
-  "total_records": 35,
+  "last_updated": "2026-12-15",
+  "total_records": 42,
   "records": [
-    {
-      "Line": "CES",
-      "Voyage": "0825-035W",
-      "Port Calling": "CNYYT",
-      "ETA Date/Time": "20260826/0712 (三)",
-      "ETD Date/Time": "20260827/1057"
-    },
-    {
-      "Line": "CES",
-      "Voyage": "0825-035W",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260901/2220 (二)",
-      "ETD Date/Time": "20260902/1820"
-    },
     {
       "Line": "CES",
       "Voyage": "0825-035W",
@@ -91,64 +77,64 @@
       "Line": "TAE",
       "Voyage": "037W",
       "Port Calling": "GBSOU",
-      "ETA Date/Time": "20261127/0700 (五)",
-      "ETD Date/Time": "20261128/0700"
+      "ETA Date/Time": "20261129/1624 (日)",
+      "ETD Date/Time": "20261130/1831"
     },
     {
       "Line": "TAE",
       "Voyage": "037W",
       "Port Calling": "BEANW",
-      "ETA Date/Time": "20261129/1800 (日)",
-      "ETD Date/Time": "20261201/1000"
+      "ETA Date/Time": "20261201/1948 (二)",
+      "ETD Date/Time": "20261203/0245"
     },
     {
       "Line": "TAE",
       "Voyage": "037W",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20261202/0300 (三)",
-      "ETD Date/Time": "20261203/1100"
+      "ETA Date/Time": "20261205/0500 (六)",
+      "ETD Date/Time": "20261206/1142"
     },
     {
       "Line": "TAE",
       "Voyage": "037W",
       "Port Calling": "DEBHV",
-      "ETA Date/Time": "20261204/1000 (五)",
-      "ETD Date/Time": "20261206/1000"
+      "ETA Date/Time": "20261207/0840 (一)",
+      "ETD Date/Time": "20261210/0035"
     },
     {
       "Line": "TAE",
       "Voyage": "037W",
       "Port Calling": "FRLHV",
-      "ETA Date/Time": "20261207/1800 (一)",
-      "ETD Date/Time": "20261208/1100"
+      "ETA Date/Time": "20261211/1212 (五)",
+      "ETD Date/Time": "20261212/2217"
     },
     {
       "Line": "TAE",
       "Voyage": "037E",
       "Port Calling": "USNYC",
-      "ETA Date/Time": "20261218/1530 (五)",
-      "ETD Date/Time": "20261221/0000"
+      "ETA Date/Time": "20261220/1630 (日)",
+      "ETD Date/Time": "20261222/1930"
     },
     {
       "Line": "TAE",
       "Voyage": "037E",
       "Port Calling": "USNFK",
-      "ETA Date/Time": "20261222/0700 (二)",
-      "ETD Date/Time": "20261223/1200"
+      "ETA Date/Time": "20261223/2200 (三)",
+      "ETD Date/Time": "20261227/1200"
     },
     {
       "Line": "TAE",
       "Voyage": "037E",
       "Port Calling": "USCHS",
-      "ETA Date/Time": "20261226/0800 (六)",
-      "ETD Date/Time": "20261227/0600"
+      "ETA Date/Time": "20261229/0800 (二)",
+      "ETD Date/Time": "20261230/0600"
     },
     {
       "Line": "TAE",
       "Voyage": "037E",
       "Port Calling": "USSVN",
-      "ETA Date/Time": "20261229/0700 (二)",
-      "ETD Date/Time": "20261230/1600"
+      "ETA Date/Time": "20270104/2100 (一)",
+      "ETD Date/Time": "20270106/0600"
     },
     {
       "Line": "TAE",
@@ -215,38 +201,101 @@
     },
     {
       "Line": "TAE",
-      "Voyage": "038E",
+      "Voyage": "039W",
       "Port Calling": "GBSOU",
-      "ETA Date/Time": "20270311/2030 (四)",
-      "ETD Date/Time": "20270313/0230"
+      "ETA Date/Time": "20270311/1530 (四)",
+      "ETD Date/Time": "20270312/1900"
     },
     {
       "Line": "TAE",
-      "Voyage": "038E",
+      "Voyage": "039W",
       "Port Calling": "BEANW",
-      "ETA Date/Time": "20270313/2330 (六)",
+      "ETA Date/Time": "20270313/2300 (六)",
       "ETD Date/Time": "20270315/1400"
     },
     {
       "Line": "TAE",
-      "Voyage": "038E",
+      "Voyage": "039W",
       "Port Calling": "NLRDM",
       "ETA Date/Time": "20270316/0000 (二)",
       "ETD Date/Time": "20270317/1600"
     },
     {
       "Line": "TAE",
-      "Voyage": "038E",
+      "Voyage": "039W",
       "Port Calling": "DEBHV",
       "ETA Date/Time": "20270318/1000 (四)",
       "ETD Date/Time": "20270320/1800"
     },
     {
       "Line": "TAE",
-      "Voyage": "038E",
+      "Voyage": "039W",
       "Port Calling": "FRLHV",
-      "ETA Date/Time": "20270322/0330 (一)",
-      "ETD Date/Time": "20270323/0600"
+      "ETA Date/Time": "20270324/0330 (三)",
+      "ETD Date/Time": "20270325/0600"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "USNYC",
+      "ETA Date/Time": "20270404/1530 (日)",
+      "ETD Date/Time": "20270407/0300"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "USNFK",
+      "ETA Date/Time": "20270408/0400 (四)",
+      "ETD Date/Time": "20270409/1500"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "USCHS",
+      "ETA Date/Time": "20270411/0630 (日)",
+      "ETD Date/Time": "20270412/1500"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "USSVN",
+      "ETA Date/Time": "20270414/0430 (三)",
+      "ETD Date/Time": "20270416/1900"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "GBSOU",
+      "ETA Date/Time": "20270429/1530 (四)",
+      "ETD Date/Time": "20270430/1900"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "BEANW",
+      "ETA Date/Time": "20270501/2300 (六)",
+      "ETD Date/Time": "20270503/1400"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "NLRDM",
+      "ETA Date/Time": "20270504/0000 (二)",
+      "ETD Date/Time": "20270505/1600"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "DEBHV",
+      "ETA Date/Time": "20270506/1000 (四)",
+      "ETD Date/Time": "20270508/1800"
+    },
+    {
+      "Line": "TAE",
+      "Voyage": "039E",
+      "Port Calling": "FRLHV",
+      "ETA Date/Time": "20270512/0330 (三)",
+      "ETD Date/Time": "20270513/0600"
     }
   ]
 }

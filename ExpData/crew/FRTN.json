@@ -1,141 +1,141 @@
 {
   "scode": "FRTN",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "100.0",
+      "O/B": "120.0",
       "Name": "NUEVA,ROSELIER ESCALA"
     },
     {
       "Rank": "1O",
-      "O/B": "178.0",
+      "O/B": "198.0",
       "Name": "DELGADO,NOEL AGBAYANI"
     },
     {
       "Rank": "2O",
-      "O/B": "178.0",
+      "O/B": "198.0",
       "Name": "SATOR,DONALD PACQUIAO"
     },
     {
       "Rank": "3O",
-      "O/B": "11.0",
-      "Name": "SALDIVAR, DENVER IAN MORILLO"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "178.0",
+      "O/B": "198.0",
       "Name": "BERNAJE,FELIX JR. BARING"
     },
     {
-      "Rank": "DC",
-      "O/B": "93.0",
-      "Name": "PASCUA,ARVIN JAY GAYAP"
+      "Rank": "3O",
+      "O/B": "31.0",
+      "Name": "SALDIVAR, DENVER IAN MORILLO"
     },
     {
       "Rank": "DC",
-      "O/B": "93.0",
+      "O/B": "113.0",
       "Name": "TORRES,LANCE JOSEPH MACAPINLAC"
     },
     {
+      "Rank": "DC",
+      "O/B": "113.0",
+      "Name": "PASCUA,ARVIN JAY GAYAP"
+    },
+    {
       "Rank": "CE",
-      "O/B": "164.0",
+      "O/B": "184.0",
       "Name": "ALBIENTO,MARK ANTHONY FRAN"
     },
     {
       "Rank": "2E",
-      "O/B": "100.0",
+      "O/B": "120.0",
       "Name": "ELIZARIO,PAUL NOEL PURA"
     },
     {
       "Rank": "3E",
-      "O/B": "187.0",
+      "O/B": "207.0",
       "Name": "CONTAWE,KHRISOL RESPICIO"
     },
     {
       "Rank": "4E",
-      "O/B": "187.0",
-      "Name": "BAYUBAY,JAY LOUIS PETE CABRERA"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "187.0",
+      "O/B": "207.0",
       "Name": "CASTILLO,MARC CHRISTOPHER QUINTERO"
     },
     {
       "Rank": "4E",
-      "O/B": "11.0",
+      "O/B": "31.0",
       "Name": "PACANA, ALIS JASPER BADILLA"
     },
     {
+      "Rank": "4E",
+      "O/B": "207.0",
+      "Name": "BAYUBAY,JAY LOUIS PETE CABRERA"
+    },
+    {
       "Rank": "EC",
-      "O/B": "93.0",
+      "O/B": "113.0",
       "Name": "DAG-O,NIKOLAI WYNSTON TORRES"
     },
     {
       "Rank": "BS",
-      "O/B": "164.0",
+      "O/B": "184.0",
       "Name": "NASOL,OSIAS JR. SOLANO"
     },
     {
       "Rank": "AB",
-      "O/B": "187.0",
-      "Name": "RATUITA,MARLON CALIJA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "187.0",
-      "Name": "BALONA,JOHN-GENLY REVECENCIO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "164.0",
+      "O/B": "184.0",
       "Name": "FRESCO,MELECIO BUENO"
     },
     {
       "Rank": "AB",
-      "O/B": "93.0",
+      "O/B": "207.0",
+      "Name": "RATUITA,MARLON CALIJA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "113.0",
       "Name": "NALLIW,DANDY REYNALD CHULIPA"
     },
     {
       "Rank": "AB",
-      "O/B": "187.0",
+      "O/B": "207.0",
       "Name": "JARANILLA,ALLAN JIMENEZ"
     },
     {
       "Rank": "AB",
-      "O/B": "93.0",
+      "O/B": "113.0",
       "Name": "ABCEDE,MARK ANTHONY ABUEVA"
     },
     {
+      "Rank": "AB",
+      "O/B": "207.0",
+      "Name": "BALONA,JOHN-GENLY REVECENCIO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "164.0",
+      "O/B": "184.0",
       "Name": "FLORES,FRITZ ANGELO"
     },
     {
       "Rank": "FT",
-      "O/B": "11.0",
+      "O/B": "31.0",
       "Name": "SANTOALLA, SHERWIN LUSTERIO"
     },
     {
       "Rank": "MM",
-      "O/B": "93.0",
-      "Name": "CAMPOS,ERNIESH WAYNE ORQUINAZA"
+      "O/B": "113.0",
+      "Name": "TORNEA,LOUVIN DULLAS"
     },
     {
       "Rank": "MM",
-      "O/B": "178.0",
+      "O/B": "198.0",
       "Name": "DUCAY,NEIL FROLLYN PANES"
     },
     {
       "Rank": "MM",
-      "O/B": "93.0",
-      "Name": "TORNEA,LOUVIN DULLAS"
+      "O/B": "113.0",
+      "Name": "CAMPOS,ERNIESH WAYNE ORQUINAZA"
     },
     {
       "Rank": "CA",
-      "O/B": "178.0",
+      "O/B": "198.0",
       "Name": "UNGOS,RAFAEL ABAD"
     }
   ]

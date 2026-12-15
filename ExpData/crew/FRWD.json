@@ -1,126 +1,146 @@
 {
   "scode": "FRWD",
-  "last_updated": "2026-12-14",
-  "total_records": 24,
+  "last_updated": "2026-12-15",
+  "total_records": 28,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "179.0",
+      "O/B": "2.0",
+      "Name": "李易展"
+    },
+    {
+      "Rank": "MS",
+      "O/B": "199.0",
       "Name": "林正樓"
     },
     {
       "Rank": "1O",
-      "O/B": "170.0",
+      "O/B": "190.0",
       "Name": "杜精良"
     },
     {
+      "Rank": "1O",
+      "O/B": "2.0",
+      "Name": "鐔　亨"
+    },
+    {
       "Rank": "2O",
-      "O/B": "83.0",
+      "O/B": "103.0",
       "Name": "吳志健"
     },
     {
       "Rank": "3O",
-      "O/B": "83.0",
+      "O/B": "103.0",
       "Name": "陶成鵬"
     },
     {
       "Rank": "3O",
-      "O/B": "95.0",
+      "O/B": "115.0",
       "Name": "孫毅超"
     },
     {
       "Rank": "CE",
-      "O/B": "95.0",
+      "O/B": "115.0",
       "Name": "張　峰"
     },
     {
       "Rank": "2E",
-      "O/B": "179.0",
+      "O/B": "199.0",
       "Name": "林偉慶"
     },
     {
       "Rank": "3E",
-      "O/B": "90.0",
+      "O/B": "110.0",
       "Name": "周鐵林"
     },
     {
       "Rank": "4E",
-      "O/B": "170.0",
+      "O/B": "1.0",
+      "Name": "王述琪"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "190.0",
       "Name": "李浩唯"
     },
     {
       "Rank": "4E",
-      "O/B": "176.0",
+      "O/B": "196.0",
       "Name": "許智鈞"
     },
     {
+      "Rank": "4E",
+      "O/B": "1.0",
+      "Name": "吳萬澤"
+    },
+    {
       "Rank": "EC",
-      "O/B": "83.0",
+      "O/B": "103.0",
       "Name": "ARQUERO,LESTER QUITALIG"
     },
     {
       "Rank": "BS",
-      "O/B": "35.0",
+      "O/B": "55.0",
       "Name": "房小勇"
     },
     {
       "Rank": "AB",
-      "O/B": "170.0",
+      "O/B": "190.0",
+      "Name": "張朝陽"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "190.0",
       "Name": "王志丹"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
-      "Name": "王　正"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "29.0",
-      "Name": "CANLAS, JIANN DANIEL PAOLO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "24.0",
+      "O/B": "44.0",
       "Name": "PLAZA, RAY RAFAEL BABA"
     },
     {
       "Rank": "AB",
-      "O/B": "24.0",
+      "O/B": "54.0",
+      "Name": "CANLAS,JIANN DANIEL PAOLO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "44.0",
       "Name": "SOLIS, RAMIL ESCOVIDAL"
     },
     {
       "Rank": "AB",
-      "O/B": "170.0",
-      "Name": "張朝陽"
+      "O/B": "103.0",
+      "Name": "王　正"
     },
     {
       "Rank": "OS",
-      "O/B": "29.0",
-      "Name": "SELERA, JAYVEE REMOJO"
+      "O/B": "54.0",
+      "Name": "SELERA,JAYVEE REMOJO"
     },
     {
       "Rank": "FT",
-      "O/B": "83.0",
+      "O/B": "103.0",
       "Name": "李于平"
     },
     {
       "Rank": "MM",
-      "O/B": "95.0",
+      "O/B": "190.0",
+      "Name": "王兆年"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "115.0",
       "Name": "于迎吉"
     },
     {
       "Rank": "MM",
-      "O/B": "95.0",
+      "O/B": "115.0",
       "Name": "陳光華"
     },
     {
-      "Rank": "MM",
-      "O/B": "170.0",
-      "Name": "王兆年"
-    },
-    {
       "Rank": "CA",
-      "O/B": "170.0",
+      "O/B": "190.0",
       "Name": "徐　欣"
     }
   ]

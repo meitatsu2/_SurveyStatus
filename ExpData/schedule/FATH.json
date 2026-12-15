@@ -1,15 +1,8 @@
 {
   "scode": "FATH",
-  "last_updated": "2026-12-14",
-  "total_records": 30,
+  "last_updated": "2026-12-15",
+  "total_records": 29,
   "records": [
-    {
-      "Line": "ESA",
-      "Voyage": "1701-036E",
-      "Port Calling": "BRSTO",
-      "ETA Date/Time": "20260903/1348 (四)",
-      "ETD Date/Time": "20260905/0142"
-    },
     {
       "Line": "ESA",
       "Voyage": "1701-036E",
@@ -84,36 +77,36 @@
       "Line": "ESA",
       "Voyage": "1714-037E",
       "Port Calling": "ARBUE",
-      "ETA Date/Time": "20261124/0430 (二)",
-      "ETD Date/Time": "20261126/0100"
+      "ETA Date/Time": "20261124/0424 (二)",
+      "ETD Date/Time": "20261126/0225"
     },
     {
       "Line": "ESA",
       "Voyage": "1714-037E",
       "Port Calling": "BRPNP",
-      "ETA Date/Time": "20261129/0100 (日)",
-      "ETD Date/Time": "20261129/2300"
+      "ETA Date/Time": "20261129/0518 (日)",
+      "ETD Date/Time": "20261129/2330"
     },
     {
       "Line": "ESA",
       "Voyage": "1714-037E",
       "Port Calling": "BRSTO",
-      "ETA Date/Time": "20261202/0100 (三)",
-      "ETD Date/Time": "20261203/0700"
+      "ETA Date/Time": "20261201/0516 (二)",
+      "ETD Date/Time": "20261202/1547"
     },
     {
       "Line": "ESA",
       "Voyage": "1714-037E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261223/1700 (三)",
-      "ETD Date/Time": "20261224/1800"
+      "ETA Date/Time": "20261228/2000 (一)",
+      "ETD Date/Time": "20261229/2000"
     },
     {
       "Line": "WSA",
       "Voyage": "0817-038E",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270104/1430 (一)",
-      "ETD Date/Time": "20270105/0830"
+      "ETA Date/Time": "20270104/1630 (一)",
+      "ETD Date/Time": "20270105/1030"
     },
     {
       "Line": "WSA",

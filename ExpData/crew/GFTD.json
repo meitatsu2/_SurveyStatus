@@ -1,146 +1,161 @@
 {
   "scode": "GFTD",
-  "last_updated": "2026-12-14",
-  "total_records": 28,
+  "last_updated": "2026-12-15",
+  "total_records": 31,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "94.0",
+      "O/B": "114.0",
       "Name": "劉　堅"
     },
     {
       "Rank": "1O",
-      "O/B": "182.0",
+      "O/B": "12.0",
+      "Name": "呂向陽"
+    },
+    {
+      "Rank": "1O",
+      "O/B": "202.0",
       "Name": "趙承孝"
     },
     {
       "Rank": "2O",
-      "O/B": "85.0",
+      "O/B": "105.0",
       "Name": "陳文杰"
     },
     {
       "Rank": "3O",
-      "O/B": "85.0",
-      "Name": "郭　暘"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "94.0",
+      "O/B": "114.0",
       "Name": "孟柏成"
     },
     {
+      "Rank": "3O",
+      "O/B": "105.0",
+      "Name": "郭　暘"
+    },
+    {
       "Rank": "DC",
-      "O/B": "79.0",
+      "O/B": "99.0",
       "Name": "劉浩軒"
     },
     {
       "Rank": "DC",
-      "O/B": "79.0",
+      "O/B": "99.0",
       "Name": "李曉龍"
     },
     {
       "Rank": "CE",
-      "O/B": "127.0",
+      "O/B": "147.0",
       "Name": "RATUITA,ROCKY CALIJA"
     },
     {
       "Rank": "2E",
-      "O/B": "190.0",
+      "O/B": "210.0",
       "Name": "PELAYRE,LHYSTER JOHN COLONIA"
     },
     {
       "Rank": "3E",
-      "O/B": "94.0",
+      "O/B": "114.0",
       "Name": "PONCE,ROLITO CAYABAN"
     },
     {
       "Rank": "4E",
-      "O/B": "94.0",
+      "O/B": "12.0",
+      "Name": "GAMOSA, DAVE JOHN MANABAT"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "114.0",
       "Name": "FONTANILLA,PIOLO DE PERALTA"
     },
     {
       "Rank": "4E",
-      "O/B": "202.0",
+      "O/B": "222.0",
       "Name": "朱　席"
     },
     {
       "Rank": "EC",
-      "O/B": "79.0",
-      "Name": "張博浩"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "79.0",
+      "O/B": "99.0",
       "Name": "劉昊天"
     },
     {
+      "Rank": "EC",
+      "O/B": "99.0",
+      "Name": "張博浩"
+    },
+    {
       "Rank": "BS",
-      "O/B": "191.0",
+      "O/B": "12.0",
+      "Name": "陳咏兵"
+    },
+    {
+      "Rank": "BS",
+      "O/B": "211.0",
       "Name": "陳一龍"
     },
     {
       "Rank": "AB",
-      "O/B": "85.0",
-      "Name": "朱　霖"
+      "O/B": "105.0",
+      "Name": "徐公營"
     },
     {
       "Rank": "AB",
-      "O/B": "94.0",
-      "Name": "OBAGA,DENMARK CALIBJO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "94.0",
+      "O/B": "114.0",
       "Name": "GONZALES,JOSE ANGELO GARLITO"
     },
     {
       "Rank": "AB",
-      "O/B": "85.0",
-      "Name": "王永飛"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "94.0",
+      "O/B": "114.0",
       "Name": "DACASIN,JOHN REX CHUA"
     },
     {
       "Rank": "AB",
-      "O/B": "85.0",
-      "Name": "徐公營"
+      "O/B": "114.0",
+      "Name": "OBAGA,DENMARK CALIBJO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "105.0",
+      "Name": "王永飛"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "105.0",
+      "Name": "朱　霖"
     },
     {
       "Rank": "OS",
-      "O/B": "94.0",
+      "O/B": "114.0",
       "Name": "LORENZO,ALFRED FABILA"
     },
     {
       "Rank": "FT",
-      "O/B": "88.0",
+      "O/B": "108.0",
       "Name": "GATCHALIAN,DOHN CHRISTOPHER DE PAZ"
     },
     {
       "Rank": "MM",
-      "O/B": "88.0",
+      "O/B": "87.0",
+      "Name": "ABONALLA,MARK ANGELO GASES"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "114.0",
+      "Name": "SOLOMON,ELROY DELA CRUZ"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "108.0",
       "Name": "BOOC,JOSEPH ADRIAN SUMAOY"
     },
     {
       "Rank": "MM",
-      "O/B": "67.0",
+      "O/B": "87.0",
       "Name": "PEPITO,ERIC CATAMCO"
     },
     {
-      "Rank": "MM",
-      "O/B": "94.0",
-      "Name": "SOLOMON,ELROY DELA CRUZ"
-    },
-    {
-      "Rank": "JMM",
-      "O/B": "67.0",
-      "Name": "ABONALLA,MARK ANGELO GASES"
-    },
-    {
       "Rank": "CA",
-      "O/B": "94.0",
+      "O/B": "114.0",
       "Name": "郭起凰"
     }
   ]
