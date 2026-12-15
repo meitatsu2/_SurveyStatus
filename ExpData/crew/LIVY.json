@@ -1,137 +1,132 @@
 {
   "scode": "LIVY",
-  "last_updated": "2026-12-15",
-  "total_records": 26,
+  "last_updated": "2026-12-16",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "204.0",
-      "Name": "吳帟誠"
+      "O/B": "13.0",
+      "Name": "朱勇亮"
     },
     {
       "Rank": "1O",
-      "O/B": "197.0",
-      "Name": "萬維超"
+      "O/B": "13.0",
+      "Name": "周　偉"
     },
     {
       "Rank": "2O",
-      "O/B": "137.0",
+      "O/B": "156.0",
       "Name": "CAHIGAN,MIKE-LESTER MAGTINO"
     },
     {
       "Rank": "3O",
-      "O/B": "270.0",
-      "Name": "林陽鋒"
+      "O/B": "13.0",
+      "Name": "鄭耀輝"
     },
     {
       "Rank": "3O",
-      "O/B": "95.0",
-      "Name": "孫龍彪"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "230.0",
-      "Name": "李達達"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "230.0",
-      "Name": "李　杰"
+      "O/B": "13.0",
+      "Name": "韓彤曦"
     },
     {
       "Rank": "CE",
-      "O/B": "86.0",
+      "O/B": "105.0",
       "Name": "張麗勇"
     },
     {
       "Rank": "2E",
-      "O/B": "86.0",
+      "O/B": "105.0",
       "Name": "但　勇"
     },
     {
       "Rank": "3E",
-      "O/B": "147.0",
+      "O/B": "166.0",
       "Name": "ONALAN,DENMARK APOCAO"
     },
     {
       "Rank": "4E",
-      "O/B": "188.0",
-      "Name": "MASA,ALLEN JUSTIN GALAPON"
+      "O/B": "13.0",
+      "Name": "MILANO, STEVEN JOHN VILLANUEVA"
     },
     {
       "Rank": "4E",
-      "O/B": "240.0",
-      "Name": "莊季倫"
+      "O/B": "13.0",
+      "Name": "DELA CRUZ, JOSEPH ANGELO SOLOMON"
     },
     {
-      "Rank": "4E",
-      "O/B": "246.0",
-      "Name": "VILORIA,VILLAMOR JR. TOMBALI"
+      "Rank": "J4E",
+      "O/B": "13.0",
+      "Name": "ESPARES, AARON RACE"
     },
     {
       "Rank": "EC",
-      "O/B": "136.0",
+      "O/B": "155.0",
       "Name": "王文馳"
     },
     {
       "Rank": "EC",
-      "O/B": "136.0",
+      "O/B": "9.0",
+      "Name": "王立佳"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "155.0",
       "Name": "何胤頤"
     },
     {
       "Rank": "BS",
-      "O/B": "188.0",
-      "Name": "BANGOT,ZALDY CAPARIDA"
+      "O/B": "9.0",
+      "Name": "SANTOS, LITO JIMENEZ"
     },
     {
       "Rank": "AB",
-      "O/B": "137.0",
+      "O/B": "105.0",
+      "Name": "TAMPARONG,WELMAR CALIBOD"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "9.0",
+      "Name": "徐士普"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "156.0",
       "Name": "NOTO,JOHN DANN COLLADO"
     },
     {
       "Rank": "AB",
-      "O/B": "223.0",
-      "Name": "孫海鵬"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "223.0",
-      "Name": "SUAREZ,HEIKHEL ESCALANTE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "184.0",
+      "O/B": "203.0",
       "Name": "莊楓楓"
     },
     {
       "Rank": "AB",
-      "O/B": "86.0",
-      "Name": "TAMPARONG,WELMAR CALIBOD"
+      "O/B": "9.0",
+      "Name": "張成明"
     },
     {
       "Rank": "OS",
-      "O/B": "137.0",
+      "O/B": "156.0",
       "Name": "INSONG,JOHN JAYSON TURTOGA"
     },
     {
       "Rank": "FT",
-      "O/B": "235.0",
-      "Name": "董江華"
+      "O/B": "9.0",
+      "Name": "NOYA, NOLI TOCA"
     },
     {
       "Rank": "MM",
-      "O/B": "136.0",
+      "O/B": "155.0",
       "Name": "孫　偉"
     },
     {
       "Rank": "JMM",
-      "O/B": "136.0",
+      "O/B": "155.0",
       "Name": "全　健"
     },
     {
       "Rank": "CA",
-      "O/B": "235.0",
-      "Name": "李太雷"
+      "O/B": "13.0",
+      "Name": "李慶杰"
     }
   ]
 }

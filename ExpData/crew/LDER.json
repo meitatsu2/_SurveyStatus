@@ -1,126 +1,121 @@
 {
   "scode": "LDER",
-  "last_updated": "2026-12-15",
-  "total_records": 24,
+  "last_updated": "2026-12-16",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "203.0",
+      "O/B": "222.0",
       "Name": "田晨光"
     },
     {
       "Rank": "1O",
-      "O/B": "57.0",
+      "O/B": "76.0",
       "Name": "DIMAILIG,JERRICK LAURENCE DE LAS ALAS"
     },
     {
       "Rank": "2O",
-      "O/B": "16.0",
+      "O/B": "35.0",
       "Name": "NIETO,KENNETH NAVIDA"
     },
     {
       "Rank": "3O",
-      "O/B": "202.0",
-      "Name": "TABAONG,JOMMEL TABJAN"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "136.0",
+      "O/B": "155.0",
       "Name": "王雲慶"
     },
     {
       "Rank": "5O",
-      "O/B": "8.0",
+      "O/B": "27.0",
       "Name": "張林楊"
     },
     {
       "Rank": "CE",
-      "O/B": "23.0",
+      "O/B": "42.0",
       "Name": "李文卓"
     },
     {
       "Rank": "2E",
-      "O/B": "23.0",
+      "O/B": "42.0",
       "Name": "徐永亮"
     },
     {
       "Rank": "3E",
-      "O/B": "23.0",
+      "O/B": "42.0",
       "Name": "SANTOS,SAMI GEECO AGUSTIN"
     },
     {
       "Rank": "4E",
-      "O/B": "156.0",
-      "Name": "FRONIAS,MARKNOL ROQUE"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "156.0",
+      "O/B": "175.0",
       "Name": "ONALAN,DENJIE APOCAO"
     },
     {
-      "Rank": "EC",
-      "O/B": "8.0",
-      "Name": "趙子陽"
+      "Rank": "4E",
+      "O/B": "175.0",
+      "Name": "FRONIAS,MARKNOL ROQUE"
     },
     {
       "Rank": "EC",
-      "O/B": "8.0",
+      "O/B": "27.0",
       "Name": "王家興"
     },
     {
+      "Rank": "EC",
+      "O/B": "27.0",
+      "Name": "趙子陽"
+    },
+    {
       "Rank": "BS",
-      "O/B": "23.0",
+      "O/B": "42.0",
       "Name": "MUNAR,EDGAR MERU"
     },
     {
       "Rank": "AB",
-      "O/B": "23.0",
-      "Name": "HANNISCH,NINO-DARYL PUGOSA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "200.0",
+      "O/B": "219.0",
       "Name": "王昌浩"
     },
     {
       "Rank": "AB",
-      "O/B": "23.0",
-      "Name": "CARAAN,SIR LYNDONNE DENNISE II CRUZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "200.0",
+      "O/B": "219.0",
       "Name": "張岳山"
     },
     {
       "Rank": "AB",
-      "O/B": "200.0",
+      "O/B": "219.0",
       "Name": "胡　耒"
     },
     {
+      "Rank": "AB",
+      "O/B": "42.0",
+      "Name": "CARAAN,SIR LYNDONNE DENNISE II CRUZ"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "42.0",
+      "Name": "HANNISCH,NINO-DARYL PUGOSA"
+    },
+    {
       "Rank": "OS",
-      "O/B": "8.0",
+      "O/B": "27.0",
       "Name": "VALERIO,DJUNNEL ANTHONY"
     },
     {
       "Rank": "FT",
-      "O/B": "128.0",
+      "O/B": "147.0",
       "Name": "莊能順"
     },
     {
       "Rank": "MM",
-      "O/B": "128.0",
+      "O/B": "147.0",
       "Name": "宋忠意"
     },
     {
       "Rank": "MM",
-      "O/B": "8.0",
+      "O/B": "27.0",
       "Name": "BIBLIOTICA,FRANCIS NAVA"
     },
     {
       "Rank": "CA",
-      "O/B": "8.0",
+      "O/B": "27.0",
       "Name": "孫廷友"
     }
   ]

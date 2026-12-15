@@ -1,141 +1,166 @@
 {
   "scode": "LMBT",
-  "last_updated": "2026-12-15",
-  "total_records": 27,
+  "last_updated": "2026-12-16",
+  "total_records": 32,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "119.0",
+      "O/B": "138.0",
       "Name": "蔡登焜"
     },
     {
       "Rank": "1O",
-      "O/B": "39.0",
+      "O/B": "58.0",
       "Name": "劉豔成"
     },
     {
       "Rank": "2O",
-      "O/B": "201.0",
+      "O/B": "220.0",
       "Name": "MARTIN,AVELINO DIGNO"
     },
     {
+      "Rank": "2O",
+      "O/B": "11.0",
+      "Name": "GABALES,JAY FERNANDO CAHAYAG"
+    },
+    {
       "Rank": "3O",
-      "O/B": "195.0",
+      "O/B": "214.0",
       "Name": "馬　駿"
     },
     {
       "Rank": "3O",
-      "O/B": "201.0",
-      "Name": "AILES,KEAN PATRICK NACHOR"
+      "O/B": "11.0",
+      "Name": "CERVANTES,ANGEL JEUZ BASCOS"
     },
     {
       "Rank": "DC",
-      "O/B": "29.0",
-      "Name": "COSS, BENJAMIN CHARLES"
+      "O/B": "50.0",
+      "Name": "LONNEN,CHARLES ROBERT"
     },
     {
       "Rank": "DC",
-      "O/B": "29.0",
-      "Name": "LONNEN, CHARLES ROBERT"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "121.0",
-      "Name": "MACIVER,CAMERON HUGH"
+      "O/B": "50.0",
+      "Name": "COSS,BENJAMIN CHARLES"
     },
     {
       "Rank": "CE",
-      "O/B": "48.0",
+      "O/B": "67.0",
       "Name": "張春桃"
     },
     {
       "Rank": "2E",
-      "O/B": "121.0",
+      "O/B": "140.0",
       "Name": "晏　鵬"
     },
     {
       "Rank": "3E",
-      "O/B": "48.0",
+      "O/B": "67.0",
       "Name": "DEL MONTE,BRYAN VENEGAS"
     },
     {
       "Rank": "4E",
-      "O/B": "48.0",
+      "O/B": "67.0",
       "Name": "LOBO,ANTHONY JO ELIZALDE"
     },
     {
       "Rank": "J4E",
-      "O/B": "48.0",
+      "O/B": "67.0",
       "Name": "ILAN,JASON SAN AGUSTIN"
     },
     {
       "Rank": "EC",
-      "O/B": "195.0",
+      "O/B": "214.0",
       "Name": "趙一聰"
     },
     {
       "Rank": "EC",
-      "O/B": "31.0",
+      "O/B": "50.0",
       "Name": "歷　楊"
     },
     {
       "Rank": "EC",
-      "O/B": "195.0",
+      "O/B": "1.0",
+      "Name": "熊　壯"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "214.0",
       "Name": "顧成績"
     },
     {
       "Rank": "BS",
-      "O/B": "91.0",
+      "O/B": "110.0",
       "Name": "劉勇猛"
     },
     {
       "Rank": "AB",
-      "O/B": "121.0",
-      "Name": "陳康樂"
+      "O/B": "1.0",
+      "Name": "姚家栓"
     },
     {
       "Rank": "AB",
-      "O/B": "48.0",
-      "Name": "CALINAWAN,NINO SUAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "199.0",
+      "O/B": "218.0",
       "Name": "李偉杰"
     },
     {
       "Rank": "AB",
-      "O/B": "199.0",
+      "O/B": "67.0",
+      "Name": "CALINAWAN,NINO SUAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "140.0",
+      "Name": "陳康樂"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "李信利"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "218.0",
       "Name": "田偉男"
     },
     {
       "Rank": "OS",
-      "O/B": "48.0",
-      "Name": "CAINGLET,HEHERSON VELUZ"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "121.0",
+      "O/B": "140.0",
       "Name": "彭俊杰"
     },
     {
+      "Rank": "OS",
+      "O/B": "67.0",
+      "Name": "CAINGLET,HEHERSON VELUZ"
+    },
+    {
       "Rank": "FT",
-      "O/B": "195.0",
+      "O/B": "1.0",
+      "Name": "黃育敏"
+    },
+    {
+      "Rank": "FT",
+      "O/B": "214.0",
       "Name": "胡登俊"
     },
     {
       "Rank": "MM",
-      "O/B": "31.0",
+      "O/B": "50.0",
       "Name": "金續寬"
     },
     {
       "Rank": "MM",
-      "O/B": "201.0",
-      "Name": "PEQUE,JUMAR PETILLA"
+      "O/B": "11.0",
+      "Name": "ALAGANO,BENJAMIN JR. LAQUIO"
     },
     {
       "Rank": "CA",
-      "O/B": "199.0",
+      "O/B": "11.0",
+      "Name": "唐　岩"
+    },
+    {
+      "Rank": "CA",
+      "O/B": "218.0",
       "Name": "欒　偉"
     }
   ]

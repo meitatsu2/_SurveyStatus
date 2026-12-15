@@ -1,15 +1,8 @@
 {
   "scode": "LOVY",
-  "last_updated": "2026-12-15",
-  "total_records": 21,
+  "last_updated": "2026-12-16",
+  "total_records": 20,
   "records": [
-    {
-      "Line": "CPS",
-      "Voyage": "1238-069E",
-      "Port Calling": "CNQND",
-      "ETA Date/Time": "20260911/0400 (五)",
-      "ETD Date/Time": "20260911/2205"
-    },
     {
       "Line": "CPS",
       "Voyage": "1238-069E",
@@ -70,50 +63,50 @@
       "Line": "CPS",
       "Voyage": "1246-070W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20261202/1700 (三)",
-      "ETD Date/Time": "20261206/1800"
+      "ETA Date/Time": "20261202/1612 (三)",
+      "ETD Date/Time": "20261208/0409"
     },
     {
       "Line": "CPS",
       "Voyage": "1246-070W",
       "Port Calling": "USOKL",
-      "ETA Date/Time": "20261208/1800 (二)",
-      "ETD Date/Time": "20261210/0500"
+      "ETA Date/Time": "20261212/2112 (六)",
+      "ETD Date/Time": "20261214/0405"
     },
     {
       "Line": "CPS",
       "Voyage": "1254-071E",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20261229/1500 (二)",
-      "ETD Date/Time": "20261230/1130"
+      "ETA Date/Time": "20270101/0700 (五)",
+      "ETD Date/Time": "20270102/1100"
     },
     {
       "Line": "CPS",
       "Voyage": "1254-071E",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270101/0000 (五)",
-      "ETD Date/Time": "20270102/0600"
+      "ETA Date/Time": "20270103/1700 (日)",
+      "ETD Date/Time": "20270104/1700"
     },
     {
       "Line": "CPS",
       "Voyage": "1254-071E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270103/0800 (日)",
-      "ETD Date/Time": "20270104/1600"
+      "ETA Date/Time": "20270105/1500 (二)",
+      "ETD Date/Time": "20270106/1500"
     },
     {
       "Line": "CPS",
       "Voyage": "1254-071E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270105/0200 (二)",
-      "ETD Date/Time": "20270106/1000"
+      "ETA Date/Time": "20270107/0200 (四)",
+      "ETD Date/Time": "20270108/0800"
     },
     {
       "Line": "CPS",
       "Voyage": "1254-071W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20270120/0400 (三)",
-      "ETD Date/Time": "20270126/0500"
+      "ETA Date/Time": "20270122/0600 (五)",
+      "ETD Date/Time": "20270128/1800"
     },
     {
       "Line": "CPS",

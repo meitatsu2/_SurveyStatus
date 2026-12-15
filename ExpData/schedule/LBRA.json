@@ -1,29 +1,8 @@
 {
   "scode": "LBRA",
-  "last_updated": "2026-12-15",
-  "total_records": 37,
+  "last_updated": "2026-12-16",
+  "total_records": 44,
   "records": [
-    {
-      "Line": "CIX2",
-      "Voyage": "086W",
-      "Port Calling": "CNXGA",
-      "ETA Date/Time": "20260903/0412 (四)",
-      "ETD Date/Time": "20260904/0810"
-    },
-    {
-      "Line": "CIX2",
-      "Voyage": "086W",
-      "Port Calling": "CNQND",
-      "ETA Date/Time": "20260906/1436 (日)",
-      "ETD Date/Time": "20260907/1535"
-    },
-    {
-      "Line": "CIX2",
-      "Voyage": "086W",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260910/0100 (四)",
-      "ETD Date/Time": "20260910/1733"
-    },
     {
       "Line": "CIX2",
       "Voyage": "086W",
@@ -112,85 +91,85 @@
       "Line": "CIX2",
       "Voyage": "087E",
       "Port Calling": "INMUN",
-      "ETA Date/Time": "20261126/0030 (四)",
-      "ETD Date/Time": "20261127/2300"
+      "ETA Date/Time": "20261126/0036 (四)",
+      "ETD Date/Time": "20261127/2224"
     },
     {
       "Line": "CIX2",
       "Voyage": "087E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261206/1400 (日)",
-      "ETD Date/Time": "20261207/1600"
+      "ETA Date/Time": "20261207/0130 (一)",
+      "ETD Date/Time": "20261208/1835"
     },
     {
       "Line": "CIX2",
       "Voyage": "088W",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20261215/1200 (二)",
-      "ETD Date/Time": "20261216/2000"
+      "ETA Date/Time": "20261216/1800 (三)",
+      "ETD Date/Time": "20261218/0200"
     },
     {
       "Line": "CIX2",
       "Voyage": "088W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261218/0600 (五)",
-      "ETD Date/Time": "20261219/0600"
+      "ETA Date/Time": "20261219/1200 (六)",
+      "ETD Date/Time": "20261220/1200"
     },
     {
       "Line": "CIX2",
       "Voyage": "088W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261221/2000 (一)",
-      "ETD Date/Time": "20261222/1400"
+      "ETA Date/Time": "20261223/0200 (三)",
+      "ETD Date/Time": "20261223/2000"
     },
     {
       "Line": "CIX2",
       "Voyage": "088W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261227/0900 (日)",
-      "ETD Date/Time": "20261228/1100"
+      "ETA Date/Time": "20261228/1200 (一)",
+      "ETD Date/Time": "20261229/1400"
     },
     {
       "Line": "CIX2",
       "Voyage": "088W",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261229/0300 (二)",
-      "ETD Date/Time": "20261229/2100"
+      "ETA Date/Time": "20261230/0600 (三)",
+      "ETD Date/Time": "20261231/0000"
     },
     {
       "Line": "CIX2",
       "Voyage": "088E",
       "Port Calling": "INNXV",
-      "ETA Date/Time": "20270105/0700 (二)",
-      "ETD Date/Time": "20270106/2100"
+      "ETA Date/Time": "20270106/1100 (三)",
+      "ETD Date/Time": "20270107/1900"
     },
     {
       "Line": "CIX2",
       "Voyage": "088E",
       "Port Calling": "INMUN",
-      "ETA Date/Time": "20270108/0400 (五)",
-      "ETD Date/Time": "20270109/0900"
+      "ETA Date/Time": "20270109/0130 (六)",
+      "ETD Date/Time": "20270110/0630"
     },
     {
       "Line": "CIX2",
       "Voyage": "088E",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20270113/0200 (三)",
-      "ETD Date/Time": "20270114/0000"
+      "ETA Date/Time": "20270113/2100 (三)",
+      "ETD Date/Time": "20270114/1900"
     },
     {
       "Line": "CIX2",
       "Voyage": "088E",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270118/0900 (一)",
-      "ETD Date/Time": "20270119/0300"
+      "ETA Date/Time": "20270119/0400 (二)",
+      "ETD Date/Time": "20270119/2200"
     },
     {
       "Line": "CIX2",
       "Voyage": "088E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270119/2000 (二)",
-      "ETD Date/Time": "20270120/2200"
+      "ETA Date/Time": "20270120/1400 (三)",
+      "ETD Date/Time": "20270121/1600"
     },
     {
       "Line": "CIX2",
@@ -261,6 +240,76 @@
       "Port Calling": "SGSGP",
       "ETA Date/Time": "20270309/1500 (二)",
       "ETD Date/Time": "20270310/1700"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090W",
+      "Port Calling": "CNXGA",
+      "ETA Date/Time": "20270319/2200 (五)",
+      "ETD Date/Time": "20270321/0800"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090W",
+      "Port Calling": "CNQND",
+      "ETA Date/Time": "20270322/1700 (一)",
+      "ETD Date/Time": "20270323/2100"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090W",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270326/0800 (五)",
+      "ETD Date/Time": "20270326/2200"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090W",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20270331/2300 (三)",
+      "ETD Date/Time": "20270402/0100"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090W",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20270402/1800 (五)",
+      "ETD Date/Time": "20270403/2300"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090E",
+      "Port Calling": "INNXV",
+      "ETA Date/Time": "20270412/0400 (一)",
+      "ETD Date/Time": "20270413/1200"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090E",
+      "Port Calling": "INMUN",
+      "ETA Date/Time": "20270414/1800 (三)",
+      "ETD Date/Time": "20270415/2200"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090E",
+      "Port Calling": "LKCMB",
+      "ETA Date/Time": "20270420/0000 (二)",
+      "ETD Date/Time": "20270420/2200"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090E",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20270425/1500 (日)",
+      "ETD Date/Time": "20270426/2000"
+    },
+    {
+      "Line": "CIX2",
+      "Voyage": "090E",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20270427/1500 (二)",
+      "ETD Date/Time": "20270428/1700"
     }
   ]
 }

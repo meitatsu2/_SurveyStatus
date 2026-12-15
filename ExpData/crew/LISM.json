@@ -1,142 +1,132 @@
 {
   "scode": "LISM",
-  "last_updated": "2026-12-15",
-  "total_records": 27,
+  "last_updated": "2026-12-16",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "166.0",
+      "O/B": "185.0",
       "Name": "VERGARA,EDGAR EWICAN"
     },
     {
       "Rank": "1O",
-      "O/B": "250.0",
-      "Name": "RENTORIA,GREGORIO II PARONE"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "SERRANO,BAGASMEL REQUITA"
     },
     {
       "Rank": "2O",
-      "O/B": "166.0",
+      "O/B": "185.0",
       "Name": "PATRICIO,ELMER-AMANDO AGUSTIN"
     },
     {
-      "Rank": "3O",
-      "O/B": "250.0",
-      "Name": "LOZANO,JUSTIN BRYLE QUIAOIT"
+      "Rank": "2O",
+      "O/B": "15.0",
+      "Name": "ASPERO,STRIKER BANES"
     },
     {
       "Rank": "3O",
-      "O/B": "166.0",
+      "O/B": "185.0",
       "Name": "SOLOMON,FRANCIS DE LA CRUZ"
     },
     {
       "Rank": "DC",
-      "O/B": "82.0",
-      "Name": "EVANS,DANIEL RHYS"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "82.0",
+      "O/B": "101.0",
       "Name": "MARIA,CAOLAN EMILE"
     },
     {
       "Rank": "CE",
-      "O/B": "250.0",
-      "Name": "SORIANO,RHEINER DUCUSIN"
+      "O/B": "15.0",
+      "Name": "牛春寶"
     },
     {
       "Rank": "2E",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "NARVAEZ,AIEN GLENN PALENCIA"
     },
     {
       "Rank": "3E",
-      "O/B": "250.0",
-      "Name": "TUMABIENE,BIEJAY UMBAO"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "250.0",
-      "Name": "CRISPINO,JEONARD AGPALO"
+      "O/B": "15.0",
+      "Name": "QUEBEC,CARL-FRANCIS MENDIOLA"
     },
     {
       "Rank": "4E",
-      "O/B": "166.0",
-      "Name": "PATNAAN,HAROLD BUYAWE"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "166.0",
+      "O/B": "185.0",
       "Name": "GUAY,LESTER MAGUIWID"
     },
     {
+      "Rank": "4E",
+      "O/B": "15.0",
+      "Name": "BAUTISTA,JOMELLE CONTE"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "185.0",
+      "Name": "PATNAAN,HAROLD BUYAWE"
+    },
+    {
       "Rank": "EC",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "APOLONIO,JHON REY GUTIERREZ"
     },
     {
       "Rank": "EC",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "BENITEZ,VICTOR ELIAS VIRTUSIO"
     },
     {
       "Rank": "BS",
-      "O/B": "166.0",
+      "O/B": "185.0",
       "Name": "CARAGAYAN,REY-ANTHONY RETINIO"
     },
     {
       "Rank": "AB",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "ARDALES,JOHN RYAN SANCHEZ"
     },
     {
       "Rank": "AB",
-      "O/B": "166.0",
-      "Name": "SANTIAGO,JAMES ERICK ABEJAR"
+      "O/B": "175.0",
+      "Name": "ALARDE,LEONARD ABONG"
     },
     {
       "Rank": "AB",
-      "O/B": "156.0",
-      "Name": "FLORES,RICHARD DUENAS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "PALAMOS,JOENIL RIVERA"
     },
     {
       "Rank": "AB",
-      "O/B": "156.0",
-      "Name": "ALARDE,LEONARD ABONG"
+      "O/B": "175.0",
+      "Name": "FLORES,RICHARD DUENAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "185.0",
+      "Name": "SANTIAGO,JAMES ERICK ABEJAR"
     },
     {
       "Rank": "OS",
-      "O/B": "88.0",
+      "O/B": "107.0",
       "Name": "TORREON,DAVE JOSHUA PANADERO"
     },
     {
       "Rank": "FT",
-      "O/B": "250.0",
-      "Name": "CERUJANO,ERMOND ARNALDO"
+      "O/B": "15.0",
+      "Name": "VILLAMAYOR,CESAR CONDE"
     },
     {
       "Rank": "MM",
-      "O/B": "250.0",
-      "Name": "BRIAN,RIZALDY SOLOMON"
+      "O/B": "5.0",
+      "Name": "LOCSON,PHILLIP ADRIAN CORTEZ"
     },
     {
       "Rank": "MM",
-      "O/B": "250.0",
-      "Name": "CALLOS,JAKE BALMES"
+      "O/B": "5.0",
+      "Name": "MASBANO,MECHEL LAGOS"
     },
     {
       "Rank": "CA",
-      "O/B": "250.0",
-      "Name": "MARCELINO,APRIL JAN CASTRILLO"
+      "O/B": "15.0",
+      "Name": "QUIMSON,FRANKLIN JOHN CAMASO"
     }
   ]
 }

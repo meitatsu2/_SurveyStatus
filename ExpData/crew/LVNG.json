@@ -1,136 +1,131 @@
 {
   "scode": "LVNG",
-  "last_updated": "2026-12-15",
-  "total_records": 26,
+  "last_updated": "2026-12-16",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "25.0",
+      "O/B": "44.0",
       "Name": "吳承蒙"
     },
     {
       "Rank": "1O",
-      "O/B": "64.0",
+      "O/B": "83.0",
       "Name": "李貢順"
     },
     {
       "Rank": "2O",
-      "O/B": "125.0",
+      "O/B": "144.0",
       "Name": "VILLANO,JUAN-GALILEO GARCIA"
     },
     {
       "Rank": "3O",
-      "O/B": "113.0",
+      "O/B": "132.0",
       "Name": "唐澤庭"
     },
     {
       "Rank": "3O",
-      "O/B": "125.0",
+      "O/B": "144.0",
       "Name": "CAPACIO,LUWYN GRANADOS"
     },
     {
-      "Rank": "5O(T5O)",
-      "O/B": "168.0",
-      "Name": "藍紹丞"
-    },
-    {
       "Rank": "DC",
-      "O/B": "64.0",
+      "O/B": "83.0",
       "Name": "許晉嘉"
     },
     {
       "Rank": "CE",
-      "O/B": "155.0",
+      "O/B": "174.0",
       "Name": "丁鐵鋼"
     },
     {
       "Rank": "2E",
-      "O/B": "60.0",
+      "O/B": "79.0",
       "Name": "王　杰"
     },
     {
       "Rank": "3E",
-      "O/B": "64.0",
+      "O/B": "83.0",
       "Name": "劉鴻輝"
     },
     {
       "Rank": "4E",
-      "O/B": "114.0",
+      "O/B": "133.0",
       "Name": "程家安"
     },
     {
-      "Rank": "5E",
-      "O/B": "114.0",
+      "Rank": "4E",
+      "O/B": "133.0",
       "Name": "徐胤航"
     },
     {
       "Rank": "EC",
-      "O/B": "11.0",
-      "Name": "翁智勳"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "11.0",
+      "O/B": "30.0",
       "Name": "孫任彬"
     },
     {
+      "Rank": "EC",
+      "O/B": "30.0",
+      "Name": "翁智勳"
+    },
+    {
       "Rank": "BS",
-      "O/B": "73.0",
+      "O/B": "92.0",
       "Name": "ANOBLING,SANTIAGO JR. MELLIANG"
     },
     {
       "Rank": "AB",
-      "O/B": "64.0",
+      "O/B": "67.0",
+      "Name": "NATIVIDAD,RUSSEL JAMES ZARRAGA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "83.0",
       "Name": "蔡胤杰"
     },
     {
       "Rank": "AB",
-      "O/B": "48.0",
-      "Name": "GACASAN,JOHNNY KAAMINO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "113.0",
+      "O/B": "132.0",
       "Name": "鄧　勇"
     },
     {
       "Rank": "AB",
-      "O/B": "48.0",
-      "Name": "NATIVIDAD,RUSSEL JAMES ZARRAGA"
+      "O/B": "67.0",
+      "Name": "GACASAN,JOHNNY KAAMINO"
     },
     {
       "Rank": "OS",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "季彤昆"
     },
     {
       "Rank": "OS",
-      "O/B": "113.0",
+      "O/B": "132.0",
       "Name": "鄒彧豪"
     },
     {
       "Rank": "FT",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "劉文山"
     },
     {
       "Rank": "MM",
-      "O/B": "125.0",
+      "O/B": "144.0",
       "Name": "JUAREZ,ELVIN JAMES YBANEZ"
     },
     {
       "Rank": "JMM",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "劉國浩"
     },
     {
       "Rank": "JMM",
-      "O/B": "155.0",
+      "O/B": "174.0",
       "Name": "BUSTAMANTE,RAYMOND MANAGO"
     },
     {
       "Rank": "CA",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "李福來"
     }
   ]

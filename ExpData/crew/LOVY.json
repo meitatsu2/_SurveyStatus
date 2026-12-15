@@ -1,116 +1,116 @@
 {
   "scode": "LOVY",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "51.0",
+      "O/B": "70.0",
       "Name": "PADILLO,REVELIETO TORREGOSA"
     },
     {
       "Rank": "1O",
-      "O/B": "79.0",
+      "O/B": "98.0",
       "Name": "REYES,JOHN ANGELO HUESNA"
     },
     {
       "Rank": "2O",
-      "O/B": "115.0",
+      "O/B": "134.0",
       "Name": "BOLTRON,TIRSO-JR BALALILHE"
     },
     {
       "Rank": "3O",
-      "O/B": "72.0",
+      "O/B": "91.0",
       "Name": "DELA CERNA,KRISTOFFER IAN DELOS REYES"
     },
     {
       "Rank": "3O",
-      "O/B": "179.0",
+      "O/B": "198.0",
       "Name": "PONILAS,CALVIN PALACIO"
     },
     {
       "Rank": "CE",
-      "O/B": "179.0",
+      "O/B": "198.0",
       "Name": "ORTILE,JOSEPH BRYAN MACOGAY"
     },
     {
       "Rank": "2E",
-      "O/B": "115.0",
+      "O/B": "134.0",
       "Name": "VILDA,DANIEL-JOSHUA NAZARENO"
     },
     {
       "Rank": "3E",
-      "O/B": "123.0",
+      "O/B": "142.0",
       "Name": "ANANAYO,JAY-AR MADRIAGA"
     },
     {
       "Rank": "4E",
-      "O/B": "179.0",
+      "O/B": "198.0",
       "Name": "LAGAT,BRITTS DAVE SEDANO"
     },
     {
       "Rank": "J4E",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "TAYAUA,NICOLE TUMALAD"
     },
     {
       "Rank": "J4E",
-      "O/B": "123.0",
+      "O/B": "142.0",
       "Name": "FAJARDO,DEVINSON MARCAIDA"
     },
     {
       "Rank": "BS",
-      "O/B": "179.0",
+      "O/B": "198.0",
       "Name": "EWICAN,ANTONIO GABOC"
     },
     {
       "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "VILLALOBOS,DARREN NABABLIT"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "CALICA,LOUISSE BULOS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "SUNDIA,MARVIN GANTIGA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "179.0",
+      "O/B": "198.0",
       "Name": "NABUAB,RICHARD ABERION"
     },
     {
       "Rank": "AB",
-      "O/B": "72.0",
+      "O/B": "91.0",
       "Name": "ADAN,DEMETRIO JR. FERRER"
     },
     {
+      "Rank": "AB",
+      "O/B": "198.0",
+      "Name": "VILLALOBOS,DARREN NABABLIT"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "198.0",
+      "Name": "SUNDIA,MARVIN GANTIGA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "198.0",
+      "Name": "CALICA,LOUISSE BULOS"
+    },
+    {
       "Rank": "OS",
-      "O/B": "72.0",
+      "O/B": "91.0",
       "Name": "TEJADA,VINCE HATAMOSA"
     },
     {
       "Rank": "FT",
-      "O/B": "72.0",
+      "O/B": "91.0",
       "Name": "MABIOG,ALLAN HERNANDEZ"
     },
     {
       "Rank": "MM",
-      "O/B": "72.0",
+      "O/B": "91.0",
       "Name": "MONTEHERMOSO,KENN REI BALBAGUIO"
     },
     {
       "Rank": "JMM",
-      "O/B": "115.0",
+      "O/B": "134.0",
       "Name": "OLOROSO,EMMANUEL CAYAO"
     },
     {
       "Rank": "CA",
-      "O/B": "179.0",
+      "O/B": "198.0",
       "Name": "SORDILLA,ARIEL ORTADO"
     }
   ]

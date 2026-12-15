@@ -1,111 +1,111 @@
 {
   "scode": "LGON",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "31.0",
+      "O/B": "50.0",
       "Name": "陳洛天"
     },
     {
       "Rank": "1O",
-      "O/B": "87.0",
+      "O/B": "106.0",
       "Name": "MAGPANTAY,ANGELICO-BEBOT MORALES"
     },
     {
       "Rank": "2O",
-      "O/B": "194.0",
-      "Name": "RIVERA,CARL JASPER VALDEZ"
+      "O/B": "53.0",
+      "Name": "PUDPUD,EDWIN JR. DANLAG"
     },
     {
       "Rank": "2O",
-      "O/B": "31.0",
-      "Name": "PUDPUD, EDWIN JR. DANLAG"
+      "O/B": "213.0",
+      "Name": "RIVERA,CARL JASPER VALDEZ"
     },
     {
       "Rank": "3O",
-      "O/B": "31.0",
+      "O/B": "50.0",
       "Name": "張月鵬"
     },
     {
       "Rank": "CE",
-      "O/B": "108.0",
+      "O/B": "127.0",
       "Name": "VARGAS,JAN EMMANUEL MERCED"
     },
     {
       "Rank": "2E",
-      "O/B": "127.0",
+      "O/B": "146.0",
       "Name": "SOTTO,ASHLEY CHRISTIAN ANDY II BONIO"
     },
     {
       "Rank": "3E",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "CASTRO, MELCHOR GARCIA"
     },
     {
       "Rank": "4E",
-      "O/B": "194.0",
+      "O/B": "213.0",
       "Name": "PLATA,EDWARD ALLEN MUTUC"
     },
     {
       "Rank": "4E",
-      "O/B": "84.0",
+      "O/B": "103.0",
       "Name": "ABULAR,JOHN MIGUEL MANDAING"
     },
     {
       "Rank": "BS",
-      "O/B": "127.0",
+      "O/B": "146.0",
       "Name": "BARING,GODEFROY SAGARINO"
     },
     {
       "Rank": "AB",
-      "O/B": "24.0",
-      "Name": "RODRIGUEZ, RANDY PATRICIO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "79.0",
-      "Name": "JIMENEZ,MICHAEL RICOHERMOSO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "127.0",
-      "Name": "CABONILAS,KENETH FERNANDEZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "127.0",
+      "O/B": "146.0",
       "Name": "FERMIN,ELPIDIO III HERMOGENO"
     },
     {
       "Rank": "AB",
-      "O/B": "79.0",
+      "O/B": "146.0",
+      "Name": "CABONILAS,KENETH FERNANDEZ"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "98.0",
+      "Name": "JIMENEZ,MICHAEL RICOHERMOSO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "43.0",
+      "Name": "RODRIGUEZ, RANDY PATRICIO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "98.0",
       "Name": "SISPEREZ,JONATHAN DURANTE"
     },
     {
       "Rank": "OS",
-      "O/B": "24.0",
+      "O/B": "43.0",
       "Name": "MENDOZA, KHAN JHASLEY GREGORIO"
     },
     {
       "Rank": "FT",
-      "O/B": "24.0",
+      "O/B": "43.0",
       "Name": "DALMINO, EDWIN LONDRES"
     },
     {
       "Rank": "MM",
-      "O/B": "15.0",
-      "Name": "SUERTE, JOSE SEGOVIA"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "JIMANGA, ABELARDO III SUELLO"
     },
     {
+      "Rank": "MM",
+      "O/B": "34.0",
+      "Name": "SUERTE, JOSE SEGOVIA"
+    },
+    {
       "Rank": "CA",
-      "O/B": "15.0",
+      "O/B": "34.0",
       "Name": "APARECE, TEODULO JR. CARNABLE"
     }
   ]

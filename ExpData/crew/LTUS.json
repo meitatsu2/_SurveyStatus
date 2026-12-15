@@ -1,116 +1,121 @@
 {
   "scode": "LTUS",
-  "last_updated": "2026-12-15",
-  "total_records": 22,
+  "last_updated": "2026-12-16",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "200.0",
-      "Name": "GENECELA,JAY GEE QUINGA"
+      "O/B": "14.0",
+      "Name": "MEDRANO, REYNALDO JR. CASTOR"
     },
     {
       "Rank": "1O",
-      "O/B": "146.0",
+      "O/B": "165.0",
       "Name": "MANONGAS,VINCENT FERDINAND EUPENA"
     },
     {
       "Rank": "2O",
-      "O/B": "138.0",
+      "O/B": "157.0",
       "Name": "LAYNESA,JOHNSON GALAN"
     },
     {
-      "Rank": "2O",
-      "O/B": "200.0",
-      "Name": "MILO,IAN CELOCIA"
+      "Rank": "3O",
+      "O/B": "14.0",
+      "Name": "BARCARLOS, REX VILLANUEVA"
     },
     {
-      "Rank": "3O",
-      "O/B": "200.0",
-      "Name": "RESPONDE,DENRAY OJEDA"
+      "Rank": "J3O",
+      "O/B": "14.0",
+      "Name": "AGLOCO, ELMAR MANGOMA"
     },
     {
       "Rank": "CE",
-      "O/B": "138.0",
+      "O/B": "157.0",
       "Name": "MANCENIDO,BOYETTE-ANGELO VILLENAS"
     },
     {
       "Rank": "2E",
-      "O/B": "200.0",
+      "O/B": "219.0",
       "Name": "CACLINI,KELVIN TAYABAN"
     },
     {
+      "Rank": "2E",
+      "O/B": "15.0",
+      "Name": "MANDING,LAUREN RITCHE AGUINALDO"
+    },
+    {
       "Rank": "3E",
-      "O/B": "138.0",
+      "O/B": "157.0",
       "Name": "TAPITAN,JONATHAN SABADO"
     },
     {
       "Rank": "4E",
-      "O/B": "138.0",
-      "Name": "BONDAD,KARL ANDREI MADRIGAL"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "122.0",
+      "O/B": "141.0",
       "Name": "RONQUILLO,ELLE JAY DENCH TIZON"
     },
     {
+      "Rank": "4E",
+      "O/B": "157.0",
+      "Name": "BONDAD,KARL ANDREI MADRIGAL"
+    },
+    {
       "Rank": "J4E",
-      "O/B": "42.0",
-      "Name": "RANADA, JONH RICO SALEN"
+      "O/B": "62.0",
+      "Name": "RANADA,JONH RICO SALEN"
     },
     {
       "Rank": "BS",
-      "O/B": "42.0",
-      "Name": "ENGRACIA, ROBERTO TAGUN"
+      "O/B": "62.0",
+      "Name": "ENGRACIA,ROBERTO TAGUN"
     },
     {
       "Rank": "AB",
-      "O/B": "200.0",
-      "Name": "ASOY,DE JAYMEN CALER"
+      "O/B": "14.0",
+      "Name": "PREDILLA, JHON MICHAEL EMAN ECO AGANA"
     },
     {
       "Rank": "AB",
-      "O/B": "138.0",
-      "Name": "LARGO,CHRISTIAN DALE OCSO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "42.0",
-      "Name": "GANANCIAL, CHRISTOPHER CABALLERO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "200.0",
-      "Name": "MICULOB,CYRIL PUERTO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "45.0",
+      "O/B": "64.0",
       "Name": "TUYA,NESHER PADIOS"
     },
     {
+      "Rank": "AB",
+      "O/B": "14.0",
+      "Name": "DIMAILIG, MELVIN CASTILLO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "62.0",
+      "Name": "GANANCIAL,CHRISTOPHER CABALLERO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "157.0",
+      "Name": "LARGO,CHRISTIAN DALE OCSO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "45.0",
+      "O/B": "64.0",
       "Name": "MORALES,CEDRICK MARK MELITANTE"
     },
     {
       "Rank": "FT",
-      "O/B": "138.0",
+      "O/B": "157.0",
       "Name": "PARALLEON,RODOLFO ENCANTO"
     },
     {
       "Rank": "MM",
-      "O/B": "200.0",
-      "Name": "MOVIDO,CARLO FERNANDO"
+      "O/B": "14.0",
+      "Name": "PENUELA, MARK NIEL PLASO"
     },
     {
       "Rank": "MM",
-      "O/B": "138.0",
+      "O/B": "157.0",
       "Name": "LIM,MARK ELMER MARTINOTE"
     },
     {
       "Rank": "CA",
-      "O/B": "138.0",
+      "O/B": "157.0",
       "Name": "EMANO,MARK OLIVER GARGANTA"
     }
   ]

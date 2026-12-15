@@ -1,132 +1,162 @@
 {
   "scode": "LSTN",
-  "last_updated": "2026-12-15",
-  "total_records": 25,
+  "last_updated": "2026-12-16",
+  "total_records": 31,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "76.0",
+      "O/B": "95.0",
       "Name": "張志維"
     },
     {
       "Rank": "1O",
-      "O/B": "239.0",
-      "Name": "袁　水"
+      "O/B": "7.0",
+      "Name": "張志偉"
     },
     {
       "Rank": "2O",
-      "O/B": "64.0",
+      "O/B": "83.0",
       "Name": "ROJAS,SALVADOR PAGINADO"
     },
     {
-      "Rank": "3O",
-      "O/B": "245.0",
-      "Name": "REFUGIO,ZEUS KYLE NANGKIL"
+      "Rank": "2O",
+      "O/B": "5.0",
+      "Name": "TATING,TRISTAN JAY EVASCO"
     },
     {
       "Rank": "3O",
-      "O/B": "245.0",
-      "Name": "ANONAT,KENT ANDREW CABISADA"
+      "O/B": "5.0",
+      "Name": "CABINGAN,RAPHAEL BARCELON"
     },
     {
       "Rank": "DC",
-      "O/B": "34.0",
-      "Name": "WILLS, GEOFFREY ALBERT CHUNG"
+      "O/B": "54.0",
+      "Name": "WILLS,GEOFFREY ALBERT CHUNG"
     },
     {
       "Rank": "DC",
-      "O/B": "64.0",
+      "O/B": "83.0",
       "Name": "FERRAZZANI,CLAUDIA"
     },
     {
       "Rank": "CE",
-      "O/B": "74.0",
+      "O/B": "93.0",
       "Name": "黃紹忠"
     },
     {
       "Rank": "2E",
-      "O/B": "233.0",
-      "Name": "汪　燦"
+      "O/B": "7.0",
+      "Name": "魏　飛"
     },
     {
       "Rank": "3E",
-      "O/B": "245.0",
-      "Name": "TABAO,ORLY DELAN"
+      "O/B": "5.0",
+      "Name": "MALIBIRAN,KERCK RUZELLE DE LEON"
     },
     {
       "Rank": "4E",
-      "O/B": "164.0",
-      "Name": "ABEJA,ERWIN VILLAVERDE"
+      "O/B": "10.0",
+      "Name": "PALISOC,KEVIN ONZA"
     },
     {
-      "Rank": "4E",
-      "O/B": "171.0",
-      "Name": "UY,ELMER SABADO"
+      "Rank": "J4E",
+      "O/B": "10.0",
+      "Name": "ALEJO,WILLARD ORABIA"
+    },
+    {
+      "Rank": "J4E",
+      "O/B": "1.0",
+      "Name": "BRAVO,RAMCIS DELMAR BAUTISTA"
     },
     {
       "Rank": "EC",
-      "O/B": "233.0",
-      "Name": "朱煦業"
+      "O/B": "5.0",
+      "Name": "陳江龍"
     },
     {
       "Rank": "EC",
-      "O/B": "74.0",
+      "O/B": "93.0",
       "Name": "焦成東"
     },
     {
       "Rank": "BS",
-      "O/B": "171.0",
+      "O/B": "190.0",
       "Name": "PAGLINAWAN,NOMER VIVERO"
     },
     {
-      "Rank": "AB",
-      "O/B": "74.0",
-      "Name": "張世棟"
+      "Rank": "BS",
+      "O/B": "1.0",
+      "Name": "HUMARANG,GREGORIO SALAZAR"
     },
     {
       "Rank": "AB",
-      "O/B": "74.0",
-      "Name": "劉　鵬"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "164.0",
-      "Name": "SARDAN,ALLAN SOMBRANO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "158.0",
+      "O/B": "177.0",
       "Name": "PEREZ,MARK LESTER AUREADA"
     },
     {
       "Rank": "AB",
-      "O/B": "160.0",
-      "Name": "曾　華"
+      "O/B": "93.0",
+      "Name": "張世棟"
     },
     {
       "Rank": "AB",
-      "O/B": "245.0",
+      "O/B": "93.0",
+      "Name": "劉　鵬"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "ARENAL,ANDY NOEL DRILON"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "183.0",
+      "Name": "SARDAN,ALLAN SOMBRANO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "264.0",
       "Name": "CAROLINO,HAROLD MARK MAGARRO"
     },
     {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "OCAMPO,MARCK GILBERT DECAL"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "179.0",
+      "Name": "曾　華"
+    },
+    {
       "Rank": "FT",
-      "O/B": "128.0",
+      "O/B": "147.0",
       "Name": "LAMAROZA,EDILSON GUMANGAN"
     },
     {
       "Rank": "MM",
-      "O/B": "161.0",
-      "Name": "UBANA,JOEMARIE RICAFRENTE"
+      "O/B": "1.0",
+      "Name": "SECRETO,RENZ ETERNO"
     },
     {
       "Rank": "MM",
-      "O/B": "161.0",
+      "O/B": "1.0",
+      "Name": "DE SAGON,STEPHEN ENTELA"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "180.0",
       "Name": "OLVINADA,KEVIN PALMA"
     },
     {
+      "Rank": "MM",
+      "O/B": "180.0",
+      "Name": "UBANA,JOEMARIE RICAFRENTE"
+    },
+    {
       "Rank": "CA",
-      "O/B": "233.0",
-      "Name": "周春雨"
+      "O/B": "5.0",
+      "Name": "彭廣亮"
     }
   ]
 }

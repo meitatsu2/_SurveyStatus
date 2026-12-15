@@ -1,22 +1,8 @@
 {
   "scode": "LAUL",
-  "last_updated": "2026-12-15",
-  "total_records": 24,
+  "last_updated": "2026-12-16",
+  "total_records": 22,
   "records": [
-    {
-      "Line": "OGWC",
-      "Voyage": "0023-079W",
-      "Port Calling": "USLAX",
-      "ETA Date/Time": "20260909/0536 (三)",
-      "ETD Date/Time": "20260912/1915"
-    },
-    {
-      "Line": "OGWC",
-      "Voyage": "0023-079W",
-      "Port Calling": "USOKL",
-      "ETA Date/Time": "20260914/1606 (一)",
-      "ETD Date/Time": "20260915/1800"
-    },
     {
       "Line": "CPS",
       "Voyage": "1241-080E",
@@ -63,113 +49,113 @@
       "Line": "CPS",
       "Voyage": "1248-081E",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261126/2300 (四)",
-      "ETD Date/Time": "20261127/2000"
+      "ETA Date/Time": "20261127/0230 (五)",
+      "ETD Date/Time": "20261127/2220"
     },
     {
       "Line": "CPS",
       "Voyage": "1248-081E",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20261128/1900 (六)",
-      "ETD Date/Time": "20261129/1300"
+      "ETA Date/Time": "20261130/2018 (一)",
+      "ETD Date/Time": "20261201/1530"
     },
     {
       "Line": "CPS",
       "Voyage": "1248-081E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261201/1600 (二)",
-      "ETD Date/Time": "20261202/1600"
+      "ETA Date/Time": "20261203/1855 (四)",
+      "ETD Date/Time": "20261204/1500"
     },
     {
       "Line": "CPS",
       "Voyage": "1248-081E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261203/0400 (四)",
-      "ETD Date/Time": "20261204/1000"
+      "ETA Date/Time": "20261205/0432 (六)",
+      "ETD Date/Time": "20261206/0800"
     },
     {
       "Line": "CPS",
       "Voyage": "1248-081W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20261217/1700 (四)",
-      "ETD Date/Time": "20261222/1500"
+      "ETA Date/Time": "20261220/1600 (日)",
+      "ETD Date/Time": "20261227/0400"
     },
     {
       "Line": "CPS",
       "Voyage": "1248-081W",
       "Port Calling": "USOKL",
-      "ETA Date/Time": "20261224/0700 (四)",
-      "ETD Date/Time": "20261225/1900"
+      "ETA Date/Time": "20261229/0700 (二)",
+      "ETD Date/Time": "20261230/1900"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082E",
+      "Voyage": "1256-082E",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270119/1400 (二)",
-      "ETD Date/Time": "20270120/2000"
+      "ETA Date/Time": "20270112/1500 (二)",
+      "ETD Date/Time": "20270113/0900"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082E",
+      "Voyage": "1256-082E",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270122/0000 (五)",
-      "ETD Date/Time": "20270123/0600"
+      "ETA Date/Time": "20270115/0000 (五)",
+      "ETD Date/Time": "20270116/0600"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082E",
+      "Voyage": "1256-082E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270124/0800 (日)",
-      "ETD Date/Time": "20270125/1600"
+      "ETA Date/Time": "20270117/0800 (日)",
+      "ETD Date/Time": "20270118/1600"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082E",
+      "Voyage": "1256-082E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270126/0200 (二)",
-      "ETD Date/Time": "20270127/1000"
+      "ETA Date/Time": "20270119/0200 (二)",
+      "ETD Date/Time": "20270120/1000"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082W",
+      "Voyage": "1256-082W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20270210/0400 (三)",
-      "ETD Date/Time": "20270216/0500"
+      "ETA Date/Time": "20270203/0400 (三)",
+      "ETD Date/Time": "20270209/0500"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082W",
+      "Voyage": "1256-082W",
       "Port Calling": "USOKL",
-      "ETA Date/Time": "20270219/0400 (五)",
-      "ETD Date/Time": "20270221/0500"
+      "ETA Date/Time": "20270212/0400 (五)",
+      "ETD Date/Time": "20270214/0500"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082W",
+      "Voyage": "1256-082W",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270309/1400 (二)",
-      "ETD Date/Time": "20270310/2000"
+      "ETA Date/Time": "20270302/1400 (二)",
+      "ETD Date/Time": "20270303/2000"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082W",
+      "Voyage": "1256-082W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270312/0000 (五)",
-      "ETD Date/Time": "20270313/0600"
+      "ETA Date/Time": "20270305/0000 (五)",
+      "ETD Date/Time": "20270306/0600"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082W",
+      "Voyage": "1256-082W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270314/0800 (日)",
-      "ETD Date/Time": "20270315/1600"
+      "ETA Date/Time": "20270307/0800 (日)",
+      "ETD Date/Time": "20270308/1600"
     },
     {
       "Line": "CPS",
-      "Voyage": "1257-082W",
+      "Voyage": "1256-082W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270316/0200 (二)",
-      "ETD Date/Time": "20270317/1000"
+      "ETA Date/Time": "20270309/0200 (二)",
+      "ETD Date/Time": "20270310/1000"
     }
   ]
 }

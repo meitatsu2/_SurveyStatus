@@ -1,136 +1,136 @@
 {
   "scode": "LGCY",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "8.0",
+      "O/B": "27.0",
       "Name": "陳　斌"
     },
     {
       "Rank": "1O",
-      "O/B": "55.0",
+      "O/B": "74.0",
       "Name": "李富豪"
     },
     {
       "Rank": "2O",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "馬紹良"
     },
     {
       "Rank": "3O",
-      "O/B": "160.0",
-      "Name": "董玉林"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "8.0",
+      "O/B": "27.0",
       "Name": "汪　鍵"
     },
     {
+      "Rank": "3O",
+      "O/B": "179.0",
+      "Name": "董玉林"
+    },
+    {
       "Rank": "DC",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "張藝蓬"
     },
     {
       "Rank": "CE",
-      "O/B": "113.0",
+      "O/B": "132.0",
       "Name": "王敏吉"
     },
     {
       "Rank": "2E",
-      "O/B": "64.0",
+      "O/B": "83.0",
       "Name": "張寧寧"
     },
     {
       "Rank": "3E",
-      "O/B": "4.0",
-      "Name": "ISICAN,KERWIN VINCENT ANTONIO"
+      "O/B": "21.0",
+      "Name": "ISICAN, KERWIN VINCENT ANTONIO"
     },
     {
       "Rank": "4E",
-      "O/B": "170.0",
-      "Name": "AQUILLO,KAIZAN DUMNGAL"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "162.0",
+      "O/B": "181.0",
       "Name": "BUDIKEY,MARK HARIS OLDICO"
     },
     {
-      "Rank": "EC",
-      "O/B": "105.0",
-      "Name": "BRIZ,VINCENT WARREN GALLANONGO"
+      "Rank": "4E",
+      "O/B": "189.0",
+      "Name": "AQUILLO,KAIZAN DUMNGAL"
     },
     {
       "Rank": "EC",
-      "O/B": "55.0",
+      "O/B": "74.0",
       "Name": "郭　越"
     },
     {
       "Rank": "EC",
-      "O/B": "55.0",
+      "O/B": "124.0",
+      "Name": "MAGUEN,JANO PE"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "74.0",
       "Name": "袁永博"
     },
     {
       "Rank": "EC",
-      "O/B": "105.0",
-      "Name": "MAGUEN,JANO PE"
+      "O/B": "124.0",
+      "Name": "BRIZ,VINCENT WARREN GALLANONGO"
     },
     {
       "Rank": "BS",
-      "O/B": "13.0",
+      "O/B": "32.0",
       "Name": "孫　濤"
     },
     {
       "Rank": "AB",
-      "O/B": "4.0",
-      "Name": "ANDUYON,JOEL FRANCIS AQUINO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "56.0",
+      "O/B": "75.0",
       "Name": "REJUSO,DENNIS ALMOSARA"
     },
     {
       "Rank": "AB",
-      "O/B": "56.0",
-      "Name": "SULLA,RICHARD DE LOS REYES"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "158.0",
-      "Name": "劉祖清"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "160.0",
+      "O/B": "179.0",
       "Name": "許　超"
     },
     {
       "Rank": "AB",
-      "O/B": "4.0",
-      "Name": "ADOLFO,ROLAND REPOLEDON"
+      "O/B": "21.0",
+      "Name": "ANDUYON, JOEL FRANCIS AQUINO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "177.0",
+      "Name": "劉祖清"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "21.0",
+      "Name": "ADOLFO, ROLAND REPOLEDON"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "75.0",
+      "Name": "SULLA,RICHARD DE LOS REYES"
     },
     {
       "Rank": "FT",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "劉勁松"
     },
     {
       "Rank": "MM",
-      "O/B": "2.0",
+      "O/B": "21.0",
       "Name": "寧衛航"
     },
     {
       "Rank": "JMM",
-      "O/B": "55.0",
+      "O/B": "74.0",
       "Name": "鄧金虎"
     },
     {
       "Rank": "CA",
-      "O/B": "55.0",
+      "O/B": "74.0",
       "Name": "曹國剛"
     }
   ]

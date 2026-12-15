@@ -1,131 +1,131 @@
 {
   "scode": "LERN",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "168.0",
+      "O/B": "187.0",
       "Name": "張志豪"
     },
     {
       "Rank": "1O",
-      "O/B": "102.0",
+      "O/B": "121.0",
       "Name": "張國慶"
     },
     {
       "Rank": "2O",
-      "O/B": "102.0",
+      "O/B": "121.0",
       "Name": "NAGAL,MURIEL AROCHA"
     },
     {
       "Rank": "3O",
-      "O/B": "32.0",
-      "Name": "MASA, ADRIAN CHESTER DELA CRUZ"
+      "O/B": "52.0",
+      "Name": "MASA,ADRIAN CHESTER DELA CRUZ"
     },
     {
       "Rank": "3O",
-      "O/B": "65.0",
-      "Name": "王　齊"
-    },
-    {
-      "Rank": "5O",
-      "O/B": "113.0",
+      "O/B": "132.0",
       "Name": "喬一峰"
     },
     {
+      "Rank": "3O",
+      "O/B": "84.0",
+      "Name": "王　齊"
+    },
+    {
       "Rank": "CE",
-      "O/B": "132.0",
+      "O/B": "151.0",
       "Name": "張少波"
     },
     {
       "Rank": "2E",
-      "O/B": "167.0",
+      "O/B": "186.0",
       "Name": "周生理"
     },
     {
       "Rank": "3E",
-      "O/B": "32.0",
-      "Name": "SALAS, PETER GALINATO"
+      "O/B": "52.0",
+      "Name": "SALAS,PETER GALINATO"
     },
     {
       "Rank": "4E",
-      "O/B": "179.0",
+      "O/B": "198.0",
       "Name": "董振豪"
     },
     {
       "Rank": "EC",
-      "O/B": "164.0",
-      "Name": "白智苑"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "65.0",
-      "Name": "呂　卓"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "102.0",
+      "O/B": "121.0",
       "Name": "ABLUYAN,KURT HARRIS GUIMPAYAN"
     },
     {
       "Rank": "EC",
-      "O/B": "65.0",
+      "O/B": "84.0",
       "Name": "黃平安"
     },
     {
+      "Rank": "EC",
+      "O/B": "183.0",
+      "Name": "白智苑"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "84.0",
+      "Name": "呂　卓"
+    },
+    {
       "Rank": "BS",
-      "O/B": "56.0",
+      "O/B": "75.0",
       "Name": "ARROYO,EREL FLAME"
     },
     {
       "Rank": "AB",
-      "O/B": "56.0",
+      "O/B": "75.0",
       "Name": "董子洋"
     },
     {
       "Rank": "AB",
-      "O/B": "2.0",
-      "Name": "CRISTOBAL, MARLON VINARAO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "13.0",
+      "O/B": "32.0",
       "Name": "向光威"
     },
     {
       "Rank": "AB",
-      "O/B": "156.0",
+      "O/B": "175.0",
       "Name": "BELISARIO,RICHIE BERNAL"
     },
     {
+      "Rank": "AB",
+      "O/B": "21.0",
+      "Name": "CRISTOBAL, MARLON VINARAO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "113.0",
+      "O/B": "132.0",
       "Name": "陳宣燃"
     },
     {
       "Rank": "OS",
-      "O/B": "13.0",
+      "O/B": "32.0",
       "Name": "邱標輝"
     },
     {
       "Rank": "FT",
-      "O/B": "167.0",
+      "O/B": "186.0",
       "Name": "李翠斌"
     },
     {
       "Rank": "MM",
-      "O/B": "178.0",
+      "O/B": "197.0",
       "Name": "MEDIARIO,ALDRIN ALVAREZ"
     },
     {
       "Rank": "MM",
-      "O/B": "167.0",
+      "O/B": "186.0",
       "Name": "陳　陽"
     },
     {
       "Rank": "CA",
-      "O/B": "117.0",
+      "O/B": "136.0",
       "Name": "金巨波"
     }
   ]

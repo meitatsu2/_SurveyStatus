@@ -1,15 +1,8 @@
 {
   "scode": "LUKY",
-  "last_updated": "2026-12-15",
-  "total_records": 28,
+  "last_updated": "2026-12-16",
+  "total_records": 27,
   "records": [
-    {
-      "Line": "OGME",
-      "Voyage": "0012-084E",
-      "Port Calling": "AEKFK",
-      "ETA Date/Time": "20260909/0330 (三)",
-      "ETD Date/Time": "20260912/0218"
-    },
     {
       "Line": "OGME",
       "Voyage": "0012-084E",
@@ -77,8 +70,8 @@
       "Line": "AUG",
       "Voyage": "085W",
       "Port Calling": "PAPAN",
-      "ETA Date/Time": "20261126/2300 (四)",
-      "ETD Date/Time": "20261127/1500"
+      "ETA Date/Time": "20261128/0420 (六)",
+      "ETD Date/Time": "20261128/1627"
     },
     {
       "Line": "AUG",
@@ -92,7 +85,7 @@
       "Voyage": "086E",
       "Port Calling": "VNVUU",
       "ETA Date/Time": "20261230/2300 (三)",
-      "ETD Date/Time": "20261231/1300"
+      "ETD Date/Time": "20261231/2100"
     },
     {
       "Line": "AUG",
@@ -106,14 +99,14 @@
       "Voyage": "086E",
       "Port Calling": "CNNBO",
       "ETA Date/Time": "20270107/0700 (四)",
-      "ETD Date/Time": "20270108/1400"
+      "ETD Date/Time": "20270107/1900"
     },
     {
       "Line": "AUG",
       "Voyage": "086E",
       "Port Calling": "CNSHG",
       "ETA Date/Time": "20270109/1200 (六)",
-      "ETD Date/Time": "20270110/1300"
+      "ETD Date/Time": "20270110/0000"
     },
     {
       "Line": "AUG",
@@ -126,8 +119,8 @@
       "Line": "AUG",
       "Voyage": "086E",
       "Port Calling": "PAPAN",
-      "ETA Date/Time": "20270203/2200 (三)",
-      "ETD Date/Time": "20270204/1400"
+      "ETA Date/Time": "20270202/2200 (二)",
+      "ETD Date/Time": "20270203/1400"
     },
     {
       "Line": "AUG",

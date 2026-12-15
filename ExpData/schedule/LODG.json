@@ -1,22 +1,8 @@
 {
   "scode": "LODG",
-  "last_updated": "2026-12-15",
-  "total_records": 21,
+  "last_updated": "2026-12-16",
+  "total_records": 19,
   "records": [
-    {
-      "Line": "WSA",
-      "Voyage": "0796-076E",
-      "Port Calling": "CNSHG",
-      "ETA Date/Time": "20260828/1700 (五)",
-      "ETD Date/Time": "20260830/0200"
-    },
-    {
-      "Line": "WSA",
-      "Voyage": "0796-076W",
-      "Port Calling": "MXMZO",
-      "ETA Date/Time": "20260914/1738 (一)",
-      "ETD Date/Time": "20260916/2113"
-    },
     {
       "Line": "WSA",
       "Voyage": "0796-076W",
@@ -84,15 +70,15 @@
       "Line": "WSA",
       "Voyage": "0808-077W",
       "Port Calling": "MXMZO",
-      "ETA Date/Time": "20261207/1130 (一)",
-      "ETD Date/Time": "20261211/0530"
+      "ETA Date/Time": "20261207/1107 (一)",
+      "ETD Date/Time": "20261209/2208"
     },
     {
       "Line": "WSA",
       "Voyage": "0808-077W",
       "Port Calling": "PABBA",
-      "ETA Date/Time": "20261215/0900 (二)",
-      "ETD Date/Time": "20261216/1100"
+      "ETA Date/Time": "20261214/2300 (一)",
+      "ETD Date/Time": "20261216/2100"
     },
     {
       "Line": "WSA",

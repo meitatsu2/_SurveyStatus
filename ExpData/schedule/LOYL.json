@@ -1,36 +1,8 @@
 {
   "scode": "LOYL",
-  "last_updated": "2026-12-15",
-  "total_records": 24,
+  "last_updated": "2026-12-16",
+  "total_records": 17,
   "records": [
-    {
-      "Line": "OGME",
-      "Voyage": "0014-077W",
-      "Port Calling": "CNQND",
-      "ETA Date/Time": "20260831/1300 (一)",
-      "ETD Date/Time": "20260901/0155"
-    },
-    {
-      "Line": "OGME",
-      "Voyage": "0014-077W",
-      "Port Calling": "CNSHG",
-      "ETA Date/Time": "20260907/1130 (一)",
-      "ETD Date/Time": "20260908/1000"
-    },
-    {
-      "Line": "OGME",
-      "Voyage": "0014-077W",
-      "Port Calling": "CNNBO",
-      "ETA Date/Time": "20260912/0245 (六)",
-      "ETD Date/Time": "20260912/1800"
-    },
-    {
-      "Line": "OGME",
-      "Voyage": "0014-077W",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260914/1400 (一)",
-      "ETD Date/Time": "20260915/1748"
-    },
     {
       "Line": "OGME",
       "Voyage": "0014-077W",
@@ -105,8 +77,8 @@
       "Line": "AUG",
       "Voyage": "079E",
       "Port Calling": "PAPAN",
-      "ETA Date/Time": "20261213/2200 (日)",
-      "ETD Date/Time": "20261214/1400"
+      "ETA Date/Time": "20261214/0356 (一)",
+      "ETD Date/Time": "20261214/1956"
     },
     {
       "Line": "AUG",
@@ -132,44 +104,23 @@
     {
       "Line": "AUG",
       "Voyage": "079W",
+      "Port Calling": "KRPUS",
+      "ETA Date/Time": "20270112/1100 (二)",
+      "ETD Date/Time": "20270113/0900"
+    },
+    {
+      "Line": "AUG",
+      "Voyage": "079W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270115/0330 (五)",
+      "ETA Date/Time": "20270115/0430 (五)",
       "ETD Date/Time": "20270115/1530"
     },
     {
       "Line": "AUG",
       "Voyage": "079W",
-      "Port Calling": "VNVUU",
-      "ETA Date/Time": "20270119/2030 (二)",
-      "ETD Date/Time": "20270120/1300"
-    },
-    {
-      "Line": "AUG",
-      "Voyage": "079W",
-      "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270123/1300 (六)",
-      "ETD Date/Time": "20270124/1400"
-    },
-    {
-      "Line": "AUG",
-      "Voyage": "079W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270127/0500 (三)",
-      "ETD Date/Time": "20270128/1400"
-    },
-    {
-      "Line": "AUG",
-      "Voyage": "079W",
-      "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270129/1000 (五)",
-      "ETD Date/Time": "20270130/1300"
-    },
-    {
-      "Line": "AUG",
-      "Voyage": "079W",
-      "Port Calling": "KRPUS",
-      "ETA Date/Time": "20270201/0900 (一)",
-      "ETD Date/Time": "20270202/0900"
+      "ETA Date/Time": "20270127/0700 (三)",
+      "ETD Date/Time": "20270127/1400"
     }
   ]
 }
