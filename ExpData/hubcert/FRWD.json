@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER FORWARD",
   "VSL_CODE": "FRWD",
-  "last_updated": "2026-12-14",
-  "total_records": 2,
+  "last_updated": "2026-12-16",
+  "total_records": 6,
   "records": [
     {
       "DUE_DATE": "2027/03/01",
@@ -19,6 +19,38 @@
       "SCHEDULE_DATE": "2026/08/23",
       "PLANNED_PORT": "CNXSM",
       "REMARK": "安排20260823廈門"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "2026/05/02",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "請船端於到期前提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2026/05/02",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "安排上海施作"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF16",
+      "NAME": "P.F.E. FOAM ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "已於20260315 CHSHG完成，已通知船上更新系統"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "已於20260315 CHSHG完成，已通知船上更新系統"
     }
   ]
 }

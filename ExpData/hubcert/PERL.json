@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER PEARL",
   "VSL_CODE": "PERL",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "total_records": 31,
   "records": [
     {
@@ -248,9 +248,9 @@
       "DUE_DATE": "2027/02/28",
       "CODE": "CC03",
       "NAME": "RADIO STATION",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/01/10",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "塢修完成進行申請換證"
     }
   ]
 }

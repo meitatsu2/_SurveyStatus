@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ARM",
   "VSL_CODE": "ARMS",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "total_records": 22,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "LIFEBOAT 5Y LOAD TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/14",
@@ -34,7 +34,7 @@
       "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/03/09",

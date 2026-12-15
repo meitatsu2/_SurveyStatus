@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER MUSE",
+  "VSL_CODE": "MUSE",
+  "last_updated": "2026-12-16",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/04/26",
+      "PLANNED_PORT": "DEHBG",
+      "REMARK": "擬安排歐洲進行換新"
+    }
+  ]
+}

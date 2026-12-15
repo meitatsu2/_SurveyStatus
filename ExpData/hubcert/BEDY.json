@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER BEADY",
   "VSL_CODE": "BEDY",
-  "last_updated": "2026-12-14",
-  "total_records": 6,
+  "last_updated": "2026-12-16",
+  "total_records": 5,
   "records": [
-    {
-      "DUE_DATE": "2026/12/12",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
     {
       "DUE_DATE": "2027/01/18",
       "CODE": "CB18",

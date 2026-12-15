@@ -1,7 +1,7 @@
 {
   "VESSEL": "UNI-PREMIER",
   "VSL_CODE": "PRMR",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "total_records": 6,
   "records": [
     {
@@ -32,17 +32,17 @@
       "DUE_DATE": "2027/02/22",
       "CODE": "CE13",
       "NAME": "LRIT ANNUAL CONFORMANCE TEST (FOR PANAMA FLAG ONLY)",
-      "SCHEDULE_DATE": "2027/01/31",
+      "SCHEDULE_DATE": "2027/01/01",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "通知船端進行申請"
+      "REMARK": "PRMR26S14701 通知船端進行申請"
     },
     {
       "DUE_DATE": "2027/03/01",
       "CODE": "CE05",
       "NAME": "VDR RESERVE BATTERY",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/02/21",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "通知船端進行申請更換檢查"
     },
     {
       "DUE_DATE": "2027/03/11",

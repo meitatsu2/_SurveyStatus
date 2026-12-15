@@ -1,13 +1,13 @@
 {
   "VESSEL": "EVER LAWFUL",
   "VSL_CODE": "LWFL",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "total_records": 17,
   "records": [
     {
-      "DUE_DATE": "2026/12/23",
-      "CODE": "CG01",
-      "NAME": "CALIBRATION CHECK CERTIFICATE FOR BWS",
+      "DUE_DATE": "2026/12/24",
+      "CODE": "CG02",
+      "NAME": "CALIBRATION CHECK CERTIFICATE FOR CD TANK",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"

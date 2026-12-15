@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER GOVERN",
   "VSL_CODE": "GVRN",
-  "last_updated": "2026-12-14",
-  "total_records": 2,
+  "last_updated": "2026-12-16",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/02/27",
@@ -16,6 +16,14 @@
       "DUE_DATE": "2027/03/13",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF19",
+      "NAME": "P.F.E. DP CHARGE",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

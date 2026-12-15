@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER MAGI",
   "VSL_CODE": "MAGI",
-  "last_updated": "2026-12-14",
-  "total_records": 10,
+  "last_updated": "2026-12-16",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2027/01/04",
@@ -80,6 +80,14 @@
       "DUE_DATE": "2027/03/14",
       "CODE": "CB17",
       "NAME": "BWMS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF04",
+      "NAME": "IMMERSION SUIT INSP (<10Y)",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PRUDENT",
   "VSL_CODE": "PRDT",
-  "last_updated": "2026-12-14",
-  "total_records": 4,
+  "last_updated": "2026-12-16",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2027/02/03",
@@ -35,6 +35,30 @@
       "SCHEDULE_DATE": "2025/04/07",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "安排廠商登輪檢驗"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "2025/04/07",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排廠商登輪檢驗"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2025/04/07",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排廠商登輪檢驗"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2025/04/05",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排廠商登輪檢查"
     }
   ]
 }

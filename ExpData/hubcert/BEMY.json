@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BEAMY",
   "VSL_CODE": "BEMY",
-  "last_updated": "2026-12-14",
-  "total_records": 15,
+  "last_updated": "2026-12-16",
+  "total_records": 14,
   "records": [
     {
       "DUE_DATE": "2027/01/30",
@@ -91,14 +91,6 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
-    },
-    {
-      "DUE_DATE": "2027/02/28",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "2027/02/22",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "豁免到期日展延至2/28，待完成修復後立即結案"
     },
     {
       "DUE_DATE": "2027/03/01",

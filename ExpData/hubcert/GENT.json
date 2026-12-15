@@ -1,71 +1,71 @@
 {
   "VESSEL": "EVER GENTLE",
   "VSL_CODE": "GENT",
-  "last_updated": "2026-12-14",
-  "total_records": 10,
+  "last_updated": "2026-12-16",
+  "total_records": 14,
   "records": [
     {
       "DUE_DATE": "2027/01/31",
       "CODE": "CF06",
       "NAME": "FIXED CO2 ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/22",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CE04",
       "NAME": "VDR BEACON BATTERY",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/20",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CE07",
       "NAME": "VDR FLOAT-FREE HRU",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/20",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CE10",
       "NAME": "EPIRB HRU",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/20",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CF10",
       "NAME": "EEBD ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/22",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CF12",
       "NAME": "SCBA ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2026/12/22",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/13",
       "CODE": "CF07",
       "NAME": "FIXED CO2 2Y WEIGHTING",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/22",
+      "PLANNED_PORT": "CNSHG",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/02/14",
       "CODE": "CB18",
       "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/27",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
@@ -80,8 +80,40 @@
       "DUE_DATE": "2027/03/14",
       "CODE": "CF19",
       "NAME": "P.F.E. DP CHARGE",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/22",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CA11",
+      "NAME": "IAFS CERT.",
+      "SCHEDULE_DATE": "2026/12/20",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CB04",
+      "NAME": "D/S",
+      "SCHEDULE_DATE": "2026/12/27",
+      "PLANNED_PORT": "CNYYT",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CB05",
+      "NAME": "B/S",
+      "SCHEDULE_DATE": "2026/12/27",
+      "PLANNED_PORT": "CNYYT",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF04",
+      "NAME": "IMMERSION SUIT INSP (<10Y)",
+      "SCHEDULE_DATE": "2026/12/22",
+      "PLANNED_PORT": "CNSHG",
       "REMARK": ""
     }
   ]

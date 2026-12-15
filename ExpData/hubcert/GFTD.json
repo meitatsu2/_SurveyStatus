@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER GIFTED",
   "VSL_CODE": "GFTD",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "total_records": 28,
   "records": [
     {
@@ -120,80 +120,80 @@
       "DUE_DATE": "2027/03/12",
       "CODE": "CB01",
       "NAME": "CLASS A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2027/03/12",
+      "PLANNED_PORT": "CNNBO",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB02",
       "NAME": "I/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB10",
       "NAME": "L/L A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB11",
       "NAME": "S/C A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB12",
       "NAME": "S/E A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB13",
       "NAME": "S/R A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB14",
       "NAME": "IOPP A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB15",
       "NAME": "IAPP A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB17",
       "NAME": "BWMS A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {
       "DUE_DATE": "2027/03/12",
       "CODE": "CB18",
       "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2026/12/17",
+      "PLANNED_PORT": "CNYYT",
       "REMARK": ""
     },
     {

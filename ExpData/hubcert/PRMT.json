@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PROMOTE",
   "VSL_CODE": "PRMT",
-  "last_updated": "2026-12-14",
-  "total_records": 7,
+  "last_updated": "2026-12-16",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2026/10/31",
@@ -56,6 +56,38 @@
       "DUE_DATE": "2027/03/09",
       "CODE": "CF12",
       "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2025/02/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "2025/02/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF14",
+      "NAME": "P.F.E. CO2 ANNUAL",
+      "SCHEDULE_DATE": "2025/02/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF16",
+      "NAME": "P.F.E. FOAM ANNUAL",
+      "SCHEDULE_DATE": "2025/02/24",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "將於2025/3月初發信通知船端提出申請"
+    },
+    {
+      "DUE_DATE": "2027/03/15",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
       "SCHEDULE_DATE": "2025/02/24",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "將於2025/3月初發信通知船端提出申請"
