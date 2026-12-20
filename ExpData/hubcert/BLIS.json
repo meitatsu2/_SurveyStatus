@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BLISS",
   "VSL_CODE": "BLIS",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 10,
   "records": [
     {
@@ -82,7 +82,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261211 已發信提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261211 已發信提醒船端"
     }
   ]
 }

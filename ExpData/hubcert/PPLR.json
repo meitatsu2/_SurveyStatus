@@ -1,17 +1,9 @@
 {
   "VESSEL": "UNI-POPULAR",
   "VSL_CODE": "PPLR",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 2,
   "records": [
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CE01",
-      "NAME": "GMDSS SHOREBASE",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2027/02/06",
       "CODE": "CC01",
@@ -19,6 +11,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/19",
+      "CODE": "CF07",
+      "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "2025/03/02",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "Arrange inspection at Kaohsiung Port"
     }
   ]
 }

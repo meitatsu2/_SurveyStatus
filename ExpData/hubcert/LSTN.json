@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LASTING",
   "VSL_CODE": "LSTN",
-  "last_updated": "2026-12-16",
-  "total_records": 2,
+  "last_updated": "2026-12-20",
+  "total_records": 1,
   "records": [
     {
       "DUE_DATE": "2026/12/15",
@@ -11,14 +11,6 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Update Record / Rearrange Work// 已完成修工，船端遲遲不發出驗收報告，已通知CLASS進行展延，脫硫塔需要啟動才能進行檢驗，擬於20261216前完成送審。"
-    },
-    {
-      "DUE_DATE": "2026/12/24",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 預計12月初抵達寧波港進行檢驗換證。"
     }
   ]
 }

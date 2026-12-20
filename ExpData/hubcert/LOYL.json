@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LOYAL",
   "VSL_CODE": "LOYL",
-  "last_updated": "2026-12-16",
-  "total_records": 10,
+  "last_updated": "2026-12-20",
+  "total_records": 13,
   "records": [
     {
       "DUE_DATE": "2027/01/08",
@@ -80,6 +80,30 @@
       "DUE_DATE": "2027/03/11",
       "CODE": "CF19",
       "NAME": "P.F.E. DP CHARGE",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/20",
+      "CODE": "CA11",
+      "NAME": "IAFS CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/20",
+      "CODE": "CB04",
+      "NAME": "D/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/20",
+      "CODE": "CB05",
+      "NAME": "B/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

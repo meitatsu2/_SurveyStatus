@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BREED",
   "VSL_CODE": "BRED",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 6,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "VDR RESERVE BATTERY",
       "SCHEDULE_DATE": "2026/12/20",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": ""
+      "REMARK": "Please Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2027/02/27",

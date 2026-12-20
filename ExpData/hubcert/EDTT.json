@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER EDIT",
   "VSL_CODE": "EDTT",
-  "last_updated": "2026-12-16",
-  "total_records": 1,
+  "last_updated": "2026-12-20",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/02/28",
@@ -11,6 +11,22 @@
       "SCHEDULE_DATE": "2027/01/24",
       "PLANNED_PORT": "DEHBG",
       "REMARK": "預計安排年檢之港口及日期"
+    },
+    {
+      "DUE_DATE": "2027/03/17",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/10/15",
+      "PLANNED_PORT": "NLRDM",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/17",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

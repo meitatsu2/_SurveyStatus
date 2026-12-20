@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BRACE",
   "VSL_CODE": "BRAC",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 11,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "CARGO GEAR A/S",
       "SCHEDULE_DATE": "2026/12/19",
       "PLANNED_PORT": "INMUN",
-      "REMARK": "預計安排INMUN檢驗施作。"
+      "REMARK": "Please Update Record / Rearrange Work// 預計安排INMUN檢驗施作。"
     },
     {
       "DUE_DATE": "2027/01/11",

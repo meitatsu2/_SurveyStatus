@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER SHINE",
   "VSL_CODE": "SINE",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 13,
   "records": [
-    {
-      "DUE_DATE": "2026/12/13",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
     {
       "DUE_DATE": "2026/12/31",
       "CODE": "CA19",
@@ -104,6 +96,14 @@
       "DUE_DATE": "2027/03/10",
       "CODE": "CE01",
       "NAME": "GMDSS SHOREBASE",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/18",
+      "CODE": "CF07",
+      "NAME": "FIXED CO2 2Y WEIGHTING",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

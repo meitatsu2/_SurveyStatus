@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BLESS",
   "VSL_CODE": "BLES",
-  "last_updated": "2026-12-16",
-  "total_records": 2,
+  "last_updated": "2026-12-20",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/01/12",
@@ -19,6 +19,14 @@
       "SCHEDULE_DATE": "2027/01/13",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排1/13高雄港施作。"
+    },
+    {
+      "DUE_DATE": "2027/03/19",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/09/21",
+      "PLANNED_PORT": "TWTPE",
+      "REMARK": "9/22PTP港施作"
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER WILL",
+  "VSL_CODE": "WILL",
+  "last_updated": "2026-12-20",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/03/20",
+      "CODE": "CB14",
+      "NAME": "IOPP A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    }
+  ]
+}

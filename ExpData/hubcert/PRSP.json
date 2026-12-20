@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PROSPER",
   "VSL_CODE": "PRSP",
-  "last_updated": "2026-12-16",
-  "total_records": 2,
+  "last_updated": "2026-12-20",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2027/02/13",
@@ -19,6 +19,70 @@
       "SCHEDULE_DATE": "2025/03/02",
       "PLANNED_PORT": "TWTCG",
       "REMARK": "預計於2025 02/15-03/10施作"
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA02",
+      "NAME": "L/L CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA04",
+      "NAME": "S/C CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA05",
+      "NAME": "S/E CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA06",
+      "NAME": "S/R CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA07",
+      "NAME": "DG CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA09",
+      "NAME": "ISPP CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA10",
+      "NAME": "IAPP CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CA12",
+      "NAME": "BWMS CERT",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

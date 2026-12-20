@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LAWFUL",
   "VSL_CODE": "LWFL",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 17,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "CARGO GEAR A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20231127-KSG 安排船檢登輪"
+      "REMARK": "Please Schedule / Arrange Work// 20231127-KSG 安排船檢登輪"
     },
     {
       "DUE_DATE": "2027/02/19",

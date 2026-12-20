@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-ADROIT",
   "VSL_CODE": "ADRT",
-  "last_updated": "2026-12-16",
-  "total_records": 8,
+  "last_updated": "2026-12-20",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2027/01/01",
@@ -24,14 +24,6 @@
       "DUE_DATE": "2027/02/23",
       "CODE": "CF06",
       "NAME": "FIXED CO2 ANNUAL",
-      "SCHEDULE_DATE": "2026/03/09",
-      "PLANNED_PORT": "CNXSM",
-      "REMARK": "預計於塢修時完成檢驗"
-    },
-    {
-      "DUE_DATE": "2027/02/23",
-      "CODE": "CF10",
-      "NAME": "EEBD ANNUAL",
       "SCHEDULE_DATE": "2026/03/09",
       "PLANNED_PORT": "CNXSM",
       "REMARK": "預計於塢修時完成檢驗"

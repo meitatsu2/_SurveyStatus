@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BURLY",
   "VSL_CODE": "BRLY",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 4,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/03/01",

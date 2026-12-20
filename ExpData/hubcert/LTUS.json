@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LOTUS",
   "VSL_CODE": "LTUS",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 20,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "FIXED CO2 10Y HYD. TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2026/12/28",

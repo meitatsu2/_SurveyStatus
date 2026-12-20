@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ARM",
   "VSL_CODE": "ARMS",
-  "last_updated": "2026-12-16",
-  "total_records": 22,
+  "last_updated": "2026-12-20",
+  "total_records": 20,
   "records": [
     {
       "DUE_DATE": "2027/01/20",
@@ -16,22 +16,6 @@
       "DUE_DATE": "2027/01/21",
       "CODE": "CC03",
       "NAME": "RADIO STATION",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/02/14",
-      "CODE": "CF22",
-      "NAME": "LIFEBOAT 5Y LOAD TEST",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/02/14",
-      "CODE": "CF24",
-      "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER APEX",
   "VSL_CODE": "APXE",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 11,
   "records": [
     {
@@ -82,7 +82,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/08/10",
       "PLANNED_PORT": "LKCMB",
-      "REMARK": "安排20260810 LKCMB"
+      "REMARK": "Please Update Record / Arrange Work// 安排20260810 LKCMB"
     },
     {
       "DUE_DATE": "2027/03/01",

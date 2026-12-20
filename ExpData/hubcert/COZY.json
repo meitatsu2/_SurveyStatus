@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER COZY",
   "VSL_CODE": "COZY",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 1,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "AIS ANNUAL",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

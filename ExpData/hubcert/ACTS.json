@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ACT",
   "VSL_CODE": "ACTS",
-  "last_updated": "2026-12-16",
-  "total_records": 3,
+  "last_updated": "2026-12-20",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/01/04",
@@ -27,6 +27,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/17",
+      "CODE": "CA12",
+      "NAME": "BWMS CERT",
+      "SCHEDULE_DATE": "2026/09/02",
+      "PLANNED_PORT": "CNQND",
+      "REMARK": "20260820青島北海船廠塢修換證"
     }
   ]
 }

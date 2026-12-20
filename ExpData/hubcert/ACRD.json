@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-ACCORD",
   "VSL_CODE": "ACRD",
-  "last_updated": "2026-12-16",
-  "total_records": 6,
+  "last_updated": "2026-12-20",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2027/01/14",
@@ -51,6 +51,14 @@
       "SCHEDULE_DATE": "2025/01/26",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排"
+    },
+    {
+      "DUE_DATE": "2027/03/19",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

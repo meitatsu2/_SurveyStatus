@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ARIA",
   "VSL_CODE": "ARIA",
-  "last_updated": "2026-12-16",
-  "total_records": 1,
+  "last_updated": "2026-12-20",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/03/09",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/19",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "安排2/28 TWKSG交換"
     }
   ]
 }

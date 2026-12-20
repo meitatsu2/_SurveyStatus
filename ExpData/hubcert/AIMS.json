@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER AIM",
   "VSL_CODE": "AIMS",
-  "last_updated": "2026-12-16",
-  "total_records": 3,
+  "last_updated": "2026-12-20",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2026/12/29",
@@ -27,6 +27,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "2026/03/18",
+      "PLANNED_PORT": "NLRDM",
+      "REMARK": "3/18 NLRDM交換"
     }
   ]
 }

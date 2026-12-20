@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BLINK",
   "VSL_CODE": "BLNK",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 2,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "CLASS A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20260922 TWKSG 已完成檢驗"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 20260922 TWKSG 已完成檢驗"
     },
     {
       "DUE_DATE": "2027/01/28",

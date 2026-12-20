@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER STEADY",
   "VSL_CODE": "STDY",
-  "last_updated": "2026-12-16",
-  "total_records": 3,
+  "last_updated": "2026-12-20",
+  "total_records": 2,
   "records": [
-    {
-      "DUE_DATE": "2027/01/05",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/12/10",
-      "PLANNED_PORT": "CNYYT",
-      "REMARK": "Please Update Record / Rearrange Work// 已提醒船端到期前30日提出申請"
-    },
     {
       "DUE_DATE": "2027/02/06",
       "CODE": "CA19",

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BRAVE",
   "VSL_CODE": "BRAV",
-  "last_updated": "2026-12-16",
-  "total_records": 2,
+  "last_updated": "2026-12-20",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/02/15",
@@ -19,6 +19,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "請船上挑選適當碼頭申請"
+    },
+    {
+      "DUE_DATE": "2027/03/17",
+      "CODE": "CF02",
+      "NAME": "LIFERAFT HRU",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

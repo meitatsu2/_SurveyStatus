@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER BASIS",
   "VSL_CODE": "BASS",
-  "last_updated": "2026-12-16",
-  "total_records": 2,
+  "last_updated": "2026-12-20",
+  "total_records": 1,
   "records": [
-    {
-      "DUE_DATE": "2026/12/21",
-      "CODE": "CB18",
-      "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "2026/12/16",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排12/16高雄港施作。"
-    },
     {
       "DUE_DATE": "2027/01/02",
       "CODE": "CF08",

@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER LOVELY",
   "VSL_CODE": "LOVY",
-  "last_updated": "2026-12-16",
-  "total_records": 5,
+  "last_updated": "2026-12-20",
+  "total_records": 4,
   "records": [
-    {
-      "DUE_DATE": "2026/12/08",
-      "CODE": "CG01",
-      "NAME": "CALIBRATION CHECK CERTIFICATE FOR BWS",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work// 已採購備品"
-    },
     {
       "DUE_DATE": "2027/01/03",
       "CODE": "CD01",

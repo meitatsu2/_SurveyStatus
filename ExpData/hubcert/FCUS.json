@@ -1,0 +1,16 @@
+{
+  "VESSEL": "EVER FOCUS",
+  "VSL_CODE": "FCUS",
+  "last_updated": "2026-12-20",
+  "total_records": 1,
+  "records": [
+    {
+      "DUE_DATE": "2027/03/16",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2026/10/13",
+      "PLANNED_PORT": "CNNBO",
+      "REMARK": "20261013.0"
+    }
+  ]
+}
