@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER EXCEL",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 254,
   "records": [
     {
@@ -1056,84 +1056,6 @@
     {
       "DUE_DATE": "2027/06/06",
       "CLASS": "AB",
-      "DESCRIPTION": "Cert - Statement of Compliance for Inventory of Hazardous Materials Certificate (EU)ECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Inventory of Hazardous Materials Certificate-7492307-587ECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Oil Pollution Prevention Certificate (Annex I)-7207192-082ECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Document of Compliance for Ships Carrying Dangerous GoodsECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Air Pollution Prevention CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Cargo Ship Safety Equipment CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Cargo Ship Safety Radio CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Ballast Water Management CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Inventory of Hazardous Materials CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Class CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Load Line Certificate-75801.0000 MT-1ECCActive",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Sewage Pollution Prevention Certificate (Annex IV)ECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Cargo Ship Safety Construction CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/06/06",
-      "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Automation Survey 5Remote",
       "CODE": ""
     },
@@ -1513,6 +1435,84 @@
       "DUE_DATE": "2027/06/06",
       "CLASS": "AB",
       "DESCRIPTION": "CMS - Ballast Water Management System // MACHINERY > Ballast Water Management System",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Statement of Compliance for Inventory of Hazardous Materials Certificate (EU)ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Inventory of Hazardous Materials Certificate-7492307-587ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Oil Pollution Prevention Certificate (Annex I)-7207192-082ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Document of Compliance for Ships Carrying Dangerous GoodsECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Air Pollution Prevention CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Equipment CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Radio CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Ballast Water Management CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Inventory of Hazardous Materials CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Class CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Load Line Certificate-75801.0000 MT-1ECCActive",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Sewage Pollution Prevention Certificate (Annex IV)ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/06",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Cargo Ship Safety Construction CertificateECC",
       "CODE": ""
     },
     {

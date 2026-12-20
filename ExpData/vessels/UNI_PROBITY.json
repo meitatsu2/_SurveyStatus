@@ -1,14 +1,8 @@
 {
   "vessel_name": "UNI-PROBITY",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 18,
   "records": [
-    {
-      "DUE_DATE": "2027/01/11",
-      "CLASS": "NK",
-      "DESCRIPTION": "NK - The deformed bulwark (stb. side) from Fr.202 to Fr.203 on the F'CLE deck to be permanently repaired by the due date below.",
-      "CODE": "CA19"
-    },
     {
       "DUE_DATE": "2027/01/11",
       "CLASS": "CR",
@@ -32,6 +26,12 @@
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Ship Security Certificate Renewal Verification",
       "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/01/11",
+      "CLASS": "NK",
+      "DESCRIPTION": "NK - The deformed bulwark (stb. side) from Fr.202 to Fr.203 on the F'CLE deck to be permanently repaired by the due date below.",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2027/01/14",

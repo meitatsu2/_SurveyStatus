@@ -1,12 +1,18 @@
 {
   "vessel_name": "EVER EMIT",
-  "last_updated": "2026-12-16",
-  "total_records": 9,
+  "last_updated": "2026-12-20",
+  "total_records": 10,
   "records": [
     {
       "DUE_DATE": "2027/01/25",
       "CLASS": "AB",
       "DESCRIPTION": "Cert - International Ballast Water Management CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 1Remote",
       "CODE": ""
     },
     {

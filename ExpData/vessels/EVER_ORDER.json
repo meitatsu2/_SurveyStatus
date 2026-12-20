@@ -1,44 +1,8 @@
 {
   "vessel_name": "EVER ORDER",
-  "last_updated": "2026-12-16",
-  "total_records": 12,
+  "last_updated": "2026-12-20",
+  "total_records": 7,
   "records": [
-    {
-      "DUE_DATE": "2027/02/12",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Safety Management CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/12",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Ship Security Certificate (ISSC)ECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/12",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - Maritime Labour CertificateECC",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/12",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - ISM Renewal Audit 1RemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/12",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - ISPS Renewal Verification 1 - Part A & BRemoteIn Progress",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/12",
-      "CLASS": "AB",
-      "DESCRIPTION": "Surv - MLC Renewal Inspection 1RemoteIn Progress",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2029/06/27",
       "CLASS": "NK",
@@ -72,7 +36,13 @@
     {
       "DUE_DATE": "2099/12/31",
       "CLASS": "AB",
-      "DESCRIPTION": "ABS Non-Conformity : Requirements:\nSEMS, MN-11, 1,1 Valid documents can be located and are available at points of use.\nEvidence:\nBelow records were missing during record sampling:\n1. C/Cook familiarization training \"Basic safety training record\". \n2. Fuel sampled inventory log for bunkering was last updated until 13-Oct-2023. \n3. Hot work permit dated 12-Jul-2024 was reviewed and found that the risk assessment G05 was not reviewed.\nNatural:\nThe above records should be available and retained as required by the SEMS and to be presented as the proof that the operation, or procedure has been carried out.",
+      "DESCRIPTION": "ABS Non-Conformity : Requirement\nISM code 11.2 ; The Company should ensure that:\n11.2.1 valid documents are available at all relevant locations;\n11.2.2 changes to documents are reviewed and approved by authorized personnel; and\n11.2.3 obsolete documents are promptly removed.\nEvidence \n1. Checklist for oil transfer operation (EP-03-04-03 from 27 Nov 2026 to 22 Dec 2025 bunkering operations were prepared using Revision 0, dated 21 Jan 2025. The current version of the checklist EP-03-04-03 (Checklist for oil transfer operation) is revision 0 dated 08 Dec 2025. \nNature\nThe latest version checklist for oil transfer operation (EP-03-04-03) were not duly implemented and used onboard for the period mentioned above.",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Non-Conformity : Requirement\nISM Code - Element 7\nThe Company should establish procedures, plans and instructions, including checklists as appropriate, for key shipboard operations concerning the safety of the personnel, ship and protection of the environment. The various tasks should be defined and assigned to qualified personnel.\nEvidence\n1.On departure from Jakarta, Indonesia, on 14 December 2026, lashing forces exceeding 151% were noted at Bays 25, 26 and 27, Row 00.\n2. On departure from Semarang, Indonesia, on 12 December 2026, lashing force exceeded ranging from 113% to 196% were noted at ;\n-Bay 25 Row 00, Bay 26 Row 00, Bay 27 Row 00,  Bay 14 Row 08, Bay 14 Row 06, Bay 14 Row 03, Bay 14 Row 05, Bay 14 Row 07.\nImmediate corrective actions : Based on the pre-departure EDI, no other critical alarms were noted for the Singapore departure condition.\nNature\nThe lashing forces exceeding 100% were not communicated to the local/company planner for resolution before sailing.",
       "CODE": "CA19"
     }
   ]

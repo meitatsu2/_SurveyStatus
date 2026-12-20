@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LOADING",
-  "last_updated": "2026-12-16",
-  "total_records": 5,
+  "last_updated": "2026-12-20",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2027/03/06",
@@ -20,6 +20,18 @@
       "CLASS": "LR",
       "DESCRIPTION": "Surv - BTMS - BOTTOM SURVEY",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - Stbd side fwd end bulkward plating",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2027/03/14",
+      "CLASS": "LR",
+      "DESCRIPTION": "LR - Stbd side aft end bulkward shell plating",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2029/03/09",

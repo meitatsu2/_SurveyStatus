@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LEGEND",
-  "last_updated": "2026-12-16",
-  "total_records": 20,
+  "last_updated": "2026-12-20",
+  "total_records": 41,
   "records": [
     {
       "DUE_DATE": "2027/02/17",
@@ -85,6 +85,132 @@
       "DUE_DATE": "2027/05/25",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Survey - Elevator 4Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Diesel Oil Transfer Pump // MACHINERY > Fuel Oil Storage and Transfer System > Diesel Oil Transfer Pump",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Electro/Hydraulic Pump No.01 // MACHINERY > Main Engine Electro/Hydraulic Control System > Electro/Hydraulic Pump No.01",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Electro/Hydraulic Pump No.02 // MACHINERY > Main Engine Electro/Hydraulic Control System > Electro/Hydraulic Pump No.02",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Cooling Booster Pump No.01 // MACHINERY > Fresh Water Cooling System > Fresh Water Cooling Booster Pump No.01",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Cooling Booster Pump No.02 // MACHINERY > Fresh Water Cooling System > Fresh Water Cooling Booster Pump No.02",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Cooling Pump No.01, Low Temperature // MACHINERY > Fresh Water Cooling System > Fresh Water Cooling Pump No.01, Low Temperature",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Cooling Pump No.02, Low Temperature // MACHINERY > Fresh Water Cooling System > Fresh Water Cooling Pump No.02, Low Temperature",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fresh Water Cooling Pump No.03, Low Temperature // MACHINERY > Fresh Water Cooling System > Fresh Water Cooling Pump No.03, Low Temperature",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Injection Pump No.02 // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.02 > Fuel Injection ...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Fuel Injection Pump No.05 // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.05 > Fuel Injection ...",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Jacket Fresh Water Pump No.01, ME // MACHINERY > Fresh Water Cooling System > Jacket Fresh Water Pump No.01, ME",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Jacket Fresh Water Pump No.02, ME // MACHINERY > Fresh Water Cooling System > Jacket Fresh Water Pump No.02, ME",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Jacket Preheating Pump No.01, GE // MACHINERY > Fresh Water Cooling System > Jacket Preheating Pump No.01, GE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Jacket Preheating Pump No.02, GE // MACHINERY > Fresh Water Cooling System > Jacket Preheating Pump No.02, GE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Jacket Preheating Pump No.03, GE // MACHINERY > Fresh Water Cooling System > Jacket Preheating Pump No.03, GE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Jacket Preheating Pump No.04, GE // MACHINERY > Fresh Water Cooling System > Jacket Preheating Pump No.04, GE",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Lubricating Oil Purifier Feed Pump No.02, ME // MACHINERY > Lubricating Oil Transfer and Purifier System > Lubricating Oil Purifier Feed Pump No....",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Main Air Compressor No.01 // MACHINERY > Starting Air System > Main Air Compressor No.01",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Main Air Compressor No.02 // MACHINERY > Starting Air System > Main Air Compressor No.02",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Main Air Compressor No.03 // MACHINERY > Starting Air System > Main Air Compressor No.03",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/15",
+      "CLASS": "AB",
+      "DESCRIPTION": "CMS - Starting Air Valve No.06 // MACHINERY > Main Propulsion System > Main Diesel Engine > Cylinder Unit No.06 > Starting Air Va...",
       "CODE": ""
     },
     {
