@@ -1,146 +1,136 @@
 {
   "scode": "MRCO",
-  "last_updated": "2026-12-16",
-  "total_records": 28,
+  "last_updated": "2026-12-20",
+  "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "2.0",
+      "O/B": "25.0",
       "Name": "倪　躍"
     },
     {
       "Rank": "1O",
-      "O/B": "115.0",
+      "O/B": "138.0",
       "Name": "宋一辰"
     },
     {
       "Rank": "2O",
-      "O/B": "22.0",
+      "O/B": "45.0",
       "Name": "宋　浩"
     },
     {
       "Rank": "3O",
-      "O/B": "103.0",
+      "O/B": "126.0",
       "Name": "BARRIENTOS,JOEMARIE ASTIBE"
     },
     {
       "Rank": "3O",
-      "O/B": "92.0",
+      "O/B": "115.0",
       "Name": "王錦榮"
     },
     {
       "Rank": "DC",
-      "O/B": "92.0",
-      "Name": "羅再杰"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "92.0",
+      "O/B": "115.0",
       "Name": "殷　帥"
     },
     {
+      "Rank": "DC",
+      "O/B": "115.0",
+      "Name": "羅再杰"
+    },
+    {
       "Rank": "CE",
-      "O/B": "9.0",
+      "O/B": "32.0",
       "Name": "羅　坤"
     },
     {
       "Rank": "2E",
-      "O/B": "2.0",
+      "O/B": "25.0",
       "Name": "賈小鋒"
     },
     {
-      "Rank": "2E",
-      "O/B": "195.0",
-      "Name": "郭盈志"
-    },
-    {
       "Rank": "3E",
-      "O/B": "115.0",
+      "O/B": "138.0",
       "Name": "林煒倫"
     },
     {
       "Rank": "4E",
-      "O/B": "103.0",
-      "Name": "孔垂榮"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "115.0",
+      "O/B": "138.0",
       "Name": "黃士銘"
     },
     {
+      "Rank": "4E",
+      "O/B": "126.0",
+      "Name": "孔垂榮"
+    },
+    {
       "Rank": "EC",
-      "O/B": "115.0",
+      "O/B": "138.0",
       "Name": "BALLON,ANDREY FRANCE FACAL"
     },
     {
       "Rank": "BS",
-      "O/B": "103.0",
+      "O/B": "126.0",
       "Name": "VILLAROSA,ALLAN VILLAVERDE"
     },
     {
       "Rank": "AB",
-      "O/B": "103.0",
-      "Name": "MIJARES,MARK JOHN AGUIRRE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "2.0",
-      "Name": "張坤露"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "195.0",
-      "Name": "MENDOZA,KENNETH JOSEPH MAGHANOY"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "7.0",
-      "Name": "LIM,JOHN PAUL MIRAS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "2.0",
-      "Name": "才　進"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "7.0",
+      "O/B": "30.0",
       "Name": "BETACURA,MERVIN MALIG-ON"
     },
     {
       "Rank": "AB",
-      "O/B": "2.0",
+      "O/B": "126.0",
+      "Name": "MIJARES,MARK JOHN AGUIRRE"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "25.0",
       "Name": "周旭良"
     },
     {
+      "Rank": "AB",
+      "O/B": "25.0",
+      "Name": "張坤露"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "30.0",
+      "Name": "LIM,JOHN PAUL MIRAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "25.0",
+      "Name": "才　進"
+    },
+    {
       "Rank": "OS",
-      "O/B": "7.0",
+      "O/B": "30.0",
       "Name": "BURI,JHONARD DIAZ"
     },
     {
       "Rank": "FT",
-      "O/B": "103.0",
+      "O/B": "126.0",
       "Name": "何小平"
     },
     {
       "Rank": "MM",
-      "O/B": "101.0",
-      "Name": "鄭子耆"
+      "O/B": "124.0",
+      "Name": "楊文凱"
     },
     {
       "Rank": "MM",
-      "O/B": "101.0",
+      "O/B": "124.0",
       "Name": "趙玉臣"
     },
     {
       "Rank": "MM",
-      "O/B": "101.0",
-      "Name": "楊文凱"
+      "O/B": "124.0",
+      "Name": "鄭子耆"
     },
     {
       "Rank": "CA",
-      "O/B": "101.0",
+      "O/B": "124.0",
       "Name": "牛宏宇"
     }
   ]

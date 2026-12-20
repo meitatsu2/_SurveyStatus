@@ -1,121 +1,126 @@
 {
   "scode": "MAGI",
-  "last_updated": "2026-12-16",
-  "total_records": 23,
+  "last_updated": "2026-12-20",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "137.0",
+      "O/B": "160.0",
       "Name": "馬忠豪"
     },
     {
       "Rank": "1O",
-      "O/B": "143.0",
+      "O/B": "166.0",
       "Name": "葉永生"
     },
     {
       "Rank": "2O",
-      "O/B": "139.0",
+      "O/B": "162.0",
       "Name": "DOCTOLERO,ROLAND PAUL LARON"
     },
     {
       "Rank": "2O",
-      "O/B": "134.0",
+      "O/B": "157.0",
       "Name": "俞致遠"
     },
     {
       "Rank": "3O",
-      "O/B": "49.0",
+      "O/B": "72.0",
       "Name": "趙旭陽"
     },
     {
       "Rank": "DC",
-      "O/B": "32.0",
+      "O/B": "55.0",
       "Name": "夏寧澤"
     },
     {
       "Rank": "CE",
-      "O/B": "232.0",
+      "O/B": "255.0",
       "Name": "CONDE,JOSE ARVIN INAL"
     },
     {
       "Rank": "2E",
-      "O/B": "232.0",
-      "Name": "NAVARRO,JAYCEL JUN DELOS SANTOS"
+      "O/B": "20.0",
+      "Name": "JARDIN, JOEMAR SALAYO"
     },
     {
       "Rank": "3E",
-      "O/B": "139.0",
-      "Name": "RAMIREZ,ELISEO OLIVER SANTOS"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "149.0",
+      "O/B": "172.0",
       "Name": "MASILUNGAN,FRANCIS VOIE QUITORIANO"
     },
     {
+      "Rank": "3E",
+      "O/B": "162.0",
+      "Name": "RAMIREZ,ELISEO OLIVER SANTOS"
+    },
+    {
       "Rank": "4E",
-      "O/B": "139.0",
+      "O/B": "162.0",
       "Name": "PABULAYAN,CZAR ARIEL III MACALINTAL"
     },
     {
       "Rank": "BS",
-      "O/B": "35.0",
+      "O/B": "58.0",
       "Name": "DOFELIS,RUDY JR. ANINACION"
     },
     {
       "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "劉海平"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "134.0",
-      "Name": "黃祖明"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
+      "O/B": "62.0",
       "Name": "馮志軍"
     },
     {
       "Rank": "AB",
-      "O/B": "139.0",
-      "Name": "ABAD,DANIEL JASON COSTAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
+      "O/B": "62.0",
       "Name": "趙紹斌"
     },
     {
+      "Rank": "AB",
+      "O/B": "157.0",
+      "Name": "黃祖明"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "62.0",
+      "Name": "劉海平"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "162.0",
+      "Name": "ABAD,DANIEL JASON COSTAN"
+    },
+    {
       "Rank": "OS",
-      "O/B": "139.0",
+      "O/B": "162.0",
       "Name": "GALOS,RAMONITO JR. CORDOVA"
     },
     {
       "Rank": "OS",
-      "O/B": "35.0",
+      "O/B": "58.0",
       "Name": "ABAPO,MAR KEVIN PIEZAS"
     },
     {
-      "Rank": "MM",
-      "O/B": "134.0",
-      "Name": "VILLANUEVA,FERDINAND SERNA"
+      "Rank": "FT",
+      "O/B": "20.0",
+      "Name": "MANZO, NORIEL GUIWAN"
     },
     {
       "Rank": "MM",
-      "O/B": "134.0",
+      "O/B": "157.0",
       "Name": "VALENCIA,ROMEL NASATAYA"
     },
     {
       "Rank": "MM",
-      "O/B": "139.0",
+      "O/B": "157.0",
+      "Name": "VILLANUEVA,FERDINAND SERNA"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "162.0",
       "Name": "FOY-AWEN,JULIUS KAWILAN"
     },
     {
       "Rank": "CA",
-      "O/B": "137.0",
+      "O/B": "160.0",
       "Name": "謝嘉晟"
     }
   ]

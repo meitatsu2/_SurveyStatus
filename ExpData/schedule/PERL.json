@@ -1,15 +1,8 @@
 {
   "scode": "PERL",
-  "last_updated": "2026-12-16",
-  "total_records": 48,
+  "last_updated": "2026-12-20",
+  "total_records": 53,
   "records": [
-    {
-      "Line": "CPH",
-      "Voyage": "0436-493S",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260908/1045 (二)",
-      "ETD Date/Time": "20260909/0955"
-    },
     {
       "Line": "CPH",
       "Voyage": "0436-493N",
@@ -119,7 +112,7 @@
       "Line": "CPH",
       "Voyage": "0444-497N",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20261205/1800 (六)",
+      "ETA Date/Time": "20261205/2242 (六)",
       "ETD Date/Time": "20261206/0630"
     },
     {
@@ -135,13 +128,6 @@
       "Port Calling": "TWKSG",
       "ETA Date/Time": "20270110/1300 (日)",
       "ETD Date/Time": "20270111/0900"
-    },
-    {
-      "Line": "CPH",
-      "Voyage": "0454-502N",
-      "Port Calling": "PHMJJ",
-      "ETA Date/Time": "20270113/0100 (三)",
-      "ETD Date/Time": "20270114/0300"
     },
     {
       "Line": "CPH",
@@ -174,13 +160,6 @@
     {
       "Line": "CPH",
       "Voyage": "0456-503N",
-      "Port Calling": "PHMJJ",
-      "ETA Date/Time": "20270127/0100 (三)",
-      "ETD Date/Time": "20270128/0300"
-    },
-    {
-      "Line": "CPH",
-      "Voyage": "0456-503N",
       "Port Calling": "PHBTG",
       "ETA Date/Time": "20270128/1430 (四)",
       "ETD Date/Time": "20270129/0730"
@@ -205,13 +184,6 @@
       "Port Calling": "TWKSG",
       "ETA Date/Time": "20270207/1300 (日)",
       "ETD Date/Time": "20270208/0900"
-    },
-    {
-      "Line": "CPH",
-      "Voyage": "0458-504N",
-      "Port Calling": "PHMJJ",
-      "ETA Date/Time": "20270210/0100 (三)",
-      "ETD Date/Time": "20270211/0300"
     },
     {
       "Line": "CPH",
@@ -244,13 +216,6 @@
     {
       "Line": "CPH",
       "Voyage": "0460-505N",
-      "Port Calling": "PHMJJ",
-      "ETA Date/Time": "20270224/0100 (三)",
-      "ETD Date/Time": "20270225/0300"
-    },
-    {
-      "Line": "CPH",
-      "Voyage": "0460-505N",
       "Port Calling": "PHBTG",
       "ETA Date/Time": "20270225/1430 (四)",
       "ETD Date/Time": "20270226/0730"
@@ -275,13 +240,6 @@
       "Port Calling": "TWKSG",
       "ETA Date/Time": "20270307/1300 (日)",
       "ETD Date/Time": "20270308/0900"
-    },
-    {
-      "Line": "CPH",
-      "Voyage": "0462-506N",
-      "Port Calling": "PHMJJ",
-      "ETA Date/Time": "20270310/0100 (三)",
-      "ETD Date/Time": "20270311/0300"
     },
     {
       "Line": "CPH",
@@ -314,13 +272,6 @@
     {
       "Line": "CPH",
       "Voyage": "0464-507N",
-      "Port Calling": "PHMJJ",
-      "ETA Date/Time": "20270324/0100 (三)",
-      "ETD Date/Time": "20270325/0300"
-    },
-    {
-      "Line": "CPH",
-      "Voyage": "0464-507N",
       "Port Calling": "PHBTG",
       "ETA Date/Time": "20270325/1430 (四)",
       "ETD Date/Time": "20270326/0730"
@@ -338,6 +289,90 @@
       "Port Calling": "PHDVA",
       "ETA Date/Time": "20270330/0400 (二)",
       "ETD Date/Time": "20270331/0600"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0466-508S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270404/1300 (日)",
+      "ETD Date/Time": "20270405/0900"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0466-508N",
+      "Port Calling": "PHBTG",
+      "ETA Date/Time": "20270408/1430 (四)",
+      "ETD Date/Time": "20270409/0730"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0466-508N",
+      "Port Calling": "PHCEB",
+      "ETA Date/Time": "20270410/0700 (六)",
+      "ETD Date/Time": "20270411/0300"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0466-508N",
+      "Port Calling": "PHDVA",
+      "ETA Date/Time": "20270413/0400 (二)",
+      "ETD Date/Time": "20270414/0600"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0468-509S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270418/1300 (日)",
+      "ETD Date/Time": "20270419/0900"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0468-509N",
+      "Port Calling": "PHBTG",
+      "ETA Date/Time": "20270422/1430 (四)",
+      "ETD Date/Time": "20270423/0730"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0468-509N",
+      "Port Calling": "PHCEB",
+      "ETA Date/Time": "20270424/0700 (六)",
+      "ETD Date/Time": "20270425/0300"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0468-509N",
+      "Port Calling": "PHDVA",
+      "ETA Date/Time": "20270427/0400 (二)",
+      "ETD Date/Time": "20270428/0600"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0470-510S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270502/1300 (日)",
+      "ETD Date/Time": "20270503/0900"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0470-510N",
+      "Port Calling": "PHBTG",
+      "ETA Date/Time": "20270506/1430 (四)",
+      "ETD Date/Time": "20270507/0730"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0470-510N",
+      "Port Calling": "PHCEB",
+      "ETA Date/Time": "20270508/0700 (六)",
+      "ETD Date/Time": "20270509/0300"
+    },
+    {
+      "Line": "CPH",
+      "Voyage": "0470-510N",
+      "Port Calling": "PHDVA",
+      "ETA Date/Time": "20270511/0400 (二)",
+      "ETD Date/Time": "20270512/0600"
     }
   ]
 }

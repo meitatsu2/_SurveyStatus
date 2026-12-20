@@ -1,146 +1,126 @@
 {
   "scode": "MAXI",
-  "last_updated": "2026-12-16",
-  "total_records": 28,
+  "last_updated": "2026-12-20",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "191.0",
+      "O/B": "214.0",
       "Name": "曾信培"
     },
     {
       "Rank": "1O",
-      "O/B": "97.0",
+      "O/B": "120.0",
       "Name": "張　勇"
     },
     {
       "Rank": "2O",
-      "O/B": "191.0",
-      "Name": "韓　威"
+      "O/B": "17.0",
+      "Name": "LUGADA,JEFFREY RESUBAL"
     },
     {
       "Rank": "3O",
-      "O/B": "88.0",
+      "O/B": "111.0",
       "Name": "李　韓"
     },
     {
       "Rank": "3O",
-      "O/B": "182.0",
-      "Name": "梅仁凱"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "176.0",
-      "Name": "劉　俊"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "176.0",
-      "Name": "馮宇鑫"
+      "O/B": "10.0",
+      "Name": "徐小龍"
     },
     {
       "Rank": "CE",
-      "O/B": "191.0",
-      "Name": "張全翔"
-    },
-    {
-      "Rank": "CE",
-      "O/B": "7.0",
+      "O/B": "30.0",
       "Name": "曲殿成"
     },
     {
       "Rank": "2E",
-      "O/B": "150.0",
+      "O/B": "173.0",
       "Name": "羅凱駿"
     },
     {
       "Rank": "3E",
-      "O/B": "7.0",
+      "O/B": "30.0",
       "Name": "CRISOSTOMO, EMMANUEL JOHN DELA CRUZ"
     },
     {
       "Rank": "4E",
-      "O/B": "179.0",
-      "Name": "王彥翔"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "91.0",
+      "O/B": "114.0",
       "Name": "周鼎欽"
     },
     {
       "Rank": "4E",
-      "O/B": "7.0",
+      "O/B": "30.0",
       "Name": "LAYOG, LUKE JEMUEL JACOBE"
     },
     {
       "Rank": "BS",
-      "O/B": "100.0",
+      "O/B": "123.0",
       "Name": "NARDO,JIMMIE MABIOG"
     },
     {
       "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "何書維"
+      "O/B": "14.0",
+      "Name": "于志遠"
     },
     {
       "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "黃政澤"
+      "O/B": "17.0",
+      "Name": "DIMAANO,DARWIN MAGPANTAY"
     },
     {
       "Rank": "AB",
-      "O/B": "191.0",
-      "Name": "CASTILLO,RYAN-ROY DIGDIGAN"
+      "O/B": "14.0",
+      "Name": "魏鴻達"
     },
     {
       "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "謝宗友"
+      "O/B": "17.0",
+      "Name": "ARROYO,CATALINO JR. MANGAO"
     },
     {
       "Rank": "AB",
-      "O/B": "191.0",
-      "Name": "PERALTA,ARNOLD CRISOSTOMO"
+      "O/B": "14.0",
+      "Name": "赫小華"
     },
     {
       "Rank": "AB",
-      "O/B": "191.0",
-      "Name": "RODILLO,JAN MARBEN ORIOLA"
+      "O/B": "17.0",
+      "Name": "KENNEDY,JAMES PATRICK DELOS SANTOS"
     },
     {
       "Rank": "OS",
-      "O/B": "83.0",
+      "O/B": "106.0",
       "Name": "余林坤"
     },
     {
       "Rank": "FT",
-      "O/B": "83.0",
+      "O/B": "106.0",
       "Name": "陳榮桂"
     },
     {
       "Rank": "MM",
-      "O/B": "88.0",
-      "Name": "謝易展"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "88.0",
+      "O/B": "111.0",
       "Name": "張令啟"
     },
     {
       "Rank": "MM",
-      "O/B": "83.0",
+      "O/B": "106.0",
       "Name": "房小森"
     },
     {
       "Rank": "MM",
-      "O/B": "182.0",
-      "Name": "LUCERO,KEATON REEVE OLALDE"
+      "O/B": "111.0",
+      "Name": "謝易展"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "17.0",
+      "Name": "DIN,EDU FORTUNA"
     },
     {
       "Rank": "CA",
-      "O/B": "100.0",
+      "O/B": "123.0",
       "Name": "黃喬一"
     }
   ]

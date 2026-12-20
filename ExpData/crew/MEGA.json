@@ -1,121 +1,131 @@
 {
   "scode": "MEGA",
-  "last_updated": "2026-12-16",
-  "total_records": 23,
+  "last_updated": "2026-12-20",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "91.0",
+      "O/B": "114.0",
       "Name": "王振仰"
     },
     {
       "Rank": "1O",
-      "O/B": "50.0",
+      "O/B": "73.0",
       "Name": "ARRIESGADO,JESSIE PALUMAR"
     },
     {
       "Rank": "2O",
-      "O/B": "256.0",
-      "Name": "田智軍"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "39.0",
-      "Name": "VERANA, WILBERT PUEBLA"
+      "O/B": "63.0",
+      "Name": "VERANA,WILBERT PUEBLA"
     },
     {
       "Rank": "3O",
-      "O/B": "179.0",
-      "Name": "楊志科"
+      "O/B": "12.0",
+      "Name": "利文峰"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "23.0",
+      "Name": "LUMANTAS,NOE KRISTONE MEDIODIA"
     },
     {
       "Rank": "CE",
-      "O/B": "126.0",
+      "O/B": "149.0",
       "Name": "陳　義"
     },
     {
       "Rank": "2E",
-      "O/B": "126.0",
+      "O/B": "149.0",
       "Name": "曾智榮"
     },
     {
       "Rank": "3E",
-      "O/B": "76.0",
+      "O/B": "99.0",
       "Name": "ATIOAN,TOMLAYON BANTAWAN"
     },
     {
       "Rank": "4E",
-      "O/B": "146.0",
+      "O/B": "169.0",
       "Name": "程　柯"
     },
     {
       "Rank": "4E",
-      "O/B": "76.0",
+      "O/B": "99.0",
       "Name": "BUHONG,RALPH TUGUINAY"
     },
     {
+      "Rank": "J4E",
+      "O/B": "23.0",
+      "Name": "SERRA,JOHN CHRISTIAN BARTOLAY"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "6.0",
+      "Name": "朱文主"
+    },
+    {
       "Rank": "BS",
-      "O/B": "76.0",
+      "O/B": "99.0",
       "Name": "GISON,RUFINO BA-AL"
     },
     {
       "Rank": "AB",
-      "O/B": "245.0",
-      "Name": "AGILLON,JAY R BUENO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "QUILAO, CONRADO BAUTISTA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "ALDABA, WINNIE PATRICIO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "245.0",
-      "Name": "VILLARUEL,GODOFREDO-JR. DEGOMA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "76.0",
+      "O/B": "99.0",
       "Name": "LUNA,RHUMEL DE JULIAN"
     },
     {
       "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "CANADA, RODOLFO-JR. BAYUBAY"
+      "O/B": "23.0",
+      "Name": "BARET,CHRISTOPHER JOHN SORIA"
     },
     {
-      "Rank": "OS",
-      "O/B": "179.0",
-      "Name": "PALER,JASON CAPAPAS"
+      "Rank": "AB",
+      "O/B": "63.0",
+      "Name": "ALDABA,WINNIE PATRICIO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "23.0",
+      "Name": "OPIAZA,ALBERTO NELLAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "6.0",
+      "Name": "PRECIA, RONEL GALVE"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "63.0",
+      "Name": "CANADA,RODOLFO-JR. BAYUBAY"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "63.0",
+      "Name": "QUILAO,CONRADO BAUTISTA"
     },
     {
       "Rank": "FT",
-      "O/B": "39.0",
+      "O/B": "62.0",
       "Name": "凌　剛"
     },
     {
       "Rank": "MM",
-      "O/B": "39.0",
-      "Name": "張德勝"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "76.0",
+      "O/B": "99.0",
       "Name": "DERAIN,JONATHAN BERTULFO"
     },
     {
       "Rank": "MM",
-      "O/B": "76.0",
+      "O/B": "99.0",
       "Name": "JAQUIAS,ELMOR JR. POSADAS"
     },
     {
+      "Rank": "MM",
+      "O/B": "62.0",
+      "Name": "張德勝"
+    },
+    {
       "Rank": "CA",
-      "O/B": "39.0",
+      "O/B": "62.0",
       "Name": "于慶杰"
     }
   ]

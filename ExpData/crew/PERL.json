@@ -1,116 +1,111 @@
 {
   "scode": "PERL",
-  "last_updated": "2026-12-16",
-  "total_records": 22,
+  "last_updated": "2026-12-20",
+  "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "179.0",
+      "O/B": "193.0",
       "Name": "DOROMAL,MARIOLIN MABAYAG"
     },
     {
       "Rank": "1O",
-      "O/B": "128.0",
+      "O/B": "142.0",
       "Name": "TOHIRON,TAHYAT  DULHANI"
     },
     {
       "Rank": "2O",
-      "O/B": "18.0",
+      "O/B": "32.0",
       "Name": "ALCANTARA, NORIEL ORETO"
     },
     {
       "Rank": "3O",
-      "O/B": "148.0",
+      "O/B": "162.0",
       "Name": "DO,VAN CHANH"
     },
     {
       "Rank": "3O",
-      "O/B": "179.0",
+      "O/B": "193.0",
       "Name": "MAI,THANH LAM"
     },
     {
       "Rank": "CE",
-      "O/B": "236.0",
-      "Name": "張亞軍"
-    },
-    {
-      "Rank": "CE",
-      "O/B": "18.0",
+      "O/B": "32.0",
       "Name": "唐懷遠"
     },
     {
       "Rank": "2E",
-      "O/B": "229.0",
+      "O/B": "243.0",
       "Name": "王曉飛"
     },
     {
       "Rank": "3E",
-      "O/B": "18.0",
-      "Name": "劉德帥"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "57.0",
+      "O/B": "71.0",
       "Name": "BUI,VAN DO"
     },
     {
+      "Rank": "3E",
+      "O/B": "32.0",
+      "Name": "劉德帥"
+    },
+    {
       "Rank": "4E",
-      "O/B": "74.0",
+      "O/B": "88.0",
       "Name": "BUI,XUAN HOANG"
     },
     {
       "Rank": "BS",
-      "O/B": "128.0",
+      "O/B": "142.0",
       "Name": "ILLUT,NICOLAS GILBUENA"
     },
     {
       "Rank": "AB",
-      "O/B": "74.0",
+      "O/B": "88.0",
       "Name": "VU,HAI LONG"
     },
     {
       "Rank": "AB",
-      "O/B": "57.0",
-      "Name": "GESTOSANI,ROY TOLENTINO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "179.0",
+      "O/B": "193.0",
       "Name": "RIYANTO"
     },
     {
       "Rank": "AB",
-      "O/B": "179.0",
+      "O/B": "71.0",
+      "Name": "GESTOSANI,ROY TOLENTINO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "193.0",
       "Name": "SUSANTO,BUSLY"
     },
     {
       "Rank": "OS",
-      "O/B": "70.0",
-      "Name": "MOLINA,ORLANDO BAGAMASPAD"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "179.0",
+      "O/B": "193.0",
       "Name": "PHAM,VAN VIET"
     },
     {
+      "Rank": "OS",
+      "O/B": "84.0",
+      "Name": "MOLINA,ORLANDO BAGAMASPAD"
+    },
+    {
       "Rank": "FT",
-      "O/B": "18.0",
+      "O/B": "32.0",
       "Name": "OLIVEROS, MARVIN REVOLTAR"
     },
     {
       "Rank": "MM",
-      "O/B": "18.0",
-      "Name": "NGUYEN, THANH TRUNG"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "122.0",
+      "O/B": "136.0",
       "Name": "NGUYEN,CONG HOAN"
     },
     {
+      "Rank": "MM",
+      "O/B": "32.0",
+      "Name": "NGUYEN, THANH TRUNG"
+    },
+    {
       "Rank": "CA",
-      "O/B": "148.0",
+      "O/B": "162.0",
       "Name": "SUMPENA,DADANG"
     }
   ]

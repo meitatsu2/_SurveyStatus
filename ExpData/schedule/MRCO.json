@@ -1,29 +1,8 @@
 {
   "scode": "MRCO",
-  "last_updated": "2026-12-16",
-  "total_records": 28,
+  "last_updated": "2026-12-20",
+  "total_records": 25,
   "records": [
-    {
-      "Line": "AUE",
-      "Voyage": "1372-009E",
-      "Port Calling": "CNYYT",
-      "ETA Date/Time": "20260827/2330 (四)",
-      "ETD Date/Time": "20260829/1500"
-    },
-    {
-      "Line": "AUE",
-      "Voyage": "1372-009E",
-      "Port Calling": "PAPAN",
-      "ETA Date/Time": "20260919/0533 (六)",
-      "ETD Date/Time": "20260919/1705"
-    },
-    {
-      "Line": "AUE",
-      "Voyage": "1372-009E",
-      "Port Calling": "PACCT",
-      "ETA Date/Time": "20260919/1935 (六)",
-      "ETD Date/Time": "20260920/1515"
-    },
     {
       "Line": "AUE",
       "Voyage": "1372-009W",
@@ -84,85 +63,85 @@
       "Line": "AUE",
       "Voyage": "1385-010E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261125/2200 (三)",
-      "ETD Date/Time": "20261127/1000"
+      "ETA Date/Time": "20261126/0200 (四)",
+      "ETD Date/Time": "20261127/1156"
     },
     {
       "Line": "AUE",
       "Voyage": "1385-010E",
       "Port Calling": "PAPAN",
-      "ETA Date/Time": "20261217/2300 (四)",
-      "ETD Date/Time": "20261218/1400"
+      "ETA Date/Time": "20261218/2300 (五)",
+      "ETD Date/Time": "20261219/1400"
     },
     {
       "Line": "AUE",
       "Voyage": "1385-010E",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20261218/1900 (五)",
-      "ETD Date/Time": "20261220/0400"
+      "ETA Date/Time": "20261221/0500 (一)",
+      "ETD Date/Time": "20261222/1500"
     },
     {
       "Line": "AUE",
       "Voyage": "1385-010W",
       "Port Calling": "USSVN",
-      "ETA Date/Time": "20261226/1300 (六)",
-      "ETD Date/Time": "20261227/2300"
+      "ETA Date/Time": "20261229/0700 (二)",
+      "ETD Date/Time": "20261230/1700"
     },
     {
       "Line": "AUE",
       "Voyage": "1385-010W",
       "Port Calling": "USNYC",
-      "ETA Date/Time": "20261230/0300 (三)",
-      "ETD Date/Time": "20270103/1400"
+      "ETA Date/Time": "20270102/0500 (六)",
+      "ETD Date/Time": "20270104/1100"
     },
     {
       "Line": "AUE",
       "Voyage": "1385-010W",
       "Port Calling": "USNFK",
-      "ETA Date/Time": "20270105/0500 (二)",
-      "ETD Date/Time": "20270106/0900"
+      "ETA Date/Time": "20270105/1800 (二)",
+      "ETD Date/Time": "20270106/2000"
     },
     {
       "Line": "AUE",
       "Voyage": "1399-011E",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270211/1300 (四)",
-      "ETD Date/Time": "20270212/1500"
+      "ETA Date/Time": "20270211/1500 (四)",
+      "ETD Date/Time": "20270212/2100"
     },
     {
       "Line": "AUE",
       "Voyage": "1399-011E",
       "Port Calling": "VNVUU",
-      "ETA Date/Time": "20270214/2100 (日)",
-      "ETD Date/Time": "20270215/1400"
+      "ETA Date/Time": "20270214/2300 (日)",
+      "ETD Date/Time": "20270215/2300"
     },
     {
       "Line": "AUE",
       "Voyage": "1399-011E",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270218/0200 (四)",
-      "ETD Date/Time": "20270218/1900"
+      "ETA Date/Time": "20270218/0400 (四)",
+      "ETD Date/Time": "20270219/0100"
     },
     {
       "Line": "AUE",
       "Voyage": "1399-011E",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270220/0700 (六)",
-      "ETD Date/Time": "20270221/1300"
+      "ETA Date/Time": "20270220/2100 (六)",
+      "ETD Date/Time": "20270221/1700"
     },
     {
       "Line": "AUE",
       "Voyage": "1399-011E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270222/1900 (一)",
-      "ETD Date/Time": "20270224/2100"
+      "ETA Date/Time": "20270222/2100 (一)",
+      "ETD Date/Time": "20270224/1300"
     },
     {
       "Line": "AUE",
       "Voyage": "1399-011E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270225/1900 (四)",
-      "ETD Date/Time": "20270227/1500"
+      "ETA Date/Time": "20270225/2100 (四)",
+      "ETD Date/Time": "20270227/0900"
     },
     {
       "Line": "AUE",

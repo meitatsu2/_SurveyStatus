@@ -1,136 +1,136 @@
 {
   "scode": "MGNA",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "40.0",
-      "Name": "DALOGDOG, JERRY OPLE"
+      "O/B": "64.0",
+      "Name": "DALOGDOG,JERRY OPLE"
     },
     {
       "Rank": "1O",
-      "O/B": "34.0",
+      "O/B": "57.0",
       "Name": "莊常州"
     },
     {
       "Rank": "2O",
-      "O/B": "44.0",
-      "Name": "LAO, GENESIS BATUCAN"
+      "O/B": "68.0",
+      "Name": "LAO,GENESIS BATUCAN"
     },
     {
       "Rank": "3O",
-      "O/B": "44.0",
-      "Name": "李萌瑞"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "124.0",
+      "O/B": "147.0",
       "Name": "徐　杰"
     },
     {
-      "Rank": "DC",
-      "O/B": "124.0",
-      "Name": "張孝帥"
+      "Rank": "3O",
+      "O/B": "68.0",
+      "Name": "李萌瑞"
     },
     {
       "Rank": "DC",
-      "O/B": "124.0",
+      "O/B": "147.0",
       "Name": "李　錚"
     },
     {
+      "Rank": "DC",
+      "O/B": "147.0",
+      "Name": "張孝帥"
+    },
+    {
       "Rank": "CE",
-      "O/B": "197.0",
+      "O/B": "220.0",
       "Name": "徐清濤"
     },
     {
       "Rank": "2E",
-      "O/B": "142.0",
+      "O/B": "165.0",
       "Name": "周　帆"
     },
     {
       "Rank": "3E",
-      "O/B": "132.0",
+      "O/B": "155.0",
       "Name": "邱　遠"
     },
     {
       "Rank": "4E",
-      "O/B": "132.0",
+      "O/B": "155.0",
       "Name": "李欣旻"
     },
     {
       "Rank": "4E",
-      "O/B": "142.0",
+      "O/B": "165.0",
       "Name": "梁閔翔"
     },
     {
       "Rank": "EC",
-      "O/B": "34.0",
+      "O/B": "57.0",
       "Name": "李明山"
     },
     {
       "Rank": "BS",
-      "O/B": "31.0",
+      "O/B": "54.0",
       "Name": "SALAYO,MICHAEL PRINCIPE"
     },
     {
       "Rank": "AB",
-      "O/B": "31.0",
-      "Name": "TAGHAP,ROEL GONZALES"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "221.0",
-      "Name": "李黃兵"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "34.0",
-      "Name": "BUOT,ARGENT TOROCTOCON"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "34.0",
+      "O/B": "57.0",
       "Name": "LOZANO,WILFRED ASEJO"
     },
     {
       "Rank": "AB",
-      "O/B": "124.0",
+      "O/B": "57.0",
+      "Name": "BUOT,ARGENT TOROCTOCON"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "54.0",
+      "Name": "TAGHAP,ROEL GONZALES"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "147.0",
       "Name": "李來喜"
     },
     {
-      "Rank": "OS",
-      "O/B": "31.0",
-      "Name": "BRIL,DEXTER ORETO"
+      "Rank": "AB",
+      "O/B": "244.0",
+      "Name": "李黃兵"
     },
     {
       "Rank": "OS",
-      "O/B": "132.0",
+      "O/B": "155.0",
       "Name": "夏浩毅"
     },
     {
+      "Rank": "OS",
+      "O/B": "54.0",
+      "Name": "BRIL,DEXTER ORETO"
+    },
+    {
       "Rank": "FT",
-      "O/B": "124.0",
+      "O/B": "147.0",
       "Name": "林阿強"
     },
     {
       "Rank": "MM",
-      "O/B": "92.0",
+      "O/B": "115.0",
       "Name": "晉俊強"
     },
     {
       "Rank": "MM",
-      "O/B": "92.0",
-      "Name": "朱慶波"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "91.0",
+      "O/B": "114.0",
       "Name": "ANIVERSARIO,ANTHONY TORRECHANTE"
     },
     {
+      "Rank": "MM",
+      "O/B": "115.0",
+      "Name": "朱慶波"
+    },
+    {
       "Rank": "CA",
-      "O/B": "92.0",
+      "O/B": "115.0",
       "Name": "黃宇光"
     }
   ]

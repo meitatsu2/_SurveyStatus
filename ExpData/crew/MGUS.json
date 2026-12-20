@@ -1,146 +1,151 @@
 {
   "scode": "MGUS",
-  "last_updated": "2026-12-16",
-  "total_records": 28,
+  "last_updated": "2026-12-20",
+  "total_records": 29,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "125.0",
+      "O/B": "148.0",
       "Name": "郭展彰"
     },
     {
       "Rank": "1O",
-      "O/B": "113.0",
-      "Name": "宋修維"
+      "O/B": "15.0",
+      "Name": "孫　林"
     },
     {
       "Rank": "2O",
-      "O/B": "171.0",
+      "O/B": "194.0",
       "Name": "楊大權"
     },
     {
       "Rank": "3O",
-      "O/B": "100.0",
+      "O/B": "123.0",
       "Name": "游文濤"
     },
     {
       "Rank": "3O",
-      "O/B": "187.0",
-      "Name": "賴凱遠"
+      "O/B": "15.0",
+      "Name": "陸子豪"
     },
     {
       "Rank": "DC",
-      "O/B": "100.0",
-      "Name": "趙俊浩"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "40.0",
+      "O/B": "63.0",
       "Name": "王子濠"
     },
     {
+      "Rank": "DC",
+      "O/B": "123.0",
+      "Name": "趙俊浩"
+    },
+    {
       "Rank": "CE",
-      "O/B": "187.0",
-      "Name": "陳正哲"
+      "O/B": "15.0",
+      "Name": "趙佳兵"
     },
     {
       "Rank": "2E",
-      "O/B": "107.0",
+      "O/B": "130.0",
       "Name": "屈　偉"
     },
     {
       "Rank": "3E",
-      "O/B": "59.0",
+      "O/B": "82.0",
       "Name": "GALAURA,DONALD ASILO"
     },
     {
       "Rank": "4E",
-      "O/B": "53.0",
-      "Name": "SALVATIERRA,JEFRAIM METIERRE"
+      "O/B": "15.0",
+      "Name": "GUATLO,KRAUSS KEENAN MARTIN YULO"
     },
     {
       "Rank": "4E",
-      "O/B": "187.0",
-      "Name": "楊登順"
+      "O/B": "76.0",
+      "Name": "SALVATIERRA,JEFRAIM METIERRE"
     },
     {
       "Rank": "EC",
-      "O/B": "40.0",
+      "O/B": "63.0",
       "Name": "周國朋"
     },
     {
       "Rank": "EC",
-      "O/B": "107.0",
+      "O/B": "130.0",
       "Name": "BALANA,ETHAN ROI MATTHEW OXALES"
     },
     {
       "Rank": "EC",
-      "O/B": "107.0",
+      "O/B": "130.0",
       "Name": "AWOY,AHL JHON BANATAO"
     },
     {
       "Rank": "BS",
-      "O/B": "187.0",
-      "Name": "嚴介廷"
+      "O/B": "16.0",
+      "Name": "林坤宏"
     },
     {
       "Rank": "AB",
-      "O/B": "125.0",
-      "Name": "鄭　雲"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "170.0",
-      "Name": "COLALER,JOHN PAUL GALINO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "59.0",
+      "O/B": "82.0",
       "Name": "FONTANILLA,PERCIVAL  POLECINA"
     },
     {
       "Rank": "AB",
-      "O/B": "43.0",
+      "O/B": "66.0",
       "Name": "徐崇哲"
     },
     {
       "Rank": "AB",
-      "O/B": "125.0",
+      "O/B": "148.0",
       "Name": "胡磊磊"
     },
     {
       "Rank": "AB",
-      "O/B": "170.0",
+      "O/B": "148.0",
+      "Name": "鄭　雲"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "193.0",
       "Name": "BALAOEG,JOSE ORLANDO GABRIEL"
     },
     {
+      "Rank": "AB",
+      "O/B": "193.0",
+      "Name": "COLALER,JOHN PAUL GALINO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "100.0",
+      "O/B": "123.0",
       "Name": "高非凡"
     },
     {
+      "Rank": "OS",
+      "O/B": "2.0",
+      "Name": "余宏毅"
+    },
+    {
       "Rank": "FT",
-      "O/B": "168.0",
+      "O/B": "191.0",
       "Name": "陳俍肇"
     },
     {
       "Rank": "MM",
-      "O/B": "168.0",
-      "Name": "鄭元誌"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "166.0",
+      "O/B": "189.0",
       "Name": "王二偉"
     },
     {
       "Rank": "MM",
-      "O/B": "168.0",
+      "O/B": "191.0",
+      "Name": "鄭元誌"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "191.0",
       "Name": "林冠宏"
     },
     {
       "Rank": "CA",
-      "O/B": "169.0",
+      "O/B": "192.0",
       "Name": "李曉剛"
     }
   ]

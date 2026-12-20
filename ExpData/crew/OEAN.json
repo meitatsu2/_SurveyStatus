@@ -1,111 +1,111 @@
 {
   "scode": "OEAN",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-20",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "55.0",
+      "O/B": "78.0",
       "Name": "PHAN,THANH TUAN"
     },
     {
       "Rank": "1O",
-      "O/B": "7.0",
+      "O/B": "30.0",
       "Name": "RIZKI,ANHAR"
     },
     {
       "Rank": "2O",
-      "O/B": "196.0",
+      "O/B": "219.0",
       "Name": "CALUPAS,LEANDRO DE MESA"
     },
     {
       "Rank": "3O",
-      "O/B": "80.0",
+      "O/B": "103.0",
       "Name": "DO,VIET HUY"
     },
     {
       "Rank": "3O",
-      "O/B": "122.0",
+      "O/B": "145.0",
       "Name": "PRATAMA,ADRYAN"
     },
     {
       "Rank": "CE",
-      "O/B": "109.0",
+      "O/B": "132.0",
       "Name": "劉新德"
     },
     {
       "Rank": "2E",
-      "O/B": "185.0",
-      "Name": "VU,HONG TIEN"
+      "O/B": "12.0",
+      "Name": "LE, VAN MANH"
     },
     {
       "Rank": "3E",
-      "O/B": "105.0",
+      "O/B": "128.0",
       "Name": "LONDONG,MELKIAS"
     },
     {
       "Rank": "4E",
-      "O/B": "109.0",
+      "O/B": "132.0",
       "Name": "CAPARINO,JOSHUA  ELLORICO"
     },
     {
       "Rank": "J4E",
-      "O/B": "77.0",
+      "O/B": "100.0",
       "Name": "ANG,GEORGE CONCEPCION"
     },
     {
       "Rank": "BS",
-      "O/B": "63.0",
+      "O/B": "86.0",
       "Name": "ATUTUBO,RANDY CORATE"
     },
     {
       "Rank": "AB",
-      "O/B": "63.0",
-      "Name": "CASTOR,LOUIE JIM ARANTE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "122.0",
+      "O/B": "145.0",
       "Name": "FUENTES,JOHN  MARINARD MONTALBO"
     },
     {
       "Rank": "AB",
-      "O/B": "63.0",
+      "O/B": "86.0",
       "Name": "EBORA,RONALD SALLES"
     },
     {
       "Rank": "AB",
-      "O/B": "25.0",
-      "Name": "MEDALLO, JOHN ANTHONY MENDOZA"
+      "O/B": "50.0",
+      "Name": "MEDALLO,JOHN ANTHONY MENDOZA"
     },
     {
       "Rank": "AB",
-      "O/B": "25.0",
-      "Name": "NIEVES, JOEY DOMENIC NALDOZA"
+      "O/B": "50.0",
+      "Name": "NIEVES,JOEY DOMENIC NALDOZA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "86.0",
+      "Name": "CASTOR,LOUIE JIM ARANTE"
     },
     {
       "Rank": "OS",
-      "O/B": "171.0",
+      "O/B": "194.0",
       "Name": "GEAN,KIETH BRYAN AMISTOSO"
     },
     {
       "Rank": "FT",
-      "O/B": "59.0",
+      "O/B": "82.0",
       "Name": "HADAT,MUHAMMAD  AL"
     },
     {
       "Rank": "MM",
-      "O/B": "63.0",
+      "O/B": "86.0",
       "Name": "RIFAI,AFIF NUR ISTI MAULANA"
     },
     {
       "Rank": "MM",
-      "O/B": "157.0",
+      "O/B": "180.0",
       "Name": "DELA CRUZ,GERALD TORIDA"
     },
     {
       "Rank": "CA",
-      "O/B": "23.0",
+      "O/B": "46.0",
       "Name": "SUHERLAN"
     }
   ]

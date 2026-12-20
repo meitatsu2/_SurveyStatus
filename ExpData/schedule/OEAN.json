@@ -1,57 +1,8 @@
 {
   "scode": "OEAN",
-  "last_updated": "2026-12-16",
-  "total_records": 59,
+  "last_updated": "2026-12-20",
+  "total_records": 52,
   "records": [
-    {
-      "Line": "TIX",
-      "Voyage": "0520-104S",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260827/0020 (四)",
-      "ETD Date/Time": "20260827/1325"
-    },
-    {
-      "Line": "TIX",
-      "Voyage": "0520-104N",
-      "Port Calling": "IDDKT",
-      "ETA Date/Time": "20260829/0751 (六)",
-      "ETD Date/Time": "20260830/1611"
-    },
-    {
-      "Line": "TIX",
-      "Voyage": "0520-104N",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20260901/2230 (二)",
-      "ETD Date/Time": "20260902/2100"
-    },
-    {
-      "Line": "TIX",
-      "Voyage": "0522-105S",
-      "Port Calling": "THLCH",
-      "ETA Date/Time": "20260906/0040 (日)",
-      "ETD Date/Time": "20260907/0100"
-    },
-    {
-      "Line": "TIX",
-      "Voyage": "0522-105S",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260910/0110 (四)",
-      "ETD Date/Time": "20260910/2210"
-    },
-    {
-      "Line": "TIX",
-      "Voyage": "0522-105N",
-      "Port Calling": "IDDKT",
-      "ETA Date/Time": "20260912/1334 (六)",
-      "ETD Date/Time": "20260913/2344"
-    },
-    {
-      "Line": "TIX",
-      "Voyage": "0522-105N",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20260917/0840 (四)",
-      "ETD Date/Time": "20260918/0130"
-    },
     {
       "Line": "TIX",
       "Voyage": "0524-106S",
@@ -155,112 +106,112 @@
       "Voyage": "0531-110N",
       "Port Calling": "IDDKT",
       "ETA Date/Time": "20261121/1307 (六)",
-      "ETD Date/Time": "20261123/0833"
+      "ETD Date/Time": "20261123/0812"
     },
     {
       "Line": "TIX",
       "Voyage": "0531-110N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261127/2130 (五)",
-      "ETD Date/Time": "20261128/2100"
+      "ETA Date/Time": "20261127/1100 (五)",
+      "ETD Date/Time": "20261201/0220"
     },
     {
       "Line": "TIX",
       "Voyage": "0534-111S",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20261201/1230 (二)",
-      "ETD Date/Time": "20261202/1430"
+      "ETA Date/Time": "20261203/1812 (四)",
+      "ETD Date/Time": "20261205/1640"
     },
     {
       "Line": "TIX",
       "Voyage": "0534-111S",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261205/0130 (六)",
-      "ETD Date/Time": "20261205/1930"
+      "ETA Date/Time": "20261209/1115 (三)",
+      "ETD Date/Time": "20261210/0925"
     },
     {
       "Line": "TIX",
       "Voyage": "0534-111N",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20261207/1700 (一)",
-      "ETD Date/Time": "20261209/0200"
+      "ETA Date/Time": "20261212/1000 (六)",
+      "ETD Date/Time": "20261214/0805"
     },
     {
       "Line": "TIX",
       "Voyage": "0534-111N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261211/1100 (五)",
-      "ETD Date/Time": "20261212/0400"
+      "ETA Date/Time": "20261217/0245 (四)",
+      "ETD Date/Time": "20261218/1120"
     },
     {
       "Line": "TIX",
       "Voyage": "0536-112S",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20261214/1930 (一)",
-      "ETD Date/Time": "20261215/2130"
+      "ETA Date/Time": "20261221/0400 (一)",
+      "ETD Date/Time": "20261222/0200"
     },
     {
       "Line": "TIX",
       "Voyage": "0536-112S",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261218/0230 (五)",
-      "ETD Date/Time": "20261218/2030"
+      "ETA Date/Time": "20261224/0700 (四)",
+      "ETD Date/Time": "20261225/0100"
     },
     {
       "Line": "TIX",
       "Voyage": "0536-112N",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20261220/0800 (日)",
-      "ETD Date/Time": "20261221/1700"
+      "ETA Date/Time": "20261226/1230 (六)",
+      "ETD Date/Time": "20261227/2130"
     },
     {
       "Line": "TIX",
       "Voyage": "0536-112N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261223/1800 (三)",
-      "ETD Date/Time": "20261224/1100"
+      "ETA Date/Time": "20261229/2230 (二)",
+      "ETD Date/Time": "20261230/1530"
     },
     {
       "Line": "TIX",
       "Voyage": "0538-113S",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20261230/0000 (三)",
-      "ETD Date/Time": "20261231/0400"
+      "ETA Date/Time": "20270102/0700 (六)",
+      "ETD Date/Time": "20270103/0900"
     },
     {
       "Line": "TIX",
       "Voyage": "0538-113S",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270102/1200 (六)",
-      "ETD Date/Time": "20270103/0800"
+      "ETA Date/Time": "20270105/1400 (二)",
+      "ETD Date/Time": "20270106/0800"
     },
     {
       "Line": "TIX",
       "Voyage": "0538-113N",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20270105/0430 (二)",
-      "ETD Date/Time": "20270106/1530"
+      "ETA Date/Time": "20270107/1900 (四)",
+      "ETD Date/Time": "20270108/2200"
     },
     {
       "Line": "TIX",
       "Voyage": "0538-113N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270108/2130 (五)",
-      "ETD Date/Time": "20270109/1630"
+      "ETA Date/Time": "20270110/2100 (日)",
+      "ETD Date/Time": "20270111/1600"
     },
     {
       "Line": "TIX",
       "Voyage": "0540-114S",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20270113/0000 (三)",
-      "ETD Date/Time": "20270114/0400"
+      "ETA Date/Time": "20270114/0730 (四)",
+      "ETD Date/Time": "20270115/0930"
     },
     {
       "Line": "TIX",
       "Voyage": "0540-114S",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270116/1200 (六)",
-      "ETD Date/Time": "20270117/0800"
+      "ETA Date/Time": "20270117/1430 (日)",
+      "ETD Date/Time": "20270118/0830"
     },
     {
       "Line": "TIX",

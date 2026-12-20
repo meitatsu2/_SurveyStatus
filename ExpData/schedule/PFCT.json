@@ -1,29 +1,8 @@
 {
   "scode": "PFCT",
-  "last_updated": "2026-12-16",
-  "total_records": 62,
+  "last_updated": "2026-12-20",
+  "total_records": 80,
   "records": [
-    {
-      "Line": "CPM",
-      "Voyage": "0666-652N",
-      "Port Calling": "MYKOK",
-      "ETA Date/Time": "20260911/1930 (五)",
-      "ETD Date/Time": "20260912/2310"
-    },
-    {
-      "Line": "CPM",
-      "Voyage": "0670-653S",
-      "Port Calling": "HKHKG",
-      "ETA Date/Time": "20260916/0255 (三)",
-      "ETD Date/Time": "20260916/1628"
-    },
-    {
-      "Line": "CPM",
-      "Voyage": "0670-653S",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260918/1610 (五)",
-      "ETD Date/Time": "20260919/0852"
-    },
     {
       "Line": "CPM",
       "Voyage": "0670-653N",
@@ -169,7 +148,7 @@
       "Voyage": "0678-657N",
       "Port Calling": "MYBUV",
       "ETA Date/Time": "20261126/1306 (四)",
-      "ETD Date/Time": "20261128/0630"
+      "ETD Date/Time": "20261128/0530"
     },
     {
       "Line": "CPM",
@@ -182,120 +161,127 @@
       "Line": "CPM",
       "Voyage": "0680-658N",
       "Port Calling": "PHKGY",
-      "ETA Date/Time": "20261206/0900 (日)",
-      "ETD Date/Time": "20261207/1500"
+      "ETA Date/Time": "20261206/2310 (日)",
+      "ETD Date/Time": "20261207/1700"
     },
     {
       "Line": "CPM",
       "Voyage": "0680-658N",
       "Port Calling": "BNMRI",
-      "ETA Date/Time": "20261209/1700 (三)",
-      "ETD Date/Time": "20261210/0700"
+      "ETA Date/Time": "20261211/0205 (五)",
+      "ETD Date/Time": "20261211/1330"
     },
     {
       "Line": "CPM",
       "Voyage": "0680-658N",
       "Port Calling": "MYBUV",
-      "ETA Date/Time": "20261211/0130 (五)",
-      "ETD Date/Time": "20261212/0930"
+      "ETA Date/Time": "20261212/0423 (六)",
+      "ETD Date/Time": "20261213/1530"
     },
     {
       "Line": "CPM",
       "Voyage": "0682-659S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261216/0130 (三)",
-      "ETD Date/Time": "20261216/2230"
+      "ETA Date/Time": "20261218/2200 (五)",
+      "ETD Date/Time": "20261219/1330"
     },
     {
       "Line": "CPM",
       "Voyage": "0682-659S",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20261218/0000 (五)",
-      "ETD Date/Time": "20261218/1600"
+      "ETA Date/Time": "20261220/1630 (日)",
+      "ETD Date/Time": "20261221/0830"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0682-659N",
+      "Port Calling": "PHBTG",
+      "ETA Date/Time": "20261223/0700 (三)",
+      "ETD Date/Time": "20261224/0500"
     },
     {
       "Line": "CPM",
       "Voyage": "0682-659N",
       "Port Calling": "BNMRI",
-      "ETA Date/Time": "20261221/1430 (一)",
-      "ETD Date/Time": "20261222/0430"
+      "ETA Date/Time": "20261226/0900 (六)",
+      "ETD Date/Time": "20261226/2300"
     },
     {
       "Line": "CPM",
       "Voyage": "0682-659N",
       "Port Calling": "MYBUV",
-      "ETA Date/Time": "20261222/2300 (二)",
-      "ETD Date/Time": "20261224/0700"
+      "ETA Date/Time": "20261227/1730 (日)",
+      "ETD Date/Time": "20261229/0130"
     },
     {
       "Line": "CPM",
       "Voyage": "0684-660S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261227/2300 (日)",
-      "ETD Date/Time": "20261228/2100"
+      "ETA Date/Time": "20270101/1730 (五)",
+      "ETD Date/Time": "20270102/1530"
     },
     {
       "Line": "CPM",
       "Voyage": "0684-660S",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20261229/2230 (二)",
-      "ETD Date/Time": "20261230/1430"
+      "ETA Date/Time": "20270103/1700 (日)",
+      "ETD Date/Time": "20270104/0900"
     },
     {
       "Line": "CPM",
       "Voyage": "0684-660N",
       "Port Calling": "MYKOK",
-      "ETA Date/Time": "20270102/1600 (六)",
-      "ETD Date/Time": "20270104/1800"
+      "ETA Date/Time": "20270107/1030 (四)",
+      "ETD Date/Time": "20270109/1230"
     },
     {
       "Line": "CPM",
       "Voyage": "0684-660N",
       "Port Calling": "BNMRI",
-      "ETA Date/Time": "20270104/1600 (一)",
-      "ETD Date/Time": "20270105/1700"
+      "ETA Date/Time": "20270109/2330 (六)",
+      "ETD Date/Time": "20270110/1330"
     },
     {
       "Line": "CPM",
       "Voyage": "0684-660N",
       "Port Calling": "MYBUV",
-      "ETA Date/Time": "20270108/0830 (五)",
-      "ETD Date/Time": "20270109/0930"
+      "ETA Date/Time": "20270111/0800 (一)",
+      "ETD Date/Time": "20270112/1600"
     },
     {
       "Line": "CPM",
       "Voyage": "0686-661S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270122/0000 (五)",
-      "ETD Date/Time": "20270122/1100"
+      "ETA Date/Time": "20270116/0800 (六)",
+      "ETD Date/Time": "20270117/0600"
     },
     {
       "Line": "CPM",
       "Voyage": "0686-661S",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270123/0930 (六)",
-      "ETD Date/Time": "20270123/2330"
+      "ETA Date/Time": "20270118/0930 (一)",
+      "ETD Date/Time": "20270118/2330"
     },
     {
       "Line": "CPM",
       "Voyage": "0686-661N",
       "Port Calling": "MYKOK",
-      "ETA Date/Time": "20270125/0600 (一)",
-      "ETD Date/Time": "20270126/0700"
+      "ETA Date/Time": "20270122/0600 (五)",
+      "ETD Date/Time": "20270123/0700"
     },
     {
       "Line": "CPM",
       "Voyage": "0686-661N",
       "Port Calling": "BNMRI",
-      "ETA Date/Time": "20270126/1600 (二)",
-      "ETD Date/Time": "20270127/1700"
+      "ETA Date/Time": "20270123/1600 (六)",
+      "ETD Date/Time": "20270124/1700"
     },
     {
       "Line": "CPM",
       "Voyage": "0686-661N",
       "Port Calling": "MYBUV",
-      "ETA Date/Time": "20270128/0830 (四)",
-      "ETD Date/Time": "20270130/0930"
+      "ETA Date/Time": "20270125/0830 (一)",
+      "ETD Date/Time": "20270127/0930"
     },
     {
       "Line": "CPM",
@@ -336,106 +322,246 @@
       "Line": "CPM",
       "Voyage": "0690-663S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270217/1900 (三)",
-      "ETD Date/Time": "20270218/1100"
+      "ETA Date/Time": "20270216/1900 (二)",
+      "ETD Date/Time": "20270217/1100"
     },
     {
       "Line": "CPM",
       "Voyage": "0690-663S",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270219/0930 (五)",
-      "ETD Date/Time": "20270219/2330"
+      "ETA Date/Time": "20270218/0930 (四)",
+      "ETD Date/Time": "20270218/2330"
     },
     {
       "Line": "CPM",
       "Voyage": "0690-663N",
       "Port Calling": "MYKOK",
-      "ETA Date/Time": "20270223/0600 (二)",
-      "ETD Date/Time": "20270224/0700"
+      "ETA Date/Time": "20270222/0600 (一)",
+      "ETD Date/Time": "20270223/0700"
     },
     {
       "Line": "CPM",
       "Voyage": "0690-663N",
       "Port Calling": "BNMRI",
-      "ETA Date/Time": "20270224/1600 (三)",
-      "ETD Date/Time": "20270225/1700"
+      "ETA Date/Time": "20270223/1600 (二)",
+      "ETD Date/Time": "20270224/1700"
     },
     {
       "Line": "CPM",
       "Voyage": "0690-663N",
       "Port Calling": "MYBUV",
-      "ETA Date/Time": "20270226/0830 (五)",
-      "ETD Date/Time": "20270228/0930"
+      "ETA Date/Time": "20270225/0830 (四)",
+      "ETD Date/Time": "20270227/0930"
     },
     {
       "Line": "CPM",
       "Voyage": "0692-664S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270305/1900 (五)",
-      "ETD Date/Time": "20270306/1100"
+      "ETA Date/Time": "20270302/1900 (二)",
+      "ETD Date/Time": "20270303/1100"
     },
     {
       "Line": "CPM",
       "Voyage": "0692-664S",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270307/0930 (日)",
-      "ETD Date/Time": "20270307/2330"
+      "ETA Date/Time": "20270304/0930 (四)",
+      "ETD Date/Time": "20270304/2330"
     },
     {
       "Line": "CPM",
       "Voyage": "0692-664N",
       "Port Calling": "MYKOK",
-      "ETA Date/Time": "20270311/0600 (四)",
-      "ETD Date/Time": "20270312/0700"
+      "ETA Date/Time": "20270308/0600 (一)",
+      "ETD Date/Time": "20270309/0700"
     },
     {
       "Line": "CPM",
       "Voyage": "0692-664N",
       "Port Calling": "BNMRI",
-      "ETA Date/Time": "20270312/1600 (五)",
-      "ETD Date/Time": "20270313/1700"
+      "ETA Date/Time": "20270309/1600 (二)",
+      "ETD Date/Time": "20270310/1700"
     },
     {
       "Line": "CPM",
       "Voyage": "0692-664N",
       "Port Calling": "MYBUV",
-      "ETA Date/Time": "20270314/0830 (日)",
-      "ETD Date/Time": "20270316/0930"
+      "ETA Date/Time": "20270311/0830 (四)",
+      "ETD Date/Time": "20270313/0930"
     },
     {
       "Line": "CPM",
       "Voyage": "0694-665S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270319/1900 (五)",
-      "ETD Date/Time": "20270320/1100"
+      "ETA Date/Time": "20270316/1900 (二)",
+      "ETD Date/Time": "20270317/1100"
     },
     {
       "Line": "CPM",
       "Voyage": "0694-665S",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270321/0930 (日)",
-      "ETD Date/Time": "20270321/2330"
+      "ETA Date/Time": "20270318/0930 (四)",
+      "ETD Date/Time": "20270318/2330"
     },
     {
       "Line": "CPM",
       "Voyage": "0694-665N",
       "Port Calling": "MYKOK",
-      "ETA Date/Time": "20270325/0600 (四)",
-      "ETD Date/Time": "20270326/0700"
+      "ETA Date/Time": "20270322/0600 (一)",
+      "ETD Date/Time": "20270323/0700"
     },
     {
       "Line": "CPM",
       "Voyage": "0694-665N",
       "Port Calling": "BNMRI",
-      "ETA Date/Time": "20270326/1600 (五)",
-      "ETD Date/Time": "20270327/1700"
+      "ETA Date/Time": "20270323/1600 (二)",
+      "ETD Date/Time": "20270324/1700"
     },
     {
       "Line": "CPM",
       "Voyage": "0694-665N",
       "Port Calling": "MYBUV",
-      "ETA Date/Time": "20270328/0830 (日)",
-      "ETD Date/Time": "20270330/0930"
+      "ETA Date/Time": "20270325/0830 (四)",
+      "ETD Date/Time": "20270327/0930"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0696-666S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270401/1900 (四)",
+      "ETD Date/Time": "20270402/1100"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0696-666S",
+      "Port Calling": "HKHKG",
+      "ETA Date/Time": "20270403/0930 (六)",
+      "ETD Date/Time": "20270403/2330"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0696-666N",
+      "Port Calling": "MYKOK",
+      "ETA Date/Time": "20270407/0600 (三)",
+      "ETD Date/Time": "20270408/0700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0696-666N",
+      "Port Calling": "BNMRI",
+      "ETA Date/Time": "20270408/1600 (四)",
+      "ETD Date/Time": "20270409/1700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0696-666N",
+      "Port Calling": "MYBUV",
+      "ETA Date/Time": "20270410/0830 (六)",
+      "ETD Date/Time": "20270412/0930"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0698-667S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270415/1900 (四)",
+      "ETD Date/Time": "20270416/1100"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0698-667S",
+      "Port Calling": "HKHKG",
+      "ETA Date/Time": "20270417/0930 (六)",
+      "ETD Date/Time": "20270417/2330"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0698-667N",
+      "Port Calling": "MYKOK",
+      "ETA Date/Time": "20270421/0600 (三)",
+      "ETD Date/Time": "20270422/0700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0698-667N",
+      "Port Calling": "BNMRI",
+      "ETA Date/Time": "20270422/1600 (四)",
+      "ETD Date/Time": "20270423/1700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0698-667N",
+      "Port Calling": "MYBUV",
+      "ETA Date/Time": "20270424/0830 (六)",
+      "ETD Date/Time": "20270426/0930"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0700-668S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270429/1900 (四)",
+      "ETD Date/Time": "20270430/1100"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0700-668S",
+      "Port Calling": "HKHKG",
+      "ETA Date/Time": "20270501/0930 (六)",
+      "ETD Date/Time": "20270501/2330"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0700-668N",
+      "Port Calling": "MYKOK",
+      "ETA Date/Time": "20270505/0600 (三)",
+      "ETD Date/Time": "20270506/0700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0700-668N",
+      "Port Calling": "BNMRI",
+      "ETA Date/Time": "20270506/1600 (四)",
+      "ETD Date/Time": "20270507/1700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0700-668N",
+      "Port Calling": "MYBUV",
+      "ETA Date/Time": "20270508/0830 (六)",
+      "ETD Date/Time": "20270510/0930"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0702-669S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270513/1900 (四)",
+      "ETD Date/Time": "20270514/1100"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0702-669S",
+      "Port Calling": "HKHKG",
+      "ETA Date/Time": "20270515/0930 (六)",
+      "ETD Date/Time": "20270515/2330"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0702-669N",
+      "Port Calling": "MYKOK",
+      "ETA Date/Time": "20270519/0600 (三)",
+      "ETD Date/Time": "20270520/0700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0702-669N",
+      "Port Calling": "BNMRI",
+      "ETA Date/Time": "20270520/1600 (四)",
+      "ETD Date/Time": "20270521/1700"
+    },
+    {
+      "Line": "CPM",
+      "Voyage": "0702-669N",
+      "Port Calling": "MYBUV",
+      "ETA Date/Time": "20270522/0830 (六)",
+      "ETD Date/Time": "20270524/0930"
     }
   ]
 }
