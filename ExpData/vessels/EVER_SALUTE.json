@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER SALUTE",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 56,
   "records": [
     {
@@ -306,7 +306,7 @@
     {
       "DUE_DATE": "2028/01/10",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 4Remote",
+      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 4RemoteIn Progress",
       "CODE": "CB03"
     },
     {

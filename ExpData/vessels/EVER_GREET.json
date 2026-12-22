@@ -1,0 +1,25 @@
+{
+  "vessel_name": "EVER GREET",
+  "last_updated": "2026-12-23",
+  "total_records": 3,
+  "records": [
+    {
+      "DUE_DATE": "2027/06/18",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Interim Safety Management CertificateECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/18",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Interim International Ship Security Certificate (ISSC)ECC",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/18",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - Interim Maritime Labour CertificateECC",
+      "CODE": ""
+    }
+  ]
+}

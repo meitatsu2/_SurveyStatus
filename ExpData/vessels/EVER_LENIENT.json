@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LENIENT",
-  "last_updated": "2026-12-20",
-  "total_records": 18,
+  "last_updated": "2026-12-23",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2026/12/21",
@@ -14,102 +14,6 @@
       "CLASS": "LR",
       "DESCRIPTION": "CMS - SYSTEM GROUP // 2482 INCINERATOR ALARMS, CONTROLS & SAFEGUARDS // Examine And Test Including Functional Test Of Control Engineering Alarms, Controls And Safeguards",
       "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/03",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - ABS1 - AUXILIARY BOILER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/19",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - ABS2 - AUXILIARY BOILER",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/02/28",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - BTMS - BOTTOM SURVEY",
-      "CODE": "CB04"
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - AS - ANNUAL",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - ITSS - HULL INTERMEDIATE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - EPAS - EP ANNUAL",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - PLI - LOAD LINE INSPECTION",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - SCI - SAFCON INTERMEDIATE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - SEI - SAFETY EQUIPMENT PERIODICAL",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - RTP - RADIOTEL. PERIODICAL\n*",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - DIA - DANGEROUS GOODS REG. 19 ANNUAL",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - MOI - MARPOL I (OIL) INTERMEDIATE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - MAI - MARPOL VI (AIR) INTERMEDIATE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/05/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - BWI - BALLAST WATER INTERMEDIATE",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2029/02/16",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - SS - SPECIAL",
-      "CODE": "CB03"
-    },
-    {
-      "DUE_DATE": "2029/02/28",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - TS1 - SCREWSHAFT",
-      "CODE": "CB06"
     }
   ]
 }

@@ -1,12 +1,18 @@
 {
   "vessel_name": "EVER LAUREL",
-  "last_updated": "2026-12-20",
-  "total_records": 8,
+  "last_updated": "2026-12-23",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2027/05/26",
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 5Remote",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/21",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Renewal ISPP Annex IV Survey 3",
       "CODE": ""
     },
     {

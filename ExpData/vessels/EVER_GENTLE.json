@@ -1,120 +1,120 @@
 {
   "vessel_name": "EVER GENTLE",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 23,
   "records": [
     {
       "DUE_DATE": "2027/02/14",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 3Remote",
+      "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 3RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Boiler Survey - Exhaust Gas Economizer MERemote",
+      "DESCRIPTION": "Surv - Boiler Survey - Exhaust Gas Economizer MERemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Boiler Survey - Exhaust Gas Economizer No.01 GERemote",
+      "DESCRIPTION": "Surv - Boiler Survey - Exhaust Gas Economizer No.01 GERemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Boiler Survey - Exhaust Gas Economizer No.02 GERemote",
+      "DESCRIPTION": "Surv - Boiler Survey - Exhaust Gas Economizer No.02 GERemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Boiler Survey - Fired Auxiliary BoilerRemote",
+      "DESCRIPTION": "Surv - Boiler Survey - Fired Auxiliary BoilerRemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Drydocking SurveyRemote",
+      "DESCRIPTION": "Surv - Drydocking SurveyRemoteIn Progress",
       "CODE": "CB04"
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Intermediate Hull Survey 2",
+      "DESCRIPTION": "Surv - Intermediate Hull Survey 2In Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Automation Survey 3Remote",
+      "DESCRIPTION": "Surv - Annual Automation Survey 3RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Hull Survey 3Remote",
+      "DESCRIPTION": "Surv - Annual Hull Survey 3RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Load Line Survey 3Remote",
+      "DESCRIPTION": "Surv - Annual Load Line Survey 3RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Machinery Survey 3Remote",
+      "DESCRIPTION": "Surv - Annual Machinery Survey 3RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Intermediate Ballast Water Management Survey 2",
+      "DESCRIPTION": "Surv - Intermediate Ballast Water Management Survey 2In Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Intermediate Carriage of Dangerous Goods Survey 2",
+      "DESCRIPTION": "Surv - Intermediate Carriage of Dangerous Goods Survey 2In Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Intermediate IAPP Annex VI Survey 2",
+      "DESCRIPTION": "Surv - Intermediate IAPP Annex VI Survey 2In Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Intermediate IOPP Annex I Survey 2",
+      "DESCRIPTION": "Surv - Intermediate IOPP Annex I Survey 2In Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Intermediate Safety Construction Survey 2",
+      "DESCRIPTION": "Surv - Intermediate Safety Construction Survey 2In Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Periodical Safety Equipment Survey 2Remote",
+      "DESCRIPTION": "Surv - Periodical Safety Equipment Survey 2RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Periodical Safety Radio Survey 3Remote",
+      "DESCRIPTION": "Surv - Periodical Safety Radio Survey 3RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2029/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 2Remote",
+      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 2RemoteIn Progress",
       "CODE": "CB03"
     },
     {

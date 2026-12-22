@@ -57,7 +57,7 @@
   },
   {
     "vessel_name": "EVER BASIS",
-    "due_date": "2027/01/11"
+    "due_date": "2027/01/31"
   },
   {
     "vessel_name": "EVER BEADY",
@@ -248,6 +248,10 @@
     "due_date": "2027/05/29"
   },
   {
+    "vessel_name": "EVER GREET",
+    "due_date": "2027/06/18"
+  },
+  {
     "vessel_name": "EVER LADEN",
     "due_date": "2027/08/26"
   },
@@ -257,7 +261,7 @@
   },
   {
     "vessel_name": "EVER LASTING",
-    "due_date": "2026/12/15"
+    "due_date": "2027/07/31"
   },
   {
     "vessel_name": "EVER LAUREL",
@@ -485,7 +489,7 @@
   },
   {
     "vessel_name": "EVER SHINE",
-    "due_date": "2026/12/31"
+    "due_date": "2027/01/21"
   },
   {
     "vessel_name": "EVER SIGMA",

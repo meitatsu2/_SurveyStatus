@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER ACE",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 8,
   "records": [
     {
@@ -23,14 +23,14 @@
     },
     {
       "DUE_DATE": "2027/06/11",
-      "CLASS": "LR",
-      "DESCRIPTION": "Surv - LAAC - LIFTING APPLIANCES ANNUAL\n*",
+      "CLASS": "AB",
+      "DESCRIPTION": "Cert - International Ship Security Certificate (ISSC)ECC",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/11",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Ship Security Certificate (ISSC)ECC",
+      "CLASS": "LR",
+      "DESCRIPTION": "Surv - LAAC - LIFTING APPLIANCES ANNUAL\n*",
       "CODE": ""
     },
     {

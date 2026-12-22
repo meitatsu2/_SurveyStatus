@@ -1,20 +1,8 @@
 {
   "vessel_name": "EVER LASTING",
-  "last_updated": "2026-12-20",
-  "total_records": 5,
+  "last_updated": "2026-12-23",
+  "total_records": 3,
   "records": [
-    {
-      "DUE_DATE": "2026/12/15",
-      "CLASS": "LR",
-      "DESCRIPTION": "LR - BRIDGE TELEGRAPH REPEATERS",
-      "CODE": "CA19"
-    },
-    {
-      "DUE_DATE": "2026/12/15",
-      "CLASS": "LR",
-      "DESCRIPTION": "LR - EGCS GAS ANALYSER DEVICE",
-      "CODE": "CA19"
-    },
     {
       "DUE_DATE": "2027/07/31",
       "CLASS": "LR",
