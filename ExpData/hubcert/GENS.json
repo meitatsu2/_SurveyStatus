@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER GENIUS",
   "VSL_CODE": "GENS",
-  "last_updated": "2026-12-20",
-  "total_records": 1,
+  "last_updated": "2026-12-23",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/01/27",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/21",
+      "CODE": "CG01",
+      "NAME": "CALIBRATION CHECK CERTIFICATE FOR BWS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

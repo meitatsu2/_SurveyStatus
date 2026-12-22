@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER PRIMA",
   "VSL_CODE": "PRIM",
-  "last_updated": "2026-12-20",
-  "total_records": 1,
+  "last_updated": "2026-12-23",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/01/14",
@@ -11,6 +11,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/22",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "2025/05/03",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "安排換新"
     }
   ]
 }

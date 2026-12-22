@@ -1,9 +1,17 @@
 {
   "VESSEL": "EVER LISSOME",
   "VSL_CODE": "LISM",
-  "last_updated": "2026-12-20",
-  "total_records": 2,
+  "last_updated": "2026-12-23",
+  "total_records": 3,
   "records": [
+    {
+      "DUE_DATE": "2027/02/01",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "2027/01/12",
+      "PLANNED_PORT": "PABBA",
+      "REMARK": "purchased 1 server motor to deliver @ PABBA 已採購舵機伺服馬達送船"
+    },
     {
       "DUE_DATE": "2027/02/03",
       "CODE": "CD01",

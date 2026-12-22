@@ -1,8 +1,8 @@
 {
   "VESSEL": "ITAL BONNY",
   "VSL_CODE": "BONN",
-  "last_updated": "2026-12-20",
-  "total_records": 3,
+  "last_updated": "2026-12-23",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2027/02/05",
@@ -24,6 +24,38 @@
       "DUE_DATE": "2027/03/02",
       "CODE": "A51",
       "NAME": "CLASS MACHINERY CONTINUOUS SURVEY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/22",
+      "CODE": "A5",
+      "NAME": "CLASS H&M ANNUAL/ INTER. SURV",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/22",
+      "CODE": "A7",
+      "NAME": "ILL ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/22",
+      "CODE": "B1",
+      "NAME": "IOPP ANNUAL / INTERMEDIATE",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/22",
+      "CODE": "C2",
+      "NAME": "DANGOODS (SOLAS ANNUAL)",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

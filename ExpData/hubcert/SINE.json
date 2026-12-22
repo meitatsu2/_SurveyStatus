@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER SHINE",
   "VSL_CODE": "SINE",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 13,
   "records": [
     {
-      "DUE_DATE": "2026/12/31",
+      "DUE_DATE": "2027/01/27",
       "CODE": "CA19",
       "NAME": "CLASS OUTSTANDING ITEMS",
       "SCHEDULE_DATE": "2026/12/22",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "馬達卸岸再生，預計12/26高雄港送回安裝"
+      "REMARK": "Please Update Record / Arrange Work// 馬達卸岸再生，預計12/26高雄港送回安裝"
     },
     {
       "DUE_DATE": "2027/02/05",

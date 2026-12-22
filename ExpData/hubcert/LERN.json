@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER LEARNED",
   "VSL_CODE": "LERN",
-  "last_updated": "2026-12-20",
-  "total_records": 9,
+  "last_updated": "2026-12-23",
+  "total_records": 8,
   "records": [
-    {
-      "DUE_DATE": "2026/12/28",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 已通知船上"
-    },
     {
       "DUE_DATE": "2027/01/15",
       "CODE": "CF03",
@@ -66,7 +58,7 @@
       "NAME": "EEBD CYL. HYD. TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/21",
@@ -74,7 +66,7 @@
       "NAME": "SCBA CYL HYD. TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

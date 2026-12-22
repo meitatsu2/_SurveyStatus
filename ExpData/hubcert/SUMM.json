@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER SUMMIT",
   "VSL_CODE": "SUMM",
-  "last_updated": "2026-12-20",
-  "total_records": 7,
+  "last_updated": "2026-12-23",
+  "total_records": 6,
   "records": [
-    {
-      "DUE_DATE": "2027/01/17",
-      "CODE": "CB18",
-      "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 安排12/15高雄港"
-    },
     {
       "DUE_DATE": "2027/01/23",
       "CODE": "CD01",

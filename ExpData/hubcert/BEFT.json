@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BEFIT",
   "VSL_CODE": "BEFT",
-  "last_updated": "2026-12-20",
-  "total_records": 3,
+  "last_updated": "2026-12-23",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/02/03",
@@ -27,6 +27,14 @@
       "SCHEDULE_DATE": "2026/12/16",
       "PLANNED_PORT": "IDSRG",
       "REMARK": "預計安排12/16高雄港施作。"
+    },
+    {
+      "DUE_DATE": "2027/03/21",
+      "CODE": "CG01",
+      "NAME": "CALIBRATION CHECK CERTIFICATE FOR BWS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

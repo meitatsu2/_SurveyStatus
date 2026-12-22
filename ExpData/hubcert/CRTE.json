@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER CREATE",
   "VSL_CODE": "CRTE",
-  "last_updated": "2026-12-20",
-  "total_records": 4,
+  "last_updated": "2026-12-23",
+  "total_records": 3,
   "records": [
-    {
-      "DUE_DATE": "2026/12/16",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "2026/12/18",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 安排12/09 高雄港CR登輪複檢"
-    },
     {
       "DUE_DATE": "2027/02/10",
       "CODE": "CE07",

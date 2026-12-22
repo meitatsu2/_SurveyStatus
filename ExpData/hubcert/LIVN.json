@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LIVEN",
   "VSL_CODE": "LIVN",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 9,
   "records": [
     {
@@ -74,7 +74,7 @@
       "NAME": "C.M.S.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "最近到期日為20270220,已通知船端修正"
+      "REMARK": "Please Schedule / Arrange Work// 最近到期日為20270220,已通知船端修正"
     }
   ]
 }

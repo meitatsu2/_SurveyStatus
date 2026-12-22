@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER ACME",
   "VSL_CODE": "ACME",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 1,
   "records": [
     {
-      "DUE_DATE": "2026/12/16",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "2026/11/26",
-      "PLANNED_PORT": "SGSGP",
-      "REMARK": "Please Update Record / Rearrange Work// 安排遠東碼頭20261216"
+      "DUE_DATE": "2027/03/22",
+      "CODE": "CF24",
+      "NAME": "LIFEBOAT DAVIT & WINCH 5Y LOAD TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

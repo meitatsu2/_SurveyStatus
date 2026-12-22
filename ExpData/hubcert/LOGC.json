@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LOGIC",
   "VSL_CODE": "LOGC",
-  "last_updated": "2026-12-20",
-  "total_records": 4,
+  "last_updated": "2026-12-23",
+  "total_records": 6,
   "records": [
     {
       "DUE_DATE": "2027/02/02",
@@ -35,6 +35,22 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/22",
+      "CODE": "CB14",
+      "NAME": "IOPP A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "於20260401完成檢驗"
+    },
+    {
+      "DUE_DATE": "2027/03/22",
+      "CODE": "CB17",
+      "NAME": "BWMS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "於20260401完成檢驗"
     }
   ]
 }
