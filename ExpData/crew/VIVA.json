@@ -1,131 +1,121 @@
 {
   "scode": "VIVA",
-  "last_updated": "2026-12-20",
-  "total_records": 25,
+  "last_updated": "2026-12-23",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "220.0",
-      "Name": "李　廣"
-    },
-    {
-      "Rank": "1O",
-      "O/B": "64.0",
+      "O/B": "79.0",
       "Name": "趙少華"
     },
     {
       "Rank": "1O",
-      "O/B": "162.0",
+      "O/B": "177.0",
       "Name": "LE,VIET HOANG"
     },
     {
       "Rank": "2O",
-      "O/B": "144.0",
+      "O/B": "159.0",
       "Name": "王玉喜"
     },
     {
       "Rank": "3O",
-      "O/B": "38.0",
+      "O/B": "53.0",
       "Name": "王君武"
     },
     {
       "Rank": "3O",
-      "O/B": "146.0",
+      "O/B": "161.0",
       "Name": "張可毅"
     },
     {
       "Rank": "DC",
-      "O/B": "38.0",
+      "O/B": "53.0",
       "Name": "張清墁"
     },
     {
-      "Rank": "DC",
-      "O/B": "144.0",
-      "Name": "鄧　錦"
-    },
-    {
       "Rank": "CE",
-      "O/B": "8.0",
+      "O/B": "23.0",
       "Name": "宛　新"
     },
     {
       "Rank": "2E",
-      "O/B": "48.0",
+      "O/B": "63.0",
       "Name": "姚慶豐"
     },
     {
       "Rank": "3E",
-      "O/B": "48.0",
+      "O/B": "63.0",
       "Name": "PRIYONO,KRISTANTO UNTUNG"
     },
     {
       "Rank": "4E",
-      "O/B": "48.0",
+      "O/B": "63.0",
       "Name": "IRSYAD,MUHAMMAD  IQBAL"
     },
     {
       "Rank": "5E(T5E)",
-      "O/B": "161.0",
+      "O/B": "176.0",
       "Name": "馬承均"
     },
     {
-      "Rank": "EC",
-      "O/B": "185.0",
-      "Name": "李振業"
-    },
-    {
       "Rank": "BS",
-      "O/B": "156.0",
+      "O/B": "171.0",
       "Name": "季風華"
     },
     {
       "Rank": "AB",
-      "O/B": "128.0",
+      "O/B": "143.0",
       "Name": "SIMANULLANG,ANDIMAN"
     },
     {
       "Rank": "AB",
-      "O/B": "19.0",
-      "Name": "FAUZAN, AHMAD"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "156.0",
+      "O/B": "171.0",
       "Name": "鄒雷剛"
     },
     {
       "Rank": "AB",
-      "O/B": "128.0",
-      "Name": "HARDIYAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "2.0",
+      "O/B": "17.0",
       "Name": "ZEBUA, FRANSISKUS ARDIN"
     },
     {
-      "Rank": "OS",
-      "O/B": "78.0",
-      "Name": "趙書浩"
+      "Rank": "AB",
+      "O/B": "34.0",
+      "Name": "FAUZAN, AHMAD"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "143.0",
+      "Name": "HARDIYAN"
     },
     {
       "Rank": "OS",
-      "O/B": "156.0",
+      "O/B": "171.0",
       "Name": "王　銘"
     },
     {
+      "Rank": "OS",
+      "O/B": "93.0",
+      "Name": "趙書浩"
+    },
+    {
       "Rank": "FT",
-      "O/B": "78.0",
+      "O/B": "93.0",
       "Name": "齊宏雨"
     },
     {
       "Rank": "MM",
-      "O/B": "185.0",
-      "Name": "吳凱琦"
+      "O/B": "12.0",
+      "Name": "劉　樂"
+    },
+    {
+      "Rank": "JMM",
+      "O/B": "12.0",
+      "Name": "吳永康"
     },
     {
       "Rank": "CA",
-      "O/B": "185.0",
+      "O/B": "200.0",
       "Name": "丁字勝"
     }
   ]

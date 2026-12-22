@@ -1,127 +1,132 @@
 {
   "scode": "WISH",
-  "last_updated": "2026-12-20",
-  "total_records": 24,
+  "last_updated": "2026-12-23",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "4.0",
+      "O/B": "14.0",
       "Name": "胡惠果"
     },
     {
-      "Rank": "MS",
-      "O/B": "196.0",
-      "Name": "NUEVA,DEXTER ANOBLING"
-    },
-    {
       "Rank": "1O",
-      "O/B": "35.0",
-      "Name": "LIM, EDUARDO AQUINO"
+      "O/B": "49.0",
+      "Name": "LIM,EDUARDO AQUINO"
     },
     {
       "Rank": "2O",
-      "O/B": "15.0",
+      "O/B": "28.0",
       "Name": "JAYAMAHENDRA, M ALFREDO"
     },
     {
-      "Rank": "2O",
-      "O/B": "179.0",
-      "Name": "HERMAWAN,VICKY FAUZI"
+      "Rank": "3O",
+      "O/B": "58.0",
+      "Name": "SUMALINOG,PETER SUBERE"
     },
     {
       "Rank": "3O",
-      "O/B": "44.0",
-      "Name": "SUMALINOG, PETER SUBERE"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "100.0",
+      "O/B": "113.0",
       "Name": "NGUYEN,VAN DUYEN"
     },
     {
       "Rank": "CE",
-      "O/B": "44.0",
+      "O/B": "57.0",
       "Name": "韓志會"
     },
     {
       "Rank": "2E",
-      "O/B": "7.0",
+      "O/B": "20.0",
       "Name": "蕭錫鴻"
     },
     {
       "Rank": "3E",
-      "O/B": "179.0",
+      "O/B": "192.0",
       "Name": "PRASETYO,ARDIANTO JAYA"
     },
     {
       "Rank": "4E",
-      "O/B": "29.0",
+      "O/B": "42.0",
       "Name": "UTOMO,FARIZSQI ANDI"
     },
     {
       "Rank": "T5E",
-      "O/B": "24.0",
+      "O/B": "37.0",
       "Name": "李韋漢"
     },
     {
       "Rank": "EC",
-      "O/B": "151.0",
-      "Name": "朱金葛"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "129.0",
+      "O/B": "142.0",
       "Name": "吳宏海"
     },
     {
+      "Rank": "EC",
+      "O/B": "164.0",
+      "Name": "朱金葛"
+    },
+    {
       "Rank": "BS",
-      "O/B": "148.0",
+      "O/B": "161.0",
       "Name": "MANZO,JEFF GULAGA"
     },
     {
       "Rank": "AB",
-      "O/B": "184.0",
+      "O/B": "3.0",
+      "Name": "SALAM,ZULFADLI"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "209.0",
+      "Name": "LEONARDO,ROMMEL DE LARA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "197.0",
       "Name": "劉　博"
     },
     {
       "Rank": "AB",
-      "O/B": "196.0",
+      "O/B": "3.0",
+      "Name": "EFENDI,SANDY  LINGGA PRANATA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "209.0",
       "Name": "DE LEON,ALEX DAVILA"
     },
     {
       "Rank": "AB",
-      "O/B": "196.0",
+      "O/B": "209.0",
       "Name": "PANINGBATAN,MOISES DE VERA"
     },
     {
       "Rank": "AB",
-      "O/B": "196.0",
-      "Name": "LEONARDO,ROMMEL DE LARA"
+      "O/B": "3.0",
+      "Name": "CEPRIANA,CUCUN RUKMANA"
     },
     {
       "Rank": "OS",
-      "O/B": "113.0",
+      "O/B": "126.0",
       "Name": "梅皓喆"
     },
     {
       "Rank": "OS",
-      "O/B": "56.0",
+      "O/B": "69.0",
       "Name": "董傳超"
     },
     {
       "Rank": "FT",
-      "O/B": "44.0",
+      "O/B": "57.0",
       "Name": "涂　進"
     },
     {
       "Rank": "MM",
-      "O/B": "184.0",
+      "O/B": "197.0",
       "Name": "MIRSAN,DARSUKI"
     },
     {
       "Rank": "CA",
-      "O/B": "196.0",
-      "Name": "黃榮年"
+      "O/B": "2.0",
+      "Name": "ARANAS,FROILAN SEMANA"
     }
   ]
 }

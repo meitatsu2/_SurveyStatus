@@ -1,116 +1,116 @@
 {
   "scode": "USOD",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "127.0",
+      "O/B": "142.0",
       "Name": "CEFARIELLO,MICHELE"
     },
     {
       "Rank": "1O",
-      "O/B": "127.0",
-      "Name": "LUPI,MARCO"
+      "O/B": "12.0",
+      "Name": "RADOANI,MATTEO"
     },
     {
       "Rank": "2O",
-      "O/B": "285.0",
+      "O/B": "300.0",
       "Name": "PASUMBAL,DAVID TARUC"
     },
     {
+      "Rank": "2O",
+      "O/B": "12.0",
+      "Name": "PRIETO,RUSSEL DE LUNA"
+    },
+    {
       "Rank": "3O",
-      "O/B": "163.0",
+      "O/B": "178.0",
       "Name": "BAHATAN,RONALD ANGIHAN"
     },
     {
       "Rank": "DC",
-      "O/B": "173.0",
+      "O/B": "188.0",
       "Name": "LAVINI,MATTHIAS"
     },
     {
       "Rank": "CE",
-      "O/B": "228.0",
-      "Name": "TURO,JOSELITO BALIGOD"
+      "O/B": "12.0",
+      "Name": "KAHANO,NEIL-IAN PENAFLOR"
     },
     {
       "Rank": "2E",
-      "O/B": "147.0",
+      "O/B": "162.0",
       "Name": "MORENO,MARK-ANTHONY HIZOLE"
     },
     {
       "Rank": "3E",
-      "O/B": "173.0",
+      "O/B": "188.0",
       "Name": "PENALVER,JAY MARK REYES"
     },
     {
       "Rank": "4E",
-      "O/B": "54.0",
+      "O/B": "69.0",
       "Name": "SANTOS,ALDHEE CAPINPIN"
     },
     {
       "Rank": "EE",
-      "O/B": "48.0",
+      "O/B": "63.0",
       "Name": "PASCUAL,ERNIE JR. TORNO"
     },
     {
       "Rank": "BS",
-      "O/B": "205.0",
-      "Name": "ANDAL,JOSE REGAN SOLEVIN"
+      "O/B": "12.0",
+      "Name": "LUZARES,CHARLES BENJIE GUEVARRA"
     },
     {
       "Rank": "AB",
-      "O/B": "80.0",
-      "Name": "CRYSTAL,RON VIERCE LEZARDA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "205.0",
-      "Name": "NILLOS,CARLO RAFAEL BALDONADO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "270.0",
-      "Name": "OBLENA,CARLO PALILLO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "80.0",
+      "O/B": "95.0",
       "Name": "MIRASOL,ROSALINO JR. LIRASAN"
     },
     {
-      "Rank": "FT",
-      "O/B": "270.0",
-      "Name": "PASUMBAL,PAUL JOHN CADEVIDA"
+      "Rank": "AB",
+      "O/B": "12.0",
+      "Name": "TABILID,JENNARD JAKE ALABATA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "12.0",
+      "Name": "LEDESMA,JOHN KIM ENRIQUEZ"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "95.0",
+      "Name": "CRYSTAL,RON VIERCE LEZARDA"
     },
     {
       "Rank": "FT",
-      "O/B": "270.0",
-      "Name": "MOBO,JERANDY NATINGA"
-    },
-    {
-      "Rank": "FT",
-      "O/B": "30.0",
+      "O/B": "45.0",
       "Name": "VIERNES, REDENTOR APOSTOL"
     },
     {
-      "Rank": "MM",
-      "O/B": "30.0",
-      "Name": "CONCEPCION, JEE MERILLES"
+      "Rank": "FT",
+      "O/B": "285.0",
+      "Name": "PASUMBAL,PAUL JOHN CADEVIDA"
     },
     {
       "Rank": "MM",
-      "O/B": "97.0",
+      "O/B": "112.0",
       "Name": "RENIEDO,JULIUS VICTORIA"
     },
     {
+      "Rank": "MM",
+      "O/B": "45.0",
+      "Name": "CONCEPCION, JEE MERILLES"
+    },
+    {
       "Rank": "CC",
-      "O/B": "205.0",
-      "Name": "ARCEGA,JACKSON BENDAL"
+      "O/B": "12.0",
+      "Name": "CORTES,INOCENCIO JR. CUARTERO"
     },
     {
       "Rank": "MB",
-      "O/B": "173.0",
+      "O/B": "188.0",
       "Name": "AGBUYA,JOMARI SARCIA"
     }
   ]

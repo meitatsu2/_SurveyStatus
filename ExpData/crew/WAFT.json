@@ -1,126 +1,126 @@
 {
   "scode": "WAFT",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "127.0",
+      "O/B": "140.0",
       "Name": "陳紹銓"
     },
     {
       "Rank": "1O",
-      "O/B": "134.0",
+      "O/B": "147.0",
       "Name": "DUONG,VAN KHOE"
     },
     {
       "Rank": "2O",
-      "O/B": "114.0",
+      "O/B": "127.0",
       "Name": "ENDRAYANA,LORENTINO  STEPHEN"
     },
     {
       "Rank": "3O",
-      "O/B": "127.0",
-      "Name": "王俊杰"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "179.0",
+      "O/B": "192.0",
       "Name": "王怡方"
     },
     {
-      "Rank": "DC",
-      "O/B": "101.0",
-      "Name": "王　曉"
+      "Rank": "3O",
+      "O/B": "140.0",
+      "Name": "王俊杰"
     },
     {
       "Rank": "DC",
-      "O/B": "101.0",
+      "O/B": "114.0",
       "Name": "萬　鑫"
     },
     {
+      "Rank": "DC",
+      "O/B": "114.0",
+      "Name": "王　曉"
+    },
+    {
       "Rank": "CE",
-      "O/B": "87.0",
+      "O/B": "100.0",
       "Name": "王豔君"
     },
     {
       "Rank": "2E",
-      "O/B": "63.0",
+      "O/B": "76.0",
       "Name": "陳裕生"
     },
     {
       "Rank": "3E",
-      "O/B": "159.0",
+      "O/B": "172.0",
       "Name": "SAPARUDIN,HADE"
     },
     {
       "Rank": "4E",
-      "O/B": "159.0",
+      "O/B": "172.0",
       "Name": "SADINO,MUHAMMAD  ADLY"
     },
     {
       "Rank": "EC",
-      "O/B": "54.0",
+      "O/B": "67.0",
       "Name": "袁名洋"
     },
     {
       "Rank": "EC",
-      "O/B": "77.0",
+      "O/B": "90.0",
       "Name": "程　鑫"
     },
     {
       "Rank": "BS",
-      "O/B": "77.0",
+      "O/B": "90.0",
       "Name": "劉榮洪"
     },
     {
       "Rank": "AB",
-      "O/B": "79.0",
-      "Name": "SAPUTRA,WAHYU DIO"
+      "O/B": "95.0",
+      "Name": "NGUYEN,VAN QUY"
     },
     {
       "Rank": "AB",
-      "O/B": "79.0",
-      "Name": "JAYANTO,ALVIAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "82.0",
-      "Name": "DANG,VAN THANH"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "102.0",
-      "Name": "MAULANA,ARIFAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "82.0",
+      "O/B": "95.0",
       "Name": "PHAM,ANH HUNG"
     },
     {
       "Rank": "AB",
-      "O/B": "82.0",
-      "Name": "NGUYEN,VAN QUY"
+      "O/B": "92.0",
+      "Name": "JAYANTO,ALVIAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "115.0",
+      "Name": "MAULANA,ARIFAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "95.0",
+      "Name": "DANG,VAN THANH"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "92.0",
+      "Name": "SAPUTRA,WAHYU DIO"
     },
     {
       "Rank": "FT",
-      "O/B": "101.0",
+      "O/B": "114.0",
       "Name": "楊金健"
     },
     {
       "Rank": "MM",
-      "O/B": "101.0",
+      "O/B": "114.0",
       "Name": "徐匯韜"
     },
     {
       "Rank": "JMM",
-      "O/B": "77.0",
+      "O/B": "90.0",
       "Name": "姜俊峰"
     },
     {
       "Rank": "CA",
-      "O/B": "112.0",
+      "O/B": "125.0",
       "Name": "張善文"
     }
   ]

@@ -1,111 +1,116 @@
 {
   "scode": "UNIC",
-  "last_updated": "2026-12-20",
-  "total_records": 21,
+  "last_updated": "2026-12-23",
+  "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "20.0",
+      "O/B": "35.0",
       "Name": "LUIGI, CASTELLANO"
     },
     {
       "Rank": "1O",
-      "O/B": "90.0",
+      "O/B": "105.0",
       "Name": "TRIPPA,LUCA"
     },
     {
+      "Rank": "1O",
+      "O/B": "2.0",
+      "Name": "STASI,MARCO"
+    },
+    {
       "Rank": "2O",
-      "O/B": "85.0",
+      "O/B": "100.0",
       "Name": "VISCUSO,ANGELO"
     },
     {
       "Rank": "3O",
-      "O/B": "20.0",
+      "O/B": "35.0",
       "Name": "MUYUELA,LOUWYN SAJUL"
     },
     {
       "Rank": "CE",
-      "O/B": "57.0",
+      "O/B": "72.0",
       "Name": "SANTOS,ALBERTO CABUHAT"
     },
     {
       "Rank": "2E",
-      "O/B": "20.0",
+      "O/B": "35.0",
       "Name": "CUENTO,FREDERICK RANCES"
     },
     {
       "Rank": "3E",
-      "O/B": "133.0",
+      "O/B": "148.0",
       "Name": "LLEGO,MARIO-JR. BACASON"
     },
     {
       "Rank": "4E",
-      "O/B": "20.0",
+      "O/B": "35.0",
       "Name": "CAYAGA,JAMES CHRISTIAN DELA CRUZ"
     },
     {
       "Rank": "EE",
-      "O/B": "117.0",
+      "O/B": "132.0",
       "Name": "OZON,KENNETH VELL FREDERICK MIOLE"
     },
     {
       "Rank": "BS",
-      "O/B": "133.0",
+      "O/B": "148.0",
       "Name": "NEVADO,FERDINAND BULATAO"
     },
     {
       "Rank": "AB",
-      "O/B": "20.0",
-      "Name": "RECAMADAS,JULIUS CAEZAR LUCHANA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "20.0",
+      "O/B": "35.0",
       "Name": "TRINILLA,JAKE JOHN DELMONTE"
     },
     {
       "Rank": "AB",
-      "O/B": "70.0",
+      "O/B": "35.0",
+      "Name": "RECAMADAS,JULIUS CAEZAR LUCHANA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "85.0",
       "Name": "PONDALES,RYAN NOBLE"
     },
     {
       "Rank": "AB",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "MEDRANO,JOHN PAULO ABU"
     },
     {
       "Rank": "OS",
-      "O/B": "133.0",
+      "O/B": "148.0",
       "Name": "MACADANGDANG,MICHAEL BORROMEO"
     },
     {
       "Rank": "FT",
-      "O/B": "133.0",
-      "Name": "ALECHA,REYNALDO GOMALO"
-    },
-    {
-      "Rank": "FT",
-      "O/B": "219.0",
+      "O/B": "234.0",
       "Name": "BETONIA,GERWIN SAWALI"
     },
     {
+      "Rank": "FT",
+      "O/B": "148.0",
+      "Name": "ALECHA,REYNALDO GOMALO"
+    },
+    {
       "Rank": "MM",
-      "O/B": "219.0",
+      "O/B": "234.0",
       "Name": "HIJASTRO,JERSAN SEVERINO"
     },
     {
       "Rank": "MM",
-      "O/B": "219.0",
+      "O/B": "234.0",
       "Name": "DELA FUENTE,DANJO PAUL DELA TORRE"
     },
     {
       "Rank": "CC",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "BALBUENA,ROBERT CAYETANO"
     },
     {
       "Rank": "MB",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "CATADA,EMERSON SILVA"
     }
   ]

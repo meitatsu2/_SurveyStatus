@@ -1,106 +1,106 @@
 {
   "scode": "SUPB",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 20,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "131.0",
+      "O/B": "148.0",
       "Name": "龔　豪"
     },
     {
       "Rank": "1O",
-      "O/B": "25.0",
+      "O/B": "42.0",
       "Name": "陳錦才"
     },
     {
       "Rank": "2O",
-      "O/B": "17.0",
+      "O/B": "34.0",
       "Name": "SANTOS, GLENN TRAJERAS"
     },
     {
       "Rank": "3O",
-      "O/B": "5.0",
-      "Name": "VITUG,JOHN PAUL MANLANGIT"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "74.0",
+      "O/B": "91.0",
       "Name": "陳奕鑫"
     },
     {
+      "Rank": "3O",
+      "O/B": "22.0",
+      "Name": "VITUG,JOHN PAUL MANLANGIT"
+    },
+    {
       "Rank": "CE",
-      "O/B": "74.0",
+      "O/B": "91.0",
       "Name": "鄭玉山"
     },
     {
       "Rank": "2E",
-      "O/B": "9.0",
+      "O/B": "26.0",
       "Name": "李新騰"
     },
     {
       "Rank": "3E",
-      "O/B": "214.0",
+      "O/B": "231.0",
       "Name": "丁世鴻"
     },
     {
       "Rank": "4E",
-      "O/B": "74.0",
+      "O/B": "91.0",
       "Name": "厲　鵬"
     },
     {
       "Rank": "BS",
-      "O/B": "180.0",
+      "O/B": "197.0",
       "Name": "李洪兵"
     },
     {
       "Rank": "AB",
-      "O/B": "17.0",
+      "O/B": "34.0",
+      "Name": "TABOGON, KIM LUCENO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "34.0",
       "Name": "SALVADOR, BERNABE FAUSTINO"
     },
     {
       "Rank": "AB",
-      "O/B": "153.0",
-      "Name": "BELONIO,RAYMART DE LA TORRE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "17.0",
+      "O/B": "34.0",
       "Name": "AMAZONA, ARLEN JON MAGBANUA"
     },
     {
       "Rank": "AB",
-      "O/B": "17.0",
-      "Name": "TABOGON, KIM LUCENO"
+      "O/B": "170.0",
+      "Name": "BELONIO,RAYMART DE LA TORRE"
     },
     {
       "Rank": "OS",
-      "O/B": "140.0",
-      "Name": "陳新興"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "153.0",
+      "O/B": "170.0",
       "Name": "GENOVA,MARC LOUISE ESTEVA"
     },
     {
+      "Rank": "OS",
+      "O/B": "157.0",
+      "Name": "陳新興"
+    },
+    {
       "Rank": "FT",
-      "O/B": "22.0",
+      "O/B": "39.0",
       "Name": "郭煌森"
     },
     {
       "Rank": "FT",
-      "O/B": "169.0",
+      "O/B": "186.0",
       "Name": "張亞磊"
     },
     {
       "Rank": "MM",
-      "O/B": "17.0",
+      "O/B": "34.0",
       "Name": "遲宏國"
     },
     {
       "Rank": "CA",
-      "O/B": "22.0",
+      "O/B": "39.0",
       "Name": "郭雲祥"
     }
   ]

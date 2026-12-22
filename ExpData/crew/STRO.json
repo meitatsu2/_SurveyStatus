@@ -1,122 +1,117 @@
 {
   "scode": "STRO",
-  "last_updated": "2026-12-20",
-  "total_records": 23,
+  "last_updated": "2026-12-23",
+  "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "5.0",
+      "O/B": "22.0",
       "Name": "王華偉"
     },
     {
       "Rank": "1O",
-      "O/B": "198.0",
-      "Name": "祖　冬"
+      "O/B": "9.0",
+      "Name": "李海龍"
     },
     {
       "Rank": "2O",
-      "O/B": "54.0",
+      "O/B": "71.0",
       "Name": "ATREGENIO,JOEL CUNANAN"
     },
     {
       "Rank": "3O",
-      "O/B": "47.0",
+      "O/B": "64.0",
       "Name": "張瑞豐"
     },
     {
       "Rank": "3O",
-      "O/B": "51.0",
+      "O/B": "68.0",
       "Name": "周文豐"
     },
     {
       "Rank": "DC",
-      "O/B": "47.0",
+      "O/B": "64.0",
       "Name": "向繼業"
     },
     {
       "Rank": "CE",
-      "O/B": "167.0",
-      "Name": "李愿賓"
+      "O/B": "9.0",
+      "Name": "張文軍"
     },
     {
       "Rank": "2E",
-      "O/B": "198.0",
-      "Name": "汪大偉"
+      "O/B": "13.0",
+      "Name": "陳道志"
     },
     {
       "Rank": "3E",
-      "O/B": "118.0",
+      "O/B": "135.0",
       "Name": "MONEBIT,MARK LEO GUTANG"
     },
     {
       "Rank": "4E",
-      "O/B": "118.0",
+      "O/B": "135.0",
       "Name": "CARBONELL,PAUL IREDEN VALDEZ"
     },
     {
       "Rank": "EC",
-      "O/B": "47.0",
+      "O/B": "64.0",
       "Name": "孫　銘"
     },
     {
-      "Rank": "EC",
-      "O/B": "47.0",
-      "Name": "李洋青"
-    },
-    {
       "Rank": "BS",
-      "O/B": "51.0",
+      "O/B": "68.0",
       "Name": "劉斌斌"
     },
     {
       "Rank": "AB",
-      "O/B": "47.0",
-      "Name": "黃其盛"
+      "O/B": "71.0",
+      "Name": "BORJA,GLEN DONA"
     },
     {
       "Rank": "AB",
-      "O/B": "54.0",
-      "Name": "MABBORANG,MARK FLORENCE GALIZA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "54.0",
-      "Name": "MIRAMONTES,JEFFREY BUMANLAG"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "47.0",
+      "O/B": "64.0",
       "Name": "張　萌"
     },
     {
       "Rank": "AB",
-      "O/B": "54.0",
-      "Name": "BORJA,GLEN DONA"
+      "O/B": "64.0",
+      "Name": "黃其盛"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "71.0",
+      "Name": "MABBORANG,MARK FLORENCE GALIZA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "71.0",
+      "Name": "MIRAMONTES,JEFFREY BUMANLAG"
     },
     {
       "Rank": "OS",
-      "O/B": "47.0",
+      "O/B": "64.0",
       "Name": "高　祥"
     },
     {
       "Rank": "FT",
-      "O/B": "104.0",
-      "Name": "陳順明"
-    },
-    {
-      "Rank": "FT",
-      "O/B": "47.0",
+      "O/B": "64.0",
       "Name": "林其聰"
     },
     {
+      "Rank": "FT",
+      "O/B": "121.0",
+      "Name": "陳順明"
+    },
+    {
       "Rank": "JMM",
-      "O/B": "47.0",
+      "O/B": "64.0",
       "Name": "張　鈺"
     },
     {
       "Rank": "CA",
-      "O/B": "176.0",
-      "Name": "凌紀國"
+      "O/B": "13.0",
+      "Name": "權尚雄"
     }
   ]
 }

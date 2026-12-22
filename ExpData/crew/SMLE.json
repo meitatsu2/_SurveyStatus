@@ -1,116 +1,116 @@
 {
   "scode": "SMLE",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "163.0",
+      "O/B": "180.0",
       "Name": "黃　凱"
     },
     {
       "Rank": "1O",
-      "O/B": "174.0",
+      "O/B": "191.0",
       "Name": "TACULOG,RONALD LEJANO"
     },
     {
       "Rank": "2O",
-      "O/B": "174.0",
+      "O/B": "191.0",
       "Name": "LAGRIDO,JOSELITO TIBAY"
     },
     {
       "Rank": "3O",
-      "O/B": "70.0",
-      "Name": "許蘇暉"
-    },
-    {
-      "Rank": "5O",
-      "O/B": "105.0",
+      "O/B": "122.0",
       "Name": "陳曾林"
     },
     {
+      "Rank": "3O",
+      "O/B": "87.0",
+      "Name": "許蘇暉"
+    },
+    {
       "Rank": "CE",
-      "O/B": "12.0",
+      "O/B": "29.0",
       "Name": "付正偉"
     },
     {
       "Rank": "2E",
-      "O/B": "6.0",
+      "O/B": "23.0",
       "Name": "JALIQUE,FRANKLIN JASON GARGANZA"
     },
     {
       "Rank": "3E",
-      "O/B": "174.0",
+      "O/B": "191.0",
       "Name": "LAOAG,VENANCIO-JR. RICO"
     },
     {
       "Rank": "4E",
-      "O/B": "174.0",
+      "O/B": "191.0",
       "Name": "AREVALO,TOM WILFRED BUENO"
     },
     {
       "Rank": "J4E",
-      "O/B": "64.0",
+      "O/B": "81.0",
       "Name": "PANERGO,BRYAN ANTHONY DULAY"
     },
     {
       "Rank": "BS",
-      "O/B": "64.0",
+      "O/B": "81.0",
       "Name": "CASTILLO,JOE-LUIS CALLEJO"
     },
     {
       "Rank": "AB",
-      "O/B": "6.0",
-      "Name": "ELLE,JESSIE LIRASAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "113.0",
+      "O/B": "130.0",
       "Name": "PARALEJAS,ADAMS ORILLANEDA"
     },
     {
       "Rank": "AB",
-      "O/B": "113.0",
+      "O/B": "130.0",
       "Name": "ORTIZ,JERIC LORENZO"
     },
     {
       "Rank": "AB",
-      "O/B": "64.0",
+      "O/B": "81.0",
       "Name": "TEOFILO,JOVY GALLINERO"
     },
     {
-      "Rank": "OS",
-      "O/B": "64.0",
-      "Name": "UMBAN,MARK CADIZ"
+      "Rank": "AB",
+      "O/B": "23.0",
+      "Name": "ELLE,JESSIE LIRASAN"
     },
     {
       "Rank": "OS",
-      "O/B": "113.0",
+      "O/B": "130.0",
       "Name": "GABRIEL,JOHN AVHIE DEL ROSARIO"
     },
     {
-      "Rank": "FT",
-      "O/B": "55.0",
-      "Name": "LACHICA,REYMARK BERNAS"
+      "Rank": "OS",
+      "O/B": "81.0",
+      "Name": "UMBAN,MARK CADIZ"
     },
     {
       "Rank": "FT",
-      "O/B": "113.0",
+      "O/B": "130.0",
       "Name": "RENDON,ROWELSON ARINEZ"
     },
     {
-      "Rank": "MM",
-      "O/B": "113.0",
-      "Name": "AYA-AY,RALPH DECAMOTAN"
+      "Rank": "FT",
+      "O/B": "72.0",
+      "Name": "LACHICA,REYMARK BERNAS"
     },
     {
       "Rank": "MM",
-      "O/B": "55.0",
+      "O/B": "72.0",
       "Name": "NAHIL,FRANCISCO LAUD"
     },
     {
+      "Rank": "MM",
+      "O/B": "130.0",
+      "Name": "AYA-AY,RALPH DECAMOTAN"
+    },
+    {
       "Rank": "CA",
-      "O/B": "113.0",
+      "O/B": "130.0",
       "Name": "ZAPANTA,TEEJAY EVANGELISTA"
     }
   ]

@@ -1,126 +1,126 @@
 {
   "scode": "WARM",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "18.0",
+      "O/B": "31.0",
       "Name": "劉季學"
     },
     {
       "Rank": "1O",
-      "O/B": "7.0",
+      "O/B": "20.0",
       "Name": "袁金凱"
     },
     {
       "Rank": "2O",
-      "O/B": "33.0",
+      "O/B": "46.0",
       "Name": "IRAWAN,NAUFAL"
     },
     {
       "Rank": "3O",
-      "O/B": "107.0",
+      "O/B": "120.0",
       "Name": "辛承澤"
     },
     {
       "Rank": "5O",
-      "O/B": "9.0",
+      "O/B": "22.0",
       "Name": "馮玉齊"
     },
     {
       "Rank": "DC",
-      "O/B": "107.0",
-      "Name": "代雪聰"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "7.0",
+      "O/B": "20.0",
       "Name": "李梓碩"
     },
     {
+      "Rank": "DC",
+      "O/B": "120.0",
+      "Name": "代雪聰"
+    },
+    {
       "Rank": "CE",
-      "O/B": "34.0",
+      "O/B": "47.0",
       "Name": "張丹楓"
     },
     {
       "Rank": "2E",
-      "O/B": "221.0",
+      "O/B": "234.0",
       "Name": "邱梓瑄"
     },
     {
       "Rank": "3E",
-      "O/B": "69.0",
+      "O/B": "82.0",
       "Name": "SIRUNA,RACHMAT"
     },
     {
       "Rank": "4E",
-      "O/B": "69.0",
+      "O/B": "82.0",
       "Name": "SAMUDERA,MUHAMMAD  FARRAS PUTRA INDRAWAN"
     },
     {
       "Rank": "5E(T5E)",
-      "O/B": "120.0",
+      "O/B": "133.0",
       "Name": "余懿倫"
     },
     {
       "Rank": "EC",
-      "O/B": "83.0",
+      "O/B": "96.0",
       "Name": "王　明"
     },
     {
       "Rank": "BS",
-      "O/B": "9.0",
+      "O/B": "22.0",
       "Name": "吳　昊"
     },
     {
       "Rank": "AB",
-      "O/B": "7.0",
+      "O/B": "20.0",
       "Name": "孫興順"
     },
     {
       "Rank": "AB",
-      "O/B": "7.0",
+      "O/B": "46.0",
+      "Name": "GIYONO,TARGIYATMO  TUGIMAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "20.0",
       "Name": "姜　濤"
     },
     {
       "Rank": "AB",
-      "O/B": "33.0",
+      "O/B": "46.0",
       "Name": "PRASETYO,ABIRIANSYAH  RIZKI"
     },
     {
-      "Rank": "AB",
-      "O/B": "33.0",
-      "Name": "GIYONO,TARGIYATMO  TUGIMAN"
-    },
-    {
       "Rank": "OS",
-      "O/B": "33.0",
+      "O/B": "46.0",
       "Name": "SODIK,HAMDAN"
     },
     {
       "Rank": "OS",
-      "O/B": "190.0",
+      "O/B": "203.0",
       "Name": "何迎龍"
     },
     {
       "Rank": "FT",
-      "O/B": "68.0",
+      "O/B": "81.0",
       "Name": "劉芳林"
     },
     {
       "Rank": "MM",
-      "O/B": "12.0",
+      "O/B": "25.0",
       "Name": "LE,QUANG TUAN ANH"
     },
     {
       "Rank": "JMM",
-      "O/B": "7.0",
+      "O/B": "20.0",
       "Name": "成士根"
     },
     {
       "Rank": "CA",
-      "O/B": "42.0",
+      "O/B": "55.0",
       "Name": "閔志鵬"
     }
   ]

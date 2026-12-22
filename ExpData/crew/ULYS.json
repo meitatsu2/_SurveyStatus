@@ -1,116 +1,121 @@
 {
   "scode": "ULYS",
-  "last_updated": "2026-12-20",
-  "total_records": 22,
+  "last_updated": "2026-12-23",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "100.0",
+      "O/B": "115.0",
       "Name": "海明楊"
     },
     {
       "Rank": "1O",
-      "O/B": "169.0",
-      "Name": "王　貝"
+      "O/B": "14.0",
+      "Name": "夏　虎"
     },
     {
       "Rank": "2O",
-      "O/B": "157.0",
+      "O/B": "172.0",
       "Name": "張常智"
     },
     {
       "Rank": "3O",
-      "O/B": "218.0",
-      "Name": "林俊杰"
+      "O/B": "14.0",
+      "Name": "張宇杰"
     },
     {
-      "Rank": "3O",
-      "O/B": "218.0",
-      "Name": "朱子鳴"
+      "Rank": "5O",
+      "O/B": "14.0",
+      "Name": "韋俊偉"
     },
     {
       "Rank": "DC",
-      "O/B": "214.0",
-      "Name": "李昌浩"
+      "O/B": "14.0",
+      "Name": "白良玉"
     },
     {
       "Rank": "CE",
-      "O/B": "10.0",
+      "O/B": "25.0",
       "Name": "李　曄"
     },
     {
       "Rank": "2E",
-      "O/B": "10.0",
+      "O/B": "25.0",
       "Name": "王　躍"
     },
     {
       "Rank": "3E",
-      "O/B": "163.0",
+      "O/B": "178.0",
       "Name": "王振國"
     },
     {
       "Rank": "4E",
-      "O/B": "163.0",
-      "Name": "石　朋"
+      "O/B": "14.0",
+      "Name": "馮俊男"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "4.0",
+      "Name": "王　碩"
     },
     {
       "Rank": "BS",
-      "O/B": "169.0",
+      "O/B": "184.0",
       "Name": "VERGARA,BALTAZAR-JR. ELLAO"
     },
     {
       "Rank": "AB",
-      "O/B": "157.0",
-      "Name": "彭高增"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "210.0",
-      "Name": "RESOL,RAYMOND BISCAY"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "169.0",
+      "O/B": "184.0",
       "Name": "SANCHEZ,ERICSON AMIS"
     },
     {
       "Rank": "AB",
-      "O/B": "157.0",
+      "O/B": "225.0",
+      "Name": "RESOL,RAYMOND BISCAY"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "172.0",
+      "Name": "彭高增"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "172.0",
       "Name": "董　碩"
     },
     {
       "Rank": "OS",
-      "O/B": "219.0",
-      "Name": "李奕晨"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "157.0",
+      "O/B": "172.0",
       "Name": "宋小寶"
     },
     {
+      "Rank": "OS",
+      "O/B": "14.0",
+      "Name": "朱　璐"
+    },
+    {
       "Rank": "FT",
-      "O/B": "219.0",
-      "Name": "郭天兵"
+      "O/B": "14.0",
+      "Name": "鄭榮健"
     },
     {
       "Rank": "MM",
-      "O/B": "90.0",
+      "O/B": "14.0",
+      "Name": "劉龍海"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "105.0",
       "Name": "李　康"
     },
     {
       "Rank": "MM",
-      "O/B": "219.0",
-      "Name": "王延梁"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "163.0",
+      "O/B": "178.0",
       "Name": "黃敬東"
     },
     {
       "Rank": "CA",
-      "O/B": "87.0",
+      "O/B": "102.0",
       "Name": "葉日新"
     }
   ]

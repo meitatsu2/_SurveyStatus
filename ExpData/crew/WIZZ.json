@@ -1,121 +1,126 @@
 {
   "scode": "WIZZ",
-  "last_updated": "2026-12-20",
-  "total_records": 23,
+  "last_updated": "2026-12-23",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "94.0",
+      "O/B": "107.0",
       "Name": "馮　元"
     },
     {
       "Rank": "1O",
-      "O/B": "88.0",
+      "O/B": "101.0",
       "Name": "VU,QUANG MANH"
     },
     {
       "Rank": "2O",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "NGUYEN, CAO GIAP"
     },
     {
       "Rank": "3O",
-      "O/B": "148.0",
-      "Name": "PHAM,HOANG  AN"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "136.0",
+      "O/B": "149.0",
       "Name": "CABALLERO,NEPHTALI SALAVIA"
     },
     {
+      "Rank": "3O",
+      "O/B": "161.0",
+      "Name": "PHAM,HOANG  AN"
+    },
+    {
       "Rank": "DC",
-      "O/B": "94.0",
+      "O/B": "107.0",
       "Name": "NEBRES,JIAN EVE FULINARA"
     },
     {
       "Rank": "CE",
-      "O/B": "118.0",
+      "O/B": "131.0",
       "Name": "陳士博"
     },
     {
+      "Rank": "CE",
+      "O/B": "9.0",
+      "Name": "劉彪彪"
+    },
+    {
       "Rank": "2E",
-      "O/B": "154.0",
+      "O/B": "167.0",
       "Name": "李春陽"
     },
     {
       "Rank": "3E",
-      "O/B": "63.0",
+      "O/B": "76.0",
       "Name": "NGO,XUAN HOANG"
     },
     {
       "Rank": "4E",
-      "O/B": "129.0",
+      "O/B": "142.0",
       "Name": "NGUYEN,LUONG HUNG"
     },
     {
       "Rank": "EC",
-      "O/B": "154.0",
-      "Name": "李顏行"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "94.0",
+      "O/B": "107.0",
       "Name": "于慶海"
     },
     {
+      "Rank": "EC",
+      "O/B": "167.0",
+      "Name": "李顏行"
+    },
+    {
       "Rank": "BS",
-      "O/B": "88.0",
+      "O/B": "101.0",
       "Name": "HARIS,ABDUL"
     },
     {
       "Rank": "AB",
-      "O/B": "13.0",
-      "Name": "RIZKIANTO,KRISTIAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "82.0",
-      "Name": "RIFAI,MOHAMAD"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "88.0",
+      "O/B": "101.0",
       "Name": "PHAM,VAN TUAN"
     },
     {
       "Rank": "AB",
-      "O/B": "82.0",
+      "O/B": "101.0",
+      "Name": "DANG,DINH ANH"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "26.0",
+      "Name": "RIZKIANTO,KRISTIAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "95.0",
       "Name": "ZAINUDIN,JAVIERUL FAJRI"
     },
     {
       "Rank": "AB",
-      "O/B": "88.0",
-      "Name": "DANG,DINH ANH"
+      "O/B": "95.0",
+      "Name": "RIFAI,MOHAMAD"
     },
     {
       "Rank": "OS",
-      "O/B": "148.0",
+      "O/B": "161.0",
       "Name": "NGUYEN,KIM HAO"
     },
     {
       "Rank": "FT",
-      "O/B": "30.0",
+      "O/B": "43.0",
       "Name": "王克瑞"
     },
     {
       "Rank": "MM",
-      "O/B": "154.0",
+      "O/B": "167.0",
       "Name": "李　寧"
     },
     {
       "Rank": "JMM",
-      "O/B": "154.0",
+      "O/B": "167.0",
       "Name": "董　旭"
     },
     {
       "Rank": "CA",
-      "O/B": "171.0",
+      "O/B": "184.0",
       "Name": "VICTORIANO,JOHN DEY VARONA"
     }
   ]

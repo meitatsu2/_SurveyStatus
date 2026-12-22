@@ -1,116 +1,116 @@
 {
   "scode": "UNCN",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "132.0",
+      "O/B": "147.0",
       "Name": "PASCUA,MELECIO GERVACIO"
     },
     {
       "Rank": "1O",
-      "O/B": "156.0",
+      "O/B": "171.0",
       "Name": "HILARIO,JAMES-LYLE VICENTE"
     },
     {
       "Rank": "2O",
-      "O/B": "75.0",
+      "O/B": "90.0",
       "Name": "MADO,ARNOLD CORTEZ"
     },
     {
       "Rank": "3O",
-      "O/B": "75.0",
-      "Name": "ARMENION,ANTHONY COYOCA"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "68.0",
+      "O/B": "83.0",
       "Name": "TORING,MARCELINO CATAM-ISAN"
     },
     {
+      "Rank": "3O",
+      "O/B": "90.0",
+      "Name": "ARMENION,ANTHONY COYOCA"
+    },
+    {
       "Rank": "CE",
-      "O/B": "68.0",
+      "O/B": "83.0",
       "Name": "胡春生"
     },
     {
       "Rank": "2E",
-      "O/B": "176.0",
+      "O/B": "191.0",
       "Name": "馬平平"
     },
     {
+      "Rank": "2E",
+      "O/B": "9.0",
+      "Name": "陳海遠"
+    },
+    {
       "Rank": "3E",
-      "O/B": "75.0",
+      "O/B": "90.0",
       "Name": "DELA TORRE,JONATHAN CORULLO"
     },
     {
       "Rank": "3E",
-      "O/B": "176.0",
+      "O/B": "191.0",
       "Name": "ALCID,KARL MICHAEL CANAMAQUE"
     },
     {
       "Rank": "4E",
-      "O/B": "176.0",
+      "O/B": "191.0",
       "Name": "ARAGON,JOHN PAUL COLLANTES"
     },
     {
       "Rank": "BS",
-      "O/B": "143.0",
+      "O/B": "158.0",
       "Name": "倪正軍"
     },
     {
       "Rank": "AB",
-      "O/B": "176.0",
-      "Name": "TABANAO,TYRON JADE BUSTILLO"
+      "O/B": "9.0",
+      "Name": "BERINDES,RAMEL MAPALO"
     },
     {
       "Rank": "AB",
-      "O/B": "176.0",
-      "Name": "DE VEYRA,BERNARD PAUL LAGAHIT"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "176.0",
+      "O/B": "191.0",
       "Name": "GOMERI,RANDY CELIS"
     },
     {
       "Rank": "AB",
-      "O/B": "176.0",
-      "Name": "CASANADA,JAYPEE RIEL"
+      "O/B": "9.0",
+      "Name": "BOLANTE,LYNDON CENIDOZA"
     },
     {
       "Rank": "AB",
-      "O/B": "176.0",
-      "Name": "OPSIAR,MARK MOLENO"
+      "O/B": "191.0",
+      "Name": "TABANAO,TYRON JADE BUSTILLO"
     },
     {
       "Rank": "OS",
-      "O/B": "143.0",
+      "O/B": "158.0",
       "Name": "金成冰"
     },
     {
-      "Rank": "FT",
-      "O/B": "132.0",
-      "Name": "陳培育"
+      "Rank": "OS",
+      "O/B": "9.0",
+      "Name": "GRINO,FREDINEL DEVELA"
     },
     {
       "Rank": "FT",
-      "O/B": "132.0",
+      "O/B": "147.0",
       "Name": "楊喜勇"
     },
     {
-      "Rank": "MM",
-      "O/B": "176.0",
-      "Name": "POLMO,ALDWIN BRAVO"
+      "Rank": "FT",
+      "O/B": "147.0",
+      "Name": "陳培育"
     },
     {
-      "Rank": "MM",
-      "O/B": "176.0",
-      "Name": "NEPOMUCENO,BENJIE VILLANUEVA"
+      "Rank": "JMM",
+      "O/B": "9.0",
+      "Name": "平　江"
     },
     {
       "Rank": "CA",
-      "O/B": "132.0",
+      "O/B": "147.0",
       "Name": "白啓宏"
     }
   ]

@@ -1,121 +1,126 @@
 {
   "scode": "VRSE",
-  "last_updated": "2026-12-20",
-  "total_records": 23,
+  "last_updated": "2026-12-23",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "14.0",
+      "O/B": "29.0",
       "Name": "王雲程"
     },
     {
       "Rank": "1O",
-      "O/B": "130.0",
+      "O/B": "145.0",
       "Name": "李龍程"
     },
     {
       "Rank": "2O",
-      "O/B": "195.0",
-      "Name": "HARTONO,ARIF BUDI"
+      "O/B": "5.0",
+      "Name": "KURNIAWAN, YAFIE ANGGI"
     },
     {
       "Rank": "3O",
-      "O/B": "119.0",
+      "O/B": "134.0",
       "Name": "李宗仁"
     },
     {
       "Rank": "3O",
-      "O/B": "6.0",
+      "O/B": "21.0",
       "Name": "王龍祥"
     },
     {
       "Rank": "DC",
-      "O/B": "119.0",
+      "O/B": "134.0",
       "Name": "張春凱"
     },
     {
       "Rank": "DC",
-      "O/B": "119.0",
+      "O/B": "134.0",
       "Name": "李樹浩"
     },
     {
       "Rank": "CE",
-      "O/B": "200.0",
-      "Name": "左傳文"
-    },
-    {
-      "Rank": "CE",
-      "O/B": "8.0",
+      "O/B": "23.0",
       "Name": "王文波"
     },
     {
       "Rank": "2E",
-      "O/B": "172.0",
+      "O/B": "187.0",
       "Name": "康元森"
     },
     {
       "Rank": "3E",
-      "O/B": "81.0",
+      "O/B": "96.0",
       "Name": "YLEANA,GEORGE GABRIEL PANUNCILLON"
     },
     {
       "Rank": "4E",
-      "O/B": "64.0",
+      "O/B": "79.0",
       "Name": "孫晨軒"
     },
     {
       "Rank": "EC",
-      "O/B": "6.0",
+      "O/B": "21.0",
       "Name": "曹景豪"
     },
     {
       "Rank": "BS",
-      "O/B": "156.0",
+      "O/B": "171.0",
       "Name": "蔡海軍"
     },
     {
       "Rank": "AB",
-      "O/B": "156.0",
-      "Name": "周繼雙"
+      "O/B": "183.0",
+      "Name": "JAPLOS,MELVIN RAMBOANGA"
     },
     {
       "Rank": "AB",
-      "O/B": "172.0",
+      "O/B": "187.0",
       "Name": "郭騰飛"
     },
     {
       "Rank": "AB",
-      "O/B": "168.0",
+      "O/B": "171.0",
+      "Name": "周繼雙"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "183.0",
       "Name": "YASAY,GERVIE ESCALERA"
     },
     {
       "Rank": "AB",
-      "O/B": "168.0",
-      "Name": "JAPLOS,MELVIN RAMBOANGA"
+      "O/B": "1.0",
+      "Name": "ISLAM,FAHRUL"
     },
     {
       "Rank": "OS",
-      "O/B": "86.0",
-      "Name": "MARJUKI,SUBLI"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "168.0",
+      "O/B": "183.0",
       "Name": "ROBLES,NHEL ADONIS BUNALES"
     },
     {
+      "Rank": "OS",
+      "O/B": "1.0",
+      "Name": "HIDAYAT,MUHAMMAD TAUFAN"
+    },
+    {
+      "Rank": "OS",
+      "O/B": "101.0",
+      "Name": "MARJUKI,SUBLI"
+    },
+    {
       "Rank": "FT",
-      "O/B": "185.0",
+      "O/B": "200.0",
       "Name": "花學禮"
     },
     {
       "Rank": "MM",
-      "O/B": "6.0",
+      "O/B": "21.0",
       "Name": "石海波"
     },
     {
       "Rank": "CA",
-      "O/B": "119.0",
+      "O/B": "134.0",
       "Name": "莊修其"
     }
   ]

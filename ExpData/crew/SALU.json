@@ -1,111 +1,111 @@
 {
   "scode": "SALU",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "140.0",
+      "O/B": "157.0",
       "Name": "毛　亮"
     },
     {
       "Rank": "1O",
-      "O/B": "61.0",
+      "O/B": "78.0",
       "Name": "劉　浩"
     },
     {
       "Rank": "2O",
-      "O/B": "62.0",
-      "Name": "BATAUSA,DENNIS SOLMERON"
+      "O/B": "6.0",
+      "Name": "VILLAVERDE, JHAL MARTIN GAASIS"
     },
     {
       "Rank": "3O",
-      "O/B": "5.0",
+      "O/B": "22.0",
       "Name": "金云霄"
     },
     {
       "Rank": "3O",
-      "O/B": "140.0",
+      "O/B": "157.0",
       "Name": "楊維肖"
     },
     {
       "Rank": "CE",
-      "O/B": "68.0",
+      "O/B": "85.0",
       "Name": "趙二偉"
     },
     {
       "Rank": "2E",
-      "O/B": "167.0",
+      "O/B": "184.0",
       "Name": "黎德昌"
     },
     {
       "Rank": "3E",
-      "O/B": "153.0",
+      "O/B": "170.0",
       "Name": "辜志輝"
     },
     {
       "Rank": "4E",
-      "O/B": "140.0",
+      "O/B": "157.0",
       "Name": "胡正剛"
     },
     {
       "Rank": "5E",
-      "O/B": "61.0",
+      "O/B": "78.0",
       "Name": "凌　峰"
     },
     {
       "Rank": "BS",
-      "O/B": "167.0",
+      "O/B": "184.0",
       "Name": "CALIBJO,JOEMAR NERECENA"
     },
     {
       "Rank": "AB",
-      "O/B": "62.0",
-      "Name": "COLOMA,YRIEL DAVE GULENG"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "62.0",
-      "Name": "MALAYO,JOEL SARDON"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "167.0",
-      "Name": "MISSION,SERAPIO III CABANELA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "140.0",
-      "Name": "劉吉福"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "153.0",
+      "O/B": "170.0",
       "Name": "王一林"
     },
     {
       "Rank": "AB",
-      "O/B": "153.0",
+      "O/B": "170.0",
       "Name": "于新偉"
     },
     {
+      "Rank": "AB",
+      "O/B": "184.0",
+      "Name": "MISSION,SERAPIO III CABANELA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "157.0",
+      "Name": "劉吉福"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "79.0",
+      "Name": "COLOMA,YRIEL DAVE GULENG"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "79.0",
+      "Name": "MALAYO,JOEL SARDON"
+    },
+    {
       "Rank": "FT",
-      "O/B": "153.0",
+      "O/B": "170.0",
       "Name": "陳天送"
     },
     {
       "Rank": "MM",
-      "O/B": "73.0",
+      "O/B": "90.0",
       "Name": "陳柏利"
     },
     {
       "Rank": "MM",
-      "O/B": "41.0",
+      "O/B": "58.0",
       "Name": "楊　勇"
     },
     {
       "Rank": "CA",
-      "O/B": "73.0",
+      "O/B": "90.0",
       "Name": "吳旭霖"
     }
   ]

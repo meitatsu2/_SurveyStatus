@@ -1,22 +1,8 @@
 {
   "scode": "SMRT",
-  "last_updated": "2026-12-20",
-  "total_records": 30,
+  "last_updated": "2026-12-23",
+  "total_records": 28,
   "records": [
-    {
-      "Line": "NEAX",
-      "Voyage": "0144S",
-      "Port Calling": "CNYYT",
-      "ETA Date/Time": "20260907/2252 (一)",
-      "ETD Date/Time": "20260908/2315"
-    },
-    {
-      "Line": "NEAX",
-      "Voyage": "0144S",
-      "Port Calling": "HKHKG",
-      "ETA Date/Time": "20260909/0600 (三)",
-      "ETD Date/Time": "20260909/0916"
-    },
     {
       "Line": "NEAX",
       "Voyage": "0144S",
@@ -56,50 +42,50 @@
       "Line": "NEAX",
       "Voyage": "0145N",
       "Port Calling": "AUSYD",
-      "ETA Date/Time": "20261202/0600 (三)",
-      "ETD Date/Time": "20261204/1400"
+      "ETA Date/Time": "20261202/0506 (三)",
+      "ETD Date/Time": "20261205/1412"
     },
     {
       "Line": "NEAX",
       "Voyage": "0145N",
       "Port Calling": "AUMEL",
-      "ETA Date/Time": "20261209/1800 (三)",
-      "ETD Date/Time": "20261211/1800"
+      "ETA Date/Time": "20261210/2254 (四)",
+      "ETD Date/Time": "20261212/2130"
     },
     {
       "Line": "NEAX",
       "Voyage": "0145N",
       "Port Calling": "AUBBN",
-      "ETA Date/Time": "20261214/1400 (一)",
-      "ETD Date/Time": "20261215/1800"
+      "ETA Date/Time": "20261215/1418 (二)",
+      "ETD Date/Time": "20261217/0254"
     },
     {
       "Line": "NEAX",
       "Voyage": "0146S",
       "Port Calling": "KRPUS",
-      "ETA Date/Time": "20261226/1000 (六)",
-      "ETD Date/Time": "20261227/1900"
+      "ETA Date/Time": "20261228/0600 (一)",
+      "ETD Date/Time": "20261229/0600"
     },
     {
       "Line": "NEAX",
       "Voyage": "0146S",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261229/0100 (二)",
-      "ETD Date/Time": "20261229/1600"
+      "ETA Date/Time": "20261230/1200 (三)",
+      "ETD Date/Time": "20261231/0600"
     },
     {
       "Line": "NEAX",
       "Voyage": "0146S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261231/0400 (四)",
-      "ETD Date/Time": "20270101/0400"
+      "ETA Date/Time": "20270101/1700 (五)",
+      "ETD Date/Time": "20270102/1700"
     },
     {
       "Line": "NEAX",
       "Voyage": "0146S",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270103/0800 (日)",
-      "ETD Date/Time": "20270104/0800"
+      "ETA Date/Time": "20270104/1800 (一)",
+      "ETD Date/Time": "20270105/1800"
     },
     {
       "Line": "NEAX",
@@ -126,92 +112,92 @@
       "Line": "NEAX",
       "Voyage": "0147S",
       "Port Calling": "KRPUS",
-      "ETA Date/Time": "20270203/1000 (三)",
-      "ETD Date/Time": "20270204/1300"
+      "ETA Date/Time": "20270210/1000 (三)",
+      "ETD Date/Time": "20270211/1300"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147S",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270206/0800 (六)",
-      "ETD Date/Time": "20270207/0600"
+      "ETA Date/Time": "20270213/0800 (六)",
+      "ETD Date/Time": "20270214/0600"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270208/2000 (一)",
-      "ETD Date/Time": "20270210/0000"
+      "ETA Date/Time": "20270215/2000 (一)",
+      "ETD Date/Time": "20270217/0000"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147S",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270211/0000 (四)",
-      "ETD Date/Time": "20270211/1400"
+      "ETA Date/Time": "20270218/0000 (四)",
+      "ETD Date/Time": "20270218/1400"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147S",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270213/2100 (六)",
-      "ETD Date/Time": "20270214/1500"
+      "ETA Date/Time": "20270220/2100 (六)",
+      "ETD Date/Time": "20270221/1500"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "AUSYD",
-      "ETA Date/Time": "20270228/2100 (日)",
-      "ETD Date/Time": "20270302/1400"
+      "ETA Date/Time": "20270307/2100 (日)",
+      "ETD Date/Time": "20270309/1400"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "AUMEL",
-      "ETA Date/Time": "20270305/0300 (五)",
-      "ETD Date/Time": "20270307/0600"
+      "ETA Date/Time": "20270312/0300 (五)",
+      "ETD Date/Time": "20270314/0600"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "AUBBN",
-      "ETA Date/Time": "20270310/1000 (三)",
-      "ETD Date/Time": "20270311/2000"
+      "ETA Date/Time": "20270317/1000 (三)",
+      "ETD Date/Time": "20270318/2000"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "KRPUS",
-      "ETA Date/Time": "20270324/1000 (三)",
-      "ETD Date/Time": "20270325/1300"
+      "ETA Date/Time": "20270331/1000 (三)",
+      "ETD Date/Time": "20270401/1300"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270327/0800 (六)",
-      "ETD Date/Time": "20270328/0600"
+      "ETA Date/Time": "20270403/0800 (六)",
+      "ETD Date/Time": "20270404/0600"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270329/2000 (一)",
-      "ETD Date/Time": "20270331/0000"
+      "ETA Date/Time": "20270405/2000 (一)",
+      "ETD Date/Time": "20270407/0000"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270401/0000 (四)",
-      "ETD Date/Time": "20270401/1400"
+      "ETA Date/Time": "20270408/0000 (四)",
+      "ETD Date/Time": "20270408/1400"
     },
     {
       "Line": "NEAX",
       "Voyage": "0147N",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270403/2100 (六)",
-      "ETD Date/Time": "20270404/1500"
+      "ETA Date/Time": "20270410/2100 (六)",
+      "ETD Date/Time": "20270411/1500"
     }
   ]
 }

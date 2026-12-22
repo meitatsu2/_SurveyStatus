@@ -1,43 +1,8 @@
 {
   "scode": "VRSE",
-  "last_updated": "2026-12-20",
-  "total_records": 71,
+  "last_updated": "2026-12-23",
+  "total_records": 68,
   "records": [
-    {
-      "Line": "NSB",
-      "Voyage": "2093-017N",
-      "Port Calling": "MYJHR",
-      "ETA Date/Time": "20260908/1805 (二)",
-      "ETD Date/Time": "20260909/1125"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2093-017N",
-      "Port Calling": "MYLPK",
-      "ETA Date/Time": "20260912/0115 (六)",
-      "ETD Date/Time": "20260912/1600"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2093-017N",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20260913/0300 (日)",
-      "ETD Date/Time": "20260913/2230"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2093-017N",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260914/1815 (一)",
-      "ETD Date/Time": "20260915/2230"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2093-017N",
-      "Port Calling": "PHMNL",
-      "ETA Date/Time": "20260921/0554 (一)",
-      "ETD Date/Time": "20260922/1930"
-    },
     {
       "Line": "NSB",
       "Voyage": "2093-017N",
@@ -210,295 +175,309 @@
       "Line": "NSB",
       "Voyage": "2106-020N",
       "Port Calling": "MYJHR",
-      "ETA Date/Time": "20261210/2200 (四)",
-      "ETD Date/Time": "20261211/2200"
+      "ETA Date/Time": "20261212/1210 (六)",
+      "ETD Date/Time": "20261213/1730"
     },
     {
       "Line": "NSB",
       "Voyage": "2106-020N",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20261212/1400 (六)",
-      "ETD Date/Time": "20261213/0500"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2106-020N",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261213/1000 (日)",
-      "ETD Date/Time": "20261214/0900"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2106-020N",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261214/2300 (一)",
+      "ETA Date/Time": "20261215/0200 (二)",
       "ETD Date/Time": "20261215/2000"
     },
     {
       "Line": "NSB",
+      "Voyage": "2106-020N",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20261216/1015 (三)",
+      "ETD Date/Time": "20261218/0535"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2106-020N",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20261218/2115 (五)",
+      "ETD Date/Time": "20261220/0025"
+    },
+    {
+      "Line": "NSB",
       "Voyage": "2109-021S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261219/1500 (六)",
-      "ETD Date/Time": "20261220/1600"
+      "ETA Date/Time": "20261224/0500 (四)",
+      "ETD Date/Time": "20261225/0300"
     },
     {
       "Line": "NSB",
       "Voyage": "2109-021S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261222/0800 (二)",
-      "ETD Date/Time": "20261222/2300"
+      "ETA Date/Time": "20261226/2000 (六)",
+      "ETD Date/Time": "20261227/1100"
     },
     {
       "Line": "NSB",
       "Voyage": "2109-021N",
       "Port Calling": "MYJHR",
-      "ETA Date/Time": "20261228/0600 (一)",
-      "ETD Date/Time": "20261229/1100"
+      "ETA Date/Time": "20270101/1700 (五)",
+      "ETD Date/Time": "20270102/2200"
     },
     {
       "Line": "NSB",
       "Voyage": "2109-021N",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20261230/0200 (三)",
-      "ETD Date/Time": "20261230/1700"
+      "ETA Date/Time": "20270103/1400 (日)",
+      "ETD Date/Time": "20270104/0500"
     },
     {
       "Line": "NSB",
       "Voyage": "2109-021N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20261230/2200 (三)",
-      "ETD Date/Time": "20261231/2100"
+      "ETA Date/Time": "20270104/0730 (一)",
+      "ETD Date/Time": "20270105/0630"
     },
     {
       "Line": "NSB",
       "Voyage": "2109-021N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270101/1100 (五)",
-      "ETD Date/Time": "20270102/0600"
+      "ETA Date/Time": "20270105/2200 (二)",
+      "ETD Date/Time": "20270106/1700"
     },
     {
       "Line": "NSB",
       "Voyage": "2109-021N",
       "Port Calling": "PHMNL",
-      "ETA Date/Time": "20270106/1700 (三)",
-      "ETD Date/Time": "20270108/0500"
+      "ETA Date/Time": "20270113/1700 (三)",
+      "ETD Date/Time": "20270115/0500"
     },
     {
       "Line": "NSB",
       "Voyage": "2109-021N",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270109/1500 (六)",
-      "ETD Date/Time": "20270110/1600"
+      "ETA Date/Time": "20270116/1300 (六)",
+      "ETD Date/Time": "20270117/1400"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022S",
+      "Voyage": "2114-022S",
       "Port Calling": "KRKPQ",
-      "ETA Date/Time": "20270112/1300 (二)",
-      "ETD Date/Time": "20270113/0500"
+      "ETA Date/Time": "20270119/1700 (二)",
+      "ETD Date/Time": "20270120/0600"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022S",
+      "Voyage": "2114-022S",
       "Port Calling": "KRPUS",
-      "ETA Date/Time": "20270113/1330 (三)",
-      "ETD Date/Time": "20270114/1930"
+      "ETA Date/Time": "20270120/1600 (三)",
+      "ETD Date/Time": "20270121/2100"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022S",
+      "Voyage": "2114-022S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270116/0900 (六)",
-      "ETD Date/Time": "20270116/2300"
+      "ETA Date/Time": "20270123/1100 (六)",
+      "ETD Date/Time": "20270124/0200"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022S",
+      "Voyage": "2114-022S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270120/1130 (三)",
-      "ETD Date/Time": "20270121/0730"
+      "ETA Date/Time": "20270126/1300 (二)",
+      "ETD Date/Time": "20270127/1300"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022N",
+      "Voyage": "2114-022N",
       "Port Calling": "MYJHR",
-      "ETA Date/Time": "20270125/1800 (一)",
-      "ETD Date/Time": "20270126/1000"
+      "ETA Date/Time": "20270201/1800 (一)",
+      "ETD Date/Time": "20270202/1000"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022N",
+      "Voyage": "2114-022N",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20270127/0030 (三)",
-      "ETD Date/Time": "20270127/1530"
+      "ETA Date/Time": "20270203/0030 (三)",
+      "ETD Date/Time": "20270203/1530"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022N",
+      "Voyage": "2114-022N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270127/1730 (三)",
-      "ETD Date/Time": "20270128/1330"
+      "ETA Date/Time": "20270203/1730 (三)",
+      "ETD Date/Time": "20270204/1330"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022N",
+      "Voyage": "2114-022N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270129/0700 (五)",
-      "ETD Date/Time": "20270130/0600"
+      "ETA Date/Time": "20270205/0700 (五)",
+      "ETD Date/Time": "20270206/0600"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022N",
+      "Voyage": "2114-022N",
       "Port Calling": "PHMNL",
-      "ETA Date/Time": "20270203/1500 (三)",
-      "ETD Date/Time": "20270205/0100"
+      "ETA Date/Time": "20270210/1500 (三)",
+      "ETD Date/Time": "20270212/0100"
     },
     {
       "Line": "NSB",
-      "Voyage": "2113-022N",
+      "Voyage": "2114-022N",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270206/0900 (六)",
-      "ETD Date/Time": "20270207/0900"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023S",
-      "Port Calling": "KRKPQ",
-      "ETA Date/Time": "20270209/1300 (二)",
-      "ETD Date/Time": "20270210/0500"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023S",
-      "Port Calling": "KRPUS",
-      "ETA Date/Time": "20270210/1330 (三)",
-      "ETD Date/Time": "20270211/1930"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023S",
-      "Port Calling": "CNSHG",
       "ETA Date/Time": "20270213/0900 (六)",
-      "ETD Date/Time": "20270213/2300"
+      "ETD Date/Time": "20270214/0900"
     },
     {
       "Line": "NSB",
-      "Voyage": "2117-023S",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270217/1130 (三)",
-      "ETD Date/Time": "20270218/0730"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023N",
-      "Port Calling": "MYJHR",
-      "ETA Date/Time": "20270222/1800 (一)",
-      "ETD Date/Time": "20270223/1000"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023N",
-      "Port Calling": "MYLPK",
-      "ETA Date/Time": "20270224/0030 (三)",
-      "ETD Date/Time": "20270224/1530"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023N",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270224/1730 (三)",
-      "ETD Date/Time": "20270225/1330"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023N",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270226/0700 (五)",
-      "ETD Date/Time": "20270227/0600"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023N",
-      "Port Calling": "PHMNL",
-      "ETA Date/Time": "20270303/1500 (三)",
-      "ETD Date/Time": "20270305/0100"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2117-023N",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270306/0900 (六)",
-      "ETD Date/Time": "20270307/0900"
-    },
-    {
-      "Line": "NSB",
-      "Voyage": "2121-024S",
+      "Voyage": "2118-023S",
       "Port Calling": "KRKPQ",
-      "ETA Date/Time": "20270309/1300 (二)",
-      "ETD Date/Time": "20270310/0500"
+      "ETA Date/Time": "20270216/1300 (二)",
+      "ETD Date/Time": "20270217/0500"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024S",
+      "Voyage": "2118-023S",
       "Port Calling": "KRPUS",
-      "ETA Date/Time": "20270310/1330 (三)",
-      "ETD Date/Time": "20270311/1930"
+      "ETA Date/Time": "20270217/1330 (三)",
+      "ETD Date/Time": "20270218/1930"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024S",
+      "Voyage": "2118-023S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270313/0900 (六)",
-      "ETD Date/Time": "20270313/2300"
+      "ETA Date/Time": "20270220/0900 (六)",
+      "ETD Date/Time": "20270220/2300"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024S",
+      "Voyage": "2118-023S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270317/1130 (三)",
-      "ETD Date/Time": "20270318/0730"
+      "ETA Date/Time": "20270224/1130 (三)",
+      "ETD Date/Time": "20270225/0730"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024N",
+      "Voyage": "2118-023N",
       "Port Calling": "MYJHR",
-      "ETA Date/Time": "20270322/1800 (一)",
-      "ETD Date/Time": "20270323/1000"
+      "ETA Date/Time": "20270301/1800 (一)",
+      "ETD Date/Time": "20270302/1000"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024N",
+      "Voyage": "2118-023N",
       "Port Calling": "MYLPK",
-      "ETA Date/Time": "20270324/0030 (三)",
-      "ETD Date/Time": "20270324/1530"
+      "ETA Date/Time": "20270303/0030 (三)",
+      "ETD Date/Time": "20270303/1530"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024N",
+      "Voyage": "2118-023N",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270324/1730 (三)",
-      "ETD Date/Time": "20270325/1330"
+      "ETA Date/Time": "20270303/1730 (三)",
+      "ETD Date/Time": "20270304/1330"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024N",
+      "Voyage": "2118-023N",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270326/0700 (五)",
-      "ETD Date/Time": "20270327/0600"
+      "ETA Date/Time": "20270305/0700 (五)",
+      "ETD Date/Time": "20270306/0600"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024N",
+      "Voyage": "2118-023N",
       "Port Calling": "PHMNL",
-      "ETA Date/Time": "20270331/1500 (三)",
-      "ETD Date/Time": "20270402/0100"
+      "ETA Date/Time": "20270310/1500 (三)",
+      "ETD Date/Time": "20270312/0100"
     },
     {
       "Line": "NSB",
-      "Voyage": "2121-024N",
+      "Voyage": "2118-023N",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270403/0900 (六)",
-      "ETD Date/Time": "20270404/0900"
+      "ETA Date/Time": "20270313/0900 (六)",
+      "ETD Date/Time": "20270314/0900"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024S",
+      "Port Calling": "KRKPQ",
+      "ETA Date/Time": "20270316/1300 (二)",
+      "ETD Date/Time": "20270317/0500"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024S",
+      "Port Calling": "KRPUS",
+      "ETA Date/Time": "20270317/1330 (三)",
+      "ETD Date/Time": "20270318/1930"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024S",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20270320/0900 (六)",
+      "ETD Date/Time": "20270320/2300"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270324/1130 (三)",
+      "ETD Date/Time": "20270325/0730"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "MYJHR",
+      "ETA Date/Time": "20270329/1800 (一)",
+      "ETD Date/Time": "20270330/1000"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "MYLPK",
+      "ETA Date/Time": "20270331/0030 (三)",
+      "ETD Date/Time": "20270331/1530"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20270331/1730 (三)",
+      "ETD Date/Time": "20270401/1330"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20270402/0700 (五)",
+      "ETD Date/Time": "20270403/0600"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "PHMNL",
+      "ETA Date/Time": "20270407/1500 (三)",
+      "ETD Date/Time": "20270409/0100"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270410/0900 (六)",
+      "ETD Date/Time": "20270411/0900"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "KRKPQ",
+      "ETA Date/Time": "20270413/1300 (二)",
+      "ETD Date/Time": "20270414/0500"
+    },
+    {
+      "Line": "NSB",
+      "Voyage": "2122-024N",
+      "Port Calling": "KRPUS",
+      "ETA Date/Time": "20270414/1330 (三)",
+      "ETD Date/Time": "20270415/1930"
     }
   ]
 }

@@ -1,126 +1,121 @@
 {
   "scode": "VERR",
-  "last_updated": "2026-12-20",
-  "total_records": 24,
+  "last_updated": "2026-12-23",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "104.0",
+      "O/B": "119.0",
       "Name": "莫文亮"
     },
     {
       "Rank": "1O",
-      "O/B": "40.0",
+      "O/B": "55.0",
       "Name": "王業健"
     },
     {
       "Rank": "2O",
-      "O/B": "77.0",
+      "O/B": "92.0",
       "Name": "ADHIGUNA,DIKY PURWO"
     },
     {
       "Rank": "3O",
-      "O/B": "88.0",
+      "O/B": "103.0",
       "Name": "胡凌瑋"
     },
     {
       "Rank": "3O",
-      "O/B": "190.0",
-      "Name": "吳　哲"
+      "O/B": "2.0",
+      "Name": "張雲飛"
     },
     {
       "Rank": "DC",
-      "O/B": "141.0",
+      "O/B": "156.0",
       "Name": "丁亮鈞"
     },
     {
       "Rank": "CE",
-      "O/B": "149.0",
+      "O/B": "164.0",
       "Name": "周照軍"
     },
     {
       "Rank": "2E",
-      "O/B": "141.0",
+      "O/B": "156.0",
       "Name": "姚本波"
     },
     {
       "Rank": "3E",
-      "O/B": "53.0",
+      "O/B": "68.0",
       "Name": "蘇聖文"
     },
     {
       "Rank": "4E",
-      "O/B": "88.0",
+      "O/B": "103.0",
       "Name": "陳　沖"
     },
     {
       "Rank": "4E",
-      "O/B": "143.0",
+      "O/B": "158.0",
       "Name": "陳彥銘"
     },
     {
       "Rank": "EC",
-      "O/B": "141.0",
+      "O/B": "156.0",
       "Name": "吳易澤"
     },
     {
       "Rank": "BS",
-      "O/B": "141.0",
+      "O/B": "156.0",
       "Name": "林善貴"
     },
     {
       "Rank": "AB",
-      "O/B": "141.0",
+      "O/B": "156.0",
       "Name": "張　文"
     },
     {
       "Rank": "AB",
-      "O/B": "53.0",
-      "Name": "YANTO,DWI  ANDRI"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "2.0",
-      "Name": "JUMADI"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "53.0",
+      "O/B": "68.0",
       "Name": "SUSANTO,RYAN  EKO"
     },
     {
       "Rank": "AB",
-      "O/B": "190.0",
-      "Name": "鄒偉強"
+      "O/B": "68.0",
+      "Name": "YANTO,DWI  ANDRI"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "17.0",
+      "Name": "JUMADI"
     },
     {
       "Rank": "OS",
-      "O/B": "40.0",
-      "Name": "聶　燊"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "2.0",
+      "O/B": "17.0",
       "Name": "HIDAYAT,NANDA"
     },
     {
+      "Rank": "OS",
+      "O/B": "55.0",
+      "Name": "聶　燊"
+    },
+    {
       "Rank": "FT",
-      "O/B": "77.0",
+      "O/B": "92.0",
       "Name": "MANALO,ARNEL CASTILLO"
     },
     {
       "Rank": "MM",
-      "O/B": "53.0",
+      "O/B": "68.0",
       "Name": "OKTAVIANUS,YOGI"
     },
     {
       "Rank": "MM",
-      "O/B": "77.0",
+      "O/B": "92.0",
       "Name": "LUU,DUC DUNG"
     },
     {
       "Rank": "CA",
-      "O/B": "40.0",
+      "O/B": "55.0",
       "Name": "張方鎮"
     }
   ]

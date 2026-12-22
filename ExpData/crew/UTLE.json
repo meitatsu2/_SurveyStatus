@@ -1,111 +1,111 @@
 {
   "scode": "UTLE",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "88.0",
+      "O/B": "103.0",
       "Name": "廖耀廷"
     },
     {
       "Rank": "1O",
-      "O/B": "164.0",
+      "O/B": "179.0",
       "Name": "周　偉"
     },
     {
       "Rank": "2O",
-      "O/B": "81.0",
+      "O/B": "96.0",
       "Name": "MARIN,REMIGIO VALENCIA"
     },
     {
       "Rank": "3O",
-      "O/B": "97.0",
+      "O/B": "112.0",
       "Name": "譚　穎"
     },
     {
       "Rank": "5O",
-      "O/B": "97.0",
+      "O/B": "112.0",
       "Name": "李　偉"
     },
     {
       "Rank": "CE",
-      "O/B": "197.0",
-      "Name": "羅昆倫"
+      "O/B": "12.0",
+      "Name": "王文剛"
     },
     {
       "Rank": "2E",
-      "O/B": "19.0",
+      "O/B": "34.0",
       "Name": "周維超"
     },
     {
       "Rank": "3E",
-      "O/B": "19.0",
+      "O/B": "34.0",
       "Name": "CANETE,RICHARD DIAZ"
     },
     {
       "Rank": "4E",
-      "O/B": "172.0",
+      "O/B": "187.0",
       "Name": "李鵬飛"
     },
     {
       "Rank": "4E",
-      "O/B": "187.0",
+      "O/B": "202.0",
       "Name": "任紅婷"
     },
     {
       "Rank": "BS",
-      "O/B": "19.0",
+      "O/B": "34.0",
       "Name": "CANSANCIO,FELIZEE LUZARIA"
     },
     {
       "Rank": "AB",
-      "O/B": "9.0",
+      "O/B": "24.0",
       "Name": "李　歡"
     },
     {
       "Rank": "AB",
-      "O/B": "19.0",
+      "O/B": "34.0",
       "Name": "GALOPE,FELIX ORTIZ"
     },
     {
       "Rank": "AB",
-      "O/B": "114.0",
+      "O/B": "129.0",
       "Name": "URETA,KEN LACHICA"
     },
     {
       "Rank": "AB",
-      "O/B": "97.0",
+      "O/B": "112.0",
       "Name": "翁天祥"
     },
     {
       "Rank": "OS",
-      "O/B": "9.0",
-      "Name": "王甫開"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "114.0",
+      "O/B": "129.0",
       "Name": "BASINILLO,ROBERT JOHN DITCHE"
     },
     {
-      "Rank": "FT",
-      "O/B": "19.0",
-      "Name": "FORTUNA,JOEY TAPAYA"
+      "Rank": "OS",
+      "O/B": "24.0",
+      "Name": "王甫開"
     },
     {
       "Rank": "FT",
-      "O/B": "97.0",
+      "O/B": "112.0",
       "Name": "劉榮山"
     },
     {
+      "Rank": "FT",
+      "O/B": "34.0",
+      "Name": "FORTUNA,JOEY TAPAYA"
+    },
+    {
       "Rank": "MM",
-      "O/B": "187.0",
+      "O/B": "202.0",
       "Name": "張寧志"
     },
     {
       "Rank": "CA",
-      "O/B": "88.0",
+      "O/B": "103.0",
       "Name": "陳信憲"
     }
   ]

@@ -1,126 +1,126 @@
 {
   "scode": "VIMM",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "127.0",
+      "O/B": "142.0",
       "Name": "余家德"
     },
     {
       "Rank": "1O",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "高　旭"
     },
     {
       "Rank": "2O",
-      "O/B": "79.0",
+      "O/B": "94.0",
       "Name": "EWICAN,CHRISANTO CUA"
     },
     {
       "Rank": "3O",
-      "O/B": "116.0",
+      "O/B": "131.0",
       "Name": "甄祥志"
     },
     {
       "Rank": "3O",
-      "O/B": "116.0",
+      "O/B": "131.0",
       "Name": "陳建華"
     },
     {
       "Rank": "DC",
-      "O/B": "116.0",
-      "Name": "趙超宇"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "116.0",
+      "O/B": "131.0",
       "Name": "楊秋陽"
     },
     {
+      "Rank": "DC",
+      "O/B": "131.0",
+      "Name": "趙超宇"
+    },
+    {
       "Rank": "CE",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "姚繼海"
     },
     {
       "Rank": "2E",
-      "O/B": "116.0",
+      "O/B": "131.0",
       "Name": "李善坤"
     },
     {
       "Rank": "3E",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "劉星晨"
     },
     {
       "Rank": "4E",
-      "O/B": "11.0",
+      "O/B": "26.0",
       "Name": "徐志偉"
     },
     {
       "Rank": "EC",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "石本挺"
     },
     {
       "Rank": "EC",
-      "O/B": "11.0",
+      "O/B": "26.0",
       "Name": "林一能"
     },
     {
       "Rank": "BS",
-      "O/B": "56.0",
+      "O/B": "71.0",
       "Name": "AMAGUIN,CRISTY WARREN TAMESIS"
     },
     {
       "Rank": "AB",
-      "O/B": "168.0",
-      "Name": "BUI,SY GIANG"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "168.0",
+      "O/B": "183.0",
       "Name": "MAI,ANH TUAN"
     },
     {
       "Rank": "AB",
-      "O/B": "180.0",
-      "Name": "DAYANAN,JHON MARK OBNASCA"
+      "O/B": "183.0",
+      "Name": "BUI,SY GIANG"
     },
     {
       "Rank": "AB",
-      "O/B": "180.0",
+      "O/B": "195.0",
       "Name": "PINEDA,KENNETH JABONILLO"
     },
     {
+      "Rank": "AB",
+      "O/B": "195.0",
+      "Name": "DAYANAN,JHON MARK OBNASCA"
+    },
+    {
       "Rank": "OS",
-      "O/B": "168.0",
+      "O/B": "183.0",
       "Name": "NGUYEN,BA KHA"
     },
     {
       "Rank": "OS",
-      "O/B": "56.0",
+      "O/B": "71.0",
       "Name": "QUINAGUTAN,RONNEL AGUNOS"
     },
     {
       "Rank": "FT",
-      "O/B": "70.0",
+      "O/B": "85.0",
       "Name": "鄭良興"
     },
     {
       "Rank": "MM",
-      "O/B": "20.0",
+      "O/B": "35.0",
       "Name": "TRAN, VAN THUY"
     },
     {
       "Rank": "JMM",
-      "O/B": "11.0",
+      "O/B": "26.0",
       "Name": "何培德"
     },
     {
       "Rank": "CA",
-      "O/B": "11.0",
+      "O/B": "26.0",
       "Name": "劉俤松"
     }
   ]

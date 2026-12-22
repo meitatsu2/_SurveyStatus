@@ -1,29 +1,8 @@
 {
   "scode": "STDY",
-  "last_updated": "2026-12-20",
-  "total_records": 24,
+  "last_updated": "2026-12-23",
+  "total_records": 21,
   "records": [
-    {
-      "Line": "CIX8",
-      "Voyage": "128W",
-      "Port Calling": "LKCMB",
-      "ETA Date/Time": "20260911/2012 (五)",
-      "ETD Date/Time": "20260912/1000"
-    },
-    {
-      "Line": "CIX8",
-      "Voyage": "128E",
-      "Port Calling": "INNXV",
-      "ETA Date/Time": "20260915/1500 (二)",
-      "ETD Date/Time": "20260916/1236"
-    },
-    {
-      "Line": "CIX8",
-      "Voyage": "128E",
-      "Port Calling": "INMUN",
-      "ETA Date/Time": "20260917/1836 (四)",
-      "ETD Date/Time": "20260918/2137"
-    },
     {
       "Line": "CIX8",
       "Voyage": "128E",
@@ -76,16 +55,16 @@
     {
       "Line": "TPN",
       "Voyage": "0502-130W",
-      "Port Calling": "USTCM",
-      "ETA Date/Time": "20261209/1400 (三)",
-      "ETD Date/Time": "20261212/0300"
+      "Port Calling": "CAVCR",
+      "ETA Date/Time": "20261213/0512 (日)",
+      "ETD Date/Time": "20261216/0800"
     },
     {
       "Line": "TPN",
       "Voyage": "0502-130W",
-      "Port Calling": "CAVCR",
-      "ETA Date/Time": "20261213/0500 (日)",
-      "ETD Date/Time": "20261215/0800"
+      "Port Calling": "USTCM",
+      "ETA Date/Time": "20261216/2124 (三)",
+      "ETD Date/Time": "20261219/0508"
     },
     {
       "Line": "TPN",
@@ -98,22 +77,22 @@
       "Line": "TPN",
       "Voyage": "0509-131E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270107/1100 (四)",
-      "ETD Date/Time": "20270108/2000"
+      "ETA Date/Time": "20270107/1000 (四)",
+      "ETD Date/Time": "20270108/1000"
     },
     {
       "Line": "TPN",
       "Voyage": "0509-131E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270111/0600 (一)",
-      "ETD Date/Time": "20270112/0000"
+      "ETA Date/Time": "20270111/1200 (一)",
+      "ETD Date/Time": "20270112/0300"
     },
     {
       "Line": "TPN",
       "Voyage": "0509-131E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270112/1900 (二)",
-      "ETD Date/Time": "20270114/0130"
+      "ETA Date/Time": "20270112/1800 (二)",
+      "ETD Date/Time": "20270113/1800"
     },
     {
       "Line": "TPN",

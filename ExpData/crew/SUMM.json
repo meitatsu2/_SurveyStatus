@@ -1,117 +1,152 @@
 {
   "scode": "SUMM",
-  "last_updated": "2026-12-20",
-  "total_records": 22,
+  "last_updated": "2026-12-23",
+  "total_records": 29,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "167.0",
+      "O/B": "5.0",
+      "Name": "朱永江"
+    },
+    {
+      "Rank": "MS",
+      "O/B": "184.0",
       "Name": "MUYONG,NINO NOBLE"
     },
     {
       "Rank": "1O",
-      "O/B": "42.0",
+      "O/B": "59.0",
       "Name": "耿川川"
     },
     {
       "Rank": "2O",
-      "O/B": "167.0",
+      "O/B": "8.0",
+      "Name": "GOPITEO,JHONNIE CAPISTRANO"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "184.0",
       "Name": "羅　樂"
     },
     {
       "Rank": "3O",
-      "O/B": "111.0",
+      "O/B": "128.0",
       "Name": "INDINO,WINSTON LAGRIDO"
     },
     {
       "Rank": "3O",
-      "O/B": "111.0",
+      "O/B": "128.0",
       "Name": "OPLE,JOSE-EDGAR ALILIN"
     },
     {
       "Rank": "DC",
-      "O/B": "42.0",
+      "O/B": "59.0",
       "Name": "夏宇軒"
     },
     {
       "Rank": "CE",
-      "O/B": "54.0",
+      "O/B": "71.0",
       "Name": "譚三虎"
     },
     {
       "Rank": "2E",
-      "O/B": "48.0",
+      "O/B": "65.0",
       "Name": "高　江"
     },
     {
       "Rank": "3E",
-      "O/B": "102.0",
+      "O/B": "119.0",
       "Name": "晁　鐸"
     },
     {
       "Rank": "4E",
-      "O/B": "46.0",
+      "O/B": "63.0",
       "Name": "羅　然"
     },
     {
       "Rank": "EC",
-      "O/B": "214.0",
+      "O/B": "1.0",
+      "Name": "吳明昊"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "231.0",
       "Name": "段雪飛"
     },
     {
       "Rank": "BS",
-      "O/B": "215.0",
+      "O/B": "232.0",
       "Name": "莊惠祥"
     },
     {
-      "Rank": "AB",
-      "O/B": "95.0",
-      "Name": "王　煒"
+      "Rank": "BS",
+      "O/B": "1.0",
+      "Name": "趙洪明"
     },
     {
       "Rank": "AB",
-      "O/B": "42.0",
-      "Name": "王懷富"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "167.0",
+      "O/B": "184.0",
       "Name": "GIL,FRANKIE TALISER"
     },
     {
       "Rank": "AB",
-      "O/B": "167.0",
+      "O/B": "184.0",
       "Name": "VALLENTE,OLIVER SALMAZAN"
     },
     {
+      "Rank": "AB",
+      "O/B": "59.0",
+      "Name": "王懷富"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "112.0",
+      "Name": "王　煒"
+    },
+    {
       "Rank": "OS",
-      "O/B": "156.0",
+      "O/B": "173.0",
       "Name": "吳代堯"
     },
     {
       "Rank": "OS",
-      "O/B": "167.0",
+      "O/B": "184.0",
       "Name": "CAINDAY,RONEL GALLENTES"
     },
     {
       "Rank": "FT",
-      "O/B": "215.0",
+      "O/B": "1.0",
+      "Name": "陳伯洋"
+    },
+    {
+      "Rank": "FT",
+      "O/B": "232.0",
       "Name": "田慶杰"
     },
     {
       "Rank": "MM",
-      "O/B": "156.0",
+      "O/B": "1.0",
+      "Name": "賀福官"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "173.0",
       "Name": "劉小陽"
     },
     {
       "Rank": "JMM",
-      "O/B": "42.0",
+      "O/B": "59.0",
       "Name": "楊錦濤"
     },
     {
       "Rank": "CA",
-      "O/B": "219.0",
+      "O/B": "236.0",
       "Name": "任傳普"
+    },
+    {
+      "Rank": "CA",
+      "O/B": "1.0",
+      "Name": "譚劉林"
     }
   ]
 }

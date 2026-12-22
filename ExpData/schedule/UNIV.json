@@ -1,15 +1,8 @@
 {
   "scode": "UNIV",
-  "last_updated": "2026-12-20",
-  "total_records": 29,
+  "last_updated": "2026-12-23",
+  "total_records": 28,
   "records": [
-    {
-      "Line": "SAF",
-      "Voyage": "188E",
-      "Port Calling": "ZACAP",
-      "ETA Date/Time": "20260918/2124 (五)",
-      "ETD Date/Time": "20260921/0048"
-    },
     {
       "Line": "SAF",
       "Voyage": "188E",
@@ -49,57 +42,57 @@
       "Line": "SAF",
       "Voyage": "189E",
       "Port Calling": "ZADRB",
-      "ETA Date/Time": "20261123/1030 (一)",
-      "ETD Date/Time": "20261207/0900"
+      "ETA Date/Time": "20261123/1036 (一)",
+      "ETD Date/Time": "20261211/1251"
     },
     {
       "Line": "SAF",
       "Voyage": "189E",
       "Port Calling": "ZACAP",
-      "ETA Date/Time": "20261213/2200 (日)",
-      "ETD Date/Time": "20261214/2200"
+      "ETA Date/Time": "20261217/0342 (四)",
+      "ETD Date/Time": "20261220/0929"
     },
     {
       "Line": "SAF",
       "Voyage": "189E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261226/1600 (六)",
-      "ETD Date/Time": "20261227/0500"
+      "ETA Date/Time": "20270104/1700 (一)",
+      "ETD Date/Time": "20270105/0600"
     },
     {
       "Line": "SAF",
       "Voyage": "190W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270102/1800 (六)",
-      "ETD Date/Time": "20270103/1400"
+      "ETA Date/Time": "20270109/1800 (六)",
+      "ETD Date/Time": "20270110/1400"
     },
     {
       "Line": "SAF",
       "Voyage": "190W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270105/0100 (二)",
-      "ETD Date/Time": "20270106/0100"
+      "ETA Date/Time": "20270112/0100 (二)",
+      "ETD Date/Time": "20270113/0100"
     },
     {
       "Line": "SAF",
       "Voyage": "190W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270108/0700 (五)",
-      "ETD Date/Time": "20270109/0100"
+      "ETA Date/Time": "20270113/0700 (三)",
+      "ETD Date/Time": "20270114/0100"
     },
     {
       "Line": "SAF",
       "Voyage": "190W",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20270110/0200 (日)",
-      "ETD Date/Time": "20270110/1600"
+      "ETA Date/Time": "20270115/0200 (五)",
+      "ETD Date/Time": "20270115/1600"
     },
     {
       "Line": "SAF",
       "Voyage": "190W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270114/1000 (四)",
-      "ETD Date/Time": "20270114/2300"
+      "ETA Date/Time": "20270118/1000 (一)",
+      "ETD Date/Time": "20270118/2300"
     },
     {
       "Line": "SAF",

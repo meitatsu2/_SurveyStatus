@@ -1,121 +1,126 @@
 {
   "scode": "WOLD",
-  "last_updated": "2026-12-20",
-  "total_records": 23,
+  "last_updated": "2026-12-23",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "156.0",
+      "O/B": "169.0",
       "Name": "QUERIMIT,NIEL GENCIANEO"
     },
     {
       "Rank": "1O",
-      "O/B": "170.0",
+      "O/B": "183.0",
       "Name": "邱世海"
     },
     {
       "Rank": "2O",
-      "O/B": "201.0",
-      "Name": "AMBA,JOVELITO DAJAO"
+      "O/B": "5.0",
+      "Name": "PHAM,VAN HIEU"
     },
     {
       "Rank": "3O",
-      "O/B": "200.0",
+      "O/B": "213.0",
       "Name": "韓晉棟"
     },
     {
       "Rank": "3O",
-      "O/B": "147.0",
+      "O/B": "160.0",
       "Name": "陳俊涵"
     },
     {
       "Rank": "DC",
-      "O/B": "170.0",
+      "O/B": "183.0",
       "Name": "劉浩凱"
     },
     {
       "Rank": "DC",
-      "O/B": "170.0",
+      "O/B": "183.0",
       "Name": "黃春翔"
     },
     {
       "Rank": "CE",
-      "O/B": "25.0",
+      "O/B": "38.0",
       "Name": "張紀武"
     },
     {
       "Rank": "2E",
-      "O/B": "180.0",
+      "O/B": "12.0",
+      "Name": "劉志剛"
+    },
+    {
+      "Rank": "2E",
+      "O/B": "193.0",
       "Name": "周志強"
     },
     {
       "Rank": "3E",
-      "O/B": "46.0",
+      "O/B": "59.0",
       "Name": "PHAM,NGUYEN HONG VUONG"
     },
     {
       "Rank": "4E",
-      "O/B": "20.0",
+      "O/B": "33.0",
       "Name": "NGUYEN,NGOC KHOA"
     },
     {
       "Rank": "EC",
-      "O/B": "98.0",
+      "O/B": "111.0",
       "Name": "王培伊"
     },
     {
       "Rank": "BS",
-      "O/B": "200.0",
-      "Name": "王海連"
+      "O/B": "2.0",
+      "Name": "ROSACENA,DONALD GULFAN"
     },
     {
       "Rank": "AB",
-      "O/B": "42.0",
-      "Name": "SANGLAY,ROBERTO JR. LACOSTE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "172.0",
+      "O/B": "185.0",
       "Name": "NEGRIDO,ERWIN LONTOC"
     },
     {
       "Rank": "AB",
-      "O/B": "172.0",
-      "Name": "ABAYARI,SALVADOR ABADIER"
+      "O/B": "55.0",
+      "Name": "SANGLAY,ROBERTO JR. LACOSTE"
     },
     {
       "Rank": "AB",
-      "O/B": "170.0",
+      "O/B": "183.0",
       "Name": "楊　瀟"
     },
     {
+      "Rank": "AB",
+      "O/B": "185.0",
+      "Name": "ABAYARI,SALVADOR ABADIER"
+    },
+    {
       "Rank": "OS",
-      "O/B": "172.0",
+      "O/B": "185.0",
       "Name": "DALANGIN,DENIS CONDE"
     },
     {
       "Rank": "OS",
-      "O/B": "42.0",
+      "O/B": "56.0",
       "Name": "胡嘉騰"
     },
     {
       "Rank": "FT",
-      "O/B": "209.0",
+      "O/B": "222.0",
       "Name": "吳　鳴"
     },
     {
       "Rank": "MM",
-      "O/B": "201.0",
+      "O/B": "214.0",
       "Name": "施包倫"
     },
     {
       "Rank": "JMM",
-      "O/B": "98.0",
+      "O/B": "111.0",
       "Name": "甘勝國"
     },
     {
       "Rank": "CA",
-      "O/B": "180.0",
+      "O/B": "193.0",
       "Name": "鐘孟濤"
     }
   ]

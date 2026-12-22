@@ -1,116 +1,116 @@
 {
   "scode": "WITT",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "32.0",
+      "O/B": "45.0",
       "Name": "NICOLA,AGNELLO"
     },
     {
       "Rank": "1O",
-      "O/B": "54.0",
+      "O/B": "67.0",
       "Name": "ALBULET,VALENTIN"
     },
     {
       "Rank": "2O",
-      "O/B": "91.0",
+      "O/B": "104.0",
       "Name": "OROPESA,MARK ROLAND PALAJE"
     },
     {
       "Rank": "3O",
-      "O/B": "133.0",
+      "O/B": "146.0",
       "Name": "DAVID,JESSIE DAMACION"
     },
     {
       "Rank": "3O",
-      "O/B": "90.0",
+      "O/B": "103.0",
       "Name": "ALESSIO,GIORDANA"
     },
     {
       "Rank": "CE",
-      "O/B": "55.0",
+      "O/B": "68.0",
       "Name": "VASILCIUK,SERGEJ"
     },
     {
       "Rank": "2E",
-      "O/B": "162.0",
+      "O/B": "175.0",
       "Name": "LAGUMBAY,RODOLFO JR. PACIENTE"
     },
     {
       "Rank": "3E",
-      "O/B": "162.0",
+      "O/B": "175.0",
       "Name": "GABORNE,MCVHANZ PASTRANA"
     },
     {
       "Rank": "4E",
-      "O/B": "32.0",
+      "O/B": "45.0",
       "Name": "DESTRO,MASSIMILIANO"
     },
     {
       "Rank": "EE",
-      "O/B": "123.0",
+      "O/B": "136.0",
       "Name": "ATON,GLENN NIKKO RODRIGUEZ"
     },
     {
       "Rank": "EE",
-      "O/B": "175.0",
+      "O/B": "188.0",
       "Name": "BAGASOL,JORGE NEIL ERICKSON AYAO-AO"
     },
     {
       "Rank": "EE",
-      "O/B": "175.0",
-      "Name": "ALLADO,JAYSON RYAN ANTIGA"
-    },
-    {
-      "Rank": "EE",
-      "O/B": "175.0",
+      "O/B": "188.0",
       "Name": "CABASAG,NOEL MACASALONG"
     },
     {
+      "Rank": "EE",
+      "O/B": "188.0",
+      "Name": "ALLADO,JAYSON RYAN ANTIGA"
+    },
+    {
       "Rank": "BS",
-      "O/B": "147.0",
+      "O/B": "160.0",
       "Name": "BALICHA,CHARLES HUFANO"
     },
     {
       "Rank": "AB",
-      "O/B": "147.0",
-      "Name": "PARAMO,SOL LIBANDO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "133.0",
-      "Name": "TANO,AL PHILIP ISIDRO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "10.0",
+      "O/B": "23.0",
       "Name": "MANDIA, RENE JAY VILLARUZ"
     },
     {
       "Rank": "AB",
-      "O/B": "133.0",
+      "O/B": "160.0",
+      "Name": "PARAMO,SOL LIBANDO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "146.0",
       "Name": "SILVA,JOSEPH BRIAN BELJOT"
     },
     {
+      "Rank": "AB",
+      "O/B": "146.0",
+      "Name": "TANO,AL PHILIP ISIDRO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "133.0",
+      "O/B": "146.0",
       "Name": "DESEO,CYRIL REYES"
     },
     {
       "Rank": "FT",
-      "O/B": "207.0",
-      "Name": "MURILLO,VON DESTRITO"
+      "O/B": "5.0",
+      "Name": "PARAGOSO,MARLINDO PITOGO"
     },
     {
       "Rank": "CC",
-      "O/B": "26.0",
+      "O/B": "39.0",
       "Name": "ALVIOR, HERBERT REMADA"
     },
     {
       "Rank": "MB",
-      "O/B": "133.0",
+      "O/B": "146.0",
       "Name": "DURON,REYNALDO JR. MARCELO"
     }
   ]

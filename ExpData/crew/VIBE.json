@@ -1,131 +1,131 @@
 {
   "scode": "VIBE",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "11.0",
+      "O/B": "26.0",
       "Name": "陳立強"
     },
     {
       "Rank": "1O",
-      "O/B": "191.0",
+      "O/B": "9.0",
+      "Name": "CALAG, DENS II BELOY"
+    },
+    {
+      "Rank": "1O",
+      "O/B": "206.0",
       "Name": "魯長亮"
     },
     {
       "Rank": "2O",
-      "O/B": "230.0",
-      "Name": "彭江波"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "1.0",
+      "O/B": "16.0",
       "Name": "陳育勤"
     },
     {
       "Rank": "3O",
-      "O/B": "160.0",
+      "O/B": "175.0",
       "Name": "高文杰"
     },
     {
       "Rank": "5O",
-      "O/B": "21.0",
+      "O/B": "36.0",
       "Name": "王雲澤"
     },
     {
       "Rank": "DC",
-      "O/B": "129.0",
+      "O/B": "144.0",
       "Name": "姚明皓"
     },
     {
       "Rank": "CE",
-      "O/B": "55.0",
+      "O/B": "70.0",
       "Name": "管孟杰"
     },
     {
       "Rank": "2E",
-      "O/B": "212.0",
-      "Name": "孫學飛"
-    },
-    {
-      "Rank": "2E",
-      "O/B": "1.0",
+      "O/B": "16.0",
       "Name": "張川川"
     },
     {
+      "Rank": "2E",
+      "O/B": "227.0",
+      "Name": "孫學飛"
+    },
+    {
       "Rank": "3E",
-      "O/B": "62.0",
+      "O/B": "77.0",
       "Name": "BELMONTE,RYAN YVES DE VILLA"
     },
     {
       "Rank": "4E",
-      "O/B": "137.0",
+      "O/B": "152.0",
       "Name": "ANG,CLEM ANJELO ABAD"
     },
     {
       "Rank": "EC",
-      "O/B": "11.0",
+      "O/B": "26.0",
       "Name": "胡楊恆"
     },
     {
       "Rank": "EC",
-      "O/B": "11.0",
+      "O/B": "26.0",
       "Name": "劉宇翔"
     },
     {
       "Rank": "EC",
-      "O/B": "184.0",
+      "O/B": "199.0",
       "Name": "林　翔"
     },
     {
       "Rank": "BS",
-      "O/B": "205.0",
+      "O/B": "220.0",
       "Name": "魏朝金"
     },
     {
       "Rank": "AB",
-      "O/B": "191.0",
+      "O/B": "194.0",
+      "Name": "DAPATNAPO,ROY SULPICO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "206.0",
       "Name": "王振元"
     },
     {
       "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "APOLINAR,C JAY CAUNCERAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "160.0",
-      "Name": "王　浩"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "179.0",
+      "O/B": "194.0",
       "Name": "LEYNES,JIMMUEL JAVIER"
     },
     {
       "Rank": "AB",
-      "O/B": "179.0",
-      "Name": "DAPATNAPO,ROY SULPICO"
+      "O/B": "194.0",
+      "Name": "APOLINAR,C JAY CAUNCERAN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "175.0",
+      "Name": "王　浩"
     },
     {
       "Rank": "OS",
-      "O/B": "62.0",
+      "O/B": "77.0",
       "Name": "王凱凱"
     },
     {
       "Rank": "FT",
-      "O/B": "19.0",
+      "O/B": "34.0",
       "Name": "林惠鵬"
     },
     {
       "Rank": "MM",
-      "O/B": "191.0",
+      "O/B": "206.0",
       "Name": "王延停"
     },
     {
       "Rank": "CA",
-      "O/B": "120.0",
+      "O/B": "135.0",
       "Name": "劉亞飛"
     }
   ]

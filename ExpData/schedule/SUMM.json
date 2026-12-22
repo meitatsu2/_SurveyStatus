@@ -1,15 +1,8 @@
 {
   "scode": "SUMM",
-  "last_updated": "2026-12-20",
-  "total_records": 33,
+  "last_updated": "2026-12-23",
+  "total_records": 32,
   "records": [
-    {
-      "Line": "TPN",
-      "Voyage": "0489-132E",
-      "Port Calling": "CNNBO",
-      "ETA Date/Time": "20260909/0545 (三)",
-      "ETD Date/Time": "20260909/2000"
-    },
     {
       "Line": "TPN",
       "Voyage": "0489-132W",
@@ -84,43 +77,43 @@
       "Line": "TPN",
       "Voyage": "0498-133W",
       "Port Calling": "JPTYO",
-      "ETA Date/Time": "20261210/1400 (四)",
-      "ETD Date/Time": "20261211/1000"
+      "ETA Date/Time": "20261210/1432 (四)",
+      "ETD Date/Time": "20261211/0553"
     },
     {
       "Line": "TPN",
       "Voyage": "0498-133W",
       "Port Calling": "JPOSK",
-      "ETA Date/Time": "20261212/1400 (六)",
-      "ETD Date/Time": "20261213/0200"
+      "ETA Date/Time": "20261212/0748 (六)",
+      "ETD Date/Time": "20261212/2036"
     },
     {
       "Line": "TPN",
       "Voyage": "0506-134E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261216/0200 (三)",
-      "ETD Date/Time": "20261217/0400"
+      "ETA Date/Time": "20261216/0350 (三)",
+      "ETD Date/Time": "20261217/1525"
     },
     {
       "Line": "TPN",
       "Voyage": "0506-134E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261218/0500 (五)",
-      "ETD Date/Time": "20261219/0500"
+      "ETA Date/Time": "20261219/0754 (六)",
+      "ETD Date/Time": "20261220/0730"
     },
     {
       "Line": "TPN",
       "Voyage": "0506-134E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261221/0800 (一)",
-      "ETD Date/Time": "20261221/2000"
+      "ETA Date/Time": "20261223/0100 (三)",
+      "ETD Date/Time": "20261223/1300"
     },
     {
       "Line": "TPN",
       "Voyage": "0506-134E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261222/2100 (二)",
-      "ETD Date/Time": "20261223/2100"
+      "ETA Date/Time": "20261224/1000 (四)",
+      "ETD Date/Time": "20261225/1000"
     },
     {
       "Line": "TPN",

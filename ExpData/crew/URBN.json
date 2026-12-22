@@ -1,112 +1,122 @@
 {
   "scode": "URBN",
-  "last_updated": "2026-12-20",
-  "total_records": 21,
+  "last_updated": "2026-12-23",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "121.0",
+      "O/B": "136.0",
       "Name": "黃大軍"
     },
     {
       "Rank": "1O",
-      "O/B": "28.0",
+      "O/B": "43.0",
       "Name": "歐飛洋"
     },
     {
       "Rank": "2O",
-      "O/B": "28.0",
+      "O/B": "43.0",
       "Name": "蔣家信"
     },
     {
       "Rank": "3O",
-      "O/B": "153.0",
-      "Name": "谷幸吉"
+      "O/B": "9.0",
+      "Name": "陳道泮"
     },
     {
       "Rank": "3O",
-      "O/B": "195.0",
-      "Name": "李嘉琦"
+      "O/B": "168.0",
+      "Name": "谷幸吉"
     },
     {
       "Rank": "CE",
-      "O/B": "28.0",
+      "O/B": "43.0",
       "Name": "趙　揚"
     },
     {
       "Rank": "2E",
-      "O/B": "161.0",
+      "O/B": "176.0",
       "Name": "黃列朋"
     },
     {
       "Rank": "3E",
-      "O/B": "38.0",
+      "O/B": "9.0",
+      "Name": "宋林蔚"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "9.0",
+      "Name": "李家明"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "54.0",
       "Name": "時乾情"
     },
     {
       "Rank": "4E",
-      "O/B": "80.0",
+      "O/B": "95.0",
       "Name": "鄧清遼"
     },
     {
       "Rank": "BS",
-      "O/B": "38.0",
+      "O/B": "54.0",
       "Name": "周雲龍"
     },
     {
       "Rank": "AB",
-      "O/B": "113.0",
-      "Name": "齊成利"
+      "O/B": "54.0",
+      "Name": "BORLAGDAN,RODOLFO III DIAZ"
     },
     {
       "Rank": "AB",
-      "O/B": "153.0",
-      "Name": "CORDA,MARLI SILVA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "71.0",
+      "O/B": "86.0",
       "Name": "潘洞洞"
     },
     {
       "Rank": "AB",
-      "O/B": "38.0",
-      "Name": "BORLAGDAN, RODOLFO III DIAZ"
+      "O/B": "128.0",
+      "Name": "齊成利"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "168.0",
+      "Name": "CORDA,MARLI SILVA"
     },
     {
       "Rank": "OS",
-      "O/B": "28.0",
+      "O/B": "43.0",
       "Name": "張炳坤"
     },
     {
       "Rank": "OS",
-      "O/B": "38.0",
-      "Name": "APANITAN, HEART GHAUDFREIY QUIAPO"
+      "O/B": "54.0",
+      "Name": "APANITAN,HEART GHAUDFREIY QUIAPO"
     },
     {
       "Rank": "FT",
-      "O/B": "121.0",
-      "Name": "CANELAS,OFERO JR. RIVERA"
-    },
-    {
-      "Rank": "FT",
-      "O/B": "80.0",
+      "O/B": "95.0",
       "Name": "王惠民"
     },
     {
+      "Rank": "FT",
+      "O/B": "136.0",
+      "Name": "CANELAS,OFERO JR. RIVERA"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "9.0",
+      "Name": "李　磊"
+    },
+    {
       "Rank": "JMM",
-      "O/B": "80.0",
+      "O/B": "95.0",
       "Name": "朱　強"
     },
     {
-      "Rank": "JMM",
-      "O/B": "195.0",
-      "Name": "鄒明罡"
-    },
-    {
       "Rank": "CA",
-      "O/B": "195.0",
-      "Name": "湯翔凱"
+      "O/B": "9.0",
+      "Name": "馬延軍"
     }
   ]
 }
