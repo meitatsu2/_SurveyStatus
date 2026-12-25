@@ -1,116 +1,131 @@
 {
   "scode": "BENG",
-  "last_updated": "2026-12-23",
-  "total_records": 22,
+  "last_updated": "2026-12-25",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "136.0",
+      "O/B": "148.0",
       "Name": "張大中"
     },
     {
       "Rank": "1O",
-      "O/B": "102.0",
+      "O/B": "114.0",
       "Name": "鄭博仁"
     },
     {
       "Rank": "2O",
-      "O/B": "117.0",
+      "O/B": "129.0",
       "Name": "黃基軒"
     },
     {
       "Rank": "3O",
-      "O/B": "172.0",
+      "O/B": "184.0",
       "Name": "皋浩維"
     },
     {
       "Rank": "3O",
-      "O/B": "153.0",
+      "O/B": "165.0",
       "Name": "孫顯揚"
     },
     {
+      "Rank": "5O",
+      "O/B": "1.0",
+      "Name": "黃俊寧"
+    },
+    {
       "Rank": "T5O",
-      "O/B": "102.0",
+      "O/B": "114.0",
       "Name": "李家豪"
     },
     {
       "Rank": "DC",
-      "O/B": "36.0",
+      "O/B": "48.0",
       "Name": "王家琪"
     },
     {
       "Rank": "CE",
-      "O/B": "82.0",
+      "O/B": "94.0",
       "Name": "王國平"
     },
     {
       "Rank": "2E",
-      "O/B": "117.0",
+      "O/B": "129.0",
       "Name": "侯鈞瀚"
     },
     {
       "Rank": "3E",
-      "O/B": "82.0",
+      "O/B": "94.0",
       "Name": "溫浤茗"
     },
     {
       "Rank": "4E",
-      "O/B": "117.0",
+      "O/B": "129.0",
       "Name": "林新又"
     },
     {
       "Rank": "T5E",
-      "O/B": "54.0",
+      "O/B": "66.0",
       "Name": "鍾智皓"
     },
     {
       "Rank": "BS",
-      "O/B": "82.0",
+      "O/B": "94.0",
       "Name": "黃文禾"
     },
     {
       "Rank": "AB",
-      "O/B": "172.0",
+      "O/B": "2.0",
+      "Name": "PANGANIBAN,REX YVAN PERLAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "184.0",
       "Name": "陳逸揚"
     },
     {
       "Rank": "AB",
-      "O/B": "100.0",
-      "Name": "RESTOR,DENNIS IDANO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "PRINCIPE,KEN ARVIN VILLENAS"
     },
     {
       "Rank": "AB",
-      "O/B": "172.0",
+      "O/B": "217.0",
+      "Name": "陳璽徽"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "184.0",
       "Name": "楊博欽"
     },
     {
       "Rank": "AB",
-      "O/B": "205.0",
-      "Name": "陳璽徽"
+      "O/B": "112.0",
+      "Name": "RESTOR,DENNIS IDANO"
     },
     {
       "Rank": "OS",
-      "O/B": "50.0",
+      "O/B": "62.0",
       "Name": "程稟恆"
     },
     {
       "Rank": "FT",
-      "O/B": "36.0",
+      "O/B": "48.0",
       "Name": "陳文生"
     },
     {
       "Rank": "MM",
-      "O/B": "189.0",
+      "O/B": "201.0",
       "Name": "楊政芳"
     },
     {
+      "Rank": "MM",
+      "O/B": "1.0",
+      "Name": "李祐銓"
+    },
+    {
       "Rank": "CA",
-      "O/B": "102.0",
+      "O/B": "114.0",
       "Name": "吳佳霖"
     }
   ]

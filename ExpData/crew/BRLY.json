@@ -1,121 +1,121 @@
 {
   "scode": "BRLY",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "204.0",
+      "O/B": "216.0",
       "Name": "VO,HUY TOAT"
     },
     {
       "Rank": "1O",
-      "O/B": "91.0",
+      "O/B": "103.0",
       "Name": "PORWANTO,ANDRI DIMAS"
     },
     {
       "Rank": "2O",
-      "O/B": "201.0",
+      "O/B": "213.0",
       "Name": "NGUYEN,DANH VIET"
     },
     {
       "Rank": "3O",
-      "O/B": "53.0",
-      "Name": "NGUYEN,THANH QUANG"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "58.0",
+      "O/B": "70.0",
       "Name": "NGUYEN,VAN HIEU"
     },
     {
+      "Rank": "3O",
+      "O/B": "65.0",
+      "Name": "NGUYEN,THANH QUANG"
+    },
+    {
       "Rank": "5O",
-      "O/B": "53.0",
+      "O/B": "65.0",
       "Name": "NGUYEN,VAN DAT"
     },
     {
       "Rank": "CE",
-      "O/B": "89.0",
+      "O/B": "101.0",
       "Name": "JARABEJO,SALVADOR JR. PENA"
     },
     {
       "Rank": "2E",
-      "O/B": "201.0",
+      "O/B": "213.0",
       "Name": "PHAM,VAN TIN"
     },
     {
       "Rank": "3E",
-      "O/B": "123.0",
+      "O/B": "135.0",
       "Name": "DANG,NGOC HUNG"
     },
     {
       "Rank": "3E",
-      "O/B": "89.0",
+      "O/B": "101.0",
       "Name": "NGUYEN,VAN NHO"
     },
     {
       "Rank": "3E",
-      "O/B": "123.0",
+      "O/B": "135.0",
       "Name": "LE,VAN HAI"
     },
     {
       "Rank": "4E",
-      "O/B": "20.0",
+      "O/B": "32.0",
       "Name": "CAY,CARL ALLEN BERDIN"
     },
     {
       "Rank": "J4E",
-      "O/B": "20.0",
+      "O/B": "32.0",
       "Name": "NAJE,ALLAN VALLE"
     },
     {
       "Rank": "BS",
-      "O/B": "166.0",
+      "O/B": "178.0",
       "Name": "SUMBRI,MAT"
     },
     {
       "Rank": "AB",
-      "O/B": "204.0",
+      "O/B": "216.0",
       "Name": "WIBYSONO,HAPSORO KUNTO"
     },
     {
       "Rank": "AB",
-      "O/B": "47.0",
-      "Name": "ARIF,MOHAMMAD  SAIFUL"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "204.0",
+      "O/B": "216.0",
       "Name": "LE,CONG HIEU"
     },
     {
       "Rank": "AB",
-      "O/B": "91.0",
+      "O/B": "103.0",
       "Name": "SETIAWAN,ADIL"
     },
     {
+      "Rank": "AB",
+      "O/B": "59.0",
+      "Name": "ARIF,MOHAMMAD  SAIFUL"
+    },
+    {
       "Rank": "OS",
-      "O/B": "204.0",
+      "O/B": "216.0",
       "Name": "TRAN,DUC LOC"
     },
     {
       "Rank": "OS",
-      "O/B": "47.0",
+      "O/B": "59.0",
       "Name": "NGUYEN,TRUNG DU"
     },
     {
       "Rank": "FT",
-      "O/B": "123.0",
+      "O/B": "135.0",
       "Name": "VALDEZ,ROBERT INGUITO"
     },
     {
       "Rank": "MM",
-      "O/B": "89.0",
+      "O/B": "101.0",
       "Name": "LE,XUAN DUC"
     },
     {
       "Rank": "CA",
-      "O/B": "187.0",
+      "O/B": "199.0",
       "Name": "VILLANO,WILBERT YOUNG"
     }
   ]

@@ -1,126 +1,126 @@
 {
   "scode": "BOMY",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "92.0",
+      "O/B": "104.0",
       "Name": "孟召標"
     },
     {
       "Rank": "1O",
-      "O/B": "146.0",
+      "O/B": "158.0",
       "Name": "陳發聰"
     },
     {
       "Rank": "2O",
-      "O/B": "222.0",
+      "O/B": "234.0",
       "Name": "ADI,IRWANTO HIERONIMUS MARIA WAHYU"
     },
     {
       "Rank": "3O",
-      "O/B": "93.0",
+      "O/B": "105.0",
       "Name": "AKBAR,CHAERUL"
     },
     {
       "Rank": "5O",
-      "O/B": "174.0",
+      "O/B": "186.0",
       "Name": "徐仕文"
     },
     {
       "Rank": "DC",
-      "O/B": "110.0",
-      "Name": "余社聖"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "110.0",
+      "O/B": "122.0",
       "Name": "蔣澤龍"
     },
     {
+      "Rank": "DC",
+      "O/B": "122.0",
+      "Name": "余社聖"
+    },
+    {
       "Rank": "CE",
-      "O/B": "38.0",
+      "O/B": "50.0",
       "Name": "張春耀"
     },
     {
       "Rank": "2E",
-      "O/B": "110.0",
+      "O/B": "122.0",
       "Name": "李大偉"
     },
     {
       "Rank": "3E",
-      "O/B": "140.0",
-      "Name": "DARUSSALAM,AP  ANDIRIO"
+      "O/B": "2.0",
+      "Name": "GUSWARA,TINO"
     },
     {
       "Rank": "4E",
-      "O/B": "85.0",
+      "O/B": "97.0",
       "Name": "HUSODO,YUSUF SETYO"
     },
     {
       "Rank": "4E",
-      "O/B": "102.0",
+      "O/B": "114.0",
       "Name": "RAKASIWI,ANRI"
     },
     {
       "Rank": "EC",
-      "O/B": "280.0",
-      "Name": "FEBRIAN,ANDIKA"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "280.0",
+      "O/B": "292.0",
       "Name": "BAHARI,DIFA"
     },
     {
+      "Rank": "EC",
+      "O/B": "292.0",
+      "Name": "FEBRIAN,ANDIKA"
+    },
+    {
       "Rank": "BS",
-      "O/B": "38.0",
+      "O/B": "50.0",
       "Name": "MAHMUDI"
     },
     {
       "Rank": "AB",
-      "O/B": "29.0",
-      "Name": "LESMANA,INDRA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "140.0",
-      "Name": "RUSDI,MUHAMMAD"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "50.0",
+      "O/B": "62.0",
       "Name": "LIMBONG,FANCA F DAULAT"
     },
     {
       "Rank": "AB",
-      "O/B": "50.0",
+      "O/B": "41.0",
+      "Name": "LESMANA,INDRA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "41.0",
+      "Name": "AZEMI,MUHAMMAD  SAHRI"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "62.0",
       "Name": "TARIGAN,SANTOSA"
     },
     {
       "Rank": "AB",
-      "O/B": "29.0",
-      "Name": "AZEMI,MUHAMMAD  SAHRI"
+      "O/B": "152.0",
+      "Name": "RUSDI,MUHAMMAD"
     },
     {
       "Rank": "OS",
-      "O/B": "50.0",
+      "O/B": "62.0",
       "Name": "KELVINATA,YOSAFAT"
     },
     {
       "Rank": "FT",
-      "O/B": "110.0",
+      "O/B": "122.0",
       "Name": "辛　勇"
     },
     {
       "Rank": "MM",
-      "O/B": "140.0",
+      "O/B": "152.0",
       "Name": "AZIZ,MUHAIMINUL"
     },
     {
       "Rank": "CA",
-      "O/B": "94.0",
+      "O/B": "106.0",
       "Name": "林長財"
     }
   ]

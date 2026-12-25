@@ -1,29 +1,8 @@
 {
   "scode": "BLIS",
-  "last_updated": "2026-12-23",
-  "total_records": 72,
+  "last_updated": "2026-12-25",
+  "total_records": 85,
   "records": [
-    {
-      "Line": "JPI",
-      "Voyage": "1209-116A",
-      "Port Calling": "CNXTH",
-      "ETA Date/Time": "20260914/0955 (一)",
-      "ETD Date/Time": "20260914/2310"
-    },
-    {
-      "Line": "JPI",
-      "Voyage": "1209-116A",
-      "Port Calling": "IDSUB",
-      "ETA Date/Time": "20260919/2125 (六)",
-      "ETD Date/Time": "20260920/1947"
-    },
-    {
-      "Line": "JPI",
-      "Voyage": "1209-116A",
-      "Port Calling": "IDDKT",
-      "ETA Date/Time": "20260921/2100 (一)",
-      "ETD Date/Time": "20260923/1038"
-    },
     {
       "Line": "JPI",
       "Voyage": "1209-116A",
@@ -168,8 +147,8 @@
       "Line": "JPI",
       "Voyage": "1216-117B",
       "Port Calling": "TWKSG B",
-      "ETA Date/Time": "20261207/1530 (一)",
-      "ETD Date/Time": "20261208/1300"
+      "ETA Date/Time": "20261207/1525 (一)",
+      "ETD Date/Time": "20261208/1318"
     },
     {
       "Line": "JPI",
@@ -189,323 +168,435 @@
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "JPYKH",
-      "ETA Date/Time": "20261215/0730 (二)",
-      "ETD Date/Time": "20261215/1700"
+      "ETA Date/Time": "20261215/1412 (二)",
+      "ETD Date/Time": "20261216/0440"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "JPSMZ",
-      "ETA Date/Time": "20261216/0230 (三)",
-      "ETD Date/Time": "20261216/1430"
+      "ETA Date/Time": "20261216/2324 (三)",
+      "ETD Date/Time": "20261217/0700"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "JPNGY",
-      "ETA Date/Time": "20261217/0030 (四)",
-      "ETD Date/Time": "20261217/1030"
+      "ETA Date/Time": "20261217/2024 (四)",
+      "ETD Date/Time": "20261218/0630"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "JPKBE",
-      "ETA Date/Time": "20261218/0300 (五)",
-      "ETD Date/Time": "20261218/1300"
+      "ETA Date/Time": "20261219/2212 (六)",
+      "ETD Date/Time": "20261220/1625"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20261221/0230 (一)",
-      "ETD Date/Time": "20261221/1030"
+      "ETA Date/Time": "20261222/2348 (二)",
+      "ETD Date/Time": "20261223/0754"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "TWTCG",
-      "ETA Date/Time": "20261221/1800 (一)",
-      "ETD Date/Time": "20261222/0400"
+      "ETA Date/Time": "20261223/1554 (三)",
+      "ETD Date/Time": "20261224/0430"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261222/1400 (二)",
-      "ETD Date/Time": "20261223/1000"
+      "ETA Date/Time": "20261224/1500 (四)",
+      "ETD Date/Time": "20261225/1530"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "CNXTH",
-      "ETA Date/Time": "20261224/1100 (四)",
-      "ETD Date/Time": "20261224/2200"
+      "ETA Date/Time": "20261226/1630 (六)",
+      "ETD Date/Time": "20261227/0330"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "IDSUB",
-      "ETA Date/Time": "20261229/1830 (二)",
-      "ETD Date/Time": "20261230/1730"
+      "ETA Date/Time": "20270101/0000 (五)",
+      "ETD Date/Time": "20270101/2300"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20261231/2100 (四)",
-      "ETD Date/Time": "20270101/2100"
+      "ETA Date/Time": "20270103/0230 (日)",
+      "ETD Date/Time": "20270104/0230"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "MYPTP",
-      "ETA Date/Time": "20270103/1330 (日)",
-      "ETD Date/Time": "20270104/0430"
+      "ETA Date/Time": "20270105/1900 (二)",
+      "ETD Date/Time": "20270106/1000"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118A",
       "Port Calling": "MYJHR",
-      "ETA Date/Time": "20270104/1200 (一)",
-      "ETD Date/Time": "20270105/0100"
+      "ETA Date/Time": "20270106/1730 (三)",
+      "ETD Date/Time": "20270107/0630"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270109/1900 (六)",
-      "ETD Date/Time": "20270110/1600"
+      "ETA Date/Time": "20270112/0030 (二)",
+      "ETD Date/Time": "20270112/2130"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270111/1530 (一)",
-      "ETD Date/Time": "20270112/0630"
+      "ETA Date/Time": "20270113/2100 (三)",
+      "ETD Date/Time": "20270114/1200"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20270112/0830 (二)",
-      "ETD Date/Time": "20270113/0530"
+      "ETA Date/Time": "20270114/1400 (四)",
+      "ETD Date/Time": "20270115/1100"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20270115/0600 (五)",
-      "ETD Date/Time": "20270116/0000"
+      "ETA Date/Time": "20270119/2200 (二)",
+      "ETD Date/Time": "20270120/2200"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "IDSRG",
-      "ETA Date/Time": "20270116/2000 (六)",
-      "ETD Date/Time": "20270117/1400"
+      "ETA Date/Time": "20270121/1700 (四)",
+      "ETD Date/Time": "20270122/1700"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "IDSUB",
-      "ETA Date/Time": "20270118/0200 (一)",
-      "ETD Date/Time": "20270119/0000"
+      "ETA Date/Time": "20270123/0200 (六)",
+      "ETD Date/Time": "20270124/0000"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "TWKSG B",
-      "ETA Date/Time": "20270124/1630 (日)",
-      "ETD Date/Time": "20270125/1530"
+      "ETA Date/Time": "20270129/1630 (五)",
+      "ETD Date/Time": "20270130/1530"
     },
     {
       "Line": "JPI",
       "Voyage": "1224-118B",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270126/0430 (二)",
-      "ETD Date/Time": "20270126/1200"
+      "ETA Date/Time": "20270131/0430 (日)",
+      "ETD Date/Time": "20270131/1200"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "JPTYO",
-      "ETA Date/Time": "20270130/1600 (六)",
-      "ETD Date/Time": "20270131/0700"
+      "ETA Date/Time": "20270203/1600 (三)",
+      "ETD Date/Time": "20270204/0700"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "JPYKH",
-      "ETA Date/Time": "20270131/1030 (日)",
-      "ETD Date/Time": "20270131/1900"
+      "ETA Date/Time": "20270204/1030 (四)",
+      "ETD Date/Time": "20270204/1900"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "JPSMZ",
-      "ETA Date/Time": "20270201/0900 (一)",
-      "ETD Date/Time": "20270201/1900"
+      "ETA Date/Time": "20270205/0900 (五)",
+      "ETD Date/Time": "20270205/1900"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "JPNGY",
-      "ETA Date/Time": "20270202/0430 (二)",
-      "ETD Date/Time": "20270202/1600"
+      "ETA Date/Time": "20270206/0430 (六)",
+      "ETD Date/Time": "20270206/1600"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "JPKBE",
-      "ETA Date/Time": "20270203/0500 (三)",
-      "ETD Date/Time": "20270203/2000"
+      "ETA Date/Time": "20270207/0500 (日)",
+      "ETD Date/Time": "20270207/2000"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270206/0830 (六)",
-      "ETD Date/Time": "20270206/2000"
+      "ETA Date/Time": "20270210/0830 (三)",
+      "ETD Date/Time": "20270210/2000"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "TWTCG",
-      "ETA Date/Time": "20270207/0300 (日)",
-      "ETD Date/Time": "20270207/1900"
+      "ETA Date/Time": "20270211/0300 (四)",
+      "ETD Date/Time": "20270211/1900"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270208/0230 (一)",
-      "ETD Date/Time": "20270208/2230"
+      "ETA Date/Time": "20270212/0230 (五)",
+      "ETD Date/Time": "20270212/2230"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "CNXTH",
-      "ETA Date/Time": "20270209/1830 (二)",
-      "ETD Date/Time": "20270210/0930"
+      "ETA Date/Time": "20270213/1830 (六)",
+      "ETD Date/Time": "20270214/0930"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "IDSUB",
-      "ETA Date/Time": "20270214/2000 (日)",
-      "ETD Date/Time": "20270215/2000"
+      "ETA Date/Time": "20270218/2000 (四)",
+      "ETD Date/Time": "20270219/2000"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20270216/2100 (二)",
-      "ETD Date/Time": "20270217/2300"
+      "ETA Date/Time": "20270220/2100 (六)",
+      "ETD Date/Time": "20270221/2300"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "MYPTP",
-      "ETA Date/Time": "20270219/1000 (五)",
-      "ETD Date/Time": "20270220/0530"
+      "ETA Date/Time": "20270223/1000 (二)",
+      "ETD Date/Time": "20270224/0530"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119A",
       "Port Calling": "MYJHR",
-      "ETA Date/Time": "20270220/1100 (六)",
-      "ETD Date/Time": "20270220/2100"
+      "ETA Date/Time": "20270224/1100 (三)",
+      "ETD Date/Time": "20270224/2100"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270225/2200 (四)",
-      "ETD Date/Time": "20270226/1800"
+      "ETA Date/Time": "20270301/2200 (一)",
+      "ETD Date/Time": "20270302/1800"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270227/1600 (六)",
-      "ETD Date/Time": "20270228/0400"
+      "ETA Date/Time": "20270303/1600 (三)",
+      "ETD Date/Time": "20270304/0400"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20270228/0700 (日)",
-      "ETD Date/Time": "20270228/2100"
+      "ETA Date/Time": "20270304/0700 (四)",
+      "ETD Date/Time": "20270304/2100"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "IDDKT",
-      "ETA Date/Time": "20270306/0600 (六)",
-      "ETD Date/Time": "20270307/0000"
+      "ETA Date/Time": "20270310/0600 (三)",
+      "ETD Date/Time": "20270311/0000"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "IDSRG",
-      "ETA Date/Time": "20270307/2000 (日)",
-      "ETD Date/Time": "20270308/1400"
+      "ETA Date/Time": "20270311/2000 (四)",
+      "ETD Date/Time": "20270312/1400"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "IDSUB",
-      "ETA Date/Time": "20270309/0200 (二)",
-      "ETD Date/Time": "20270310/0000"
+      "ETA Date/Time": "20270313/0200 (六)",
+      "ETD Date/Time": "20270314/0000"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "TWKSG B",
-      "ETA Date/Time": "20270315/1630 (一)",
-      "ETD Date/Time": "20270316/1530"
+      "ETA Date/Time": "20270319/1630 (五)",
+      "ETD Date/Time": "20270320/1530"
     },
     {
       "Line": "JPI",
       "Voyage": "1232-119B",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270317/0430 (三)",
-      "ETD Date/Time": "20270317/1200"
+      "ETA Date/Time": "20270321/0430 (日)",
+      "ETD Date/Time": "20270321/1200"
     },
     {
       "Line": "JPI",
-      "Voyage": "1232-119B",
+      "Voyage": "1239-120A",
       "Port Calling": "JPTYO",
-      "ETA Date/Time": "20270320/1600 (六)",
-      "ETD Date/Time": "20270321/0700"
+      "ETA Date/Time": "20270322/1600 (一)",
+      "ETD Date/Time": "20270323/0700"
     },
     {
       "Line": "JPI",
-      "Voyage": "1232-119B",
+      "Voyage": "1239-120A",
       "Port Calling": "JPYKH",
-      "ETA Date/Time": "20270321/1030 (日)",
-      "ETD Date/Time": "20270321/1900"
+      "ETA Date/Time": "20270323/1030 (二)",
+      "ETD Date/Time": "20270323/1900"
     },
     {
       "Line": "JPI",
-      "Voyage": "1232-119B",
+      "Voyage": "1239-120A",
       "Port Calling": "JPSMZ",
-      "ETA Date/Time": "20270322/0900 (一)",
-      "ETD Date/Time": "20270322/1900"
+      "ETA Date/Time": "20270324/0900 (三)",
+      "ETD Date/Time": "20270324/1900"
     },
     {
       "Line": "JPI",
-      "Voyage": "1232-119B",
+      "Voyage": "1239-120A",
       "Port Calling": "JPNGY",
-      "ETA Date/Time": "20270323/0430 (二)",
-      "ETD Date/Time": "20270323/1600"
+      "ETA Date/Time": "20270325/0430 (四)",
+      "ETD Date/Time": "20270325/1600"
     },
     {
       "Line": "JPI",
-      "Voyage": "1232-119B",
+      "Voyage": "1239-120A",
       "Port Calling": "JPKBE",
-      "ETA Date/Time": "20270324/0500 (三)",
-      "ETD Date/Time": "20270324/2000"
+      "ETA Date/Time": "20270326/0500 (五)",
+      "ETD Date/Time": "20270326/2000"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20270329/0830 (一)",
+      "ETD Date/Time": "20270329/2000"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "TWTCG",
+      "ETA Date/Time": "20270330/0300 (二)",
+      "ETD Date/Time": "20270330/1900"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270331/0230 (三)",
+      "ETD Date/Time": "20270331/2230"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "CNXTH",
+      "ETA Date/Time": "20270401/1830 (四)",
+      "ETD Date/Time": "20270402/0930"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "IDSUB",
+      "ETA Date/Time": "20270406/2000 (二)",
+      "ETD Date/Time": "20270407/2000"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "IDDKT",
+      "ETA Date/Time": "20270408/2100 (四)",
+      "ETD Date/Time": "20270409/2300"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "MYPTP",
+      "ETA Date/Time": "20270411/1000 (日)",
+      "ETD Date/Time": "20270412/0530"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120A",
+      "Port Calling": "MYJHR",
+      "ETA Date/Time": "20270412/1100 (一)",
+      "ETD Date/Time": "20270412/2100"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270417/2200 (六)",
+      "ETD Date/Time": "20270418/1800"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "HKHKG",
+      "ETA Date/Time": "20270419/1600 (一)",
+      "ETD Date/Time": "20270420/0400"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "CNXHK",
+      "ETA Date/Time": "20270420/0700 (二)",
+      "ETD Date/Time": "20270420/2100"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "IDDKT",
+      "ETA Date/Time": "20270426/0600 (一)",
+      "ETD Date/Time": "20270427/0000"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "IDSRG",
+      "ETA Date/Time": "20270427/2000 (二)",
+      "ETD Date/Time": "20270428/1400"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "IDSUB",
+      "ETA Date/Time": "20270429/0200 (四)",
+      "ETD Date/Time": "20270430/0000"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "TWKSG B",
+      "ETA Date/Time": "20270505/1630 (三)",
+      "ETD Date/Time": "20270506/1530"
+    },
+    {
+      "Line": "JPI",
+      "Voyage": "1239-120B",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20270507/0430 (五)",
+      "ETD Date/Time": "20270507/1200"
     }
   ]
 }

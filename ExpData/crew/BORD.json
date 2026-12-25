@@ -1,116 +1,116 @@
 {
   "scode": "BORD",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "93.0",
+      "O/B": "105.0",
       "Name": "張書溢"
     },
     {
       "Rank": "1O",
-      "O/B": "31.0",
+      "O/B": "43.0",
       "Name": "張　婷"
     },
     {
       "Rank": "2O",
-      "O/B": "8.0",
-      "Name": "顏敬銓"
+      "O/B": "4.0",
+      "Name": "陳怡平"
     },
     {
       "Rank": "3O",
-      "O/B": "105.0",
+      "O/B": "4.0",
+      "Name": "張士庭"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "117.0",
       "Name": "王翊名"
     },
     {
-      "Rank": "3O",
-      "O/B": "195.0",
-      "Name": "簡銘漢"
-    },
-    {
       "Rank": "5O(T5O)",
-      "O/B": "123.0",
-      "Name": "嚴鈺富"
-    },
-    {
-      "Rank": "5O(T5O)",
-      "O/B": "159.0",
+      "O/B": "171.0",
       "Name": "張富驊"
     },
     {
+      "Rank": "5O(T5O)",
+      "O/B": "135.0",
+      "Name": "嚴鈺富"
+    },
+    {
       "Rank": "CE",
-      "O/B": "44.0",
+      "O/B": "56.0",
       "Name": "郭政威"
     },
     {
       "Rank": "2E",
-      "O/B": "8.0",
+      "O/B": "20.0",
       "Name": "張吉輝"
     },
     {
       "Rank": "3E",
-      "O/B": "139.0",
+      "O/B": "151.0",
       "Name": "周宏霖"
     },
     {
       "Rank": "4E",
-      "O/B": "33.0",
+      "O/B": "45.0",
       "Name": "楊凱傑"
     },
     {
       "Rank": "T5E",
-      "O/B": "31.0",
+      "O/B": "43.0",
       "Name": "黃彥修"
     },
     {
       "Rank": "BS",
-      "O/B": "33.0",
+      "O/B": "45.0",
       "Name": "黃昌祥"
     },
     {
       "Rank": "AB",
-      "O/B": "71.0",
-      "Name": "ORTIZ,KHRYSTIANN ER RODRIGO"
+      "O/B": "83.0",
+      "Name": "PACUMA,REYNAN SALVO"
     },
     {
       "Rank": "AB",
-      "O/B": "140.0",
+      "O/B": "152.0",
       "Name": "HENDERIN,KANT SAMSON"
     },
     {
       "Rank": "AB",
-      "O/B": "123.0",
-      "Name": "林漢豪"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "林俊廷"
     },
     {
       "Rank": "AB",
-      "O/B": "71.0",
-      "Name": "PACUMA,REYNAN SALVO"
+      "O/B": "135.0",
+      "Name": "林漢豪"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "83.0",
+      "Name": "ORTIZ,KHRYSTIANN ER RODRIGO"
     },
     {
       "Rank": "OS",
-      "O/B": "49.0",
+      "O/B": "61.0",
       "Name": "蔡仁豪"
     },
     {
       "Rank": "FT",
-      "O/B": "93.0",
+      "O/B": "105.0",
       "Name": "邵家立"
     },
     {
       "Rank": "MM",
-      "O/B": "159.0",
+      "O/B": "171.0",
       "Name": "游聖男"
     },
     {
       "Rank": "CA",
-      "O/B": "8.0",
+      "O/B": "20.0",
       "Name": "高士陽"
     }
   ]

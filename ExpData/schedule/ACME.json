@@ -1,15 +1,8 @@
 {
   "scode": "ACME",
-  "last_updated": "2026-12-23",
-  "total_records": 20,
+  "last_updated": "2026-12-25",
+  "total_records": 19,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1408-013E",
-      "Port Calling": "DEHBG",
-      "ETA Date/Time": "20260911/0630 (五)",
-      "ETD Date/Time": "20260917/1908"
-    },
     {
       "Line": "CEM",
       "Voyage": "1408-013E",

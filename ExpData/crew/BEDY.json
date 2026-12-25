@@ -1,111 +1,111 @@
 {
   "scode": "BEDY",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "77.0",
+      "O/B": "89.0",
       "Name": "方信堂"
     },
     {
       "Rank": "1O",
-      "O/B": "191.0",
+      "O/B": "203.0",
       "Name": "黃俊嘉"
     },
     {
       "Rank": "2O",
-      "O/B": "64.0",
+      "O/B": "76.0",
       "Name": "駱文斌"
     },
     {
       "Rank": "3O",
-      "O/B": "163.0",
-      "Name": "呂俊頡"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "99.0",
+      "O/B": "111.0",
       "Name": "錢　鋒"
     },
     {
+      "Rank": "3O",
+      "O/B": "175.0",
+      "Name": "呂俊頡"
+    },
+    {
       "Rank": "5O(T5O)",
-      "O/B": "145.0",
+      "O/B": "157.0",
       "Name": "蘇以成"
     },
     {
       "Rank": "CE",
-      "O/B": "64.0",
+      "O/B": "76.0",
       "Name": "陳丕運"
     },
     {
       "Rank": "2E",
-      "O/B": "163.0",
+      "O/B": "175.0",
       "Name": "吳重謙"
     },
     {
       "Rank": "3E",
-      "O/B": "32.0",
+      "O/B": "44.0",
       "Name": "林本恩"
     },
     {
       "Rank": "4E",
-      "O/B": "36.0",
+      "O/B": "48.0",
       "Name": "葉昭昕"
     },
     {
       "Rank": "T5E",
-      "O/B": "163.0",
+      "O/B": "175.0",
       "Name": "劉孟德"
     },
     {
       "Rank": "BS",
-      "O/B": "163.0",
+      "O/B": "175.0",
       "Name": "王達清"
     },
     {
       "Rank": "AB",
-      "O/B": "163.0",
-      "Name": "劉子豪"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "32.0",
+      "O/B": "44.0",
       "Name": "陳廷甫"
     },
     {
       "Rank": "AB",
-      "O/B": "96.0",
-      "Name": "YSULAN,KENNETH ELEFANE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "61.0",
-      "Name": "CORDA,MARK ANTHONY SILVA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "61.0",
+      "O/B": "73.0",
       "Name": "HONTUCAN,LIEF CAPRICHO"
     },
     {
       "Rank": "AB",
-      "O/B": "64.0",
+      "O/B": "76.0",
       "Name": "洪萌振"
     },
     {
+      "Rank": "AB",
+      "O/B": "175.0",
+      "Name": "劉子豪"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "73.0",
+      "Name": "CORDA,MARK ANTHONY SILVA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "108.0",
+      "Name": "YSULAN,KENNETH ELEFANE"
+    },
+    {
       "Rank": "FT",
-      "O/B": "13.0",
+      "O/B": "25.0",
       "Name": "楊偉林"
     },
     {
       "Rank": "MM",
-      "O/B": "48.0",
+      "O/B": "60.0",
       "Name": "林明寬"
     },
     {
       "Rank": "CA",
-      "O/B": "64.0",
+      "O/B": "76.0",
       "Name": "蔣子龍"
     }
   ]

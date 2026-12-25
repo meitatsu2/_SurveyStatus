@@ -1,15 +1,8 @@
 {
   "scode": "ARTX",
-  "last_updated": "2026-12-23",
-  "total_records": 21,
+  "last_updated": "2026-12-25",
+  "total_records": 20,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1407-015E",
-      "Port Calling": "NLRDM B",
-      "ETA Date/Time": "20260911/2056 (五)",
-      "ETD Date/Time": "20260912/1527"
-    },
     {
       "Line": "CEM",
       "Voyage": "1407-015E",

@@ -1,111 +1,111 @@
 {
   "scode": "ADRT",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "175.0",
+      "O/B": "189.0",
       "Name": "張春水"
     },
     {
       "Rank": "1O",
-      "O/B": "43.0",
+      "O/B": "57.0",
       "Name": "許志豪"
     },
     {
       "Rank": "2O",
-      "O/B": "5.0",
+      "O/B": "19.0",
       "Name": "賴仁傑"
     },
     {
       "Rank": "3O",
-      "O/B": "197.0",
-      "Name": "梁英序"
+      "O/B": "9.0",
+      "Name": "張豪中"
     },
     {
       "Rank": "3O",
-      "O/B": "175.0",
+      "O/B": "189.0",
       "Name": "黎丞軒"
     },
     {
       "Rank": "CE",
-      "O/B": "223.0",
-      "Name": "蔡常康"
+      "O/B": "9.0",
+      "Name": "徐建青"
     },
     {
       "Rank": "2E",
-      "O/B": "55.0",
+      "O/B": "69.0",
       "Name": "陳文宗"
     },
     {
       "Rank": "3E",
-      "O/B": "72.0",
+      "O/B": "86.0",
       "Name": "BAUTISTA,CHRISTOPHER MICHAEL FELICIANO"
     },
     {
       "Rank": "4E",
-      "O/B": "59.0",
+      "O/B": "73.0",
       "Name": "YUSORES,NEIL FRANCIS TADIQUE"
     },
     {
       "Rank": "4E",
-      "O/B": "49.0",
+      "O/B": "63.0",
       "Name": "PARILLAS,JON CARLO BRIZA"
     },
     {
-      "Rank": "5E",
-      "O/B": "172.0",
-      "Name": "林城旭"
-    },
-    {
       "Rank": "BS",
-      "O/B": "9.0",
+      "O/B": "23.0",
       "Name": "賴集福"
     },
     {
       "Rank": "AB",
-      "O/B": "116.0",
-      "Name": "顏正賢"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "153.0",
+      "O/B": "167.0",
       "Name": "ORENDAIN,ALEXIS MATIAS"
     },
     {
       "Rank": "AB",
-      "O/B": "153.0",
-      "Name": "ABELLO,ROBERT JOSHUA PLAUS"
+      "O/B": "204.0",
+      "Name": "蔣宗成"
     },
     {
       "Rank": "AB",
-      "O/B": "55.0",
+      "O/B": "130.0",
+      "Name": "顏正賢"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "69.0",
       "Name": "MARASIGAN,JULIUS ALCAZAR"
     },
     {
       "Rank": "AB",
-      "O/B": "190.0",
-      "Name": "蔣宗成"
+      "O/B": "167.0",
+      "Name": "ABELLO,ROBERT JOSHUA PLAUS"
+    },
+    {
+      "Rank": "OS",
+      "O/B": "13.0",
+      "Name": "潘柏豪"
     },
     {
       "Rank": "FT",
-      "O/B": "174.0",
+      "O/B": "188.0",
       "Name": "PELARIN,GLENN EVANGELISTA"
     },
     {
       "Rank": "MM",
-      "O/B": "78.0",
-      "Name": "鄭嘉進"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "100.0",
+      "O/B": "114.0",
       "Name": "翁育弘"
     },
     {
-      "Rank": "CA",
+      "Rank": "MM",
       "O/B": "92.0",
+      "Name": "鄭嘉進"
+    },
+    {
+      "Rank": "CA",
+      "O/B": "106.0",
       "Name": "黃秉傑"
     }
   ]

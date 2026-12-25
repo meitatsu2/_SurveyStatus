@@ -1,116 +1,116 @@
 {
   "scode": "BASS",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "186.0",
+      "O/B": "198.0",
       "Name": "陳昱彰"
     },
     {
       "Rank": "1O",
-      "O/B": "91.0",
+      "O/B": "103.0",
       "Name": "楊鎭謙"
     },
     {
       "Rank": "2O",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "王仲萱"
     },
     {
       "Rank": "3O",
-      "O/B": "13.0",
+      "O/B": "25.0",
       "Name": "何名玄"
     },
     {
       "Rank": "3O",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "蔡承諺"
     },
     {
       "Rank": "DC",
-      "O/B": "58.0",
-      "Name": "康依蘋"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "羅清華"
     },
     {
+      "Rank": "DC",
+      "O/B": "70.0",
+      "Name": "康依蘋"
+    },
+    {
       "Rank": "CE",
-      "O/B": "104.0",
+      "O/B": "116.0",
       "Name": "桑應懷"
     },
     {
       "Rank": "2E",
-      "O/B": "104.0",
+      "O/B": "116.0",
       "Name": "張家豪"
     },
     {
       "Rank": "3E",
-      "O/B": "58.0",
+      "O/B": "70.0",
       "Name": "林鈺翰"
     },
     {
       "Rank": "4E",
-      "O/B": "15.0",
+      "O/B": "27.0",
       "Name": "溫定威"
     },
     {
       "Rank": "5E(T5E)",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "陳韋軒"
     },
     {
       "Rank": "BS",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "許志遠"
     },
     {
       "Rank": "AB",
-      "O/B": "25.0",
-      "Name": "MALIMBAN, CLAID VINCENT TABERNA"
+      "O/B": "37.0",
+      "Name": "TAER, NEIL VIRADOR"
     },
     {
       "Rank": "AB",
-      "O/B": "42.0",
+      "O/B": "54.0",
       "Name": "許明皓"
     },
     {
       "Rank": "AB",
-      "O/B": "42.0",
+      "O/B": "54.0",
       "Name": "FORONES,ROGIN JEFF DUMARAN"
     },
     {
       "Rank": "AB",
-      "O/B": "120.0",
-      "Name": "郭建煜"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "91.0",
+      "O/B": "103.0",
       "Name": "莊孟諳"
     },
     {
       "Rank": "AB",
-      "O/B": "25.0",
-      "Name": "TAER, NEIL VIRADOR"
+      "O/B": "37.0",
+      "Name": "MALIMBAN, CLAID VINCENT TABERNA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "132.0",
+      "Name": "郭建煜"
     },
     {
       "Rank": "FT",
-      "O/B": "169.0",
+      "O/B": "181.0",
       "Name": "陳永望"
     },
     {
       "Rank": "MM",
-      "O/B": "13.0",
+      "O/B": "25.0",
       "Name": "盧俊廷"
     },
     {
       "Rank": "CA",
-      "O/B": "186.0",
+      "O/B": "198.0",
       "Name": "林朝偉"
     }
   ]

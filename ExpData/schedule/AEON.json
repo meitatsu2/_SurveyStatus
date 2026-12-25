@@ -1,15 +1,8 @@
 {
   "scode": "AEON",
-  "last_updated": "2026-12-23",
-  "total_records": 26,
+  "last_updated": "2026-12-25",
+  "total_records": 25,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1405-008E",
-      "Port Calling": "LKCMB",
-      "ETA Date/Time": "20260915/1106 (二)",
-      "ETD Date/Time": "20260916/0320"
-    },
     {
       "Line": "CEM",
       "Voyage": "1420-009W",
@@ -70,36 +63,36 @@
       "Line": "CEM",
       "Voyage": "1420-009E",
       "Port Calling": "DEHBG",
-      "ETA Date/Time": "20261210/0600 (四)",
-      "ETD Date/Time": "20261213/1800"
+      "ETA Date/Time": "20261210/0645 (四)",
+      "ETD Date/Time": "20261214/0430"
     },
     {
       "Line": "CEM",
       "Voyage": "1420-009E",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20261214/1800 (一)",
-      "ETD Date/Time": "20261217/0200"
+      "ETA Date/Time": "20261215/1712 (二)",
+      "ETD Date/Time": "20261217/2118"
     },
     {
       "Line": "CEM",
       "Voyage": "1420-009E",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20261224/2300 (四)",
-      "ETD Date/Time": "20261225/1500"
+      "ETA Date/Time": "20261227/2300 (日)",
+      "ETD Date/Time": "20261228/1800"
     },
     {
       "Line": "CEM",
       "Voyage": "1420-009E",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20270104/1600 (一)",
-      "ETD Date/Time": "20270105/1600"
+      "ETA Date/Time": "20270105/1600 (二)",
+      "ETD Date/Time": "20270106/1600"
     },
     {
       "Line": "CEM",
       "Voyage": "1420-009E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270110/1100 (日)",
-      "ETD Date/Time": "20270111/1100"
+      "ETA Date/Time": "20270110/1500 (日)",
+      "ETD Date/Time": "20270111/1500"
     },
     {
       "Line": "CEM",

@@ -1,116 +1,116 @@
 {
   "scode": "BRAV",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "152.0",
+      "O/B": "164.0",
       "Name": "PADUGA,JOHN-NORIEL SOTOMIL"
     },
     {
       "Rank": "1O",
-      "O/B": "152.0",
+      "O/B": "164.0",
       "Name": "NGUYEN,XUAN DUY"
     },
     {
       "Rank": "2O",
-      "O/B": "136.0",
+      "O/B": "148.0",
       "Name": "PINLAC,BRYAN ARON TORRANO"
     },
     {
       "Rank": "3O",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "GARCIA,RUSTICO JR. TULAY"
     },
     {
       "Rank": "J3O",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "DOLE,RENZO MIGUEL GARCIA"
     },
     {
       "Rank": "5O",
-      "O/B": "29.0",
+      "O/B": "41.0",
       "Name": "TANG,THANH TOAN"
     },
     {
       "Rank": "CE",
-      "O/B": "218.0",
+      "O/B": "230.0",
       "Name": "LAI,HAI HA"
     },
     {
       "Rank": "2E",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "NGUYEN,NGOC BAO"
     },
     {
       "Rank": "3E",
-      "O/B": "34.0",
+      "O/B": "46.0",
       "Name": "DO, VAN UC"
     },
     {
       "Rank": "4E",
-      "O/B": "34.0",
-      "Name": "LE, CONG TUAN"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "34.0",
+      "O/B": "46.0",
       "Name": "PHI, HUU HUNG GIANG"
     },
     {
+      "Rank": "4E",
+      "O/B": "46.0",
+      "Name": "LE, CONG TUAN"
+    },
+    {
       "Rank": "BS",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "YUSUF,MUHAMMAD"
     },
     {
       "Rank": "AB",
-      "O/B": "180.0",
+      "O/B": "192.0",
       "Name": "SUPRIADI,AGUS"
     },
     {
       "Rank": "AB",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "NGUYEN,HUU NGOC"
     },
     {
       "Rank": "AB",
-      "O/B": "63.0",
+      "O/B": "75.0",
       "Name": "DINH,NHU BAC"
     },
     {
       "Rank": "AB",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "ROCHMAN,HOLILUR"
     },
     {
       "Rank": "OS",
-      "O/B": "63.0",
-      "Name": "VU,XUAN DUONG"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "161.0",
+      "O/B": "173.0",
       "Name": "VU,TIEN DAT"
     },
     {
+      "Rank": "OS",
+      "O/B": "75.0",
+      "Name": "VU,XUAN DUONG"
+    },
+    {
       "Rank": "FT",
-      "O/B": "136.0",
+      "O/B": "148.0",
       "Name": "LAYES,RODEL LOJA"
     },
     {
       "Rank": "MM",
-      "O/B": "67.0",
+      "O/B": "79.0",
       "Name": "BAHRI,SYAMSUL"
     },
     {
       "Rank": "MM",
-      "O/B": "34.0",
+      "O/B": "46.0",
       "Name": "NGUYEN, XUAN THIEN"
     },
     {
       "Rank": "CA",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "BANZUELA,RANDY FORTICH"
     }
   ]

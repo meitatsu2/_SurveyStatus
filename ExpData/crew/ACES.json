@@ -1,136 +1,141 @@
 {
   "scode": "ACES",
-  "last_updated": "2026-12-23",
-  "total_records": 26,
+  "last_updated": "2026-12-25",
+  "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "38.0",
+      "O/B": "53.0",
       "Name": "陳政文"
     },
     {
       "Rank": "1O",
-      "O/B": "63.0",
+      "O/B": "77.0",
       "Name": "葉盛豪"
     },
     {
       "Rank": "2O",
-      "O/B": "69.0",
+      "O/B": "83.0",
       "Name": "張業遠"
     },
     {
       "Rank": "2O",
-      "O/B": "63.0",
+      "O/B": "77.0",
       "Name": "黃福隆"
     },
     {
       "Rank": "3O",
-      "O/B": "69.0",
+      "O/B": "83.0",
       "Name": "林晉安"
     },
     {
       "Rank": "DC",
-      "O/B": "172.0",
-      "Name": "裘　易"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "54.0",
+      "O/B": "68.0",
       "Name": "王了樂"
     },
     {
+      "Rank": "DC",
+      "O/B": "186.0",
+      "Name": "裘　易"
+    },
+    {
       "Rank": "CE",
-      "O/B": "119.0",
+      "O/B": "133.0",
       "Name": "歐枝全"
     },
     {
+      "Rank": "CE",
+      "O/B": "7.0",
+      "Name": "楊施傑"
+    },
+    {
       "Rank": "2E",
-      "O/B": "165.0",
+      "O/B": "179.0",
       "Name": "鄒郁霖"
     },
     {
       "Rank": "3E",
-      "O/B": "63.0",
-      "Name": "黃國庭"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "7.0",
+      "O/B": "20.0",
       "Name": "林祐名"
     },
     {
+      "Rank": "3E",
+      "O/B": "77.0",
+      "Name": "黃國庭"
+    },
+    {
       "Rank": "4E",
-      "O/B": "69.0",
+      "O/B": "83.0",
       "Name": "李旻學"
     },
     {
       "Rank": "5E(T5E)",
-      "O/B": "38.0",
+      "O/B": "53.0",
       "Name": "葉承瑞"
     },
     {
       "Rank": "BS",
-      "O/B": "69.0",
+      "O/B": "83.0",
       "Name": "黃　杰"
     },
     {
       "Rank": "AB",
-      "O/B": "63.0",
-      "Name": "吳冠霆"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "213.0",
-      "Name": "BATARAO,RODEL MAMBAT"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "69.0",
-      "Name": "MELITON,MAVERICK NILLASCA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "213.0",
-      "Name": "TORREVERDE,CHRISTIAN BARRON"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "213.0",
+      "O/B": "227.0",
       "Name": "MANGANTULAO,ALDRIN BALBUENA"
     },
     {
       "Rank": "AB",
-      "O/B": "212.0",
+      "O/B": "226.0",
       "Name": "吳　杰"
     },
     {
+      "Rank": "AB",
+      "O/B": "83.0",
+      "Name": "MELITON,MAVERICK NILLASCA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "227.0",
+      "Name": "BATARAO,RODEL MAMBAT"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "77.0",
+      "Name": "吳冠霆"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "227.0",
+      "Name": "TORREVERDE,CHRISTIAN BARRON"
+    },
+    {
       "Rank": "OS",
-      "O/B": "63.0",
+      "O/B": "77.0",
       "Name": "許哲惟"
     },
     {
       "Rank": "FT",
-      "O/B": "38.0",
+      "O/B": "53.0",
       "Name": "林明璋"
     },
     {
       "Rank": "MM",
-      "O/B": "159.0",
+      "O/B": "173.0",
       "Name": "張登傑"
     },
     {
       "Rank": "MM",
-      "O/B": "38.0",
+      "O/B": "53.0",
       "Name": "張亞雷"
     },
     {
       "Rank": "MM",
-      "O/B": "212.0",
+      "O/B": "226.0",
       "Name": "胡小龍"
     },
     {
       "Rank": "CA",
-      "O/B": "159.0",
+      "O/B": "173.0",
       "Name": "翟　濤"
     }
   ]

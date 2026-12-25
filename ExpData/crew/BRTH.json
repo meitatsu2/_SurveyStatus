@@ -1,126 +1,116 @@
 {
   "scode": "BRTH",
-  "last_updated": "2026-12-23",
-  "total_records": 24,
+  "last_updated": "2026-12-25",
+  "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "149.0",
+      "O/B": "161.0",
       "Name": "RIANTO,ANTONY"
     },
     {
       "Rank": "1O",
-      "O/B": "153.0",
+      "O/B": "165.0",
       "Name": "LIKUMAHWA,NOVERIO"
     },
     {
       "Rank": "2O",
-      "O/B": "56.0",
+      "O/B": "68.0",
       "Name": "ANUGRAH,NURHADI"
     },
     {
       "Rank": "3O",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "PAHLEVI, BETHA RENDY"
     },
     {
       "Rank": "3O",
-      "O/B": "173.0",
+      "O/B": "185.0",
       "Name": "JAYA,ANDIKA KUSUMA"
     },
     {
       "Rank": "CE",
-      "O/B": "85.0",
+      "O/B": "97.0",
       "Name": "RIVERA,BRANDON BANARES"
     },
     {
       "Rank": "2E",
-      "O/B": "233.0",
-      "Name": "PURNOMO,SETYO ADI"
+      "O/B": "9.0",
+      "Name": "WAHYUDIN,ARY"
     },
     {
       "Rank": "3E",
-      "O/B": "56.0",
+      "O/B": "68.0",
       "Name": "HANAFIAH,MUHAMMAD  YUSUF"
     },
     {
       "Rank": "3E",
-      "O/B": "214.0",
-      "Name": "SIMANJUNTAK,YANTONI"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "7.0",
-      "Name": "TOMMY, KELVIN TJIANTO"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "KARTIKO, TIMOTIUS DIAN"
     },
     {
-      "Rank": "4E",
-      "O/B": "214.0",
-      "Name": "LAKSONO,ADHY RIZKY AGUS SRI"
+      "Rank": "3E",
+      "O/B": "19.0",
+      "Name": "TOMMY, KELVIN TJIANTO"
     },
     {
       "Rank": "EC",
-      "O/B": "275.0",
+      "O/B": "287.0",
       "Name": "WILAR,GRANDLY TIMOTHY"
     },
     {
       "Rank": "BS",
-      "O/B": "43.0",
+      "O/B": "55.0",
       "Name": "BASKARA,DANNY"
     },
     {
       "Rank": "AB",
-      "O/B": "173.0",
-      "Name": "IING,ISMAIL CACO SAMARI"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "153.0",
-      "Name": "PHAM,VAN DUY"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "173.0",
+      "O/B": "185.0",
       "Name": "PURWANTO,ANGGA"
     },
     {
       "Rank": "AB",
-      "O/B": "153.0",
+      "O/B": "165.0",
+      "Name": "PHAM,VAN DUY"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "165.0",
       "Name": "NGUYEN,NGOC THINH"
     },
     {
-      "Rank": "OS",
-      "O/B": "173.0",
-      "Name": "FIKRI,FAIZUL"
+      "Rank": "AB",
+      "O/B": "185.0",
+      "Name": "IING,ISMAIL CACO SAMARI"
     },
     {
       "Rank": "OS",
-      "O/B": "153.0",
+      "O/B": "165.0",
       "Name": "TA,DANG NHAT DUONG"
     },
     {
+      "Rank": "OS",
+      "O/B": "185.0",
+      "Name": "FIKRI,FAIZUL"
+    },
+    {
       "Rank": "FT",
-      "O/B": "140.0",
+      "O/B": "152.0",
       "Name": "SINGURAN,DECEVEN PABIANIA"
     },
     {
       "Rank": "MM",
-      "O/B": "161.0",
+      "O/B": "173.0",
       "Name": "PACIENTE,NORMAN BILBAR"
     },
     {
       "Rank": "JMM",
-      "O/B": "161.0",
+      "O/B": "173.0",
       "Name": "PRINSEPE,JAMES MATHEW"
     },
     {
       "Rank": "CA",
-      "O/B": "161.0",
+      "O/B": "173.0",
       "Name": "ALINDUGAN,MARK ANTHONY MENDOZA"
     }
   ]

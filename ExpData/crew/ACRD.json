@@ -1,111 +1,121 @@
 {
   "scode": "ACRD",
-  "last_updated": "2026-12-23",
-  "total_records": 21,
+  "last_updated": "2026-12-25",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "203.0",
-      "Name": "APLACADOR,RENANTE ARAULA"
+      "O/B": "10.0",
+      "Name": "ALISON,ARNEL AGUILAR"
     },
     {
       "Rank": "1O",
-      "O/B": "115.0",
+      "O/B": "129.0",
       "Name": "DINALO,ARNEL JAGMOC"
     },
     {
       "Rank": "2O",
-      "O/B": "203.0",
+      "O/B": "217.0",
       "Name": "MARTINEZ,ELLAN"
     },
     {
+      "Rank": "2O",
+      "O/B": "10.0",
+      "Name": "HARIS,NURASHARI FEBRIANSYAH"
+    },
+    {
       "Rank": "3O",
-      "O/B": "203.0",
+      "O/B": "217.0",
       "Name": "VILLA,MIKE LIRAZAN"
     },
     {
+      "Rank": "3O",
+      "O/B": "10.0",
+      "Name": "HIDAYAT,TAUFIK"
+    },
+    {
       "Rank": "J3O",
-      "O/B": "161.0",
+      "O/B": "175.0",
       "Name": "OMALIN,REINHIER ABAD"
     },
     {
       "Rank": "CE",
-      "O/B": "203.0",
+      "O/B": "217.0",
       "Name": "BERNAL,RAY JAY LUCAS"
     },
     {
       "Rank": "2E",
-      "O/B": "115.0",
+      "O/B": "129.0",
       "Name": "AYING,ROBERTO-JR. TONGCO"
     },
     {
       "Rank": "3E",
-      "O/B": "17.0",
+      "O/B": "31.0",
       "Name": "NURZAIN, ANDI SADDAN"
     },
     {
       "Rank": "4E",
-      "O/B": "43.0",
-      "Name": "LAMANG, LA UDA"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "69.0",
+      "O/B": "83.0",
       "Name": "PANJAITAN,RICHIE ANGGA"
     },
     {
+      "Rank": "4E",
+      "O/B": "59.0",
+      "Name": "LAMANG,LA UDA"
+    },
+    {
       "Rank": "EC",
-      "O/B": "17.0",
+      "O/B": "31.0",
       "Name": "SAMUDRA SUPRAPTO, TRENDA DESTIRA ARGA"
     },
     {
       "Rank": "BS",
-      "O/B": "186.0",
-      "Name": "HARIRI"
+      "O/B": "10.0",
+      "Name": "CABANA,ERLITO REYES"
     },
     {
       "Rank": "AB",
-      "O/B": "186.0",
-      "Name": "SYAIFULLOH,AHMAD"
+      "O/B": "31.0",
+      "Name": "SANCHEZ, BOY ERIC ZAPANTA"
     },
     {
       "Rank": "AB",
-      "O/B": "17.0",
+      "O/B": "31.0",
       "Name": "CASTRO, JOHN KENNETH MARANGGA"
     },
     {
       "Rank": "AB",
-      "O/B": "17.0",
+      "O/B": "10.0",
+      "Name": "MABALA,JESTONI SEMINE"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "31.0",
       "Name": "ENRIQUEZ, MARK NINO ROBILLA"
     },
     {
       "Rank": "AB",
-      "O/B": "186.0",
-      "Name": "NOVRIANTO,YOHANIS TANGAGULING"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "17.0",
-      "Name": "SANCHEZ, BOY ERIC ZAPANTA"
+      "O/B": "10.0",
+      "Name": "MOJANA,TOMAS SICABALO"
     },
     {
       "Rank": "FT",
-      "O/B": "161.0",
+      "O/B": "175.0",
       "Name": "DOLOERAS,AUGUSTO JR. ESTOYA"
     },
     {
       "Rank": "MM",
-      "O/B": "17.0",
-      "Name": "GARYOSO, KESROH"
+      "O/B": "10.0",
+      "Name": "PUTRA,RESKIWAN"
     },
     {
       "Rank": "MM",
-      "O/B": "186.0",
-      "Name": "NABALAN,WILRICH FADRILLAN"
+      "O/B": "31.0",
+      "Name": "GARYOSO, KESROH"
     },
     {
       "Rank": "CA",
-      "O/B": "115.0",
+      "O/B": "129.0",
       "Name": "AYUCO,JOENCE YAPJOCO"
     }
   ]

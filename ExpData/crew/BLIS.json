@@ -1,116 +1,116 @@
 {
   "scode": "BLIS",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "27.0",
+      "O/B": "39.0",
       "Name": "MACASAET,NESEFORO BACASNO"
     },
     {
       "Rank": "1O",
-      "O/B": "70.0",
+      "O/B": "82.0",
       "Name": "TUBO,GILBERT ECHAVEZ"
     },
     {
       "Rank": "2O",
-      "O/B": "70.0",
+      "O/B": "82.0",
       "Name": "NEGARA,MADE DWI CANDRA"
     },
     {
       "Rank": "3O",
-      "O/B": "70.0",
+      "O/B": "82.0",
       "Name": "DE AMA,JOHN PAUL HOSPITAL"
     },
     {
       "Rank": "J3O",
-      "O/B": "27.0",
+      "O/B": "39.0",
       "Name": "MERETE,RHEY JOHN SANCHEZ"
     },
     {
       "Rank": "CE",
-      "O/B": "218.0",
+      "O/B": "230.0",
       "Name": "MARCOS,JULIAN JR. SANTOS"
     },
     {
       "Rank": "2E",
-      "O/B": "73.0",
+      "O/B": "85.0",
       "Name": "NGUYEN,VAN LONG"
     },
     {
       "Rank": "3E",
-      "O/B": "169.0",
+      "O/B": "181.0",
       "Name": "KALA,NOVALDI"
     },
     {
       "Rank": "3E",
-      "O/B": "83.0",
+      "O/B": "95.0",
       "Name": "RANTE,PATTA BILL"
     },
     {
       "Rank": "4E",
-      "O/B": "59.0",
+      "O/B": "71.0",
       "Name": "MACHMUD,ARI NUGRAHA"
     },
     {
       "Rank": "EC",
-      "O/B": "19.0",
+      "O/B": "31.0",
       "Name": "SARAGIH,JHANE ROYMANUELKA"
     },
     {
       "Rank": "BS",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "GOLILAO,LARRY GANANCIAL"
     },
     {
       "Rank": "AB",
-      "O/B": "172.0",
-      "Name": "NGUYEN,HUY NINH"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "181.0",
-      "Name": "HERMANTO,MARUM JAMKARI"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "181.0",
+      "O/B": "193.0",
       "Name": "MARSAIN,SUDJAI YASIN"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "184.0",
+      "Name": "NGUYEN,HUY NINH"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "95.0",
       "Name": "SYAHRONI,MOHAMMAD"
     },
     {
-      "Rank": "OS",
-      "O/B": "172.0",
-      "Name": "NGUYEN,VAN THONG"
+      "Rank": "AB",
+      "O/B": "193.0",
+      "Name": "HERMANTO,MARUM JAMKARI"
     },
     {
       "Rank": "OS",
-      "O/B": "172.0",
+      "O/B": "184.0",
       "Name": "LUONG,NGOC THACH"
     },
     {
+      "Rank": "OS",
+      "O/B": "184.0",
+      "Name": "NGUYEN,VAN THONG"
+    },
+    {
       "Rank": "FT",
-      "O/B": "49.0",
+      "O/B": "61.0",
       "Name": "EUSTAQUIO,JOHN PAULO CABANILLA"
     },
     {
       "Rank": "MM",
-      "O/B": "27.0",
-      "Name": "DAYO,JOHN RHEY FLAMINIA"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "94.0",
+      "O/B": "106.0",
       "Name": "BUI,DUC VIET"
     },
     {
+      "Rank": "MM",
+      "O/B": "39.0",
+      "Name": "DAYO,JOHN RHEY FLAMINIA"
+    },
+    {
       "Rank": "CA",
-      "O/B": "27.0",
+      "O/B": "39.0",
       "Name": "ABDUL,CHRISTOPHER FELIPE"
     }
   ]

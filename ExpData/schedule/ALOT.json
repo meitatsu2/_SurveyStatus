@@ -1,6 +1,6 @@
 {
   "scode": "ALOT",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "total_records": 18,
   "records": [
     {
@@ -56,57 +56,57 @@
       "Line": "CEM",
       "Voyage": "1430-016W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261210/0700 (四)",
+      "ETA Date/Time": "20261210/0900 (四)",
       "ETD Date/Time": "20261211/2300"
     },
     {
       "Line": "CEM",
       "Voyage": "1430-016W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261213/1500 (日)",
-      "ETD Date/Time": "20261214/1500"
+      "ETA Date/Time": "20261213/0345 (日)",
+      "ETD Date/Time": "20261214/0815"
     },
     {
       "Line": "CEM",
       "Voyage": "1430-016W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261216/1300 (三)",
-      "ETD Date/Time": "20261217/1900"
+      "ETA Date/Time": "20261221/1412 (一)",
+      "ETD Date/Time": "20261222/2047"
     },
     {
       "Line": "CEM",
       "Voyage": "1430-016W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261221/0500 (一)",
-      "ETD Date/Time": "20261222/0100"
+      "ETA Date/Time": "20261226/1830 (六)",
+      "ETD Date/Time": "20261227/1730"
     },
     {
       "Line": "CEM",
       "Voyage": "1430-016W",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20270113/1800 (三)",
-      "ETD Date/Time": "20270117/0300"
+      "ETA Date/Time": "20270128/0800 (四)",
+      "ETD Date/Time": "20270130/2200"
     },
     {
       "Line": "CEM",
       "Voyage": "1430-016E",
       "Port Calling": "GBFLX",
-      "ETA Date/Time": "20270117/1130 (日)",
-      "ETD Date/Time": "20270120/1500"
+      "ETA Date/Time": "20270131/1100 (日)",
+      "ETD Date/Time": "20270202/2100"
     },
     {
       "Line": "CEM",
       "Voyage": "1430-016E",
       "Port Calling": "DEHBG",
-      "ETA Date/Time": "20270121/1300 (四)",
-      "ETD Date/Time": "20270124/1000"
+      "ETA Date/Time": "20270204/0000 (四)",
+      "ETD Date/Time": "20270206/1200"
     },
     {
       "Line": "CEM",
       "Voyage": "1430-016E",
       "Port Calling": "NLRDM",
-      "ETA Date/Time": "20270125/1600 (一)",
-      "ETD Date/Time": "20270128/0700"
+      "ETA Date/Time": "20270207/1100 (日)",
+      "ETD Date/Time": "20270210/0300"
     },
     {
       "Line": "CEM",

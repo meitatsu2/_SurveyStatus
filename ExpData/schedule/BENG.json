@@ -1,29 +1,8 @@
 {
   "scode": "BENG",
-  "last_updated": "2026-12-23",
-  "total_records": 104,
+  "last_updated": "2026-12-25",
+  "total_records": 105,
   "records": [
-    {
-      "Line": "KTP",
-      "Voyage": "0864-074N",
-      "Port Calling": "THLCH",
-      "ETA Date/Time": "20260915/2200 (二)",
-      "ETD Date/Time": "20260917/1000"
-    },
-    {
-      "Line": "KTP",
-      "Voyage": "0864-074N",
-      "Port Calling": "HKHKG",
-      "ETA Date/Time": "20260921/0530 (一)",
-      "ETD Date/Time": "20260921/1910"
-    },
-    {
-      "Line": "KTP",
-      "Voyage": "0864-074N",
-      "Port Calling": "TWTPE",
-      "ETA Date/Time": "20260922/2312 (二)",
-      "ETD Date/Time": "20260923/0800"
-    },
     {
       "Line": "KTP",
       "Voyage": "0868-075S",
@@ -217,197 +196,197 @@
       "Line": "KTP",
       "Voyage": "0877-077N",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20261214/0700 (一)",
+      "ETA Date/Time": "20261214/0600 (一)",
       "ETD Date/Time": "20261215/1000"
     },
     {
       "Line": "KTP",
       "Voyage": "0877-077N",
       "Port Calling": "CNQZH",
-      "ETA Date/Time": "20261219/2230 (六)",
-      "ETD Date/Time": "20261220/1230"
+      "ETA Date/Time": "20261220/2030 (日)",
+      "ETD Date/Time": "20261221/0400"
     },
     {
       "Line": "KTP",
       "Voyage": "0877-077N",
       "Port Calling": "CNQUS",
-      "ETA Date/Time": "20261221/0200 (一)",
-      "ETD Date/Time": "20261221/0200"
+      "ETA Date/Time": "20261221/1830 (一)",
+      "ETD Date/Time": "20261221/1830"
     },
     {
       "Line": "KTP",
       "Voyage": "0877-077N",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20261221/2130 (一)",
-      "ETD Date/Time": "20261222/1130"
+      "ETA Date/Time": "20261222/1335 (二)",
+      "ETD Date/Time": "20261223/1640"
     },
     {
       "Line": "KTP",
       "Voyage": "0877-077N",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20261223/2030 (三)",
-      "ETD Date/Time": "20261224/0430"
+      "ETA Date/Time": "20261225/0100 (五)",
+      "ETD Date/Time": "20261225/1206"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078S",
       "Port Calling": "CNDLI",
-      "ETA Date/Time": "20261226/1900 (六)",
-      "ETD Date/Time": "20261227/0400"
+      "ETA Date/Time": "20261228/0000 (一)",
+      "ETD Date/Time": "20261228/0900"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078S",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20261227/2130 (日)",
-      "ETD Date/Time": "20261228/1030"
+      "ETA Date/Time": "20261229/0230 (二)",
+      "ETD Date/Time": "20261229/1530"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078S",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261229/1830 (二)",
-      "ETD Date/Time": "20261230/0530"
+      "ETA Date/Time": "20261230/2330 (三)",
+      "ETD Date/Time": "20261231/1030"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078S",
       "Port Calling": "CNXSM",
-      "ETA Date/Time": "20270101/1530 (五)",
-      "ETD Date/Time": "20270102/0730"
+      "ETA Date/Time": "20270102/2030 (六)",
+      "ETD Date/Time": "20270103/1230"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078N",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20270107/0700 (四)",
-      "ETD Date/Time": "20270108/1000"
+      "ETA Date/Time": "20270108/1500 (五)",
+      "ETD Date/Time": "20270109/1800"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078N",
       "Port Calling": "CNQZH",
-      "ETA Date/Time": "20270112/2230 (二)",
-      "ETD Date/Time": "20270113/1230"
+      "ETA Date/Time": "20270114/0630 (四)",
+      "ETD Date/Time": "20270114/2030"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078N",
       "Port Calling": "CNQUS",
-      "ETA Date/Time": "20270114/0200 (四)",
-      "ETD Date/Time": "20270114/0200"
+      "ETA Date/Time": "20270115/1000 (五)",
+      "ETD Date/Time": "20270115/1000"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078N",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270114/2330 (四)",
-      "ETD Date/Time": "20270115/1330"
+      "ETA Date/Time": "20270116/0730 (六)",
+      "ETD Date/Time": "20270116/2130"
     },
     {
       "Line": "KTP",
       "Voyage": "0881-078N",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270116/2230 (六)",
-      "ETD Date/Time": "20270117/0630"
+      "ETA Date/Time": "20270118/0630 (一)",
+      "ETD Date/Time": "20270118/1430"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079S",
       "Port Calling": "CNDLI",
-      "ETA Date/Time": "20270119/2100 (二)",
-      "ETD Date/Time": "20270120/0600"
+      "ETA Date/Time": "20270121/0500 (四)",
+      "ETD Date/Time": "20270121/1400"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079S",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270120/2330 (三)",
-      "ETD Date/Time": "20270121/1230"
+      "ETA Date/Time": "20270122/0730 (五)",
+      "ETD Date/Time": "20270122/2030"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079S",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270122/2030 (五)",
-      "ETD Date/Time": "20270123/0630"
+      "ETA Date/Time": "20270124/0430 (日)",
+      "ETD Date/Time": "20270124/1430"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079S",
       "Port Calling": "CNXSM",
-      "ETA Date/Time": "20270125/1630 (一)",
-      "ETD Date/Time": "20270126/0830"
+      "ETA Date/Time": "20270127/0030 (三)",
+      "ETD Date/Time": "20270127/1630"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079S",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270127/1000 (三)",
-      "ETD Date/Time": "20270128/0000"
+      "ETA Date/Time": "20270128/1800 (四)",
+      "ETD Date/Time": "20270129/0800"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079N",
       "Port Calling": "VNHCM",
-      "ETA Date/Time": "20270130/2300 (六)",
-      "ETD Date/Time": "20270131/1500"
+      "ETA Date/Time": "20270201/0700 (一)",
+      "ETD Date/Time": "20270201/2300"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079N",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20270202/1600 (二)",
-      "ETD Date/Time": "20270203/1900"
+      "ETA Date/Time": "20270204/0000 (四)",
+      "ETD Date/Time": "20270205/0300"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079N",
       "Port Calling": "CNQZH",
-      "ETA Date/Time": "20270209/1100 (二)",
-      "ETD Date/Time": "20270210/0300"
+      "ETA Date/Time": "20270209/1430 (二)",
+      "ETD Date/Time": "20270210/0430"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079N",
       "Port Calling": "CNQUS",
-      "ETA Date/Time": "20270210/1630 (三)",
-      "ETD Date/Time": "20270210/1830"
+      "ETA Date/Time": "20270210/1800 (三)",
+      "ETD Date/Time": "20270210/1800"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079N",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270211/1430 (四)",
-      "ETD Date/Time": "20270212/1030"
+      "ETA Date/Time": "20270211/1530 (四)",
+      "ETD Date/Time": "20270212/0530"
     },
     {
       "Line": "KTP",
       "Voyage": "0885-079N",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270213/1900 (六)",
-      "ETD Date/Time": "20270214/1000"
+      "ETA Date/Time": "20270213/1430 (六)",
+      "ETD Date/Time": "20270213/2230"
     },
     {
       "Line": "KTP",
       "Voyage": "0889-080S",
       "Port Calling": "CNDLI",
-      "ETA Date/Time": "20270216/2330 (二)",
-      "ETD Date/Time": "20270217/1630"
+      "ETA Date/Time": "20270216/1300 (二)",
+      "ETD Date/Time": "20270216/2200"
     },
     {
       "Line": "KTP",
       "Voyage": "0889-080S",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270218/0800 (四)",
-      "ETD Date/Time": "20270219/0300"
+      "ETA Date/Time": "20270217/1530 (三)",
+      "ETD Date/Time": "20270218/0430"
     },
     {
       "Line": "KTP",
       "Voyage": "0889-080S",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20270220/0900 (六)",
-      "ETD Date/Time": "20270221/0200"
+      "ETA Date/Time": "20270219/1230 (五)",
+      "ETD Date/Time": "20270219/2230"
     },
     {
       "Line": "KTP",
@@ -730,6 +709,34 @@
       "Port Calling": "HKHKG",
       "ETA Date/Time": "20270612/0400 (六)",
       "ETD Date/Time": "20270612/1800"
+    },
+    {
+      "Line": "KTP",
+      "Voyage": "0905-084N",
+      "Port Calling": "VNHCM",
+      "ETA Date/Time": "20270616/0200 (三)",
+      "ETD Date/Time": "20270616/2200"
+    },
+    {
+      "Line": "KTP",
+      "Voyage": "0905-084N",
+      "Port Calling": "THLCH",
+      "ETA Date/Time": "20270618/2200 (五)",
+      "ETD Date/Time": "20270620/0000"
+    },
+    {
+      "Line": "KTP",
+      "Voyage": "0905-084N",
+      "Port Calling": "CNQZH",
+      "ETA Date/Time": "20270624/1100 (四)",
+      "ETD Date/Time": "20270625/0300"
+    },
+    {
+      "Line": "KTP",
+      "Voyage": "0905-084N",
+      "Port Calling": "CNQUS",
+      "ETA Date/Time": "20270625/1630 (五)",
+      "ETD Date/Time": "20270625/1830"
     }
   ]
 }

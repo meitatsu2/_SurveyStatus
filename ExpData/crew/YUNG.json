@@ -1,27 +1,47 @@
 {
   "scode": "YUNG",
-  "last_updated": "2026-12-23",
-  "total_records": 4,
+  "last_updated": "2026-12-25",
+  "total_records": 8,
   "records": [
     {
+      "Rank": "MS",
+      "O/B": "8.0",
+      "Name": "ROCCO, IANNI"
+    },
+    {
+      "Rank": "1O",
+      "O/B": "8.0",
+      "Name": "SANTORO, GIANNI"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "7.0",
+      "Name": "BRONZIERI, LUCA"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "8.0",
+      "Name": "MASSARUTTO, NICOLO"
+    },
+    {
       "Rank": "CE",
-      "O/B": "20.0",
-      "Name": "MAGBANUA,RAMELO ALOB"
+      "O/B": "21.0",
+      "Name": "MAGBANUA, RAMELO ALOB"
     },
     {
       "Rank": "2E",
-      "O/B": "20.0",
-      "Name": "ERASMO,ANDREW NATIVIDAD"
+      "O/B": "21.0",
+      "Name": "ERASMO, ANDREW NATIVIDAD"
     },
     {
       "Rank": "3E",
-      "O/B": "20.0",
-      "Name": "BUSTRILLOS,BUTCH BACALLA"
+      "O/B": "21.0",
+      "Name": "BUSTRILLOS, BUTCH BACALLA"
     },
     {
       "Rank": "4E",
-      "O/B": "20.0",
-      "Name": "DEGAY,BRYANT JOSEPH FAGYAN"
+      "O/B": "21.0",
+      "Name": "DEGAY, BRYANT JOSEPH FAGYAN"
     }
   ]
 }
