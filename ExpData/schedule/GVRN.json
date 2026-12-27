@@ -1,15 +1,8 @@
 {
   "scode": "GVRN",
-  "last_updated": "2026-12-25",
-  "total_records": 22,
+  "last_updated": "2026-12-27",
+  "total_records": 21,
   "records": [
-    {
-      "Line": "CEM",
-      "Voyage": "1414-029W",
-      "Port Calling": "NLRDM",
-      "ETA Date/Time": "20260926/1249 (六)",
-      "ETD Date/Time": "20260929/1124"
-    },
     {
       "Line": "CEM",
       "Voyage": "1414-029E",

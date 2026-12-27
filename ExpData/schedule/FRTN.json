@@ -1,15 +1,8 @@
 {
   "scode": "FRTN",
-  "last_updated": "2026-12-25",
-  "total_records": 29,
+  "last_updated": "2026-12-27",
+  "total_records": 28,
   "records": [
-    {
-      "Line": "WSA2",
-      "Voyage": "0694-028E",
-      "Port Calling": "MXMZO",
-      "ETA Date/Time": "20260925/1505 (五)",
-      "ETD Date/Time": "20260926/1607"
-    },
     {
       "Line": "WSA2",
       "Voyage": "0694-028W",
@@ -85,7 +78,7 @@
       "Voyage": "0706-029E",
       "Port Calling": "MXMZO",
       "ETA Date/Time": "20261207/1454 (一)",
-      "ETD Date/Time": "20261208/2309"
+      "ETD Date/Time": "20261209/0025"
     },
     {
       "Line": "WSA2",
@@ -98,29 +91,29 @@
       "Line": "WSA2",
       "Voyage": "0706-029W",
       "Port Calling": "GTZNJ",
-      "ETA Date/Time": "20261213/0100 (日)",
-      "ETD Date/Time": "20261214/1300"
+      "ETA Date/Time": "20261213/0200 (日)",
+      "ETD Date/Time": "20261214/1600"
     },
     {
       "Line": "WSA2",
       "Voyage": "0706-029W",
       "Port Calling": "PECAL",
-      "ETA Date/Time": "20261219/0800 (六)",
-      "ETD Date/Time": "20261221/0800"
+      "ETA Date/Time": "20261219/1205 (六)",
+      "ETD Date/Time": "20261220/1355"
     },
     {
       "Line": "WSA2",
       "Voyage": "0706-029W",
       "Port Calling": "ECGYE",
-      "ETA Date/Time": "20261223/1000 (三)",
-      "ETD Date/Time": "20261226/0300"
+      "ETA Date/Time": "20261224/1900 (四)",
+      "ETD Date/Time": "20261227/1700"
     },
     {
       "Line": "WSA2",
       "Voyage": "0706-029W",
       "Port Calling": "MXMZO",
-      "ETA Date/Time": "20270102/0800 (六)",
-      "ETD Date/Time": "20270104/0200"
+      "ETA Date/Time": "20270107/1900 (四)",
+      "ETD Date/Time": "20270109/1300"
     },
     {
       "Line": "WSA2",
@@ -133,8 +126,8 @@
       "Line": "WSA2",
       "Voyage": "0717-030E",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20270122/1900 (五)",
-      "ETD Date/Time": "20270124/1200"
+      "ETA Date/Time": "20270122/0800 (五)",
+      "ETD Date/Time": "20270124/0100"
     },
     {
       "Line": "WSA2",

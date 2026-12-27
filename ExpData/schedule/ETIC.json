@@ -1,29 +1,8 @@
 {
   "scode": "ETIC",
-  "last_updated": "2026-12-25",
-  "total_records": 35,
+  "last_updated": "2026-12-27",
+  "total_records": 39,
   "records": [
-    {
-      "Line": "AGI",
-      "Voyage": "185W",
-      "Port Calling": "LKCMB",
-      "ETA Date/Time": "20260917/1230 (四)",
-      "ETD Date/Time": "20260918/1100"
-    },
-    {
-      "Line": "AGI",
-      "Voyage": "185E",
-      "Port Calling": "INNXV",
-      "ETA Date/Time": "20260923/0118 (三)",
-      "ETD Date/Time": "20260923/2048"
-    },
-    {
-      "Line": "AGI",
-      "Voyage": "185E",
-      "Port Calling": "INMUN",
-      "ETA Date/Time": "20260925/0024 (五)",
-      "ETD Date/Time": "20260925/2225"
-    },
     {
       "Line": "AGI",
       "Voyage": "185E",
@@ -140,29 +119,29 @@
       "Line": "AGI",
       "Voyage": "187E",
       "Port Calling": "INNXV",
-      "ETA Date/Time": "20261216/1600 (三)",
-      "ETD Date/Time": "20261217/1600"
+      "ETA Date/Time": "20261216/1142 (三)",
+      "ETD Date/Time": "20261217/0618"
     },
     {
       "Line": "AGI",
       "Voyage": "187E",
       "Port Calling": "INMUN",
-      "ETA Date/Time": "20261218/2100 (五)",
-      "ETD Date/Time": "20261220/0300"
+      "ETA Date/Time": "20261218/1330 (五)",
+      "ETD Date/Time": "20261219/0846"
     },
     {
       "Line": "AGI",
       "Voyage": "187E",
       "Port Calling": "PKKHI",
-      "ETA Date/Time": "20261220/1500 (日)",
-      "ETD Date/Time": "20261223/0300"
+      "ETA Date/Time": "20261220/0754 (日)",
+      "ETD Date/Time": "20261223/0820"
     },
     {
       "Line": "AGI",
       "Voyage": "187E",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20261227/1700 (日)",
-      "ETD Date/Time": "20261229/0000"
+      "ETA Date/Time": "20261227/1400 (日)",
+      "ETD Date/Time": "20261228/2100"
     },
     {
       "Line": "AGI",
@@ -236,17 +215,66 @@
     },
     {
       "Line": "AGI",
-      "Voyage": "188E",
+      "Voyage": "189W",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20270218/1500 (四)",
-      "ETD Date/Time": "20270220/2200"
+      "ETA Date/Time": "20270218/1000 (四)",
+      "ETD Date/Time": "20270220/1730"
     },
     {
       "Line": "AGI",
-      "Voyage": "188E",
+      "Voyage": "189W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270223/1000 (二)",
-      "ETD Date/Time": "20270224/0900"
+      "ETA Date/Time": "20270223/1200 (二)",
+      "ETD Date/Time": "20270224/1300"
+    },
+    {
+      "Line": "AGI",
+      "Voyage": "189W",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20270225/1700 (四)",
+      "ETD Date/Time": "20270226/0700"
+    },
+    {
+      "Line": "AGI",
+      "Voyage": "189W",
+      "Port Calling": "LKCMB",
+      "ETA Date/Time": "20270302/2000 (二)",
+      "ETD Date/Time": "20270303/2200"
+    },
+    {
+      "Line": "AGI",
+      "Voyage": "189E",
+      "Port Calling": "INNXV",
+      "ETA Date/Time": "20270310/2000 (三)",
+      "ETD Date/Time": "20270311/2000"
+    },
+    {
+      "Line": "AGI",
+      "Voyage": "189E",
+      "Port Calling": "INMUN",
+      "ETA Date/Time": "20270313/1800 (六)",
+      "ETD Date/Time": "20270315/2000"
+    },
+    {
+      "Line": "AGI",
+      "Voyage": "189E",
+      "Port Calling": "PKKHI",
+      "ETA Date/Time": "20270316/2000 (二)",
+      "ETD Date/Time": "20270317/2200"
+    },
+    {
+      "Line": "AGI",
+      "Voyage": "189E",
+      "Port Calling": "LKCMB",
+      "ETA Date/Time": "20270321/1500 (日)",
+      "ETD Date/Time": "20270322/2300"
+    },
+    {
+      "Line": "AGI",
+      "Voyage": "189E",
+      "Port Calling": "MYPKL",
+      "ETA Date/Time": "20270327/1300 (六)",
+      "ETD Date/Time": "20270328/1500"
     }
   ]
 }

@@ -1,106 +1,106 @@
 {
   "scode": "CRER",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "total_records": 20,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "108.0",
+      "O/B": "121.0",
       "Name": "廖家逢"
     },
     {
       "Rank": "1O",
-      "O/B": "79.0",
+      "O/B": "92.0",
       "Name": "羅凱俊"
     },
     {
       "Rank": "2O",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "曾冠銘"
     },
     {
       "Rank": "3O",
-      "O/B": "2.0",
-      "Name": "黃偉傑"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "2.0",
+      "O/B": "14.0",
       "Name": "毛漢"
     },
     {
+      "Rank": "3O",
+      "O/B": "14.0",
+      "Name": "黃偉傑"
+    },
+    {
       "Rank": "CE",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "郭亞文"
     },
     {
       "Rank": "2E",
-      "O/B": "79.0",
+      "O/B": "92.0",
       "Name": "游輝琛"
     },
     {
       "Rank": "3E",
-      "O/B": "108.0",
+      "O/B": "121.0",
       "Name": "CUISON,FIDEL CUISON"
     },
     {
       "Rank": "4E",
-      "O/B": "108.0",
+      "O/B": "121.0",
       "Name": "DAVEN,JOHN DALE BAA"
     },
     {
       "Rank": "BS",
-      "O/B": "120.0",
+      "O/B": "133.0",
       "Name": "BONGABONG,DENNIS JAMES VENTIC"
     },
     {
       "Rank": "AB",
-      "O/B": "22.0",
-      "Name": "DESIERTO, RONE RYAN RITO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "11.0",
-      "Name": "NALAZA, FREDERICK LUSTRO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "SALINAS, MARLOU DALANGIN"
     },
     {
       "Rank": "AB",
-      "O/B": "120.0",
-      "Name": "ORADA,KARL LORENZ FUENTES"
+      "O/B": "24.0",
+      "Name": "SILOS, LOUIE CAGASAN"
     },
     {
       "Rank": "AB",
-      "O/B": "120.0",
+      "O/B": "35.0",
+      "Name": "DESIERTO, RONE RYAN RITO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "133.0",
       "Name": "PONTE,PAUL JANUHAN"
     },
     {
       "Rank": "AB",
-      "O/B": "11.0",
-      "Name": "SILOS, LOUIE CAGASAN"
+      "O/B": "24.0",
+      "Name": "NALAZA, FREDERICK LUSTRO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "133.0",
+      "Name": "ORADA,KARL LORENZ FUENTES"
     },
     {
       "Rank": "FT",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "FLORES, ROMEL DE VERA"
     },
     {
       "Rank": "MM",
-      "O/B": "2.0",
-      "Name": "GARIN, MARLO BRILLANTES"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "2.0",
+      "O/B": "14.0",
       "Name": "NERI, ARJEL RUIZ"
     },
     {
+      "Rank": "MM",
+      "O/B": "14.0",
+      "Name": "GARIN, MARLO BRILLANTES"
+    },
+    {
       "Rank": "CA",
-      "O/B": "2.0",
+      "O/B": "14.0",
       "Name": "BARTOLOME, JAMES ANDREW CUTARAN"
     }
   ]

@@ -1,15 +1,8 @@
 {
   "scode": "FATH",
-  "last_updated": "2026-12-25",
-  "total_records": 29,
+  "last_updated": "2026-12-27",
+  "total_records": 28,
   "records": [
-    {
-      "Line": "ESA",
-      "Voyage": "1701-036E",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260926/1255 (六)",
-      "ETD Date/Time": "20260928/0120"
-    },
     {
       "Line": "ESA",
       "Voyage": "1701-036E",
@@ -98,50 +91,50 @@
       "Line": "ESA",
       "Voyage": "1714-037E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261228/2000 (一)",
-      "ETD Date/Time": "20261229/2000"
+      "ETA Date/Time": "20261230/0300 (三)",
+      "ETD Date/Time": "20261231/0300"
     },
     {
       "Line": "WSA",
       "Voyage": "0817-038E",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270104/1630 (一)",
-      "ETD Date/Time": "20270105/1030"
+      "ETA Date/Time": "20270104/1600 (一)",
+      "ETD Date/Time": "20270105/1600"
     },
     {
       "Line": "WSA",
       "Voyage": "0817-038E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270105/1430 (二)",
-      "ETD Date/Time": "20270106/0800"
+      "ETA Date/Time": "20270105/2300 (二)",
+      "ETD Date/Time": "20270106/2300"
     },
     {
       "Line": "WSA",
       "Voyage": "0817-038E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270107/0400 (四)",
-      "ETD Date/Time": "20270108/0130"
+      "ETA Date/Time": "20270107/2200 (四)",
+      "ETD Date/Time": "20270108/1400"
     },
     {
       "Line": "WSA",
       "Voyage": "0817-038E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270109/1100 (六)",
-      "ETD Date/Time": "20270110/1300"
+      "ETA Date/Time": "20270110/0400 (日)",
+      "ETD Date/Time": "20270111/0200"
     },
     {
       "Line": "WSA",
       "Voyage": "0817-038E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270110/2200 (日)",
-      "ETD Date/Time": "20270112/0000"
+      "ETA Date/Time": "20270111/1400 (一)",
+      "ETD Date/Time": "20270112/1000"
     },
     {
       "Line": "WSA",
       "Voyage": "0817-038W",
       "Port Calling": "MXMZO",
-      "ETA Date/Time": "20270201/0930 (一)",
-      "ETD Date/Time": "20270205/0330"
+      "ETA Date/Time": "20270201/1130 (一)",
+      "ETD Date/Time": "20270204/0930"
     },
     {
       "Line": "WSA",

@@ -1,111 +1,116 @@
 {
   "scode": "EXEL",
-  "last_updated": "2026-12-25",
-  "total_records": 21,
+  "last_updated": "2026-12-27",
+  "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "59.0",
+      "O/B": "72.0",
       "Name": "SANDOVAL,CHARLON BURGOS"
     },
     {
       "Rank": "1O",
-      "O/B": "134.0",
+      "O/B": "147.0",
       "Name": "PADRONES,MARK RYAN BANZON"
     },
     {
       "Rank": "2O",
-      "O/B": "51.0",
+      "O/B": "64.0",
       "Name": "MOLINA,JERRY BISOY"
     },
     {
-      "Rank": "3O",
-      "O/B": "168.0",
-      "Name": "VAQUILAR,JULIUS MICHAEL GAMBOA"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "126.0",
+      "Rank": "2O",
+      "O/B": "139.0",
       "Name": "CASAREO,RICHARD LORCA"
     },
     {
+      "Rank": "3O",
+      "O/B": "181.0",
+      "Name": "VAQUILAR,JULIUS MICHAEL GAMBOA"
+    },
+    {
       "Rank": "CE",
-      "O/B": "168.0",
-      "Name": "MILLET,ANDY GREGORIO"
+      "O/B": "12.0",
+      "Name": "LARA,JULIAN-JR VILLANUEVA"
     },
     {
       "Rank": "2E",
-      "O/B": "51.0",
+      "O/B": "64.0",
       "Name": "FERRER,SATURNINO GUTIERREZ"
     },
     {
       "Rank": "3E",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "BARTOLOME,ANGELO REY GRAGEDA"
     },
     {
       "Rank": "4E",
-      "O/B": "168.0",
-      "Name": "ENCISO,VINCENT JAMES ECHON"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "168.0",
+      "O/B": "181.0",
       "Name": "CABANG,JERSON GOROY"
     },
     {
+      "Rank": "4E",
+      "O/B": "181.0",
+      "Name": "ENCISO,VINCENT JAMES ECHON"
+    },
+    {
+      "Rank": "J4E",
+      "O/B": "10.0",
+      "Name": "PADRE, MC KAIZZER DE PAYTE"
+    },
+    {
       "Rank": "BS",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "GERMANO,REYNALDO TALLADA"
     },
     {
       "Rank": "AB",
-      "O/B": "40.0",
-      "Name": "MARCOS,EDGAR II MARTINEZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "96.0",
       "Name": "LLAMERA,DARYL BERNALES"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "96.0",
       "Name": "QUIJANO,NEIL AGUIRRE"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
+      "O/B": "96.0",
       "Name": "GASANG,ADONES ABACAHIN"
     },
     {
+      "Rank": "AB",
+      "O/B": "53.0",
+      "Name": "MARCOS,EDGAR II MARTINEZ"
+    },
+    {
       "Rank": "OS",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "APOLINARIA,DAN REV NALAM"
     },
     {
       "Rank": "OS",
-      "O/B": "40.0",
+      "O/B": "53.0",
       "Name": "MANILHIG,MARK MAURISS LAURON"
     },
     {
       "Rank": "FT",
-      "O/B": "40.0",
+      "O/B": "53.0",
       "Name": "DIONISIO,NORBERTO JR. MORALES"
     },
     {
       "Rank": "FT",
-      "O/B": "83.0",
+      "O/B": "96.0",
       "Name": "BAGTO,DIEGO LAPPAO"
     },
     {
       "Rank": "MM",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "RESABAL,JAYLAND BACOG"
     },
     {
       "Rank": "CA",
-      "O/B": "83.0",
+      "O/B": "96.0",
       "Name": "PINEDA,RONALD PASCUAL"
     }
   ]

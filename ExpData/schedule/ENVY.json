@@ -1,29 +1,8 @@
 {
   "scode": "ENVY",
-  "last_updated": "2026-12-25",
-  "total_records": 34,
+  "last_updated": "2026-12-27",
+  "total_records": 31,
   "records": [
-    {
-      "Line": "CAT",
-      "Voyage": "204S",
-      "Port Calling": "CNNBO",
-      "ETA Date/Time": "20260916/0936 (三)",
-      "ETD Date/Time": "20260917/0700"
-    },
-    {
-      "Line": "CAT",
-      "Voyage": "204S",
-      "Port Calling": "CNXHK",
-      "ETA Date/Time": "20260921/0818 (一)",
-      "ETD Date/Time": "20260921/2248"
-    },
-    {
-      "Line": "CAT",
-      "Voyage": "204S",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260923/0025 (三)",
-      "ETD Date/Time": "20260923/1605"
-    },
     {
       "Line": "CAT",
       "Voyage": "204N",
@@ -91,50 +70,50 @@
       "Line": "CAT",
       "Voyage": "205N",
       "Port Calling": "AUMEL",
-      "ETA Date/Time": "20261215/0030 (二)",
+      "ETA Date/Time": "20261215/0336 (二)",
       "ETD Date/Time": "20261216/1400"
     },
     {
       "Line": "CAT",
       "Voyage": "205N",
       "Port Calling": "AUBBN",
-      "ETA Date/Time": "20261219/2130 (六)",
-      "ETD Date/Time": "20261222/2107"
+      "ETA Date/Time": "20261219/1224 (六)",
+      "ETD Date/Time": "20261221/0800"
     },
     {
       "Line": "CAT",
       "Voyage": "205N",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270102/0100 (六)",
-      "ETD Date/Time": "20270102/1700"
+      "ETA Date/Time": "20261231/0100 (四)",
+      "ETD Date/Time": "20261231/2100"
     },
     {
       "Line": "CAT",
       "Voyage": "206S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270104/1600 (一)",
-      "ETD Date/Time": "20270105/1600"
+      "ETA Date/Time": "20270102/1600 (六)",
+      "ETD Date/Time": "20270103/1600"
     },
     {
       "Line": "CAT",
       "Voyage": "206S",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270106/1100 (三)",
-      "ETD Date/Time": "20270107/0100"
+      "ETA Date/Time": "20270104/1100 (一)",
+      "ETD Date/Time": "20270105/0100"
     },
     {
       "Line": "CAT",
       "Voyage": "206S",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20270109/0500 (六)",
-      "ETD Date/Time": "20270109/1900"
+      "ETA Date/Time": "20270107/0500 (四)",
+      "ETD Date/Time": "20270107/1900"
     },
     {
       "Line": "CAT",
       "Voyage": "206S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270110/2100 (日)",
-      "ETD Date/Time": "20270111/1300"
+      "ETA Date/Time": "20270108/2100 (五)",
+      "ETD Date/Time": "20270109/1300"
     },
     {
       "Line": "CAT",

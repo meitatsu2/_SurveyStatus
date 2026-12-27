@@ -1,0 +1,32 @@
+{
+  "scode": "ENDU",
+  "last_updated": "2026-12-27",
+  "total_records": 5,
+  "records": [
+    {
+      "Rank": "CE",
+      "O/B": "1.0",
+      "Name": "游家郎"
+    },
+    {
+      "Rank": "2E",
+      "O/B": "1.0",
+      "Name": "王鳳麟"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "1.0",
+      "Name": "謝明炎"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "1.0",
+      "Name": "潘寬諱"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "1.0",
+      "Name": "廖啟淮"
+    }
+  ]
+}

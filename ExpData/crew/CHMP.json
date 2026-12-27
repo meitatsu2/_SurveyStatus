@@ -1,111 +1,111 @@
 {
   "scode": "CHMP",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "118.0",
+      "O/B": "131.0",
       "Name": "HOANG,TRONG KHAM"
     },
     {
       "Rank": "1O",
-      "O/B": "8.0",
+      "O/B": "21.0",
       "Name": "LINATOC, JOSEPH BASCO"
     },
     {
       "Rank": "2O",
-      "O/B": "38.0",
-      "Name": "TRAN, DINH THANH"
+      "O/B": "53.0",
+      "Name": "TRAN,DINH THANH"
     },
     {
       "Rank": "3O",
-      "O/B": "117.0",
-      "Name": "SAPUTRA,ANDRE  ANGGA"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "95.0",
+      "O/B": "108.0",
       "Name": "TRINH,THANH BINH"
     },
     {
+      "Rank": "3O",
+      "O/B": "130.0",
+      "Name": "SAPUTRA,ANDRE  ANGGA"
+    },
+    {
       "Rank": "CE",
-      "O/B": "118.0",
+      "O/B": "131.0",
       "Name": "GARCIA,DANILO JR. DELA-CRUZ"
     },
     {
       "Rank": "2E",
-      "O/B": "58.0",
+      "O/B": "71.0",
       "Name": "PINGGOY,FIDEL LOZANO"
     },
     {
       "Rank": "3E",
-      "O/B": "38.0",
-      "Name": "DAROJAT, FIRMAN ROFII"
+      "O/B": "53.0",
+      "Name": "DAROJAT,FIRMAN  ROFII"
     },
     {
       "Rank": "4E",
-      "O/B": "195.0",
-      "Name": "BERDFRY RORY,RAYVALDO BARTHOLOMEUS"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "141.0",
+      "O/B": "154.0",
       "Name": "HARIANTO"
     },
     {
+      "Rank": "4E",
+      "O/B": "208.0",
+      "Name": "BERDFRY RORY,RAYVALDO BARTHOLOMEUS"
+    },
+    {
       "Rank": "BS",
-      "O/B": "184.0",
+      "O/B": "197.0",
       "Name": "MARFIL,ANGELITO SORNET"
     },
     {
       "Rank": "AB",
-      "O/B": "210.0",
-      "Name": "MANUEL,JOSEPH JAMES MUNOZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "38.0",
-      "Name": "FATHORRAHMAN, SUMRI"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "210.0",
+      "O/B": "223.0",
       "Name": "DUMARAN,JERIC FERNAN HONGCO"
     },
     {
       "Rank": "AB",
-      "O/B": "141.0",
+      "O/B": "223.0",
+      "Name": "MANUEL,JOSEPH JAMES MUNOZ"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "154.0",
       "Name": "ANAM,HAIRUL"
     },
     {
-      "Rank": "OS",
-      "O/B": "38.0",
-      "Name": "PAMUNGKAS, IRWAN ARDHI"
+      "Rank": "AB",
+      "O/B": "53.0",
+      "Name": "FATHORRAHMAN,SUMRI"
     },
     {
       "Rank": "OS",
-      "O/B": "38.0",
-      "Name": "SULHAM, AMIRULLAH"
+      "O/B": "53.0",
+      "Name": "PAMUNGKAS,IRWAN ARDHI"
+    },
+    {
+      "Rank": "OS",
+      "O/B": "53.0",
+      "Name": "SULHAM,AMIRULLAH"
     },
     {
       "Rank": "FT",
-      "O/B": "129.0",
+      "O/B": "142.0",
       "Name": "DEFEO,JOHN REYNALD DAYO"
     },
     {
       "Rank": "MM",
-      "O/B": "141.0",
-      "Name": "BILLAH,MUTASIM"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "117.0",
+      "O/B": "130.0",
       "Name": "ADIB,MOHAMMAD"
     },
     {
+      "Rank": "MM",
+      "O/B": "154.0",
+      "Name": "BILLAH,MUTASIM"
+    },
+    {
       "Rank": "CA",
-      "O/B": "107.0",
+      "O/B": "120.0",
       "Name": "PINON,JOEFREY VILORIA"
     }
   ]

@@ -1,15 +1,8 @@
 {
   "scode": "FRNT",
-  "last_updated": "2026-12-25",
-  "total_records": 25,
+  "last_updated": "2026-12-27",
+  "total_records": 24,
   "records": [
-    {
-      "Line": "WSA",
-      "Voyage": "0802-040E",
-      "Port Calling": "HKHKG",
-      "ETA Date/Time": "20260924/0635 (四)",
-      "ETD Date/Time": "20260925/1842"
-    },
     {
       "Line": "WSA",
       "Voyage": "0802-040E",

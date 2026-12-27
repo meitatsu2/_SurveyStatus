@@ -1,22 +1,8 @@
 {
   "scode": "ECLT",
-  "last_updated": "2026-12-25",
-  "total_records": 25,
+  "last_updated": "2026-12-27",
+  "total_records": 28,
   "records": [
-    {
-      "Line": "CES",
-      "Voyage": "0831-001W",
-      "Port Calling": "KRKJE A",
-      "ETA Date/Time": "20260922/1400 (二)",
-      "ETD Date/Time": "20260922/1400"
-    },
-    {
-      "Line": "CES",
-      "Voyage": "0831-001W",
-      "Port Calling": "CNNBO",
-      "ETA Date/Time": "20260926/1815 (六)",
-      "ETD Date/Time": "20260927/0645"
-    },
     {
       "Line": "CES",
       "Voyage": "0831-001W",
@@ -84,64 +70,64 @@
       "Line": "CES",
       "Voyage": "0831-001E",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20261212/2230 (六)",
-      "ETD Date/Time": "20261213/1530"
+      "ETA Date/Time": "20261213/0636 (日)",
+      "ETD Date/Time": "20261213/0645"
     },
     {
       "Line": "CES",
       "Voyage": "0831-001E",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261225/0500 (五)",
-      "ETD Date/Time": "20261226/0500"
+      "ETA Date/Time": "20261227/0500 (日)",
+      "ETD Date/Time": "20261228/2230"
     },
     {
       "Line": "CES",
       "Voyage": "0846-002W",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270101/1500 (五)",
-      "ETD Date/Time": "20270102/0300"
+      "ETA Date/Time": "20270104/0700 (一)",
+      "ETD Date/Time": "20270105/0900"
     },
     {
       "Line": "CES",
       "Voyage": "0846-002W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270104/1400 (一)",
-      "ETD Date/Time": "20270106/0600"
+      "ETA Date/Time": "20270107/1200 (四)",
+      "ETD Date/Time": "20270108/1800"
     },
     {
       "Line": "CES",
       "Voyage": "0846-002W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270106/1800 (三)",
-      "ETD Date/Time": "20270108/0000"
+      "ETA Date/Time": "20270109/0600 (六)",
+      "ETD Date/Time": "20270110/1200"
     },
     {
       "Line": "CES",
       "Voyage": "0846-002W",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270108/2000 (五)",
-      "ETD Date/Time": "20270109/1600"
+      "ETA Date/Time": "20270111/1400 (一)",
+      "ETD Date/Time": "20270112/1000"
     },
     {
       "Line": "CES",
       "Voyage": "0846-002W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270111/0000 (一)",
-      "ETD Date/Time": "20270112/0400"
+      "ETA Date/Time": "20270113/1600 (三)",
+      "ETD Date/Time": "20270114/2000"
     },
     {
       "Line": "CES",
       "Voyage": "0846-002W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270115/2000 (五)",
-      "ETD Date/Time": "20270116/2000"
+      "ETA Date/Time": "20270118/1200 (一)",
+      "ETD Date/Time": "20270119/1200"
     },
     {
       "Line": "CES",
       "Voyage": "0846-002W",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20270121/1700 (四)",
-      "ETD Date/Time": "20270122/0700"
+      "ETA Date/Time": "20270123/1000 (六)",
+      "ETD Date/Time": "20270124/0000"
     },
     {
       "Line": "CES",
@@ -177,6 +163,41 @@
       "Port Calling": "SGSGP",
       "ETA Date/Time": "20270329/2300 (一)",
       "ETD Date/Time": "20270331/0800"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0846-002E",
+      "Port Calling": "CNXGA",
+      "ETA Date/Time": "20270407/1300 (三)",
+      "ETD Date/Time": "20270409/0300"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0846-002E",
+      "Port Calling": "CNNBO",
+      "ETA Date/Time": "20270411/0400 (日)",
+      "ETD Date/Time": "20270412/2200"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0846-002E",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20270413/0800 (二)",
+      "ETD Date/Time": "20270415/1000"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0846-002E",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20270416/1800 (五)",
+      "ETD Date/Time": "20270417/1600"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0846-002E",
+      "Port Calling": "CNYYT",
+      "ETA Date/Time": "20270418/2200 (日)",
+      "ETD Date/Time": "20270420/0400"
     }
   ]
 }

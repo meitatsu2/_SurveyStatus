@@ -1,50 +1,8 @@
 {
   "scode": "CHMP",
-  "last_updated": "2026-12-25",
-  "total_records": 103,
+  "last_updated": "2026-12-27",
+  "total_records": 107,
   "records": [
-    {
-      "Line": "ADL",
-      "Voyage": "0753-038W",
-      "Port Calling": "LBBRU",
-      "ETA Date/Time": "20260914/1930 (一)",
-      "ETD Date/Time": "20260915/0700"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0753-038W",
-      "Port Calling": "EGAKI",
-      "ETA Date/Time": "20260916/0935 (三)",
-      "ETD Date/Time": "20260917/1515"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0753-038W",
-      "Port Calling": "GRPIR",
-      "ETA Date/Time": "20260919/1645 (六)",
-      "ETD Date/Time": "20260920/2205"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0756-039E",
-      "Port Calling": "SIKPR",
-      "ETA Date/Time": "20260924/0036 (四)",
-      "ETD Date/Time": "20260924/1600"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0756-039E",
-      "Port Calling": "ITTRS",
-      "ETA Date/Time": "20260925/0730 (五)",
-      "ETD Date/Time": "20260925/1320"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0756-039E",
-      "Port Calling": "ITVNS",
-      "ETA Date/Time": "20260926/0807 (六)",
-      "ETD Date/Time": "20260927/2125"
-    },
     {
       "Line": "ADL",
       "Voyage": "0756-039E",
@@ -231,498 +189,568 @@
       "Line": "ADL",
       "Voyage": "0762-041W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261213/1500 (日)",
+      "ETA Date/Time": "20261213/2340 (日)",
       "ETD Date/Time": "20261215/0700"
     },
     {
       "Line": "ADL",
       "Voyage": "0765-042E",
       "Port Calling": "SIKPR",
-      "ETA Date/Time": "20261218/0600 (五)",
-      "ETD Date/Time": "20261219/0100"
+      "ETA Date/Time": "20261221/1048 (一)",
+      "ETD Date/Time": "20261222/0406"
     },
     {
       "Line": "ADL",
       "Voyage": "0765-042E",
       "Port Calling": "ITTRS",
-      "ETA Date/Time": "20261219/0600 (六)",
-      "ETD Date/Time": "20261219/1900"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0765-042E",
-      "Port Calling": "ITVNS",
-      "ETA Date/Time": "20261220/0800 (日)",
-      "ETD Date/Time": "20261221/2100"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0765-042E",
-      "Port Calling": "ITRVN",
       "ETA Date/Time": "20261222/0700 (二)",
-      "ETD Date/Time": "20261223/0200"
+      "ETD Date/Time": "20261222/1727"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0765-042E",
+      "Port Calling": "ITVNS",
+      "ETA Date/Time": "20261223/0350 (三)",
+      "ETD Date/Time": "20261224/0245"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0765-042E",
+      "Port Calling": "ITRVN",
+      "ETA Date/Time": "20261224/0700 (四)",
+      "ETD Date/Time": "20261224/1900"
     },
     {
       "Line": "ADL",
       "Voyage": "0765-042E",
       "Port Calling": "ITANC",
-      "ETA Date/Time": "20261223/1400 (三)",
-      "ETD Date/Time": "20261224/0600"
+      "ETA Date/Time": "20261227/0600 (日)",
+      "ETD Date/Time": "20261227/1900"
     },
     {
       "Line": "ADL",
       "Voyage": "0765-042E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261227/0700 (日)",
-      "ETD Date/Time": "20261228/1800"
+      "ETA Date/Time": "20270102/1200 (六)",
+      "ETD Date/Time": "20270104/2300"
     },
     {
       "Line": "ADL",
       "Voyage": "0765-042W",
       "Port Calling": "CYLMA",
-      "ETA Date/Time": "20261230/1300 (三)",
-      "ETD Date/Time": "20261231/1000"
-    },
-    {
-      "Line": "ADL",
-      "Voyage": "0765-042W",
-      "Port Calling": "LBBRU",
-      "ETA Date/Time": "20261231/2200 (四)",
-      "ETD Date/Time": "20270101/2100"
+      "ETA Date/Time": "20270106/1900 (三)",
+      "ETD Date/Time": "20270107/1600"
     },
     {
       "Line": "ADL",
       "Voyage": "0765-042W",
       "Port Calling": "EGAKI",
-      "ETA Date/Time": "20270103/0400 (日)",
-      "ETD Date/Time": "20270103/2100"
+      "ETA Date/Time": "20270108/1500 (五)",
+      "ETD Date/Time": "20270109/0800"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0765-042W",
+      "Port Calling": "LBBRU",
+      "ETA Date/Time": "20270110/1500 (日)",
+      "ETD Date/Time": "20270111/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0765-042W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270106/0100 (三)",
-      "ETD Date/Time": "20270107/1200"
+      "ETA Date/Time": "20270114/0500 (四)",
+      "ETD Date/Time": "20270115/1600"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043E",
       "Port Calling": "SIKPR",
-      "ETA Date/Time": "20270110/0700 (日)",
-      "ETD Date/Time": "20270111/0200"
+      "ETA Date/Time": "20270118/1300 (一)",
+      "ETD Date/Time": "20270119/0800"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043E",
       "Port Calling": "ITTRS",
-      "ETA Date/Time": "20270115/0400 (五)",
-      "ETD Date/Time": "20270116/0100"
+      "ETA Date/Time": "20270120/0400 (三)",
+      "ETD Date/Time": "20270121/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043E",
       "Port Calling": "ITVNS",
-      "ETA Date/Time": "20270116/0900 (六)",
-      "ETD Date/Time": "20270117/1100"
+      "ETA Date/Time": "20270121/0900 (四)",
+      "ETD Date/Time": "20270122/1100"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043E",
       "Port Calling": "ITRVN",
-      "ETA Date/Time": "20270117/2000 (日)",
-      "ETD Date/Time": "20270118/2200"
+      "ETA Date/Time": "20270122/2000 (五)",
+      "ETD Date/Time": "20270123/2200"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043E",
       "Port Calling": "ITANC",
-      "ETA Date/Time": "20270119/0800 (二)",
-      "ETD Date/Time": "20270120/0300"
+      "ETA Date/Time": "20270124/0800 (日)",
+      "ETD Date/Time": "20270125/0300"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270122/0700 (五)",
-      "ETD Date/Time": "20270123/1200"
+      "ETA Date/Time": "20270127/0700 (三)",
+      "ETD Date/Time": "20270128/1200"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043W",
       "Port Calling": "CYLMA",
-      "ETA Date/Time": "20270125/0730 (一)",
-      "ETD Date/Time": "20270126/0430"
+      "ETA Date/Time": "20270130/0730 (六)",
+      "ETD Date/Time": "20270131/0430"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043W",
       "Port Calling": "LBBRU",
-      "ETA Date/Time": "20270126/1500 (二)",
-      "ETD Date/Time": "20270127/1400"
+      "ETA Date/Time": "20270131/1500 (日)",
+      "ETD Date/Time": "20270201/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043W",
       "Port Calling": "EGAKI",
-      "ETA Date/Time": "20270128/1400 (四)",
-      "ETD Date/Time": "20270129/1400"
+      "ETA Date/Time": "20270202/1400 (二)",
+      "ETD Date/Time": "20270203/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0768-043W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270131/1300 (日)",
-      "ETD Date/Time": "20270201/2000"
+      "ETA Date/Time": "20270205/1300 (五)",
+      "ETD Date/Time": "20270206/2000"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044E",
       "Port Calling": "SIKPR",
-      "ETA Date/Time": "20270204/0200 (四)",
-      "ETD Date/Time": "20270205/0100"
+      "ETA Date/Time": "20270209/0200 (二)",
+      "ETD Date/Time": "20270210/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044E",
       "Port Calling": "ITTRS",
-      "ETA Date/Time": "20270205/0400 (五)",
-      "ETD Date/Time": "20270206/0100"
+      "ETA Date/Time": "20270210/0400 (三)",
+      "ETD Date/Time": "20270211/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044E",
       "Port Calling": "ITVNS",
-      "ETA Date/Time": "20270206/0900 (六)",
-      "ETD Date/Time": "20270207/1100"
+      "ETA Date/Time": "20270212/0900 (五)",
+      "ETD Date/Time": "20270213/1100"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044E",
       "Port Calling": "ITRVN",
-      "ETA Date/Time": "20270207/2000 (日)",
-      "ETD Date/Time": "20270208/2200"
+      "ETA Date/Time": "20270214/2000 (日)",
+      "ETD Date/Time": "20270215/2200"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044E",
       "Port Calling": "ITANC",
-      "ETA Date/Time": "20270209/0800 (二)",
-      "ETD Date/Time": "20270210/0300"
+      "ETA Date/Time": "20270216/0800 (二)",
+      "ETD Date/Time": "20270217/0300"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270212/0700 (五)",
-      "ETD Date/Time": "20270213/1200"
+      "ETA Date/Time": "20270219/0700 (五)",
+      "ETD Date/Time": "20270220/1200"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044W",
       "Port Calling": "CYLMA",
-      "ETA Date/Time": "20270215/0730 (一)",
-      "ETD Date/Time": "20270216/0430"
+      "ETA Date/Time": "20270221/0730 (日)",
+      "ETD Date/Time": "20270222/0430"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044W",
       "Port Calling": "LBBRU",
-      "ETA Date/Time": "20270216/1500 (二)",
-      "ETD Date/Time": "20270217/1400"
+      "ETA Date/Time": "20270223/1500 (二)",
+      "ETD Date/Time": "20270224/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044W",
       "Port Calling": "EGAKI",
-      "ETA Date/Time": "20270218/1400 (四)",
-      "ETD Date/Time": "20270219/1400"
+      "ETA Date/Time": "20270225/1400 (四)",
+      "ETD Date/Time": "20270226/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0771-044W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270221/1300 (日)",
-      "ETD Date/Time": "20270222/2000"
+      "ETA Date/Time": "20270228/1300 (日)",
+      "ETD Date/Time": "20270302/2000"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045E",
       "Port Calling": "SIKPR",
-      "ETA Date/Time": "20270225/0200 (四)",
-      "ETD Date/Time": "20270226/0100"
+      "ETA Date/Time": "20270305/0200 (五)",
+      "ETD Date/Time": "20270306/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045E",
       "Port Calling": "ITTRS",
-      "ETA Date/Time": "20270226/0400 (五)",
-      "ETD Date/Time": "20270227/0100"
+      "ETA Date/Time": "20270306/0400 (六)",
+      "ETD Date/Time": "20270307/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045E",
       "Port Calling": "ITVNS",
-      "ETA Date/Time": "20270227/0900 (六)",
-      "ETD Date/Time": "20270228/1100"
+      "ETA Date/Time": "20270307/0900 (日)",
+      "ETD Date/Time": "20270308/1100"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045E",
       "Port Calling": "ITRVN",
-      "ETA Date/Time": "20270228/2000 (日)",
-      "ETD Date/Time": "20270301/2200"
+      "ETA Date/Time": "20270308/2000 (一)",
+      "ETD Date/Time": "20270309/2200"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045E",
       "Port Calling": "ITANC",
-      "ETA Date/Time": "20270302/0800 (二)",
-      "ETD Date/Time": "20270303/0300"
+      "ETA Date/Time": "20270310/0800 (三)",
+      "ETD Date/Time": "20270311/0300"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270305/0700 (五)",
-      "ETD Date/Time": "20270306/1200"
+      "ETA Date/Time": "20270313/0700 (六)",
+      "ETD Date/Time": "20270314/1200"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045W",
       "Port Calling": "CYLMA",
-      "ETA Date/Time": "20270308/0730 (一)",
-      "ETD Date/Time": "20270309/0430"
+      "ETA Date/Time": "20270316/0730 (二)",
+      "ETD Date/Time": "20270317/0430"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045W",
       "Port Calling": "LBBRU",
-      "ETA Date/Time": "20270309/1500 (二)",
-      "ETD Date/Time": "20270310/1400"
+      "ETA Date/Time": "20270317/1500 (三)",
+      "ETD Date/Time": "20270318/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045W",
       "Port Calling": "EGAKI",
-      "ETA Date/Time": "20270311/1400 (四)",
-      "ETD Date/Time": "20270312/1400"
+      "ETA Date/Time": "20270319/1400 (五)",
+      "ETD Date/Time": "20270320/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0774-045W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270314/1300 (日)",
-      "ETD Date/Time": "20270315/2000"
+      "ETA Date/Time": "20270322/1300 (一)",
+      "ETD Date/Time": "20270324/2000"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046E",
       "Port Calling": "SIKPR",
-      "ETA Date/Time": "20270318/0200 (四)",
-      "ETD Date/Time": "20270319/0100"
+      "ETA Date/Time": "20270327/0200 (六)",
+      "ETD Date/Time": "20270328/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046E",
       "Port Calling": "ITTRS",
-      "ETA Date/Time": "20270319/0400 (五)",
-      "ETD Date/Time": "20270320/0100"
+      "ETA Date/Time": "20270328/0400 (日)",
+      "ETD Date/Time": "20270329/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046E",
       "Port Calling": "ITVNS",
-      "ETA Date/Time": "20270320/0900 (六)",
-      "ETD Date/Time": "20270321/1100"
+      "ETA Date/Time": "20270329/0900 (一)",
+      "ETD Date/Time": "20270330/1100"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046E",
       "Port Calling": "ITRVN",
-      "ETA Date/Time": "20270321/2000 (日)",
-      "ETD Date/Time": "20270322/2200"
+      "ETA Date/Time": "20270330/2000 (二)",
+      "ETD Date/Time": "20270331/2200"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046E",
       "Port Calling": "ITANC",
-      "ETA Date/Time": "20270323/0800 (二)",
-      "ETD Date/Time": "20270324/0300"
+      "ETA Date/Time": "20270401/0800 (四)",
+      "ETD Date/Time": "20270402/0300"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270326/0700 (五)",
-      "ETD Date/Time": "20270327/1200"
+      "ETA Date/Time": "20270404/0700 (日)",
+      "ETD Date/Time": "20270405/1200"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046W",
       "Port Calling": "CYLMA",
-      "ETA Date/Time": "20270329/0730 (一)",
-      "ETD Date/Time": "20270330/0430"
+      "ETA Date/Time": "20270407/0730 (三)",
+      "ETD Date/Time": "20270408/0430"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046W",
       "Port Calling": "LBBRU",
-      "ETA Date/Time": "20270330/1500 (二)",
-      "ETD Date/Time": "20270331/1400"
+      "ETA Date/Time": "20270408/1500 (四)",
+      "ETD Date/Time": "20270409/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046W",
       "Port Calling": "EGAKI",
-      "ETA Date/Time": "20270401/1400 (四)",
-      "ETD Date/Time": "20270402/1400"
+      "ETA Date/Time": "20270410/1400 (六)",
+      "ETD Date/Time": "20270411/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0777-046W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270404/1300 (日)",
-      "ETD Date/Time": "20270405/2000"
+      "ETA Date/Time": "20270413/1300 (二)",
+      "ETD Date/Time": "20270414/2000"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047E",
       "Port Calling": "SIKPR",
-      "ETA Date/Time": "20270408/0200 (四)",
-      "ETD Date/Time": "20270409/0100"
+      "ETA Date/Time": "20270417/0200 (六)",
+      "ETD Date/Time": "20270418/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047E",
       "Port Calling": "ITTRS",
-      "ETA Date/Time": "20270409/0400 (五)",
-      "ETD Date/Time": "20270410/0100"
+      "ETA Date/Time": "20270418/0400 (日)",
+      "ETD Date/Time": "20270419/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047E",
       "Port Calling": "ITVNS",
-      "ETA Date/Time": "20270410/0900 (六)",
-      "ETD Date/Time": "20270411/1100"
+      "ETA Date/Time": "20270419/0900 (一)",
+      "ETD Date/Time": "20270420/1100"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047E",
       "Port Calling": "ITRVN",
-      "ETA Date/Time": "20270411/2000 (日)",
-      "ETD Date/Time": "20270412/2200"
+      "ETA Date/Time": "20270420/2000 (二)",
+      "ETD Date/Time": "20270421/2200"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047E",
       "Port Calling": "ITANC",
-      "ETA Date/Time": "20270413/0800 (二)",
-      "ETD Date/Time": "20270414/0300"
+      "ETA Date/Time": "20270422/0800 (四)",
+      "ETD Date/Time": "20270423/0300"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270416/0700 (五)",
-      "ETD Date/Time": "20270417/1200"
+      "ETA Date/Time": "20270425/0700 (日)",
+      "ETD Date/Time": "20270426/1200"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047W",
       "Port Calling": "CYLMA",
-      "ETA Date/Time": "20270419/0730 (一)",
-      "ETD Date/Time": "20270420/0430"
+      "ETA Date/Time": "20270428/0730 (三)",
+      "ETD Date/Time": "20270429/0430"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047W",
       "Port Calling": "LBBRU",
-      "ETA Date/Time": "20270420/1500 (二)",
-      "ETD Date/Time": "20270421/1400"
+      "ETA Date/Time": "20270429/1500 (四)",
+      "ETD Date/Time": "20270430/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047W",
       "Port Calling": "EGAKI",
-      "ETA Date/Time": "20270422/1400 (四)",
-      "ETD Date/Time": "20270423/1400"
+      "ETA Date/Time": "20270501/1400 (六)",
+      "ETD Date/Time": "20270502/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0780-047W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270425/1300 (日)",
-      "ETD Date/Time": "20270426/2000"
+      "ETA Date/Time": "20270504/1300 (二)",
+      "ETD Date/Time": "20270505/2000"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048E",
       "Port Calling": "SIKPR",
-      "ETA Date/Time": "20270429/0200 (四)",
-      "ETD Date/Time": "20270430/0100"
+      "ETA Date/Time": "20270508/0200 (六)",
+      "ETD Date/Time": "20270509/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048E",
       "Port Calling": "ITTRS",
-      "ETA Date/Time": "20270430/0400 (五)",
-      "ETD Date/Time": "20270501/0100"
+      "ETA Date/Time": "20270509/0400 (日)",
+      "ETD Date/Time": "20270510/0100"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048E",
       "Port Calling": "ITVNS",
-      "ETA Date/Time": "20270501/0900 (六)",
-      "ETD Date/Time": "20270502/1100"
+      "ETA Date/Time": "20270510/0900 (一)",
+      "ETD Date/Time": "20270511/1100"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048E",
       "Port Calling": "ITRVN",
-      "ETA Date/Time": "20270502/2000 (日)",
-      "ETD Date/Time": "20270503/2200"
+      "ETA Date/Time": "20270511/2000 (二)",
+      "ETD Date/Time": "20270512/2200"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048E",
       "Port Calling": "ITANC",
-      "ETA Date/Time": "20270504/0800 (二)",
-      "ETD Date/Time": "20270505/0300"
+      "ETA Date/Time": "20270513/0800 (四)",
+      "ETD Date/Time": "20270514/0300"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270507/0700 (五)",
-      "ETD Date/Time": "20270508/1200"
+      "ETA Date/Time": "20270516/0700 (日)",
+      "ETD Date/Time": "20270517/1200"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048W",
       "Port Calling": "CYLMA",
-      "ETA Date/Time": "20270510/0730 (一)",
-      "ETD Date/Time": "20270511/0430"
+      "ETA Date/Time": "20270519/0730 (三)",
+      "ETD Date/Time": "20270520/0430"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048W",
       "Port Calling": "LBBRU",
-      "ETA Date/Time": "20270511/1500 (二)",
-      "ETD Date/Time": "20270512/1400"
+      "ETA Date/Time": "20270520/1500 (四)",
+      "ETD Date/Time": "20270521/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048W",
       "Port Calling": "EGAKI",
-      "ETA Date/Time": "20270513/1400 (四)",
-      "ETD Date/Time": "20270514/1400"
+      "ETA Date/Time": "20270522/1400 (六)",
+      "ETD Date/Time": "20270523/1400"
     },
     {
       "Line": "ADL",
       "Voyage": "0783-048W",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270516/1300 (日)",
-      "ETD Date/Time": "20270517/2000"
+      "ETA Date/Time": "20270525/1300 (二)",
+      "ETD Date/Time": "20270526/2000"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049E",
+      "Port Calling": "SIKPR",
+      "ETA Date/Time": "20270529/0200 (六)",
+      "ETD Date/Time": "20270530/0100"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049E",
+      "Port Calling": "ITTRS",
+      "ETA Date/Time": "20270530/0400 (日)",
+      "ETD Date/Time": "20270531/0100"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049E",
+      "Port Calling": "ITVNS",
+      "ETA Date/Time": "20270531/0900 (一)",
+      "ETD Date/Time": "20270601/1100"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049E",
+      "Port Calling": "ITRVN",
+      "ETA Date/Time": "20270601/2000 (二)",
+      "ETD Date/Time": "20270602/2200"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049E",
+      "Port Calling": "ITANC",
+      "ETA Date/Time": "20270603/0800 (四)",
+      "ETD Date/Time": "20270604/0300"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049E",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20270606/0700 (日)",
+      "ETD Date/Time": "20270607/1200"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049W",
+      "Port Calling": "CYLMA",
+      "ETA Date/Time": "20270609/0730 (三)",
+      "ETD Date/Time": "20270610/0430"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049W",
+      "Port Calling": "LBBRU",
+      "ETA Date/Time": "20270610/1500 (四)",
+      "ETD Date/Time": "20270611/1400"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049W",
+      "Port Calling": "EGAKI",
+      "ETA Date/Time": "20270612/1400 (六)",
+      "ETD Date/Time": "20270613/1400"
+    },
+    {
+      "Line": "ADL",
+      "Voyage": "0786-049W",
+      "Port Calling": "GRPIR",
+      "ETA Date/Time": "20270615/1300 (二)",
+      "ETD Date/Time": "20270616/2000"
     }
   ]
 }

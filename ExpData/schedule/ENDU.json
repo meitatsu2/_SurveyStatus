@@ -1,7 +1,7 @@
 {
   "scode": "ENDU",
-  "last_updated": "2026-12-25",
-  "total_records": 12,
+  "last_updated": "2026-12-27",
+  "total_records": 13,
   "records": [
     {
       "Line": "CES",
@@ -86,6 +86,13 @@
       "Port Calling": "NLRDM",
       "ETA Date/Time": "20270520/1200 (四)",
       "ETD Date/Time": "20270523/1500"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0858-001E",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20270621/2300 (一)",
+      "ETD Date/Time": "20270623/0800"
     }
   ]
 }

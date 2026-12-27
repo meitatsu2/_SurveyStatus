@@ -1,111 +1,111 @@
 {
   "scode": "CRTE",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "47.0",
+      "O/B": "60.0",
       "Name": "楊忠徽"
     },
     {
       "Rank": "1O",
-      "O/B": "131.0",
+      "O/B": "144.0",
       "Name": "蔡宗甫"
     },
     {
       "Rank": "2O",
-      "O/B": "69.0",
+      "O/B": "82.0",
       "Name": "邱國誠"
     },
     {
       "Rank": "3O",
-      "O/B": "6.0",
-      "Name": "賴奕軒"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "116.0",
+      "O/B": "129.0",
       "Name": "林子軒"
     },
     {
+      "Rank": "3O",
+      "O/B": "8.0",
+      "Name": "林俊佑"
+    },
+    {
       "Rank": "DC",
-      "O/B": "47.0",
+      "O/B": "60.0",
       "Name": "蔡詠丞"
     },
     {
       "Rank": "CE",
-      "O/B": "96.0",
+      "O/B": "109.0",
       "Name": "樊先雲"
     },
     {
       "Rank": "2E",
-      "O/B": "195.0",
+      "O/B": "208.0",
       "Name": "張隆廷"
     },
     {
       "Rank": "3E",
-      "O/B": "78.0",
+      "O/B": "91.0",
       "Name": "CARATIQUET,MARK ANTHONY FRANCISCO"
     },
     {
       "Rank": "4E",
-      "O/B": "131.0",
+      "O/B": "144.0",
       "Name": "許靖平"
     },
     {
       "Rank": "BS",
-      "O/B": "185.0",
+      "O/B": "198.0",
       "Name": "夏源成"
     },
     {
       "Rank": "AB",
-      "O/B": "107.0",
-      "Name": "BARTOLOME,KIKO JAMES CAPARAS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "25.0",
-      "Name": "楊勝州"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "107.0",
-      "Name": "AGBISIT,JOHN CARLO ASTROLOGO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "25.0",
+      "O/B": "38.0",
       "Name": "葉明展"
     },
     {
       "Rank": "AB",
-      "O/B": "107.0",
+      "O/B": "120.0",
       "Name": "ALAMA,JIMMY JR. LUGO"
     },
     {
+      "Rank": "AB",
+      "O/B": "120.0",
+      "Name": "BARTOLOME,KIKO JAMES CAPARAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "120.0",
+      "Name": "AGBISIT,JOHN CARLO ASTROLOGO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "38.0",
+      "Name": "楊勝州"
+    },
+    {
       "Rank": "OS",
-      "O/B": "14.0",
+      "O/B": "27.0",
       "Name": "浦振祐"
     },
     {
       "Rank": "FT",
-      "O/B": "69.0",
+      "O/B": "82.0",
       "Name": "SALVADOR,JOEL GREGORIO"
     },
     {
       "Rank": "MM",
-      "O/B": "131.0",
+      "O/B": "144.0",
       "Name": "吳育霖"
     },
     {
       "Rank": "JMM",
-      "O/B": "48.0",
+      "O/B": "61.0",
       "Name": "RIVERA,JOEMIE BEONCIO"
     },
     {
       "Rank": "CA",
-      "O/B": "176.0",
+      "O/B": "189.0",
       "Name": "陳建民"
     }
   ]

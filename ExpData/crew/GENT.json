@@ -1,161 +1,196 @@
 {
   "scode": "GENT",
-  "last_updated": "2026-12-25",
-  "total_records": 31,
+  "last_updated": "2026-12-27",
+  "total_records": 38,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "234.0",
+      "O/B": "246.0",
       "Name": "王振東"
     },
     {
+      "Rank": "MS",
+      "O/B": "1.0",
+      "Name": "江樂志"
+    },
+    {
       "Rank": "1O",
-      "O/B": "87.0",
+      "O/B": "9.0",
+      "Name": "王　鵬"
+    },
+    {
+      "Rank": "1O",
+      "O/B": "99.0",
       "Name": "馮長康"
     },
     {
       "Rank": "2O",
-      "O/B": "231.0",
+      "O/B": "243.0",
       "Name": "劉　斌"
     },
     {
       "Rank": "2O",
-      "O/B": "231.0",
+      "O/B": "243.0",
       "Name": "黃光灼"
     },
     {
       "Rank": "2O",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "MERCADO, ELVIS LYTLE"
     },
     {
+      "Rank": "2O",
+      "O/B": "1.0",
+      "Name": "李江濤"
+    },
+    {
       "Rank": "3O",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "BAUTISTA, CEDRYK MIGUEL FELICIANO"
     },
     {
-      "Rank": "DC",
-      "O/B": "207.0",
-      "Name": "李雅軒"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "207.0",
-      "Name": "宗童晟"
-    },
-    {
       "Rank": "CE",
-      "O/B": "77.0",
+      "O/B": "89.0",
       "Name": "PAGUIRIGAN,SANTIAGO INOVEJAS"
     },
     {
       "Rank": "2E",
-      "O/B": "111.0",
+      "O/B": "123.0",
       "Name": "GARGAR,ALDEN MACIAS"
     },
     {
       "Rank": "3E",
-      "O/B": "231.0",
-      "Name": "劉　杰"
+      "O/B": "243.0",
+      "Name": "陳曉民"
     },
     {
       "Rank": "3E",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "BUENO, JUSTINE BAUTISTA"
     },
     {
       "Rank": "3E",
-      "O/B": "231.0",
-      "Name": "陳曉民"
+      "O/B": "243.0",
+      "Name": "劉　杰"
     },
     {
       "Rank": "4E",
-      "O/B": "7.0",
-      "Name": "BATITANG, ED DEXTER REYES"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "231.0",
+      "O/B": "243.0",
       "Name": "黃堂杰"
     },
     {
       "Rank": "4E",
-      "O/B": "7.0",
+      "O/B": "19.0",
+      "Name": "BATITANG, ED DEXTER REYES"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "19.0",
       "Name": "SOMBLINGO, KARL JAMES DALAGAN"
     },
     {
       "Rank": "EC",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "易　臻"
     },
     {
       "Rank": "EC",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "林錦添"
     },
     {
+      "Rank": "EC",
+      "O/B": "1.0",
+      "Name": "余福川"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "1.0",
+      "Name": "丘有浚"
+    },
+    {
       "Rank": "BS",
-      "O/B": "231.0",
-      "Name": "李雪飛"
+      "O/B": "9.0",
+      "Name": "黃金清"
     },
     {
       "Rank": "AB",
-      "O/B": "231.0",
-      "Name": "王　平"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "231.0",
-      "Name": "劉家兵"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "7.0",
-      "Name": "CONACO, MARC OSCAR ROBERT JR BOADO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "231.0",
-      "Name": "盧　丹"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "DELIN, MARK ANTHONY FERNANDEZ"
     },
     {
       "Rank": "AB",
-      "O/B": "7.0",
+      "O/B": "19.0",
+      "Name": "CONACO, MARC OSCAR ROBERT JR BOADO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "孟祥濤"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "19.0",
+      "Name": "QUINTO, JAYSON MATERIALES"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "1.0",
+      "Name": "劉兆斌"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "243.0",
+      "Name": "劉家兵"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "19.0",
       "Name": "GAGAN, GLENN GOCON"
     },
     {
       "Rank": "AB",
-      "O/B": "7.0",
-      "Name": "QUINTO, JAYSON MATERIALES"
+      "O/B": "243.0",
+      "Name": "王　平"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "243.0",
+      "Name": "盧　丹"
     },
     {
       "Rank": "FT",
-      "O/B": "231.0",
+      "O/B": "1.0",
+      "Name": "VILLANUEVA,ARCHER REDELLOSA"
+    },
+    {
+      "Rank": "FT",
+      "O/B": "243.0",
       "Name": "韓忠笑"
     },
     {
       "Rank": "MM",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "GANIGAN, ARISTOTLE REGUCERA"
     },
     {
       "Rank": "MM",
-      "O/B": "231.0",
-      "Name": "張力升"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "7.0",
+      "O/B": "19.0",
       "Name": "GENA, ARNOLD EMBARQUE"
     },
     {
+      "Rank": "MM",
+      "O/B": "1.0",
+      "Name": "BALETE,JUNI ROL PALMA"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "243.0",
+      "Name": "張力升"
+    },
+    {
       "Rank": "CA",
-      "O/B": "82.0",
+      "O/B": "94.0",
       "Name": "景宏博"
     }
   ]

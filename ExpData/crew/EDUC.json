@@ -1,126 +1,121 @@
 {
   "scode": "EDUC",
-  "last_updated": "2026-12-25",
-  "total_records": 24,
+  "last_updated": "2026-12-27",
+  "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "86.0",
+      "O/B": "99.0",
       "Name": "鄭善仁"
     },
     {
       "Rank": "1O",
-      "O/B": "86.0",
+      "O/B": "99.0",
       "Name": "蕭立宗"
     },
     {
       "Rank": "2O",
-      "O/B": "86.0",
+      "O/B": "99.0",
+      "Name": "劉耀文"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "99.0",
       "Name": "蕭　邦"
     },
     {
       "Rank": "2O",
-      "O/B": "86.0",
+      "O/B": "99.0",
       "Name": "黃宏翔"
     },
     {
-      "Rank": "2O",
-      "O/B": "86.0",
-      "Name": "劉耀文"
-    },
-    {
       "Rank": "CE",
-      "O/B": "120.0",
+      "O/B": "133.0",
       "Name": "陳景源"
     },
     {
       "Rank": "2E",
-      "O/B": "120.0",
+      "O/B": "133.0",
       "Name": "余建鋅"
     },
     {
       "Rank": "3E",
-      "O/B": "30.0",
-      "Name": "樊有煜"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "120.0",
-      "Name": "陳昱齊"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "39.0",
+      "O/B": "52.0",
       "Name": "劉又錡"
     },
     {
       "Rank": "3E",
-      "O/B": "120.0",
+      "O/B": "133.0",
+      "Name": "陳昱齊"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "133.0",
       "Name": "廖奕鑫"
     },
     {
       "Rank": "BS",
-      "O/B": "86.0",
+      "O/B": "99.0",
       "Name": "楊方達"
     },
     {
       "Rank": "AB",
-      "O/B": "61.0",
-      "Name": "吳弦澔"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "61.0",
+      "O/B": "74.0",
       "Name": "BAYAWA,DENVER LUGATIMAN"
     },
     {
       "Rank": "AB",
-      "O/B": "61.0",
-      "Name": "SABULARSE,JOE IAN BALLARES"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "61.0",
-      "Name": "黃德彰"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
+      "O/B": "52.0",
       "Name": "周聖恩"
     },
     {
       "Rank": "AB",
-      "O/B": "61.0",
+      "O/B": "74.0",
+      "Name": "SABULARSE,JOE IAN BALLARES"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "74.0",
+      "Name": "黃德彰"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "74.0",
+      "Name": "吳弦澔"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "74.0",
       "Name": "陳威福"
     },
     {
       "Rank": "AB",
-      "O/B": "61.0",
+      "O/B": "74.0",
       "Name": "ELAS,RUEL BAYER"
     },
     {
       "Rank": "FT",
-      "O/B": "86.0",
+      "O/B": "99.0",
       "Name": "夏嘉懋"
     },
     {
       "Rank": "MM",
-      "O/B": "61.0",
+      "O/B": "74.0",
       "Name": "陳原凱"
     },
     {
       "Rank": "MM",
-      "O/B": "114.0",
+      "O/B": "127.0",
       "Name": "王信友"
     },
     {
       "Rank": "MM",
-      "O/B": "61.0",
+      "O/B": "74.0",
       "Name": "柳宗濤"
     },
     {
       "Rank": "CA",
-      "O/B": "61.0",
+      "O/B": "74.0",
       "Name": "林錦宗"
     }
   ]

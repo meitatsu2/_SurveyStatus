@@ -1,0 +1,56 @@
+{
+  "scode": "ERAS",
+  "last_updated": "2026-12-27",
+  "total_records": 7,
+  "records": [
+    {
+      "Line": "CES",
+      "Voyage": "0869-001W",
+      "Port Calling": "JPHIR",
+      "ETA Date/Time": "20270610/0000 (四)",
+      "ETD Date/Time": "20270610/0000"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0869-001W",
+      "Port Calling": "CNXGA",
+      "ETA Date/Time": "20270611/1300 (五)",
+      "ETD Date/Time": "20270611/1600"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0869-001W",
+      "Port Calling": "CNNBO",
+      "ETA Date/Time": "20270613/0400 (日)",
+      "ETD Date/Time": "20270614/2200"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0869-001W",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20270615/0800 (二)",
+      "ETD Date/Time": "20270617/1000"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0869-001W",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20270618/1800 (五)",
+      "ETD Date/Time": "20270619/1600"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0869-001W",
+      "Port Calling": "CNYYT",
+      "ETA Date/Time": "20270620/2200 (日)",
+      "ETD Date/Time": "20270622/0400"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0869-001W",
+      "Port Calling": "SGSGP",
+      "ETA Date/Time": "20270625/1700 (五)",
+      "ETD Date/Time": "20270627/0200"
+    }
+  ]
+}

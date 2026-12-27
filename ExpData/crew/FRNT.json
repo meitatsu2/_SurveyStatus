@@ -1,121 +1,121 @@
 {
   "scode": "FRNT",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "254.0",
+      "O/B": "266.0",
       "Name": "黃海波"
     },
     {
       "Rank": "1O",
-      "O/B": "170.0",
+      "O/B": "182.0",
       "Name": "郝瑞琪"
     },
     {
       "Rank": "2O",
-      "O/B": "250.0",
-      "Name": "SUMAWAY,RUPERTO JR. GARCIA"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "250.0",
+      "O/B": "262.0",
       "Name": "李　繭"
     },
     {
+      "Rank": "2O",
+      "O/B": "262.0",
+      "Name": "SUMAWAY,RUPERTO JR. GARCIA"
+    },
+    {
       "Rank": "3O",
-      "O/B": "170.0",
+      "O/B": "182.0",
       "Name": "裴文輝"
     },
     {
       "Rank": "CE",
-      "O/B": "75.0",
+      "O/B": "87.0",
       "Name": "PLACIDO,JOHN JAY ACENAS"
     },
     {
       "Rank": "2E",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "BUICO,ARVIN-JOHN ENGLIS"
     },
     {
       "Rank": "3E",
-      "O/B": "170.0",
+      "O/B": "182.0",
       "Name": "PASCUA,DOMINICK RESPICIO"
     },
     {
       "Rank": "4E",
-      "O/B": "170.0",
+      "O/B": "182.0",
       "Name": "CASTRO,JOSHUA ALLEN NABUA"
     },
     {
       "Rank": "4E",
-      "O/B": "254.0",
+      "O/B": "266.0",
       "Name": "AGUINALDO,JOHN LLOYD ESCLAVILLA"
     },
     {
       "Rank": "BS",
-      "O/B": "254.0",
+      "O/B": "266.0",
       "Name": "RODIL,ERICSON VALDERAMA"
     },
     {
       "Rank": "AB",
-      "O/B": "168.0",
-      "Name": "楊　柳"
+      "O/B": "95.0",
+      "Name": "GARING,MARKTUIN BENSING"
     },
     {
       "Rank": "AB",
-      "O/B": "170.0",
-      "Name": "LIMOCON,JOSE SUMIPO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "83.0",
-      "Name": "MEDINA,PATRICK JAVIER"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "168.0",
-      "Name": "周江濤"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "170.0",
+      "O/B": "182.0",
       "Name": "MECIJA,EDWARD BOJILADOR"
     },
     {
       "Rank": "AB",
-      "O/B": "83.0",
-      "Name": "GARING,MARKTUIN BENSING"
+      "O/B": "180.0",
+      "Name": "周江濤"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "95.0",
+      "Name": "MEDINA,PATRICK JAVIER"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "180.0",
+      "Name": "楊　柳"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "182.0",
+      "Name": "LIMOCON,JOSE SUMIPO"
     },
     {
       "Rank": "OS",
-      "O/B": "254.0",
+      "O/B": "266.0",
       "Name": "MANDREZA,XAVIER FRANZ APOLINAR"
     },
     {
       "Rank": "FT",
-      "O/B": "83.0",
+      "O/B": "95.0",
       "Name": "VALENZUELA,REYNALDO SANGUYO"
     },
     {
       "Rank": "MM",
-      "O/B": "83.0",
-      "Name": "GERARMAN,CRESENCIANO JR. ESTOQUE"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "69.0",
+      "O/B": "81.0",
       "Name": "DOMINGO,ARRON JAY ARTUS"
     },
     {
+      "Rank": "MM",
+      "O/B": "95.0",
+      "Name": "GERARMAN,CRESENCIANO JR. ESTOQUE"
+    },
+    {
       "Rank": "JMM",
-      "O/B": "78.0",
+      "O/B": "90.0",
       "Name": "MONTEMAYOR,JUNGEI CARPENTEROS"
     },
     {
       "Rank": "CA",
-      "O/B": "83.0",
+      "O/B": "95.0",
       "Name": "屈懷全"
     }
   ]

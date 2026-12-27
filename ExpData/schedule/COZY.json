@@ -1,43 +1,8 @@
 {
   "scode": "COZY",
-  "last_updated": "2026-12-25",
-  "total_records": 80,
+  "last_updated": "2026-12-27",
+  "total_records": 75,
   "records": [
-    {
-      "Line": "GPM",
-      "Voyage": "0148-106W",
-      "Port Calling": "GEPTO",
-      "ETA Date/Time": "20260917/0448 (四)",
-      "ETD Date/Time": "20260918/0550"
-    },
-    {
-      "Line": "GPM",
-      "Voyage": "0148-106W",
-      "Port Calling": "ROCNS",
-      "ETA Date/Time": "20260921/0100 (一)",
-      "ETD Date/Time": "20260922/0430"
-    },
-    {
-      "Line": "GPM",
-      "Voyage": "0148-106W",
-      "Port Calling": "BGVKN",
-      "ETA Date/Time": "20260922/1336 (二)",
-      "ETD Date/Time": "20260923/0100"
-    },
-    {
-      "Line": "GPM",
-      "Voyage": "0148-106W",
-      "Port Calling": "TRBOP",
-      "ETA Date/Time": "20260923/2100 (三)",
-      "ETD Date/Time": "20260923/2200"
-    },
-    {
-      "Line": "GPM",
-      "Voyage": "0150-107E",
-      "Port Calling": "GRPIR",
-      "ETA Date/Time": "20260926/0055 (六)",
-      "ETD Date/Time": "20260927/2312"
-    },
     {
       "Line": "GPM",
       "Voyage": "0150-107E",
@@ -182,386 +147,386 @@
       "Line": "GPM",
       "Voyage": "0156-110W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20261214/2200 (一)",
-      "ETD Date/Time": "20261215/2200"
+      "ETA Date/Time": "20261217/0318 (四)",
+      "ETD Date/Time": "20261218/0915"
     },
     {
       "Line": "GPM",
       "Voyage": "0156-110W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20261216/1900 (三)",
-      "ETD Date/Time": "20261217/1200"
+      "ETA Date/Time": "20261218/2148 (五)",
+      "ETD Date/Time": "20261220/0230"
     },
     {
       "Line": "GPM",
       "Voyage": "0156-110W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20261218/0300 (五)",
-      "ETD Date/Time": "20261218/1100"
+      "ETA Date/Time": "20261220/2300 (日)",
+      "ETD Date/Time": "20261221/0030"
     },
     {
       "Line": "GPM",
       "Voyage": "0158-111E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20261219/1900 (六)",
-      "ETD Date/Time": "20261221/0800"
+      "ETA Date/Time": "20261227/0700 (日)",
+      "ETD Date/Time": "20261229/1500"
     },
     {
       "Line": "GPM",
       "Voyage": "0158-111E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20261222/0300 (二)",
-      "ETD Date/Time": "20261223/0100"
+      "ETA Date/Time": "20261230/2200 (三)",
+      "ETD Date/Time": "20261231/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0158-111W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20261226/1800 (六)",
-      "ETD Date/Time": "20261229/2100"
+      "ETA Date/Time": "20270102/1000 (六)",
+      "ETD Date/Time": "20270105/0900"
     },
     {
       "Line": "GPM",
       "Voyage": "0158-111W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20261231/2000 (四)",
-      "ETD Date/Time": "20270101/0500"
+      "ETA Date/Time": "20270107/1200 (四)",
+      "ETD Date/Time": "20270107/2000"
     },
     {
       "Line": "GPM",
       "Voyage": "0160-112E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270102/0600 (六)",
-      "ETD Date/Time": "20270104/2300"
+      "ETA Date/Time": "20270109/0500 (六)",
+      "ETD Date/Time": "20270110/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0160-112E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270105/0300 (二)",
-      "ETD Date/Time": "20270106/0100"
+      "ETA Date/Time": "20270111/1200 (一)",
+      "ETD Date/Time": "20270111/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0160-112W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270108/1800 (五)",
-      "ETD Date/Time": "20270110/2100"
+      "ETA Date/Time": "20270113/1800 (三)",
+      "ETD Date/Time": "20270115/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0160-112W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270112/1300 (二)",
-      "ETD Date/Time": "20270113/1400"
+      "ETA Date/Time": "20270117/1300 (日)",
+      "ETD Date/Time": "20270118/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0160-112W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270113/2200 (三)",
-      "ETD Date/Time": "20270114/0600"
+      "ETA Date/Time": "20270118/2200 (一)",
+      "ETD Date/Time": "20270119/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0160-112W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270114/2000 (四)",
-      "ETD Date/Time": "20270115/0500"
+      "ETA Date/Time": "20270119/2000 (二)",
+      "ETD Date/Time": "20270120/0500"
     },
     {
       "Line": "GPM",
       "Voyage": "0162-113E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270116/0600 (六)",
-      "ETD Date/Time": "20270118/2300"
+      "ETA Date/Time": "20270121/0600 (四)",
+      "ETD Date/Time": "20270123/2300"
     },
     {
       "Line": "GPM",
       "Voyage": "0162-113E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270119/0300 (二)",
-      "ETD Date/Time": "20270120/0100"
+      "ETA Date/Time": "20270124/0300 (日)",
+      "ETD Date/Time": "20270125/0100"
     },
     {
       "Line": "GPM",
       "Voyage": "0162-113W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270122/1800 (五)",
-      "ETD Date/Time": "20270124/2100"
+      "ETA Date/Time": "20270127/1800 (三)",
+      "ETD Date/Time": "20270129/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0162-113W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270126/1300 (二)",
-      "ETD Date/Time": "20270127/1400"
+      "ETA Date/Time": "20270131/1300 (日)",
+      "ETD Date/Time": "20270201/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0162-113W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270127/2200 (三)",
-      "ETD Date/Time": "20270128/0600"
+      "ETA Date/Time": "20270201/2200 (一)",
+      "ETD Date/Time": "20270202/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0162-113W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270128/2000 (四)",
-      "ETD Date/Time": "20270129/0500"
+      "ETA Date/Time": "20270202/2000 (二)",
+      "ETD Date/Time": "20270203/0500"
     },
     {
       "Line": "GPM",
       "Voyage": "0164-114E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270130/0600 (六)",
-      "ETD Date/Time": "20270131/2300"
+      "ETA Date/Time": "20270204/0600 (四)",
+      "ETD Date/Time": "20270205/2300"
     },
     {
       "Line": "GPM",
       "Voyage": "0164-114E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270202/0300 (二)",
-      "ETD Date/Time": "20270203/0100"
+      "ETA Date/Time": "20270207/0300 (日)",
+      "ETD Date/Time": "20270208/0100"
     },
     {
       "Line": "GPM",
       "Voyage": "0164-114W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270204/1800 (四)",
-      "ETD Date/Time": "20270206/2100"
+      "ETA Date/Time": "20270209/1800 (二)",
+      "ETD Date/Time": "20270211/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0164-114W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270208/1300 (一)",
-      "ETD Date/Time": "20270209/1400"
+      "ETA Date/Time": "20270213/1300 (六)",
+      "ETD Date/Time": "20270214/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0164-114W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270209/2200 (二)",
-      "ETD Date/Time": "20270211/0600"
+      "ETA Date/Time": "20270214/2200 (日)",
+      "ETD Date/Time": "20270216/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0164-114W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270211/2000 (四)",
-      "ETD Date/Time": "20270212/0500"
+      "ETA Date/Time": "20270216/2000 (二)",
+      "ETD Date/Time": "20270217/0500"
     },
     {
       "Line": "GPM",
       "Voyage": "0166-115E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270213/0600 (六)",
-      "ETD Date/Time": "20270215/2300"
+      "ETA Date/Time": "20270218/0600 (四)",
+      "ETD Date/Time": "20270220/2300"
     },
     {
       "Line": "GPM",
       "Voyage": "0166-115E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270216/0300 (二)",
-      "ETD Date/Time": "20270217/0100"
+      "ETA Date/Time": "20270221/0300 (日)",
+      "ETD Date/Time": "20270222/0100"
     },
     {
       "Line": "GPM",
       "Voyage": "0166-115W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270218/1800 (四)",
-      "ETD Date/Time": "20270220/2100"
+      "ETA Date/Time": "20270223/1800 (二)",
+      "ETD Date/Time": "20270225/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0166-115W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270222/1300 (一)",
-      "ETD Date/Time": "20270223/1400"
+      "ETA Date/Time": "20270227/1300 (六)",
+      "ETD Date/Time": "20270228/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0166-115W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270223/2200 (二)",
-      "ETD Date/Time": "20270225/0600"
+      "ETA Date/Time": "20270228/2200 (日)",
+      "ETD Date/Time": "20270302/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0166-115W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270225/2000 (四)",
-      "ETD Date/Time": "20270226/0500"
+      "ETA Date/Time": "20270302/2000 (二)",
+      "ETD Date/Time": "20270303/0500"
     },
     {
       "Line": "GPM",
       "Voyage": "0168-116E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270227/0600 (六)",
-      "ETD Date/Time": "20270301/2300"
+      "ETA Date/Time": "20270304/0600 (四)",
+      "ETD Date/Time": "20270306/2300"
     },
     {
       "Line": "GPM",
       "Voyage": "0168-116E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270302/0300 (二)",
-      "ETD Date/Time": "20270303/0100"
+      "ETA Date/Time": "20270307/0300 (日)",
+      "ETD Date/Time": "20270308/0100"
     },
     {
       "Line": "GPM",
       "Voyage": "0168-116W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270304/1800 (四)",
-      "ETD Date/Time": "20270306/2100"
+      "ETA Date/Time": "20270309/1800 (二)",
+      "ETD Date/Time": "20270311/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0168-116W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270308/1300 (一)",
-      "ETD Date/Time": "20270309/1400"
+      "ETA Date/Time": "20270313/1300 (六)",
+      "ETD Date/Time": "20270314/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0168-116W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270309/2200 (二)",
-      "ETD Date/Time": "20270311/0600"
+      "ETA Date/Time": "20270314/2200 (日)",
+      "ETD Date/Time": "20270316/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0168-116W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270311/2000 (四)",
-      "ETD Date/Time": "20270312/0500"
+      "ETA Date/Time": "20270316/2000 (二)",
+      "ETD Date/Time": "20270317/0500"
     },
     {
       "Line": "GPM",
       "Voyage": "0170-117E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270313/0600 (六)",
-      "ETD Date/Time": "20270315/2300"
+      "ETA Date/Time": "20270318/0600 (四)",
+      "ETD Date/Time": "20270320/2300"
     },
     {
       "Line": "GPM",
       "Voyage": "0170-117E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270316/0300 (二)",
-      "ETD Date/Time": "20270317/0100"
+      "ETA Date/Time": "20270321/0300 (日)",
+      "ETD Date/Time": "20270322/0100"
     },
     {
       "Line": "GPM",
       "Voyage": "0170-117W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270318/1800 (四)",
-      "ETD Date/Time": "20270320/2100"
+      "ETA Date/Time": "20270323/1800 (二)",
+      "ETD Date/Time": "20270325/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0170-117W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270322/1300 (一)",
-      "ETD Date/Time": "20270323/1400"
+      "ETA Date/Time": "20270327/1300 (六)",
+      "ETD Date/Time": "20270328/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0170-117W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270323/2200 (二)",
-      "ETD Date/Time": "20270325/0600"
+      "ETA Date/Time": "20270328/2200 (日)",
+      "ETD Date/Time": "20270330/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0170-117W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270325/2000 (四)",
-      "ETD Date/Time": "20270326/0500"
+      "ETA Date/Time": "20270330/2000 (二)",
+      "ETD Date/Time": "20270331/0500"
     },
     {
       "Line": "GPM",
       "Voyage": "0172-118E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270327/0600 (六)",
-      "ETD Date/Time": "20270329/2300"
+      "ETA Date/Time": "20270401/0600 (四)",
+      "ETD Date/Time": "20270403/2300"
     },
     {
       "Line": "GPM",
       "Voyage": "0172-118E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270330/0300 (二)",
-      "ETD Date/Time": "20270331/0100"
+      "ETA Date/Time": "20270404/0300 (日)",
+      "ETD Date/Time": "20270405/0100"
     },
     {
       "Line": "GPM",
       "Voyage": "0172-118W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270401/1800 (四)",
-      "ETD Date/Time": "20270403/2100"
+      "ETA Date/Time": "20270406/1800 (二)",
+      "ETD Date/Time": "20270408/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0172-118W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270405/1300 (一)",
-      "ETD Date/Time": "20270406/1400"
+      "ETA Date/Time": "20270410/1300 (六)",
+      "ETD Date/Time": "20270411/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0172-118W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270406/2200 (二)",
-      "ETD Date/Time": "20270408/0600"
+      "ETA Date/Time": "20270411/2200 (日)",
+      "ETD Date/Time": "20270413/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0172-118W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270408/2000 (四)",
-      "ETD Date/Time": "20270409/0500"
+      "ETA Date/Time": "20270413/2000 (二)",
+      "ETD Date/Time": "20270414/0500"
     },
     {
       "Line": "GPM",
       "Voyage": "0174-119E",
       "Port Calling": "GRPIR",
-      "ETA Date/Time": "20270410/0600 (六)",
-      "ETD Date/Time": "20270412/2300"
+      "ETA Date/Time": "20270415/0600 (四)",
+      "ETD Date/Time": "20270417/2300"
     },
     {
       "Line": "GPM",
       "Voyage": "0174-119E",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270413/0300 (二)",
-      "ETD Date/Time": "20270414/0100"
+      "ETA Date/Time": "20270418/0300 (日)",
+      "ETD Date/Time": "20270419/0100"
     },
     {
       "Line": "GPM",
       "Voyage": "0174-119W",
       "Port Calling": "GEPTO",
-      "ETA Date/Time": "20270415/1800 (四)",
-      "ETD Date/Time": "20270417/2100"
+      "ETA Date/Time": "20270420/1800 (二)",
+      "ETD Date/Time": "20270422/2100"
     },
     {
       "Line": "GPM",
       "Voyage": "0174-119W",
       "Port Calling": "ROCNS",
-      "ETA Date/Time": "20270419/1300 (一)",
-      "ETD Date/Time": "20270420/1400"
+      "ETA Date/Time": "20270424/1300 (六)",
+      "ETD Date/Time": "20270425/1400"
     },
     {
       "Line": "GPM",
       "Voyage": "0174-119W",
       "Port Calling": "BGVKN",
-      "ETA Date/Time": "20270420/2200 (二)",
-      "ETD Date/Time": "20270422/0600"
+      "ETA Date/Time": "20270425/2200 (日)",
+      "ETD Date/Time": "20270427/0600"
     },
     {
       "Line": "GPM",
       "Voyage": "0174-119W",
       "Port Calling": "TRBOP",
-      "ETA Date/Time": "20270422/2000 (四)",
-      "ETD Date/Time": "20270423/0500"
+      "ETA Date/Time": "20270427/2000 (二)",
+      "ETD Date/Time": "20270428/0500"
     }
   ]
 }

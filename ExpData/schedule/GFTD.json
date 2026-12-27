@@ -1,22 +1,8 @@
 {
   "scode": "GFTD",
-  "last_updated": "2026-12-25",
-  "total_records": 30,
+  "last_updated": "2026-12-27",
+  "total_records": 28,
   "records": [
-    {
-      "Line": "MD2",
-      "Voyage": "0767-030W",
-      "Port Calling": "CNYYT",
-      "ETA Date/Time": "20260915/0524 (二)",
-      "ETD Date/Time": "20260916/0820"
-    },
-    {
-      "Line": "MD2",
-      "Voyage": "0767-030W",
-      "Port Calling": "SGSGP",
-      "ETA Date/Time": "20260920/1320 (日)",
-      "ETD Date/Time": "20260921/1810"
-    },
     {
       "Line": "MD2",
       "Voyage": "0767-030E",
@@ -70,57 +56,57 @@
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNQND",
-      "ETA Date/Time": "20261214/2000 (一)",
-      "ETD Date/Time": "20261216/0000"
+      "ETA Date/Time": "20261215/1114 (二)",
+      "ETD Date/Time": "20261216/2234"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261217/0500 (四)",
-      "ETD Date/Time": "20261218/1100"
+      "ETA Date/Time": "20261221/0300 (一)",
+      "ETD Date/Time": "20261222/1430"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20261218/2300 (五)",
-      "ETD Date/Time": "20261219/2300"
+      "ETA Date/Time": "20261223/1600 (三)",
+      "ETD Date/Time": "20261224/1700"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261221/0900 (一)",
-      "ETD Date/Time": "20261222/0500"
+      "ETA Date/Time": "20261226/0500 (六)",
+      "ETD Date/Time": "20261226/2230"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20261223/0500 (三)",
-      "ETD Date/Time": "20261223/2300"
+      "ETA Date/Time": "20261227/1900 (日)",
+      "ETD Date/Time": "20261228/1300"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261224/0600 (四)",
-      "ETD Date/Time": "20261225/0400"
+      "ETA Date/Time": "20261228/2200 (一)",
+      "ETD Date/Time": "20261229/2000"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20261228/2200 (一)",
-      "ETD Date/Time": "20261229/2200"
+      "ETA Date/Time": "20270102/1100 (六)",
+      "ETD Date/Time": "20270103/1100"
     },
     {
       "Line": "MD2",
       "Voyage": "0782-031W",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20270110/2200 (日)",
-      "ETD Date/Time": "20270111/1500"
+      "ETA Date/Time": "20270112/2200 (二)",
+      "ETD Date/Time": "20270113/1500"
     },
     {
       "Line": "MD2",

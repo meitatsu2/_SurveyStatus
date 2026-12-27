@@ -1,121 +1,116 @@
 {
   "scode": "EAGL",
-  "last_updated": "2026-12-25",
-  "total_records": 23,
+  "last_updated": "2026-12-27",
+  "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "140.0",
+      "O/B": "153.0",
       "Name": "PINOS,DEXTER PACANG"
     },
     {
       "Rank": "1O",
-      "O/B": "117.0",
+      "O/B": "130.0",
       "Name": "ALANZADO,JERRY BULARON"
     },
     {
       "Rank": "2O",
-      "O/B": "40.0",
+      "O/B": "53.0",
       "Name": "ABERION,ARMANDO JR. MANAYAGA"
     },
     {
       "Rank": "3O",
-      "O/B": "196.0",
-      "Name": "GAMINDE,VJORN ROSS GARCHITORENA"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "74.0",
+      "O/B": "87.0",
       "Name": "BINWAG,JEREMY BOLLA"
     },
     {
+      "Rank": "3O",
+      "O/B": "209.0",
+      "Name": "GAMINDE,VJORN ROSS GARCHITORENA"
+    },
+    {
       "Rank": "CE",
-      "O/B": "56.0",
+      "O/B": "69.0",
       "Name": "GERMISE,MARK JESSAN VELASCO"
     },
     {
       "Rank": "2E",
-      "O/B": "203.0",
-      "Name": "TANCUECO,MICHAEL DELOS-REYES"
-    },
-    {
-      "Rank": "2E",
-      "O/B": "6.0",
+      "O/B": "19.0",
       "Name": "YEE,CRISTOPHER TANGANA"
     },
     {
       "Rank": "3E",
-      "O/B": "56.0",
-      "Name": "GUTIERREZ,JIMMY LEBUSANA"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "74.0",
+      "O/B": "87.0",
       "Name": "OMANA,LOWELL GODITO"
     },
     {
+      "Rank": "3E",
+      "O/B": "69.0",
+      "Name": "GUTIERREZ,JIMMY LEBUSANA"
+    },
+    {
       "Rank": "4E",
-      "O/B": "6.0",
+      "O/B": "19.0",
       "Name": "LAPADA,YOUSUF"
     },
     {
       "Rank": "J4E",
-      "O/B": "16.0",
+      "O/B": "29.0",
       "Name": "MODENA, ZET JUSTINE MAGLAQUI"
     },
     {
       "Rank": "BS",
-      "O/B": "196.0",
+      "O/B": "209.0",
       "Name": "ROBREDILLO,DANTE PASTOR"
     },
     {
       "Rank": "AB",
-      "O/B": "6.0",
-      "Name": "BARRIDA,FELMAR JOHN CONDINO"
-    },
-    {
-      "Rank": "OS(AB)",
-      "O/B": "117.0",
-      "Name": "CASTRO,CHARLIE BAYAWA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "6.0",
+      "O/B": "19.0",
       "Name": "ALVAREZ,ALDRINE ALZAGA"
     },
     {
       "Rank": "AB",
-      "O/B": "117.0",
-      "Name": "RAMIREZ,ARCHIE FROI FERNANDEZ"
+      "O/B": "19.0",
+      "Name": "BARRIDA,FELMAR JOHN CONDINO"
     },
     {
       "Rank": "AB",
-      "O/B": "196.0",
+      "O/B": "209.0",
       "Name": "FELICES,FREDERICK SABSALON"
     },
     {
+      "Rank": "AB",
+      "O/B": "130.0",
+      "Name": "RAMIREZ,ARCHIE FROI FERNANDEZ"
+    },
+    {
+      "Rank": "OS(AB)",
+      "O/B": "130.0",
+      "Name": "CASTRO,CHARLIE BAYAWA"
+    },
+    {
       "Rank": "OS",
-      "O/B": "6.0",
+      "O/B": "19.0",
       "Name": "LEGARA,IRDY CONSTANTINE PERRAL"
     },
     {
       "Rank": "FT",
-      "O/B": "117.0",
+      "O/B": "130.0",
       "Name": "GALVAN,MARTIN LASCONA"
     },
     {
       "Rank": "MM",
-      "O/B": "40.0",
+      "O/B": "53.0",
       "Name": "ENDENCIA,ABELARDO ARCETA"
     },
     {
       "Rank": "JMM",
-      "O/B": "40.0",
+      "O/B": "53.0",
       "Name": "DELITO,MARC RENZ XYRUS CASTILLO"
     },
     {
       "Rank": "CA",
-      "O/B": "117.0",
+      "O/B": "130.0",
       "Name": "DERAMAS,GEORGE BRYAN MANALO"
     }
   ]

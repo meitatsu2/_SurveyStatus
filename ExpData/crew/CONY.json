@@ -1,111 +1,106 @@
 {
   "scode": "CONY",
-  "last_updated": "2026-12-25",
-  "total_records": 21,
+  "last_updated": "2026-12-27",
+  "total_records": 20,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "208.0",
-      "Name": "洪瑋鍵"
-    },
-    {
-      "Rank": "1O",
-      "O/B": "67.0",
-      "Name": "王子祿"
-    },
-    {
-      "Rank": "1O",
-      "O/B": "67.0",
+      "O/B": "80.0",
       "Name": "張育瑋"
     },
     {
+      "Rank": "1O",
+      "O/B": "80.0",
+      "Name": "王子祿"
+    },
+    {
       "Rank": "2O",
-      "O/B": "208.0",
-      "Name": "蔡承祐"
+      "O/B": "4.0",
+      "Name": "范姜育霆"
     },
     {
       "Rank": "3O",
-      "O/B": "110.0",
-      "Name": "張哲源"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "44.0",
+      "O/B": "57.0",
       "Name": "吳庠宏"
     },
     {
+      "Rank": "3O",
+      "O/B": "123.0",
+      "Name": "張哲源"
+    },
+    {
       "Rank": "5O(T5O)",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "鄭明誠"
     },
     {
       "Rank": "CE",
-      "O/B": "208.0",
-      "Name": "孔懷德"
+      "O/B": "4.0",
+      "Name": "陳智明"
     },
     {
       "Rank": "2E",
-      "O/B": "67.0",
+      "O/B": "80.0",
       "Name": "李政隆"
     },
     {
       "Rank": "3E",
-      "O/B": "13.0",
+      "O/B": "26.0",
       "Name": "陳政瑋"
     },
     {
       "Rank": "4E",
-      "O/B": "110.0",
+      "O/B": "123.0",
       "Name": "吳小謙"
     },
     {
       "Rank": "BS",
-      "O/B": "179.0",
-      "Name": "陳自賢"
+      "O/B": "4.0",
+      "Name": "夏銘宏"
     },
     {
       "Rank": "AB",
-      "O/B": "189.0",
-      "Name": "MABULAC,SANNIE BENJAMIN"
+      "O/B": "137.0",
+      "Name": "劉奕宏"
     },
     {
       "Rank": "AB",
-      "O/B": "189.0",
-      "Name": "CAPINAN,MICHAEL PUNO"
+      "O/B": "4.0",
+      "Name": "TAGAYLO, GENDEL BERNARDO"
     },
     {
       "Rank": "AB",
-      "O/B": "189.0",
-      "Name": "MARISCOTES,WARREN DE JUAN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "179.0",
+      "O/B": "192.0",
       "Name": "邱竣銘"
     },
     {
       "Rank": "AB",
-      "O/B": "124.0",
-      "Name": "劉奕宏"
+      "O/B": "4.0",
+      "Name": "DAVID, JAY-P DAMACION"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "4.0",
+      "Name": "ARZAGA, CRISTO RAY RUBINO"
     },
     {
       "Rank": "OS",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "孫兆緯"
     },
     {
       "Rank": "FT",
-      "O/B": "90.0",
+      "O/B": "103.0",
       "Name": "OBISO,MARCELO ALGABRE"
     },
     {
       "Rank": "MM",
-      "O/B": "139.0",
+      "O/B": "152.0",
       "Name": "李彥廷"
     },
     {
       "Rank": "CA",
-      "O/B": "22.0",
+      "O/B": "35.0",
       "Name": "范姜柔"
     }
   ]

@@ -1,141 +1,151 @@
 {
   "scode": "FRNK",
-  "last_updated": "2026-12-25",
-  "total_records": 27,
+  "last_updated": "2026-12-27",
+  "total_records": 29,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "44.0",
-      "Name": "FRANCISCO, JOSE ASTILLERO"
+      "O/B": "57.0",
+      "Name": "FRANCISCO,JOSE ASTILLERO"
     },
     {
       "Rank": "1O",
-      "O/B": "39.0",
-      "Name": "VILLAFUERTE, RAUL-JR. RAMOS"
+      "O/B": "53.0",
+      "Name": "VILLAFUERTE,RAUL-JR. RAMOS"
     },
     {
       "Rank": "2O",
-      "O/B": "44.0",
-      "Name": "LUMAUIG, DEXTER VALENZUELA"
+      "O/B": "57.0",
+      "Name": "LUMAUIG,DEXTER VALENZUELA"
     },
     {
       "Rank": "3O",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "QUINATADCAN,JURECAR ABAO"
     },
     {
       "Rank": "3O",
-      "O/B": "214.0",
+      "O/B": "6.0",
+      "Name": "MONTEALTO,RANIE JUN MAGRARE"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "226.0",
       "Name": "CRISTOBAL,NOEL HUQUERIZA"
     },
     {
-      "Rank": "DC",
-      "O/B": "116.0",
-      "Name": "DEVEZA,RHUIEN EISTER ABAD"
+      "Rank": "3O",
+      "O/B": "6.0",
+      "Name": "PRESNO,RITCHIE CANAYA"
     },
     {
       "Rank": "DC",
-      "O/B": "116.0",
+      "O/B": "128.0",
       "Name": "DELOS SANTOS,JOHN IRISH PADILLA"
     },
     {
+      "Rank": "DC",
+      "O/B": "128.0",
+      "Name": "DEVEZA,RHUIEN EISTER ABAD"
+    },
+    {
       "Rank": "CE",
-      "O/B": "44.0",
+      "O/B": "57.0",
       "Name": "石銘宏"
     },
     {
       "Rank": "2E",
-      "O/B": "132.0",
+      "O/B": "144.0",
       "Name": "付　濤"
     },
     {
       "Rank": "3E",
-      "O/B": "217.0",
+      "O/B": "229.0",
       "Name": "LOPEZ,JEFF ARCEO"
     },
     {
+      "Rank": "3E",
+      "O/B": "6.0",
+      "Name": "MAGBANUA,RAFFY ALOB"
+    },
+    {
       "Rank": "4E",
-      "O/B": "133.0",
+      "O/B": "145.0",
       "Name": "TINOY,PAUL MARK LORENZO"
     },
     {
       "Rank": "4E",
-      "O/B": "116.0",
+      "O/B": "128.0",
       "Name": "DUMANGAS,ALDRIN BALASA"
     },
     {
-      "Rank": "4E",
-      "O/B": "207.0",
-      "Name": "SEBASTIAN,JOSHUA BERANIA"
-    },
-    {
       "Rank": "BS",
-      "O/B": "116.0",
+      "O/B": "128.0",
       "Name": "CASTILLANO,JENIFER TERO"
     },
     {
       "Rank": "AB",
-      "O/B": "207.0",
-      "Name": "OBBUS,CHELITO ALINSUB"
+      "O/B": "53.0",
+      "Name": "SUERTE,AL TENEBROSO"
     },
     {
       "Rank": "AB",
-      "O/B": "207.0",
-      "Name": "ALPUERTO,ALBERTO TOMIAS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "SENTORIAS, ALAN ANIT"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "SUERTE, AL TENEBROSO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "BARBOSA,RODEL ADOBO"
     },
     {
       "Rank": "AB",
-      "O/B": "39.0",
-      "Name": "RETIRO, VINCENT SEMBRANO"
+      "O/B": "53.0",
+      "Name": "SENTORIAS,ALAN ANIT"
     },
     {
       "Rank": "AB",
-      "O/B": "116.0",
+      "O/B": "219.0",
+      "Name": "ALPUERTO,ALBERTO TOMIAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "53.0",
+      "Name": "RETIRO,VINCENT SEMBRANO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "128.0",
       "Name": "LINGAHAN,JOVIAL PERALES"
     },
     {
+      "Rank": "AB",
+      "O/B": "219.0",
+      "Name": "OBBUS,CHELITO ALINSUB"
+    },
+    {
       "Rank": "FT",
-      "O/B": "116.0",
+      "O/B": "128.0",
       "Name": "FERNANDEZ,JESUS-JR. MASIGA"
     },
     {
       "Rank": "MM",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "DARIAGAN,RENEBOY DEGALA"
     },
     {
       "Rank": "MM",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "FUENTES,ARVIN REY CAULA"
     },
     {
       "Rank": "MM",
-      "O/B": "116.0",
+      "O/B": "128.0",
       "Name": "LUISTRO,JONATHAN BAYANI"
     },
     {
       "Rank": "MM",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "MUZONES,J.C. CARL GUMAYAN"
     },
     {
       "Rank": "CA",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "CASAURAN,RAYMOND JAY DE JESUS"
     }
   ]

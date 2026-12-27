@@ -1,111 +1,111 @@
 {
   "scode": "CRTT",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "KURNIAWAN,ADI BAGUS"
     },
     {
       "Rank": "1O",
-      "O/B": "79.0",
+      "O/B": "92.0",
       "Name": "SARAGIH,FIRMAN JHON LOLA"
     },
     {
       "Rank": "2O",
-      "O/B": "171.0",
+      "O/B": "184.0",
       "Name": "HANDUGAN,NOEL-PAUL CURIBA"
     },
     {
       "Rank": "3O",
-      "O/B": "126.0",
-      "Name": "PUTRA,ROCHMAT  BAYU BIMANTARA"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "171.0",
+      "O/B": "184.0",
       "Name": "BANIYA,ZENON ALIGUYON"
     },
     {
+      "Rank": "3O",
+      "O/B": "139.0",
+      "Name": "PUTRA,ROCHMAT  BAYU BIMANTARA"
+    },
+    {
       "Rank": "CE",
-      "O/B": "223.0",
+      "O/B": "236.0",
       "Name": "ETABAG,JOEBERT ALSAGA"
     },
     {
       "Rank": "2E",
-      "O/B": "103.0",
+      "O/B": "116.0",
       "Name": "WINARNO,ENDAR"
     },
     {
       "Rank": "3E",
-      "O/B": "103.0",
-      "Name": "PURWOKO,WAHYU AJI"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "MUZAKKAR,KAHAR"
     },
     {
+      "Rank": "3E",
+      "O/B": "116.0",
+      "Name": "PURWOKO,WAHYU AJI"
+    },
+    {
       "Rank": "4E",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "LEONARDY,RENO"
     },
     {
       "Rank": "BS",
-      "O/B": "141.0",
+      "O/B": "154.0",
       "Name": "SOLOMON,TIRSO TABIQUE"
     },
     {
       "Rank": "AB",
-      "O/B": "126.0",
-      "Name": "DWIJO,PRANOTO  ANTON"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "126.0",
+      "O/B": "139.0",
       "Name": "FAIDZIN,KHOLIF  AMIR"
     },
     {
       "Rank": "AB",
-      "O/B": "171.0",
-      "Name": "BEGASO,JON MIKHAEL MAURICIO"
+      "O/B": "184.0",
+      "Name": "OLANDRES,JOE CALIPH BALUYA"
     },
     {
       "Rank": "AB",
-      "O/B": "171.0",
+      "O/B": "139.0",
+      "Name": "DWIJO,PRANOTO  ANTON"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "184.0",
       "Name": "MONTEMAYOR,EDGAR CARAEL"
     },
     {
       "Rank": "AB",
-      "O/B": "171.0",
-      "Name": "OLANDRES,JOE CALIPH BALUYA"
+      "O/B": "184.0",
+      "Name": "BEGASO,JON MIKHAEL MAURICIO"
     },
     {
       "Rank": "OS",
-      "O/B": "141.0",
+      "O/B": "154.0",
       "Name": "ORANO,JHON ANTHONY JR. ANGUS"
     },
     {
       "Rank": "FT",
-      "O/B": "223.0",
+      "O/B": "236.0",
       "Name": "QUITELES,STEWART PASCUAL"
     },
     {
       "Rank": "FT",
-      "O/B": "20.0",
+      "O/B": "33.0",
       "Name": "AGUSTIANDA, SABRI KARIM"
     },
     {
       "Rank": "MM",
-      "O/B": "223.0",
+      "O/B": "236.0",
       "Name": "SAMONTE,SPIKE POLICARPIO"
     },
     {
       "Rank": "CA",
-      "O/B": "20.0",
+      "O/B": "33.0",
       "Name": "DJAMALUDIN"
     }
   ]

@@ -1,62 +1,62 @@
 {
   "scode": "ELTT",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "total_records": 18,
   "records": [
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "KRKJE",
-      "ETA Date/Time": "20270120/0000 (三)",
-      "ETD Date/Time": "20270120/0000"
+      "ETA Date/Time": "20270118/1400 (一)",
+      "ETD Date/Time": "20270118/1600"
     },
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270120/1300 (三)",
+      "ETA Date/Time": "20270120/1700 (三)",
       "ETD Date/Time": "20270122/0300"
     },
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270124/0400 (日)",
+      "ETA Date/Time": "20270124/0600 (日)",
       "ETD Date/Time": "20270125/2200"
     },
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270126/0800 (二)",
+      "ETA Date/Time": "20270126/1000 (二)",
       "ETD Date/Time": "20270128/1000"
     },
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270129/1800 (五)",
+      "ETA Date/Time": "20270129/2000 (五)",
       "ETD Date/Time": "20270130/1600"
     },
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270131/2200 (日)",
+      "ETA Date/Time": "20270201/0000 (一)",
       "ETD Date/Time": "20270202/0400"
     },
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270205/1700 (五)",
+      "ETA Date/Time": "20270205/2000 (五)",
       "ETD Date/Time": "20270207/0200"
     },
     {
       "Line": "CES",
       "Voyage": "0849-001W",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20270211/1500 (四)",
+      "ETA Date/Time": "20270211/1700 (四)",
       "ETD Date/Time": "20270212/0500"
     },
     {

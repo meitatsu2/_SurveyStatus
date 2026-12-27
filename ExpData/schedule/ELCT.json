@@ -1,7 +1,7 @@
 {
   "scode": "ELCT",
-  "last_updated": "2026-12-25",
-  "total_records": 13,
+  "last_updated": "2026-12-27",
+  "total_records": 18,
   "records": [
     {
       "Line": "CES",
@@ -14,50 +14,50 @@
       "Line": "CES",
       "Voyage": "0848-001W",
       "Port Calling": "CNXGA",
-      "ETA Date/Time": "20270113/1300 (三)",
-      "ETD Date/Time": "20270115/0300"
+      "ETA Date/Time": "20270115/1500 (五)",
+      "ETD Date/Time": "20270116/0900"
     },
     {
       "Line": "CES",
       "Voyage": "0848-001W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270117/0400 (日)",
-      "ETD Date/Time": "20270118/2200"
+      "ETA Date/Time": "20270118/1200 (一)",
+      "ETD Date/Time": "20270119/0600"
     },
     {
       "Line": "CES",
       "Voyage": "0848-001W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270119/0800 (二)",
-      "ETD Date/Time": "20270121/1000"
+      "ETA Date/Time": "20270119/1800 (二)",
+      "ETD Date/Time": "20270120/1200"
     },
     {
       "Line": "CES",
       "Voyage": "0848-001W",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270122/1800 (五)",
-      "ETD Date/Time": "20270123/1600"
+      "ETA Date/Time": "20270122/2000 (五)",
+      "ETD Date/Time": "20270123/1200"
     },
     {
       "Line": "CES",
       "Voyage": "0848-001W",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270124/2200 (日)",
-      "ETD Date/Time": "20270126/0400"
+      "ETA Date/Time": "20270125/0000 (一)",
+      "ETD Date/Time": "20270125/1800"
     },
     {
       "Line": "CES",
       "Voyage": "0848-001W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270129/1700 (五)",
-      "ETD Date/Time": "20270131/0200"
+      "ETA Date/Time": "20270129/2000 (五)",
+      "ETD Date/Time": "20270130/1800"
     },
     {
       "Line": "CES",
       "Voyage": "0848-001W",
       "Port Calling": "LKCMB",
-      "ETA Date/Time": "20270204/1500 (四)",
-      "ETD Date/Time": "20270205/0500"
+      "ETA Date/Time": "20270204/1700 (四)",
+      "ETD Date/Time": "20270205/1000"
     },
     {
       "Line": "CES",
@@ -93,6 +93,41 @@
       "Port Calling": "SGSGP",
       "ETA Date/Time": "20270412/2300 (一)",
       "ETD Date/Time": "20270414/0800"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0848-001E",
+      "Port Calling": "CNXGA",
+      "ETA Date/Time": "20270421/1300 (三)",
+      "ETD Date/Time": "20270423/0300"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0848-001E",
+      "Port Calling": "CNNBO",
+      "ETA Date/Time": "20270425/0400 (日)",
+      "ETD Date/Time": "20270426/2200"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0848-001E",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20270427/0800 (二)",
+      "ETD Date/Time": "20270429/1000"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0848-001E",
+      "Port Calling": "TWTPE",
+      "ETA Date/Time": "20270430/1800 (五)",
+      "ETD Date/Time": "20270501/1600"
+    },
+    {
+      "Line": "CES",
+      "Voyage": "0848-001E",
+      "Port Calling": "CNYYT",
+      "ETA Date/Time": "20270502/2200 (日)",
+      "ETD Date/Time": "20270504/0400"
     }
   ]
 }

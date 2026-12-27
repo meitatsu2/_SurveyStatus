@@ -1,127 +1,152 @@
 {
   "scode": "ECOS",
-  "last_updated": "2026-12-25",
-  "total_records": 24,
+  "last_updated": "2026-12-27",
+  "total_records": 29,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "64.0",
+      "O/B": "77.0",
       "Name": "黃淙勛"
     },
     {
       "Rank": "1O",
-      "O/B": "94.0",
+      "O/B": "107.0",
       "Name": "王逸傑"
     },
     {
       "Rank": "2O",
-      "O/B": "204.0",
+      "O/B": "217.0",
+      "Name": "王長安"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "217.0",
       "Name": "張博堯"
     },
     {
       "Rank": "2O",
-      "O/B": "204.0",
-      "Name": "王長安"
+      "O/B": "2.0",
+      "Name": "鄭逸燊"
     },
     {
-      "Rank": "3O",
-      "O/B": "80.0",
+      "Rank": "2O",
+      "O/B": "93.0",
       "Name": "王銘毅"
     },
     {
+      "Rank": "3O",
+      "O/B": "10.0",
+      "Name": "齊立鑫"
+    },
+    {
       "Rank": "CE",
-      "O/B": "60.0",
+      "O/B": "73.0",
       "Name": "賈擎浩"
     },
     {
       "Rank": "2E",
-      "O/B": "30.0",
+      "O/B": "43.0",
       "Name": "陳風社"
     },
     {
       "Rank": "3E",
-      "O/B": "77.0",
+      "O/B": "90.0",
       "Name": "張　國"
     },
     {
       "Rank": "3E",
-      "O/B": "30.0",
-      "Name": "蔡承霖"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "204.0",
+      "O/B": "217.0",
       "Name": "劉肖飛"
     },
     {
       "Rank": "3E",
-      "O/B": "204.0",
+      "O/B": "43.0",
+      "Name": "蔡承霖"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "217.0",
       "Name": "肖垂河"
     },
     {
       "Rank": "4E",
-      "O/B": "30.0",
+      "O/B": "43.0",
       "Name": "楊　帆"
     },
     {
       "Rank": "BS",
-      "O/B": "77.0",
+      "O/B": "90.0",
       "Name": "張桂松"
     },
     {
       "Rank": "AB",
-      "O/B": "203.0",
-      "Name": "CARPIO,JAN KENNETH ARGANOSA"
+      "O/B": "10.0",
+      "Name": "DOLIENTAS,LOUIE JAMES SOBERE"
     },
     {
       "Rank": "AB",
-      "O/B": "186.0",
-      "Name": "ROGADO,RHOMAR JR VILLANUEVA"
+      "O/B": "10.0",
+      "Name": "OBLENA,JOEMEL OBLEA"
     },
     {
       "Rank": "AB",
-      "O/B": "185.0",
+      "O/B": "198.0",
       "Name": "顧　建"
     },
     {
       "Rank": "AB",
-      "O/B": "203.0",
-      "Name": "ANECITO,HELRON TESTA"
+      "O/B": "10.0",
+      "Name": "LATOGA,MARK RHYAN ENBIEN"
     },
     {
       "Rank": "AB",
-      "O/B": "185.0",
-      "Name": "王志峰"
+      "O/B": "199.0",
+      "Name": "ROGADO,RHOMAR JR VILLANUEVA"
     },
     {
       "Rank": "AB",
-      "O/B": "185.0",
+      "O/B": "198.0",
       "Name": "喻大龍"
     },
     {
+      "Rank": "AB",
+      "O/B": "198.0",
+      "Name": "王志峰"
+    },
+    {
       "Rank": "FT",
-      "O/B": "77.0",
+      "O/B": "90.0",
       "Name": "劉繼祥"
     },
     {
       "Rank": "MM",
-      "O/B": "204.0",
+      "O/B": "10.0",
+      "Name": "姚威揚"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "87.0",
+      "Name": "賴勁文"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "217.0",
       "Name": "林孝謙"
     },
     {
       "Rank": "MM",
-      "O/B": "183.0",
+      "O/B": "196.0",
       "Name": "郭昱呈"
     },
     {
-      "Rank": "MM",
-      "O/B": "74.0",
-      "Name": "賴勁文"
+      "Rank": "CA",
+      "O/B": "217.0",
+      "Name": "王紫斌"
     },
     {
       "Rank": "CA",
-      "O/B": "204.0",
-      "Name": "王紫斌"
+      "O/B": "10.0",
+      "Name": "李鴻毅"
     }
   ]
 }

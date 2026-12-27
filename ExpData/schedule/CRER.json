@@ -1,43 +1,8 @@
 {
   "scode": "CRER",
-  "last_updated": "2026-12-25",
-  "total_records": 76,
+  "last_updated": "2026-12-27",
+  "total_records": 71,
   "records": [
-    {
-      "Line": "CAJ",
-      "Voyage": "0598-144S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20260914/2127 (一)",
-      "ETD Date/Time": "20260915/1118"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0598-144S",
-      "Port Calling": "HTPAP",
-      "ETA Date/Time": "20260916/1236 (三)",
-      "ETD Date/Time": "20260917/1606"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0599-145N",
-      "Port Calling": "PACCT",
-      "ETA Date/Time": "20260920/0716 (日)",
-      "ETD Date/Time": "20260921/0236"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0599-145S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20260922/2054 (二)",
-      "ETD Date/Time": "20260923/1412"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0599-145S",
-      "Port Calling": "HTPAP",
-      "ETA Date/Time": "20260924/1302 (四)",
-      "ETD Date/Time": "20260926/1024"
-    },
     {
       "Line": "CAJ",
       "Voyage": "0600-146N",
@@ -168,372 +133,372 @@
       "Line": "CAJ",
       "Voyage": "0607-153N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20261214/1800 (一)",
-      "ETD Date/Time": "20261215/1600"
+      "ETA Date/Time": "20261214/1628 (一)",
+      "ETD Date/Time": "20261215/1100"
     },
     {
       "Line": "CAJ",
       "Voyage": "0607-153S",
       "Port Calling": "JMKSN",
-      "ETA Date/Time": "20261218/0500 (五)",
-      "ETD Date/Time": "20261218/2200"
+      "ETA Date/Time": "20261217/0248 (四)",
+      "ETD Date/Time": "20261217/1818"
     },
     {
       "Line": "CAJ",
       "Voyage": "0607-153S",
       "Port Calling": "HTPAP",
-      "ETA Date/Time": "20261220/0600 (日)",
-      "ETD Date/Time": "20261221/1600"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0608-154N",
-      "Port Calling": "PAZJP",
-      "ETA Date/Time": "20261223/0700 (三)",
-      "ETD Date/Time": "20261223/1500"
+      "ETA Date/Time": "20261219/2154 (六)",
+      "ETD Date/Time": "20261222/1014"
     },
     {
       "Line": "CAJ",
       "Voyage": "0608-154N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20261223/2000 (三)",
-      "ETD Date/Time": "20261224/2100"
+      "ETA Date/Time": "20261226/1400 (六)",
+      "ETD Date/Time": "20261227/1500"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0608-154N",
+      "Port Calling": "PAZJP",
+      "ETA Date/Time": "20261227/1700 (日)",
+      "ETD Date/Time": "20261228/0100"
     },
     {
       "Line": "CAJ",
       "Voyage": "0608-154S",
       "Port Calling": "JMKSN",
-      "ETA Date/Time": "20261227/0500 (日)",
-      "ETD Date/Time": "20261227/2200"
+      "ETA Date/Time": "20261231/0500 (四)",
+      "ETD Date/Time": "20261231/2200"
     },
     {
       "Line": "CAJ",
       "Voyage": "0608-154S",
       "Port Calling": "HTPAP",
-      "ETA Date/Time": "20261229/0800 (二)",
-      "ETD Date/Time": "20261230/1800"
+      "ETA Date/Time": "20270101/0800 (五)",
+      "ETD Date/Time": "20270102/1800"
     },
     {
       "Line": "CAJ",
       "Voyage": "0609-155N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20261231/0700 (四)",
-      "ETD Date/Time": "20261231/1500"
+      "ETA Date/Time": "20270104/0700 (一)",
+      "ETD Date/Time": "20270104/1500"
     },
     {
       "Line": "CAJ",
       "Voyage": "0609-155N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20261231/2000 (四)",
-      "ETD Date/Time": "20270101/2100"
+      "ETA Date/Time": "20270104/1700 (一)",
+      "ETD Date/Time": "20270105/1800"
     },
     {
       "Line": "CAJ",
       "Voyage": "0609-155S",
       "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270104/0500 (一)",
-      "ETD Date/Time": "20270104/2200"
+      "ETA Date/Time": "20270108/0500 (五)",
+      "ETD Date/Time": "20270108/2200"
     },
     {
       "Line": "CAJ",
       "Voyage": "0609-155S",
       "Port Calling": "HTPAP",
-      "ETA Date/Time": "20270106/0800 (三)",
-      "ETD Date/Time": "20270107/1800"
+      "ETA Date/Time": "20270109/0800 (六)",
+      "ETD Date/Time": "20270110/1800"
     },
     {
       "Line": "CAJ",
       "Voyage": "0610-156N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270109/0700 (六)",
-      "ETD Date/Time": "20270109/1300"
+      "ETA Date/Time": "20270112/0700 (二)",
+      "ETD Date/Time": "20270112/1300"
     },
     {
       "Line": "CAJ",
       "Voyage": "0610-156N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270109/2000 (六)",
-      "ETD Date/Time": "20270110/2100"
+      "ETA Date/Time": "20270112/1600 (二)",
+      "ETD Date/Time": "20270113/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0610-156S",
       "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270110/0500 (日)",
-      "ETD Date/Time": "20270110/2200"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0610-156S",
-      "Port Calling": "HTPAP",
-      "ETA Date/Time": "20270113/1600 (三)",
-      "ETD Date/Time": "20270114/1700"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0611-157N",
-      "Port Calling": "PAZJP",
       "ETA Date/Time": "20270116/0500 (六)",
-      "ETD Date/Time": "20270116/1400"
+      "ETD Date/Time": "20270116/2200"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0610-156S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270118/1600 (一)",
+      "ETD Date/Time": "20270119/1700"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0611-157N",
+      "Port Calling": "PAZJP",
+      "ETA Date/Time": "20270121/0500 (四)",
+      "ETD Date/Time": "20270121/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0611-157N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270116/1600 (六)",
-      "ETD Date/Time": "20270117/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0611-157S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270119/1430 (二)",
-      "ETD Date/Time": "20270120/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0611-157S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270121/1600 (四)",
-      "ETD Date/Time": "20270122/1700"
+      "ETD Date/Time": "20270122/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0611-157S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270124/1430 (日)",
+      "ETD Date/Time": "20270125/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0611-157S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270126/1600 (二)",
+      "ETD Date/Time": "20270127/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0612-158N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270124/0500 (日)",
-      "ETD Date/Time": "20270124/1400"
+      "ETA Date/Time": "20270129/0500 (五)",
+      "ETD Date/Time": "20270129/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0612-158N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270124/1600 (日)",
-      "ETD Date/Time": "20270125/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0612-158S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270127/1430 (三)",
-      "ETD Date/Time": "20270128/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0612-158S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270129/1600 (五)",
-      "ETD Date/Time": "20270130/1700"
+      "ETD Date/Time": "20270130/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0612-158S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270201/1430 (一)",
+      "ETD Date/Time": "20270202/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0612-158S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270203/1600 (三)",
+      "ETD Date/Time": "20270204/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0613-159N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270201/0500 (一)",
-      "ETD Date/Time": "20270201/1400"
+      "ETA Date/Time": "20270206/0500 (六)",
+      "ETD Date/Time": "20270206/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0613-159N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270201/1600 (一)",
-      "ETD Date/Time": "20270202/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0613-159S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270204/1430 (四)",
-      "ETD Date/Time": "20270205/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0613-159S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270206/1600 (六)",
-      "ETD Date/Time": "20270207/1700"
+      "ETD Date/Time": "20270207/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0613-159S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270209/1430 (二)",
+      "ETD Date/Time": "20270210/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0613-159S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270211/1600 (四)",
+      "ETD Date/Time": "20270212/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0614-160N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270209/0500 (二)",
-      "ETD Date/Time": "20270209/1400"
+      "ETA Date/Time": "20270214/0500 (日)",
+      "ETD Date/Time": "20270214/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0614-160N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270209/1600 (二)",
-      "ETD Date/Time": "20270210/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0614-160S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270212/1430 (五)",
-      "ETD Date/Time": "20270213/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0614-160S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270214/1600 (日)",
-      "ETD Date/Time": "20270215/1700"
+      "ETD Date/Time": "20270215/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0614-160S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270217/1430 (三)",
+      "ETD Date/Time": "20270218/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0614-160S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270219/1600 (五)",
+      "ETD Date/Time": "20270220/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0615-161N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270217/0500 (三)",
-      "ETD Date/Time": "20270217/1400"
+      "ETA Date/Time": "20270222/0500 (一)",
+      "ETD Date/Time": "20270222/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0615-161N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270217/1600 (三)",
-      "ETD Date/Time": "20270218/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0615-161S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270220/1430 (六)",
-      "ETD Date/Time": "20270221/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0615-161S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270222/1600 (一)",
-      "ETD Date/Time": "20270223/1700"
+      "ETD Date/Time": "20270223/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0615-161S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270225/1430 (四)",
+      "ETD Date/Time": "20270226/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0615-161S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270227/1600 (六)",
+      "ETD Date/Time": "20270228/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0616-162N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270226/0500 (五)",
-      "ETD Date/Time": "20270226/1400"
+      "ETA Date/Time": "20270303/0500 (三)",
+      "ETD Date/Time": "20270303/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0616-162N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270226/1600 (五)",
-      "ETD Date/Time": "20270227/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0616-162S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270301/1430 (一)",
-      "ETD Date/Time": "20270302/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0616-162S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270303/1600 (三)",
-      "ETD Date/Time": "20270304/1700"
+      "ETD Date/Time": "20270304/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0616-162S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270306/1430 (六)",
+      "ETD Date/Time": "20270307/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0616-162S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270308/1600 (一)",
+      "ETD Date/Time": "20270309/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0617-163N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270307/0500 (日)",
-      "ETD Date/Time": "20270307/1400"
+      "ETA Date/Time": "20270312/0500 (五)",
+      "ETD Date/Time": "20270312/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0617-163N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270307/1600 (日)",
-      "ETD Date/Time": "20270308/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0617-163S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270310/1430 (三)",
-      "ETD Date/Time": "20270311/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0617-163S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270312/1600 (五)",
-      "ETD Date/Time": "20270313/1700"
+      "ETD Date/Time": "20270313/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0617-163S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270315/1430 (一)",
+      "ETD Date/Time": "20270316/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0617-163S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270317/1600 (三)",
+      "ETD Date/Time": "20270318/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0618-164N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270316/0500 (二)",
-      "ETD Date/Time": "20270316/1400"
+      "ETA Date/Time": "20270321/0500 (日)",
+      "ETD Date/Time": "20270321/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0618-164N",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270316/1600 (二)",
-      "ETD Date/Time": "20270317/1900"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0618-164S",
-      "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270319/1430 (五)",
-      "ETD Date/Time": "20270320/0530"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0618-164S",
-      "Port Calling": "HTPAP",
       "ETA Date/Time": "20270321/1600 (日)",
-      "ETD Date/Time": "20270322/1700"
+      "ETD Date/Time": "20270322/1900"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0618-164S",
+      "Port Calling": "JMKSN",
+      "ETA Date/Time": "20270324/1430 (三)",
+      "ETD Date/Time": "20270325/0530"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0618-164S",
+      "Port Calling": "HTPAP",
+      "ETA Date/Time": "20270326/1600 (五)",
+      "ETD Date/Time": "20270327/1700"
     },
     {
       "Line": "CAJ",
       "Voyage": "0619-165N",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270323/0500 (二)",
-      "ETD Date/Time": "20270323/1400"
-    },
-    {
-      "Line": "CAJ",
-      "Voyage": "0619-165N",
-      "Port Calling": "PACCT",
-      "ETA Date/Time": "20270323/1600 (二)",
-      "ETD Date/Time": "20270324/1900"
+      "ETA Date/Time": "20270330/0500 (二)",
+      "ETD Date/Time": "20270330/1400"
     },
     {
       "Line": "CAJ",
       "Voyage": "0618-164S",
       "Port Calling": "PAZJP",
-      "ETA Date/Time": "20270325/0500 (四)",
-      "ETD Date/Time": "20270325/1400"
+      "ETA Date/Time": "20270330/0500 (二)",
+      "ETD Date/Time": "20270330/1400"
+    },
+    {
+      "Line": "CAJ",
+      "Voyage": "0619-165N",
+      "Port Calling": "PACCT",
+      "ETA Date/Time": "20270330/1600 (二)",
+      "ETD Date/Time": "20270331/1900"
     },
     {
       "Line": "CAJ",
       "Voyage": "0618-164S",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270325/1600 (四)",
-      "ETD Date/Time": "20270326/1900"
+      "ETA Date/Time": "20270330/1600 (二)",
+      "ETD Date/Time": "20270331/1900"
     },
     {
       "Line": "CAJ",
       "Voyage": "0619-165S",
       "Port Calling": "JMKSN",
-      "ETA Date/Time": "20270326/1430 (五)",
-      "ETD Date/Time": "20270327/0530"
+      "ETA Date/Time": "20270402/1430 (五)",
+      "ETD Date/Time": "20270403/0530"
     },
     {
       "Line": "CAJ",
       "Voyage": "0619-165S",
       "Port Calling": "HTPAP",
-      "ETA Date/Time": "20270328/1600 (日)",
-      "ETD Date/Time": "20270329/1700"
+      "ETA Date/Time": "20270404/1600 (日)",
+      "ETD Date/Time": "20270405/1700"
     }
   ]
 }
