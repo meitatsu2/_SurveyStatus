@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LEARNED",
   "VSL_CODE": "LERN",
-  "last_updated": "2026-12-23",
-  "total_records": 8,
+  "last_updated": "2026-12-27",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2027/01/15",
@@ -67,6 +67,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/25",
+      "CODE": "CF01",
+      "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

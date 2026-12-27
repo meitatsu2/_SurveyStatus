@@ -1,32 +1,64 @@
 {
   "VESSEL": "EVER WISH",
   "VSL_CODE": "WISH",
-  "last_updated": "2026-12-23",
-  "total_records": 3,
+  "last_updated": "2026-12-27",
+  "total_records": 7,
   "records": [
     {
-      "DUE_DATE": "2027/01/01",
-      "CODE": "CF02",
-      "NAME": "LIFERAFT HRU",
-      "SCHEDULE_DATE": "2026/12/02",
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "2026/03/18",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work//"
+      "REMARK": "海上"
     },
     {
-      "DUE_DATE": "2027/01/16",
-      "CODE": "CF01",
-      "NAME": "LIFERAFSHIPT CERT.",
-      "SCHEDULE_DATE": "2026/12/16",
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CF03",
+      "NAME": "LIFEJACKET ANNUAL",
+      "SCHEDULE_DATE": "2026/03/18",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排更換之港口及日期。"
+      "REMARK": "旭陽"
     },
     {
-      "DUE_DATE": "2027/02/20",
-      "CODE": "CF04",
-      "NAME": "IMMERSION SUIT INSP (<10Y)",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2026/03/18",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "旭陽"
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2026/03/18",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "旭陽"
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2026/03/18",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "旭陽"
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CF14",
+      "NAME": "P.F.E. CO2 ANNUAL",
+      "SCHEDULE_DATE": "2026/03/18",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "旭陽"
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "2026/03/18",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "旭陽"
     }
   ]
 }

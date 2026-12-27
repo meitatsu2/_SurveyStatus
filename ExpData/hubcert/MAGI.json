@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER MAGI",
   "VSL_CODE": "MAGI",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 12,
   "records": [
     {
@@ -56,9 +56,9 @@
       "DUE_DATE": "2027/01/27",
       "CODE": "CA19",
       "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2027/01/11",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "廠商遠端協助中"
     },
     {
       "DUE_DATE": "2027/03/14",

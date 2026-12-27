@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER OCEAN",
   "VSL_CODE": "OEAN",
-  "last_updated": "2026-12-23",
-  "total_records": 3,
+  "last_updated": "2026-12-27",
+  "total_records": 2,
   "records": [
     {
       "DUE_DATE": "2027/01/01",
@@ -16,14 +16,6 @@
       "DUE_DATE": "2027/01/25",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/02/08",
-      "CODE": "CF04",
-      "NAME": "IMMERSION SUIT INSP (<10Y)",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"

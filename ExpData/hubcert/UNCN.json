@@ -1,9 +1,17 @@
 {
   "VESSEL": "EVER UNICORN",
   "VSL_CODE": "UNCN",
-  "last_updated": "2026-12-23",
-  "total_records": 1,
+  "last_updated": "2026-12-27",
+  "total_records": 2,
   "records": [
+    {
+      "DUE_DATE": "2027/01/22",
+      "CODE": "CA19",
+      "NAME": "CLASS OUTSTANDING ITEMS",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work//"
+    },
     {
       "DUE_DATE": "2027/02/01",
       "CODE": "CE11",

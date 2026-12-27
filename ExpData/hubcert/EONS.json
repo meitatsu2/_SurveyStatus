@@ -1,14 +1,14 @@
 {
   "VESSEL": "EVER EON",
   "VSL_CODE": "EONS",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 1,
   "records": [
     {
       "DUE_DATE": "2027/03/16",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/11/14",
+      "SCHEDULE_DATE": "2027/02/24",
       "PLANNED_PORT": "SGSGP",
       "REMARK": ""
     }

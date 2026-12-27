@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-POPULAR",
   "VSL_CODE": "PPLR",
-  "last_updated": "2026-12-23",
-  "total_records": 2,
+  "last_updated": "2026-12-27",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/02/06",
@@ -17,6 +17,22 @@
       "CODE": "CF07",
       "NAME": "FIXED CO2 2Y WEIGHTING",
       "SCHEDULE_DATE": "2025/03/02",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "Arrange inspection at Kaohsiung Port"
+    },
+    {
+      "DUE_DATE": "2027/03/23",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2025/03/02",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "Arrange inspection at Kaohsiung Port"
+    },
+    {
+      "DUE_DATE": "2027/03/23",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2025/04/12",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "Arrange inspection at Kaohsiung Port"
     }

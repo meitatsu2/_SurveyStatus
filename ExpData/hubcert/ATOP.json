@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ATOP",
   "VSL_CODE": "ATOP",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 1,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/08/20",
       "PLANNED_PORT": "CNQND",
-      "REMARK": "08/22靠泊青島時進行換新"
+      "REMARK": "Please Update Record / Arrange Work// 08/22靠泊青島時進行換新"
     }
   ]
 }

@@ -1,25 +1,9 @@
 {
   "VESSEL": "EVER OASIS",
   "VSL_CODE": "OASI",
-  "last_updated": "2026-12-23",
-  "total_records": 4,
+  "last_updated": "2026-12-27",
+  "total_records": 3,
   "records": [
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CF10",
-      "NAME": "EEBD ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/15",
-      "CODE": "CF12",
-      "NAME": "SCBA ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2027/02/28",
       "CODE": "CD01",
@@ -32,6 +16,14 @@
       "DUE_DATE": "2027/03/13",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LISSOME",
   "VSL_CODE": "LISM",
-  "last_updated": "2026-12-23",
-  "total_records": 3,
+  "last_updated": "2026-12-27",
+  "total_records": 4,
   "records": [
     {
       "DUE_DATE": "2027/02/01",
@@ -27,6 +27,14 @@
       "SCHEDULE_DATE": "2025/04/30",
       "PLANNED_PORT": "SGSGP",
       "REMARK": "BRSTO 2025/04/01 洽詢代理安排"
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "2025/02/10",
+      "PLANNED_PORT": "SGSGP",
+      "REMARK": "船端尚未提出申請，請船端要提出工單。"
     }
   ]
 }

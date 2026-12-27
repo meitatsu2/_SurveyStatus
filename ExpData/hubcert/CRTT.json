@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER CHART",
   "VSL_CODE": "CRTT",
-  "last_updated": "2026-12-23",
-  "total_records": 8,
+  "last_updated": "2026-12-27",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2027/01/13",
@@ -64,6 +64,30 @@
       "DUE_DATE": "2027/03/09",
       "CODE": "CF07",
       "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/26",
+      "CODE": "CA11",
+      "NAME": "IAFS CERT.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/26",
+      "CODE": "CB04",
+      "NAME": "D/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/26",
+      "CODE": "CB05",
+      "NAME": "B/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER WIZ",
   "VSL_CODE": "WIZZ",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 14,
   "records": [
     {
@@ -112,8 +112,8 @@
       "DUE_DATE": "2027/03/15",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2027/03/12",
+      "PLANNED_PORT": "HKHKG",
       "REMARK": ""
     }
   ]

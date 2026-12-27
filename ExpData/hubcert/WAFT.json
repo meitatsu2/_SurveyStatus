@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER WAFT",
   "VSL_CODE": "WAFT",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 2,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/02/03",
       "PLANNED_PORT": "VNHCM",
-      "REMARK": "Please Update Record / Arrange Work// 安排2026/ 2/8 VNHCM"
+      "REMARK": "Please Update Record / Rearrange Work// 安排2026/ 2/8 VNHCM"
     },
     {
       "DUE_DATE": "2027/03/04",

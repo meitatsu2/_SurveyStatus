@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ART",
   "VSL_CODE": "ARTX",
-  "last_updated": "2026-12-23",
-  "total_records": 6,
+  "last_updated": "2026-12-27",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2026/12/29",
@@ -51,6 +51,14 @@
       "SCHEDULE_DATE": "2026/03/12",
       "PLANNED_PORT": "TWTPE",
       "REMARK": "安排20260312台北"
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CC03",
+      "NAME": "RADIO STATION",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

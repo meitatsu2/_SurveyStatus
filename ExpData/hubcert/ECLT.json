@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ECLAT",
   "VSL_CODE": "ECLT",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 2,
   "records": [
     {
@@ -16,8 +16,8 @@
       "DUE_DATE": "2027/03/16",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2027/02/25",
+      "PLANNED_PORT": "NLRDM",
       "REMARK": ""
     }
   ]

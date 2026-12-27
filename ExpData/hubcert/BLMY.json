@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER BALMY",
   "VSL_CODE": "BLMY",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 1,
   "records": [
     {
       "DUE_DATE": "2027/02/28",
       "CODE": "CF01",
       "NAME": "LIFERAFSHIPT CERT.",
-      "SCHEDULE_DATE": "2027/01/04",
+      "SCHEDULE_DATE": "2027/02/01",
       "PLANNED_PORT": "TWTPE",
-      "REMARK": "預計安排年檢之港口及日期"
+      "REMARK": "預計安排2/01 TPE施作"
     }
   ]
 }

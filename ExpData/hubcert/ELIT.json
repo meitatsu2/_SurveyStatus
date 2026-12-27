@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER ELITE",
   "VSL_CODE": "ELIT",
-  "last_updated": "2026-12-23",
-  "total_records": 8,
+  "last_updated": "2026-12-27",
+  "total_records": 7,
   "records": [
-    {
-      "DUE_DATE": "2026/12/29",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/12/26",
-      "PLANNED_PORT": "JPTYO",
-      "REMARK": "船端回報預計JPTYO 20261226申請更換"
-    },
     {
       "DUE_DATE": "2027/02/11",
       "CODE": "CF03",

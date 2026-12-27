@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER FORTUNE",
   "VSL_CODE": "FRTN",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 2,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

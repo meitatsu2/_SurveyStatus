@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER EXCEL",
   "VSL_CODE": "EXEL",
-  "last_updated": "2026-12-23",
-  "total_records": 2,
+  "last_updated": "2026-12-27",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/01/27",
@@ -19,6 +19,14 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": "Please Schedule / Arrange Work//"
+    },
+    {
+      "DUE_DATE": "2027/03/25",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "2026/03/25",
+      "PLANNED_PORT": "SGSGP",
+      "REMARK": ""
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PROSPER",
   "VSL_CODE": "PRSP",
-  "last_updated": "2026-12-23",
-  "total_records": 10,
+  "last_updated": "2026-12-27",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2027/02/13",
@@ -80,6 +80,14 @@
       "DUE_DATE": "2027/03/16",
       "CODE": "CA12",
       "NAME": "BWMS CERT",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/23",
+      "CODE": "CD01",
+      "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER AIM",
   "VSL_CODE": "AIMS",
-  "last_updated": "2026-12-23",
-  "total_records": 4,
+  "last_updated": "2026-12-27",
+  "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2026/12/29",
@@ -35,6 +35,14 @@
       "SCHEDULE_DATE": "2026/03/18",
       "PLANNED_PORT": "NLRDM",
       "REMARK": "3/18 NLRDM交換"
+    },
+    {
+      "DUE_DATE": "2027/03/24",
+      "CODE": "CA12",
+      "NAME": "BWMS CERT",
+      "SCHEDULE_DATE": "2026/10/02",
+      "PLANNED_PORT": "CNZOS",
+      "REMARK": "Plan dock in CNZOS on OCT/02"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LOTUS",
   "VSL_CODE": "LTUS",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 20,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "FIXED CO2 10Y HYD. TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 已在青島北海進塢，將在塢期間完成這項檢驗工作。"
     },
     {
       "DUE_DATE": "2026/12/28",

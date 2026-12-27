@@ -1,73 +1,9 @@
 {
   "VESSEL": "EVER SIGMA",
   "VSL_CODE": "SGMA",
-  "last_updated": "2026-12-23",
-  "total_records": 12,
+  "last_updated": "2026-12-27",
+  "total_records": 5,
   "records": [
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF01",
-      "NAME": "LIFERAFSHIPT CERT.",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF03",
-      "NAME": "LIFEJACKET ANNUAL",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF06",
-      "NAME": "FIXED CO2 ANNUAL",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF10",
-      "NAME": "EEBD ANNUAL",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF14",
-      "NAME": "P.F.E. CO2 ANNUAL",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF16",
-      "NAME": "P.F.E. FOAM ANNUAL",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF18",
-      "NAME": "P.F.E. DP ANNUAL",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
-    {
-      "DUE_DATE": "2027/01/21",
-      "CODE": "CF19",
-      "NAME": "P.F.E. DP CHARGE",
-      "SCHEDULE_DATE": "2026/12/15",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排高雄施作"
-    },
     {
       "DUE_DATE": "2027/01/23",
       "CODE": "CA19",
@@ -96,6 +32,14 @@
       "DUE_DATE": "2027/03/09",
       "CODE": "CF07",
       "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/24",
+      "CODE": "CE01",
+      "NAME": "GMDSS SHOREBASE",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

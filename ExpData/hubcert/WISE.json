@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER WISE",
   "VSL_CODE": "WISE",
-  "last_updated": "2026-12-23",
-  "total_records": 12,
+  "last_updated": "2026-12-27",
+  "total_records": 13,
   "records": [
     {
       "DUE_DATE": "2027/01/20",
@@ -74,7 +74,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261211 已發信提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261211 已發信提醒船端"
     },
     {
       "DUE_DATE": "2027/02/27",
@@ -96,6 +96,14 @@
       "DUE_DATE": "2027/03/11",
       "CODE": "CF07",
       "NAME": "FIXED CO2 2Y WEIGHTING",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CB14",
+      "NAME": "IOPP A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BEING",
   "VSL_CODE": "BENG",
-  "last_updated": "2026-12-23",
-  "total_records": 2,
+  "last_updated": "2026-12-27",
+  "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/03/08",
@@ -10,15 +10,23 @@
       "NAME": "LIFERAFSHIPT CERT.",
       "SCHEDULE_DATE": "2027/02/07",
       "PLANNED_PORT": "TWTPE",
-      "REMARK": "預計安排年檢之港口及日期"
+      "REMARK": "預計安排2/07 TPE施作"
     },
     {
       "DUE_DATE": "2027/03/15",
       "CODE": "CD01",
       "NAME": "SSCEC",
+      "SCHEDULE_DATE": "2027/01/30",
+      "PLANNED_PORT": "THLCH",
+      "REMARK": "安排 THLCH更換"
+    },
+    {
+      "DUE_DATE": "2027/03/26",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "因船期delay 已安排20260917 THLCH更換"
+      "REMARK": ""
     }
   ]
 }

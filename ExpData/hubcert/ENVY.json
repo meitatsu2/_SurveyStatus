@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER ENVOY",
   "VSL_CODE": "ENVY",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 7,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "FIXED CO2 ANNUAL",
       "SCHEDULE_DATE": "2026/12/24",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Keep Watching!// 安排KSG實施檢驗"
+      "REMARK": "Please Update Record / Rearrange Work// 安排KSG實施檢驗"
     },
     {
       "DUE_DATE": "2027/01/02",
@@ -26,7 +26,7 @@
       "NAME": "FIXED CO2 5Y VALVE CHECK",
       "SCHEDULE_DATE": "2026/12/24",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "ENVY26C09801R1"
+      "REMARK": "Please Update Record / Rearrange Work// ENVY26C09801R1"
     },
     {
       "DUE_DATE": "2027/02/01",
@@ -48,9 +48,9 @@
       "DUE_DATE": "2027/03/09",
       "CODE": "CC01",
       "NAME": "COR (CERT. OF REGISTER)",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": ""
+      "SCHEDULE_DATE": "2027/01/06",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "與海技討論，2027/JAN做更換"
     },
     {
       "DUE_DATE": "2027/03/09",

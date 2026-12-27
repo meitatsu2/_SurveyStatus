@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER LAWFUL",
   "VSL_CODE": "LWFL",
-  "last_updated": "2026-12-23",
-  "total_records": 17,
+  "last_updated": "2026-12-27",
+  "total_records": 18,
   "records": [
     {
       "DUE_DATE": "2026/12/24",
@@ -10,7 +10,7 @@
       "NAME": "CALIBRATION CHECK CERTIFICATE FOR CD TANK",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2027/01/08",
@@ -136,6 +136,14 @@
       "DUE_DATE": "2027/03/01",
       "CODE": "CE04",
       "NAME": "VDR BEACON BATTERY",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/27",
+      "CODE": "CF11",
+      "NAME": "EEBD CYL. HYD. TEST",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
