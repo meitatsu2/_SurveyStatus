@@ -1,6 +1,6 @@
 {
   "vessel_name": "EVER BRAVE",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "total_records": 8,
   "records": [
     {
@@ -42,13 +42,13 @@
     {
       "DUE_DATE": "2099/12/31",
       "CLASS": "AB",
-      "DESCRIPTION": "ABS Non-Conformity : Requirement\nISM code \n10.1 The Company should establish procedures to ensure that the ship is maintained in conformity with the provisions of the relevant rules and regulations and with any additional requirements, which may be established by the Company.\n10.2. In meeting these requirements the Company should ensure that:\n10.2.1 inspections are held at appropriate intervals;\n10.2.2 any nonconformity is reported with its possible cause, if known;\n10.2.3 appropriate corrective action is taken; and\n10.2.4 records of these activities are maintained.\nEvidence \nThe Gray water overboard valve was found with temporary repairs (Cement box), at engine room 3rd deck, starboard side, frame 20. \nBased on Chief Engineer handing over report dated January 2025, the temporary repair were documented.\nNature of finding\nThe identified defect with temporary repair was not reported to company or classification society. \nImmediate corrective actions taken\nThe Master has formally informed the Company of the defect and submitted a formal request to the attending auditor/surveyor to document the defect in accordance with ABS Class Rules. SAC Work Order No. 7956385 was opened, and a Condition of Class (COC) was issued for a period of three months, until 21 February 2027.",
+      "DESCRIPTION": "ABS Outstanding : The Gray water overboard valve was found with temporary repairs (Cement box), at engine room 3rd deck, starboard side, frame 20. \nClose up examine of the temporary repair found that it remains intact and tight, without sign of water leakage.",
       "CODE": "CA19"
     },
     {
       "DUE_DATE": "2099/12/31",
       "CLASS": "AB",
-      "DESCRIPTION": "ABS Outstanding : The Gray water overboard valve was found with temporary repairs (Cement box), at engine room 3rd deck, starboard side, frame 20. \nClose up examine of the temporary repair found that it remains intact and tight, without sign of water leakage.",
+      "DESCRIPTION": "ABS Non-Conformity : Requirement\nISM code \n10.1 The Company should establish procedures to ensure that the ship is maintained in conformity with the provisions of the relevant rules and regulations and with any additional requirements, which may be established by the Company.\n10.2. In meeting these requirements the Company should ensure that:\n10.2.1 inspections are held at appropriate intervals;\n10.2.2 any nonconformity is reported with its possible cause, if known;\n10.2.3 appropriate corrective action is taken; and\n10.2.4 records of these activities are maintained.\nEvidence \nThe Gray water overboard valve was found with temporary repairs (Cement box), at engine room 3rd deck, starboard side, frame 20. \nBased on Chief Engineer handing over report dated January 2025, the temporary repair were documented.\nNature of finding\nThe identified defect with temporary repair was not reported to company or classification society. \nImmediate corrective actions taken\nThe Master has formally informed the Company of the defect and submitted a formal request to the attending auditor/surveyor to document the defect in accordance with ABS Class Rules. SAC Work Order No. 7956385 was opened, and a Condition of Class (COC) was issued for a period of three months, until 21 February 2027.",
       "CODE": "CA19"
     }
   ]

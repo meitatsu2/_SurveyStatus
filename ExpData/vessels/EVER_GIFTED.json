@@ -1,14 +1,8 @@
 {
   "vessel_name": "EVER GIFTED",
-  "last_updated": "2026-12-23",
-  "total_records": 23,
+  "last_updated": "2026-12-27",
+  "total_records": 7,
   "records": [
-    {
-      "DUE_DATE": "2027/01/10",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Boiler Survey",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2027/01/10",
       "CLASS": "NK",
@@ -19,96 +13,6 @@
       "DUE_DATE": "2027/01/10",
       "CLASS": "NK",
       "DESCRIPTION": "Anti-Fouling Systems - Periodical Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Intermediate Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Class - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Load Line - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Safety Construction - Intermediate Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Safety Construction - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Safety Equipment - Periodical Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Safety Equipment - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Safety Radio - Periodical Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "OPP (MARPOL Annex I) - Intermediate Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "OPP (MARPOL Annex I) - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "APP (MARPOL Annex VI) - Intermediate Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "APP (MARPOL Annex VI) - Annual Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Ballast Water Management - Intermediate Survey",
-      "CODE": ""
-    },
-    {
-      "DUE_DATE": "2027/03/12",
-      "CLASS": "NK",
-      "DESCRIPTION": "Ballast Water Management - Annual Survey",
       "CODE": ""
     },
     {

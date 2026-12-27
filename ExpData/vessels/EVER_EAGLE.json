@@ -1,8 +1,14 @@
 {
   "vessel_name": "EVER EAGLE",
-  "last_updated": "2026-12-23",
-  "total_records": 9,
+  "last_updated": "2026-12-27",
+  "total_records": 10,
   "records": [
+    {
+      "DUE_DATE": "2027/06/22",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 1Remote",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2029/10/30",
       "CLASS": "AB",

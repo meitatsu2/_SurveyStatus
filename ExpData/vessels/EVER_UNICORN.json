@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER UNICORN",
-  "last_updated": "2026-12-23",
-  "total_records": 7,
+  "last_updated": "2026-12-27",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2028/10/17",
@@ -38,6 +38,18 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Tail Shaft",
       "CODE": "CB06"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : As reported by the Owner, the lube oil cooler of No. 2 generator engine was found leakage.\nOwner confirmed that the spare part can't be delivered before departure and will be supplied until next port at Shanghai, China.\nElectric load analysis was checked, there are four sets of generators, and it was confirmed that remaining three sets of Main Generator (3 x 1170 kw) can meet SOLAS requirement.\nIt was also noted that remaining power is sufficient for ship at port in/out without bow thruster due to bow thruster to be inoperative when ship load full numbers of reefer containers - 570 pcs, thus loading reefer containers will be limited to 462 pcs as per calculation. \nIt was confirmed with ship crew that with reduced number of reefers.",
+      "CODE": "CA19"
+    },
+    {
+      "DUE_DATE": "2099/12/31",
+      "CLASS": "AB",
+      "DESCRIPTION": "ABS Outstanding : As reported by the Owner, the Bow Thruster was found to be inoperative.\nThe following countermeasures had been implemented:\n1. During berthing operations, two (2) tugboats will be employed, with additional tug assistance arranged if required by the Master, to ensure safe mooring operations. The main engine shall be kept in stand by to respond any contingency.\n2. In the event of adverse weather conditions or increased wind force, tugboats will be arranged to push against the vessel's side during berthing to maintain vessel control.\n3. The additional risk-reduction control measures specified in the Shipboard Risk Assessment Form were followed, same was reviewed and uploaded into work order.\n4. All crewmembers were made aware that the inoperative bow thruster through Shipboard Safety Meeting took place on 22 December 2026, same was reviewed and uploaded into work order.",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2099/12/31",
