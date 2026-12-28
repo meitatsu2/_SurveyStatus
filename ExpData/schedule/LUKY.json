@@ -1,22 +1,8 @@
 {
   "scode": "LUKY",
-  "last_updated": "2026-12-27",
-  "total_records": 27,
+  "last_updated": "2026-12-28",
+  "total_records": 25,
   "records": [
-    {
-      "Line": "OGME",
-      "Voyage": "0012-084E",
-      "Port Calling": "MYPKL",
-      "ETA Date/Time": "20260922/0630 (二)",
-      "ETD Date/Time": "20260922/2105"
-    },
-    {
-      "Line": "AUG",
-      "Voyage": "085E",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260927/0330 (日)",
-      "ETD Date/Time": "20260927/1914"
-    },
     {
       "Line": "AUG",
       "Voyage": "085E",
@@ -77,8 +63,8 @@
       "Line": "AUG",
       "Voyage": "086E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261226/0430 (六)",
-      "ETD Date/Time": "20261226/1530"
+      "ETA Date/Time": "20261225/2310 (五)",
+      "ETD Date/Time": "20261226/1502"
     },
     {
       "Line": "AUG",

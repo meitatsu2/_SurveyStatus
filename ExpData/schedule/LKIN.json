@@ -1,22 +1,8 @@
 {
   "scode": "LKIN",
-  "last_updated": "2026-12-27",
-  "total_records": 26,
+  "last_updated": "2026-12-28",
+  "total_records": 24,
   "records": [
-    {
-      "Line": "CPS",
-      "Voyage": "1235-071W",
-      "Port Calling": "USLAX",
-      "ETA Date/Time": "20260918/0412 (五)",
-      "ETD Date/Time": "20260922/1827"
-    },
-    {
-      "Line": "CPS",
-      "Voyage": "1235-071W",
-      "Port Calling": "USOKL",
-      "ETA Date/Time": "20260924/1654 (四)",
-      "ETD Date/Time": "20260926/0536"
-    },
     {
       "Line": "CPS",
       "Voyage": "1235-071W",
@@ -99,42 +85,42 @@
       "Voyage": "0805-072W",
       "Port Calling": "HKHKG",
       "ETA Date/Time": "20270108/0600 (五)",
-      "ETD Date/Time": "20270109/1200"
+      "ETD Date/Time": "20270108/2200"
     },
     {
       "Line": "TPN",
       "Voyage": "0510-073E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270112/0600 (二)",
-      "ETD Date/Time": "20270113/1200"
+      "ETA Date/Time": "20270112/0100 (二)",
+      "ETD Date/Time": "20270113/0500"
     },
     {
       "Line": "TPN",
       "Voyage": "0510-073E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270114/1100 (四)",
-      "ETD Date/Time": "20270115/2000"
+      "ETA Date/Time": "20270114/1300 (四)",
+      "ETD Date/Time": "20270115/1300"
     },
     {
       "Line": "TPN",
       "Voyage": "0510-073E",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270118/0600 (一)",
+      "ETA Date/Time": "20270118/0800 (一)",
       "ETD Date/Time": "20270119/0000"
     },
     {
       "Line": "TPN",
       "Voyage": "0510-073E",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270119/1900 (二)",
-      "ETD Date/Time": "20270121/0130"
+      "ETA Date/Time": "20270119/2100 (二)",
+      "ETD Date/Time": "20270120/1900"
     },
     {
       "Line": "TPN",
       "Voyage": "0510-073W",
       "Port Calling": "USTCM",
-      "ETA Date/Time": "20270202/2300 (二)",
-      "ETD Date/Time": "20270206/0500"
+      "ETA Date/Time": "20270203/0500 (三)",
+      "ETD Date/Time": "20270206/1100"
     },
     {
       "Line": "TPN",

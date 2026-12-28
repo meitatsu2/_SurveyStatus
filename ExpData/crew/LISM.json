@@ -1,131 +1,131 @@
 {
   "scode": "LISM",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "185.0",
+      "O/B": "197.0",
       "Name": "VERGARA,EDGAR EWICAN"
     },
     {
       "Rank": "1O",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "SERRANO,BAGASMEL REQUITA"
     },
     {
       "Rank": "2O",
-      "O/B": "185.0",
-      "Name": "PATRICIO,ELMER-AMANDO AGUSTIN"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "15.0",
+      "O/B": "27.0",
       "Name": "ASPERO,STRIKER BANES"
     },
     {
+      "Rank": "2O",
+      "O/B": "197.0",
+      "Name": "PATRICIO,ELMER-AMANDO AGUSTIN"
+    },
+    {
       "Rank": "3O",
-      "O/B": "185.0",
+      "O/B": "197.0",
       "Name": "SOLOMON,FRANCIS DE LA CRUZ"
     },
     {
       "Rank": "DC",
-      "O/B": "101.0",
+      "O/B": "113.0",
       "Name": "MARIA,CAOLAN EMILE"
     },
     {
       "Rank": "CE",
-      "O/B": "15.0",
+      "O/B": "27.0",
       "Name": "牛春寶"
     },
     {
       "Rank": "2E",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "NARVAEZ,AIEN GLENN PALENCIA"
     },
     {
       "Rank": "3E",
-      "O/B": "15.0",
+      "O/B": "27.0",
       "Name": "QUEBEC,CARL-FRANCIS MENDIOLA"
     },
     {
       "Rank": "4E",
-      "O/B": "185.0",
+      "O/B": "197.0",
       "Name": "GUAY,LESTER MAGUIWID"
     },
     {
       "Rank": "4E",
-      "O/B": "15.0",
+      "O/B": "27.0",
       "Name": "BAUTISTA,JOMELLE CONTE"
     },
     {
       "Rank": "4E",
-      "O/B": "185.0",
+      "O/B": "197.0",
       "Name": "PATNAAN,HAROLD BUYAWE"
     },
     {
       "Rank": "EC",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "APOLONIO,JHON REY GUTIERREZ"
     },
     {
       "Rank": "EC",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "BENITEZ,VICTOR ELIAS VIRTUSIO"
     },
     {
       "Rank": "BS",
-      "O/B": "185.0",
+      "O/B": "197.0",
       "Name": "CARAGAYAN,REY-ANTHONY RETINIO"
     },
     {
       "Rank": "AB",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "ARDALES,JOHN RYAN SANCHEZ"
     },
     {
       "Rank": "AB",
-      "O/B": "175.0",
+      "O/B": "187.0",
       "Name": "ALARDE,LEONARD ABONG"
     },
     {
       "Rank": "AB",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "PALAMOS,JOENIL RIVERA"
     },
     {
       "Rank": "AB",
-      "O/B": "175.0",
+      "O/B": "187.0",
       "Name": "FLORES,RICHARD DUENAS"
     },
     {
       "Rank": "AB",
-      "O/B": "185.0",
+      "O/B": "197.0",
       "Name": "SANTIAGO,JAMES ERICK ABEJAR"
     },
     {
       "Rank": "OS",
-      "O/B": "107.0",
+      "O/B": "119.0",
       "Name": "TORREON,DAVE JOSHUA PANADERO"
     },
     {
       "Rank": "FT",
-      "O/B": "15.0",
+      "O/B": "27.0",
       "Name": "VILLAMAYOR,CESAR CONDE"
     },
     {
       "Rank": "MM",
-      "O/B": "5.0",
-      "Name": "LOCSON,PHILLIP ADRIAN CORTEZ"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "5.0",
+      "O/B": "17.0",
       "Name": "MASBANO,MECHEL LAGOS"
     },
     {
+      "Rank": "MM",
+      "O/B": "17.0",
+      "Name": "LOCSON,PHILLIP ADRIAN CORTEZ"
+    },
+    {
       "Rank": "CA",
-      "O/B": "15.0",
+      "O/B": "27.0",
       "Name": "QUIMSON,FRANKLIN JOHN CAMASO"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "scode": "LIVY",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "total_records": 23,
   "records": [
     {
@@ -84,15 +84,15 @@
       "Line": "CPS",
       "Voyage": "1250-080W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20261229/0700 (二)",
-      "ETD Date/Time": "20270105/0400"
+      "ETA Date/Time": "20270102/0700 (六)",
+      "ETD Date/Time": "20270107/0400"
     },
     {
       "Line": "CPS",
       "Voyage": "1250-080W",
       "Port Calling": "USOKL",
-      "ETA Date/Time": "20270107/0700 (四)",
-      "ETD Date/Time": "20270108/1700"
+      "ETA Date/Time": "20270110/0700 (日)",
+      "ETD Date/Time": "20270111/1900"
     },
     {
       "Line": "CPS",

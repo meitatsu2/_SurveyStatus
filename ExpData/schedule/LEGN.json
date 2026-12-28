@@ -1,6 +1,6 @@
 {
   "scode": "LEGN",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "total_records": 32,
   "records": [
     {
@@ -154,22 +154,22 @@
       "Line": "OGEC",
       "Voyage": "0022-080E",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270201/0700 (一)",
-      "ETD Date/Time": "20270202/0800"
+      "ETA Date/Time": "20270131/2000 (日)",
+      "ETD Date/Time": "20270201/2100"
     },
     {
       "Line": "OGEC",
       "Voyage": "0022-080W",
       "Port Calling": "USSVN",
-      "ETA Date/Time": "20270208/1000 (一)",
-      "ETD Date/Time": "20270209/2300"
+      "ETA Date/Time": "20270208/2000 (一)",
+      "ETD Date/Time": "20270210/0700"
     },
     {
       "Line": "OGEC",
       "Voyage": "0022-080W",
       "Port Calling": "USNYC",
-      "ETA Date/Time": "20270212/0700 (五)",
-      "ETD Date/Time": "20270213/1000"
+      "ETA Date/Time": "20270212/1200 (五)",
+      "ETD Date/Time": "20270213/1500"
     },
     {
       "Line": "OGEC",
@@ -189,8 +189,8 @@
       "Line": "OGEC",
       "Voyage": "0022-080W",
       "Port Calling": "PACCT",
-      "ETA Date/Time": "20270224/1700 (三)",
-      "ETD Date/Time": "20270226/0600"
+      "ETA Date/Time": "20270225/0800 (四)",
+      "ETD Date/Time": "20270226/1900"
     },
     {
       "Line": "OGEC",

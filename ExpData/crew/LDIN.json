@@ -1,146 +1,131 @@
 {
   "scode": "LDIN",
-  "last_updated": "2026-12-27",
-  "total_records": 28,
+  "last_updated": "2026-12-28",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "245.0",
-      "Name": "陳彥雷"
+      "O/B": "8.0",
+      "Name": "莊佳政"
     },
     {
       "Rank": "1O",
-      "O/B": "105.0",
+      "O/B": "117.0",
       "Name": "海　龍"
     },
     {
       "Rank": "2O",
-      "O/B": "104.0",
+      "O/B": "116.0",
       "Name": "MANCENIDO,LEORENZ IBERT VILLAVERDE"
     },
     {
       "Rank": "3O",
-      "O/B": "104.0",
-      "Name": "NEFALAR,JOHN CHRISTIAN CALOS"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "CALICA,JOMEL GOMEZ"
     },
     {
+      "Rank": "3O",
+      "O/B": "116.0",
+      "Name": "NEFALAR,JOHN CHRISTIAN CALOS"
+    },
+    {
       "Rank": "DC",
-      "O/B": "101.0",
+      "O/B": "113.0",
       "Name": "ARMITAGE,GEORGE"
     },
     {
-      "Rank": "DC",
-      "O/B": "101.0",
-      "Name": "HOPE,ETHAN FREDERICK"
-    },
-    {
       "Rank": "CE",
-      "O/B": "105.0",
+      "O/B": "117.0",
       "Name": "高天帥"
     },
     {
       "Rank": "2E",
-      "O/B": "177.0",
+      "O/B": "189.0",
       "Name": "古志明"
     },
     {
       "Rank": "3E",
-      "O/B": "104.0",
+      "O/B": "116.0",
       "Name": "CORDANO,CLETO REDONA"
     },
     {
       "Rank": "4E",
-      "O/B": "186.0",
-      "Name": "MOREDO,JEROME MACALINDONG"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "3.0",
+      "O/B": "15.0",
       "Name": "GUERRERO,SCHEELE ELEUTERIO"
     },
     {
-      "Rank": "4E",
-      "O/B": "186.0",
-      "Name": "ALASCO,JOHN VINCE AMADOR"
-    },
-    {
       "Rank": "J4E",
-      "O/B": "3.0",
+      "O/B": "15.0",
       "Name": "ILAGAN,CARL VINCENT CADIENTE"
     },
     {
       "Rank": "J4E",
-      "O/B": "3.0",
+      "O/B": "15.0",
       "Name": "PACLE,RALPH OLLEN MACALE"
     },
     {
       "Rank": "EC",
-      "O/B": "85.0",
-      "Name": "朱新譚"
+      "O/B": "10.0",
+      "Name": "段海航"
     },
     {
       "Rank": "EC",
-      "O/B": "242.0",
-      "Name": "吉正新"
+      "O/B": "97.0",
+      "Name": "朱新譚"
     },
     {
       "Rank": "BS",
-      "O/B": "85.0",
+      "O/B": "97.0",
       "Name": "劉萬清"
     },
     {
       "Rank": "AB",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "SEVILLENA,CLARK ESPINOSA"
     },
     {
       "Rank": "AB",
-      "O/B": "85.0",
-      "Name": "張鑫興"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "104.0",
+      "O/B": "116.0",
       "Name": "AQUINO,JINUS ALLEN BRYAN CRUZADO"
     },
     {
       "Rank": "AB",
-      "O/B": "105.0",
+      "O/B": "117.0",
       "Name": "張國偉"
     },
     {
       "Rank": "AB",
-      "O/B": "105.0",
+      "O/B": "117.0",
       "Name": "陳忠義"
     },
     {
       "Rank": "AB",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "DESQUITADO,MARLON FLORENDO"
     },
     {
+      "Rank": "AB",
+      "O/B": "97.0",
+      "Name": "張鑫興"
+    },
+    {
       "Rank": "FT",
-      "O/B": "105.0",
+      "O/B": "117.0",
       "Name": "陳健剛"
     },
     {
       "Rank": "MM",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "MENDEZ,REYNARD MARGATE"
     },
     {
       "Rank": "JMM",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "CRUZ,JERICHO MAGPANTAY"
     },
     {
       "Rank": "CA",
-      "O/B": "105.0",
+      "O/B": "117.0",
       "Name": "張智強"
     }
   ]

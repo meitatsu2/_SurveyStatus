@@ -1,141 +1,131 @@
 {
   "scode": "LODG",
-  "last_updated": "2026-12-27",
-  "total_records": 27,
+  "last_updated": "2026-12-28",
+  "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "44.0",
+      "O/B": "56.0",
       "Name": "仲飛龍"
     },
     {
       "Rank": "1O",
-      "O/B": "44.0",
+      "O/B": "56.0",
       "Name": "ANDRES,LINBERT REBOLDERA"
     },
     {
       "Rank": "2O",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "RAMAS,RICARDO"
     },
     {
       "Rank": "3O",
-      "O/B": "34.0",
-      "Name": "王　濤"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "SALVACION,GUIL DIN ARIOLA"
     },
     {
-      "Rank": "DC",
-      "O/B": "129.0",
-      "Name": "RANDELL,BILLY NOEL"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "129.0",
-      "Name": "PRINCE,WILLIAM MICHAEL"
+      "Rank": "3O",
+      "O/B": "46.0",
+      "Name": "王　濤"
     },
     {
       "Rank": "CE",
-      "O/B": "111.0",
+      "O/B": "123.0",
       "Name": "房明景"
     },
     {
       "Rank": "2E",
-      "O/B": "198.0",
+      "O/B": "210.0",
       "Name": "胡海默"
     },
     {
       "Rank": "3E",
-      "O/B": "87.0",
+      "O/B": "99.0",
       "Name": "SAMERA,JAN CLARENCE MACASERO"
     },
     {
       "Rank": "4E",
-      "O/B": "44.0",
+      "O/B": "56.0",
       "Name": "PERIO,JEROME MANLICLIC"
     },
     {
       "Rank": "J4E",
-      "O/B": "207.0",
+      "O/B": "219.0",
       "Name": "ABULOCION,JEROME BARRANCO"
     },
     {
       "Rank": "EC",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "BALICAO,EUFER KEITH BULAO"
     },
     {
       "Rank": "EC",
-      "O/B": "198.0",
-      "Name": "欒傳奇"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "ABOLI,CHRISTIAN JUDE AGPAWAN"
     },
     {
       "Rank": "EC",
-      "O/B": "34.0",
+      "O/B": "210.0",
+      "Name": "欒傳奇"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "46.0",
       "Name": "辛坤洲"
     },
     {
       "Rank": "BS",
-      "O/B": "44.0",
+      "O/B": "56.0",
       "Name": "高扎根"
     },
     {
       "Rank": "AB",
-      "O/B": "111.0",
-      "Name": "張財華"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "198.0",
-      "Name": "左春峰"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "207.0",
-      "Name": "NUEVA,DARYLL VASQUEZ"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "111.0",
+      "O/B": "123.0",
       "Name": "王效偉"
     },
     {
       "Rank": "AB",
-      "O/B": "198.0",
+      "O/B": "219.0",
+      "Name": "NUEVA,DARYLL VASQUEZ"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "210.0",
+      "Name": "左春峰"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "123.0",
+      "Name": "張財華"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "210.0",
       "Name": "任肖雄"
     },
     {
       "Rank": "OS",
-      "O/B": "44.0",
+      "O/B": "56.0",
       "Name": "JUAN,JEROME ANGANGAN"
     },
     {
       "Rank": "FT",
-      "O/B": "44.0",
+      "O/B": "56.0",
       "Name": "TEGIO,JOAMIL DEL ROSARIO"
     },
     {
       "Rank": "MM",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "DALUGDUG,DAVE NINO ADAPTAR"
     },
     {
       "Rank": "JMM",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "TAJONERA,VOLTER MANTES"
     },
     {
       "Rank": "CA",
-      "O/B": "128.0",
+      "O/B": "140.0",
       "Name": "OBMERGA,JEOSECO BON REJANO"
     }
   ]

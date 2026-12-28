@@ -1,146 +1,141 @@
 {
   "scode": "LFTG",
-  "last_updated": "2026-12-27",
-  "total_records": 28,
+  "last_updated": "2026-12-28",
+  "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "12.0",
+      "O/B": "24.0",
       "Name": "盧　瀚"
     },
     {
       "Rank": "1O",
-      "O/B": "161.0",
+      "O/B": "173.0",
       "Name": "沈　略"
     },
     {
       "Rank": "2O",
-      "O/B": "113.0",
-      "Name": "ESPIRITU,CHARDEN-LEE CACNIO"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "2.0",
+      "O/B": "14.0",
       "Name": "李冠龍"
     },
     {
+      "Rank": "2O",
+      "O/B": "125.0",
+      "Name": "ESPIRITU,CHARDEN-LEE CACNIO"
+    },
+    {
       "Rank": "3O",
-      "O/B": "2.0",
+      "O/B": "14.0",
       "Name": "趙宇宇"
     },
     {
       "Rank": "3O",
-      "O/B": "12.0",
+      "O/B": "24.0",
       "Name": "MALIBIRAN, KLIFFORD RENZ DE LEON"
     },
     {
-      "Rank": "3O",
-      "O/B": "220.0",
-      "Name": "VILLARIN,KEVIN CUSTODIO"
-    },
-    {
       "Rank": "DC",
-      "O/B": "53.0",
-      "Name": "SERGEANT,JOHN"
-    },
-    {
-      "Rank": "DC",
-      "O/B": "53.0",
+      "O/B": "65.0",
       "Name": "MARSDEN,ANNABELLE TAYLOR"
     },
     {
+      "Rank": "DC",
+      "O/B": "65.0",
+      "Name": "SERGEANT,JOHN"
+    },
+    {
       "Rank": "CE",
-      "O/B": "12.0",
+      "O/B": "24.0",
       "Name": "胡林林"
     },
     {
       "Rank": "2E",
-      "O/B": "62.0",
+      "O/B": "74.0",
       "Name": "蔣湊剛"
     },
     {
       "Rank": "3E",
-      "O/B": "63.0",
+      "O/B": "75.0",
       "Name": "TUNGPALAN,ALVIN RALPH ANCHETA"
     },
     {
       "Rank": "4E",
-      "O/B": "63.0",
-      "Name": "MANACOB,JOMAR AZANES"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "161.0",
+      "O/B": "173.0",
       "Name": "朱嘉祥"
     },
     {
+      "Rank": "4E",
+      "O/B": "75.0",
+      "Name": "MANACOB,JOMAR AZANES"
+    },
+    {
       "Rank": "J4E",
-      "O/B": "2.0",
+      "O/B": "14.0",
       "Name": "MARCOS,LOUIE JAMES CATORCE"
     },
     {
       "Rank": "EC",
-      "O/B": "12.0",
-      "Name": "俞東陽"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "161.0",
+      "O/B": "173.0",
       "Name": "王泓程"
     },
     {
+      "Rank": "EC",
+      "O/B": "24.0",
+      "Name": "俞東陽"
+    },
+    {
       "Rank": "BS",
-      "O/B": "59.0",
+      "O/B": "71.0",
       "Name": "鄒德良"
     },
     {
       "Rank": "AB",
-      "O/B": "92.0",
+      "O/B": "104.0",
       "Name": "EDADES,JUSTINE MARCELLANA"
     },
     {
       "Rank": "AB",
-      "O/B": "102.0",
+      "O/B": "114.0",
       "Name": "劉　帥"
     },
     {
       "Rank": "AB",
-      "O/B": "92.0",
-      "Name": "CASIDSID,CHRISTIAN BRACILL"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "92.0",
+      "O/B": "104.0",
       "Name": "ESPINOSA,RANIE MIRANDA"
     },
     {
+      "Rank": "AB",
+      "O/B": "104.0",
+      "Name": "CASIDSID,CHRISTIAN BRACILL"
+    },
+    {
       "Rank": "OS",
-      "O/B": "12.0",
+      "O/B": "24.0",
       "Name": "王　健"
     },
     {
       "Rank": "OS",
-      "O/B": "102.0",
+      "O/B": "114.0",
       "Name": "李　俊"
     },
     {
       "Rank": "FT",
-      "O/B": "108.0",
+      "O/B": "120.0",
       "Name": "胡潤森"
     },
     {
       "Rank": "MM",
-      "O/B": "108.0",
+      "O/B": "120.0",
       "Name": "張長志"
     },
     {
       "Rank": "MM",
-      "O/B": "146.0",
+      "O/B": "158.0",
       "Name": "李振元"
     },
     {
       "Rank": "CA",
-      "O/B": "108.0",
+      "O/B": "120.0",
       "Name": "張　堯"
     }
   ]

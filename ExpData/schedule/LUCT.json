@@ -1,15 +1,8 @@
 {
   "scode": "LUCT",
-  "last_updated": "2026-12-27",
-  "total_records": 30,
+  "last_updated": "2026-12-28",
+  "total_records": 29,
   "records": [
-    {
-      "Line": "WSA",
-      "Voyage": "0797-073W",
-      "Port Calling": "MXMZO",
-      "ETA Date/Time": "20260927/1951 (日)",
-      "ETD Date/Time": "20260930/1209"
-    },
     {
       "Line": "WSA",
       "Voyage": "0797-073W",
@@ -77,8 +70,8 @@
       "Line": "WSA",
       "Voyage": "0810-074W",
       "Port Calling": "MXMZO",
-      "ETA Date/Time": "20261221/1130 (一)",
-      "ETD Date/Time": "20261224/0930"
+      "ETA Date/Time": "20261221/0741 (一)",
+      "ETD Date/Time": "20261223/0532"
     },
     {
       "Line": "WSA",

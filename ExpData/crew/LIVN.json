@@ -1,122 +1,127 @@
 {
   "scode": "LIVN",
-  "last_updated": "2026-12-27",
-  "total_records": 23,
+  "last_updated": "2026-12-28",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "138.0",
+      "O/B": "150.0",
       "Name": "陳建志"
     },
     {
       "Rank": "1O",
-      "O/B": "168.0",
+      "O/B": "180.0",
       "Name": "陳俊宏"
     },
     {
+      "Rank": "1O",
+      "O/B": "9.0",
+      "Name": "莫欣華"
+    },
+    {
       "Rank": "2O",
-      "O/B": "27.0",
+      "O/B": "39.0",
       "Name": "陳瑋廷"
     },
     {
       "Rank": "3O",
-      "O/B": "168.0",
+      "O/B": "180.0",
       "Name": "黃宇安"
     },
     {
       "Rank": "3O",
-      "O/B": "168.0",
+      "O/B": "180.0",
       "Name": "吳權恆"
     },
     {
       "Rank": "T5O",
-      "O/B": "27.0",
+      "O/B": "39.0",
       "Name": "簡國珉"
     },
     {
       "Rank": "T5O",
-      "O/B": "27.0",
+      "O/B": "39.0",
       "Name": "張竣凱"
     },
     {
       "Rank": "CE",
-      "O/B": "154.0",
+      "O/B": "166.0",
       "Name": "艾兆華"
     },
     {
       "Rank": "2E",
-      "O/B": "103.0",
+      "O/B": "115.0",
       "Name": "張浩銘"
     },
     {
       "Rank": "3E",
-      "O/B": "103.0",
+      "O/B": "115.0",
       "Name": "錢勇維"
     },
     {
       "Rank": "4E",
-      "O/B": "103.0",
+      "O/B": "115.0",
       "Name": "龐學聖"
     },
     {
       "Rank": "T5E",
-      "O/B": "149.0",
+      "O/B": "161.0",
       "Name": "陳亮勳"
     },
     {
       "Rank": "BS",
-      "O/B": "103.0",
+      "O/B": "115.0",
       "Name": "蘇俊福"
     },
     {
       "Rank": "AB",
-      "O/B": "168.0",
-      "Name": "陳　燊"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "168.0",
+      "O/B": "180.0",
       "Name": "陳俊傑"
     },
     {
       "Rank": "AB",
-      "O/B": "27.0",
+      "O/B": "180.0",
+      "Name": "陳　燊"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "39.0",
       "Name": "范乃歡"
     },
     {
       "Rank": "AB",
-      "O/B": "150.0",
-      "Name": "DEMANDANTE,DAN ROBERT PASOOT"
+      "O/B": "162.0",
+      "Name": "TADEO,GERONIMO-JR. VIBAR"
     },
     {
       "Rank": "AB",
-      "O/B": "168.0",
+      "O/B": "180.0",
       "Name": "彭冠霖"
     },
     {
       "Rank": "AB",
-      "O/B": "150.0",
-      "Name": "TADEO,GERONIMO-JR. VIBAR"
+      "O/B": "162.0",
+      "Name": "DEMANDANTE,DAN ROBERT PASOOT"
     },
     {
       "Rank": "FT",
-      "O/B": "168.0",
+      "O/B": "180.0",
       "Name": "蔡政洋"
     },
     {
       "Rank": "MM",
-      "O/B": "103.0",
+      "O/B": "115.0",
       "Name": "鄭惟亙"
     },
     {
       "Rank": "MM",
-      "O/B": "27.0",
+      "O/B": "39.0",
       "Name": "夏聖弦"
     },
     {
       "Rank": "CA",
-      "O/B": "27.0",
-      "Name": "黃世忠"
+      "O/B": "9.0",
+      "Name": "李奕緹"
     }
   ]
 }

@@ -1,22 +1,8 @@
 {
   "scode": "LODG",
-  "last_updated": "2026-12-27",
-  "total_records": 19,
+  "last_updated": "2026-12-28",
+  "total_records": 17,
   "records": [
-    {
-      "Line": "WSA",
-      "Voyage": "0796-076W",
-      "Port Calling": "PABBA",
-      "ETA Date/Time": "20260922/0952 (二)",
-      "ETD Date/Time": "20260923/1500"
-    },
-    {
-      "Line": "WSA",
-      "Voyage": "0796-076W",
-      "Port Calling": "COBVT",
-      "ETA Date/Time": "20260925/0320 (五)",
-      "ETD Date/Time": "20260927/0524"
-    },
     {
       "Line": "WSA",
       "Voyage": "0796-076W",
@@ -77,29 +63,29 @@
       "Line": "WSA",
       "Voyage": "0808-077W",
       "Port Calling": "PABBA",
-      "ETA Date/Time": "20261214/2300 (一)",
-      "ETD Date/Time": "20261216/2100"
-    },
-    {
-      "Line": "WSA",
-      "Voyage": "0808-077W",
-      "Port Calling": "COBVT",
-      "ETA Date/Time": "20261217/2100 (四)",
-      "ETD Date/Time": "20261219/0700"
+      "ETA Date/Time": "20261215/0425 (二)",
+      "ETD Date/Time": "20261217/0850"
     },
     {
       "Line": "WSA",
       "Voyage": "0808-077W",
       "Port Calling": "PECAL",
-      "ETA Date/Time": "20261223/0800 (三)",
-      "ETD Date/Time": "20261224/1400"
+      "ETA Date/Time": "20261223/0742 (三)",
+      "ETD Date/Time": "20261224/1610"
     },
     {
       "Line": "WSA",
       "Voyage": "0808-077W",
       "Port Calling": "CLVAL",
-      "ETA Date/Time": "20261228/0800 (一)",
-      "ETD Date/Time": "20261230/0700"
+      "ETA Date/Time": "20261229/2200 (二)",
+      "ETD Date/Time": "20261231/2100"
+    },
+    {
+      "Line": "WSA",
+      "Voyage": "0808-077W",
+      "Port Calling": "COBVT",
+      "ETA Date/Time": "20270103/2100 (日)",
+      "ETD Date/Time": "20270105/0700"
     },
     {
       "Line": "WSA",

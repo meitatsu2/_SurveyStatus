@@ -1,131 +1,131 @@
 {
   "scode": "LUCT",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "total_records": 25,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "24.0",
+      "O/B": "36.0",
       "Name": "趙學聖"
     },
     {
       "Rank": "1O",
-      "O/B": "24.0",
+      "O/B": "36.0",
       "Name": "羅偉太"
     },
     {
       "Rank": "2O",
-      "O/B": "199.0",
+      "O/B": "211.0",
       "Name": "張佳俊"
     },
     {
       "Rank": "3O",
-      "O/B": "114.0",
+      "O/B": "126.0",
       "Name": "薛業兵"
     },
     {
       "Rank": "3O",
-      "O/B": "114.0",
+      "O/B": "126.0",
       "Name": "王俊元"
     },
     {
       "Rank": "DC",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "李　想"
     },
     {
       "Rank": "DC",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "陳泳健"
     },
     {
       "Rank": "CE",
-      "O/B": "21.0",
+      "O/B": "33.0",
       "Name": "李火城"
     },
     {
       "Rank": "2E",
-      "O/B": "120.0",
+      "O/B": "132.0",
       "Name": "操升華"
     },
     {
       "Rank": "3E",
-      "O/B": "114.0",
+      "O/B": "126.0",
       "Name": "盧光林"
     },
     {
       "Rank": "4E",
-      "O/B": "190.0",
+      "O/B": "202.0",
       "Name": "喻海洋"
     },
     {
       "Rank": "EC",
-      "O/B": "114.0",
+      "O/B": "126.0",
       "Name": "葛明碩"
     },
     {
       "Rank": "EC",
-      "O/B": "114.0",
+      "O/B": "126.0",
       "Name": "劉航杰"
     },
     {
       "Rank": "BS",
-      "O/B": "190.0",
+      "O/B": "202.0",
       "Name": "王華清"
     },
     {
       "Rank": "AB",
-      "O/B": "199.0",
-      "Name": "BOLASOC,MARK JULIUS MAMAAT"
+      "O/B": "211.0",
+      "Name": "OMENGAN,CHRISTIAN KHALY ADDAWAN"
     },
     {
       "Rank": "AB",
-      "O/B": "190.0",
-      "Name": "馬永飛"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "114.0",
+      "O/B": "126.0",
       "Name": "易　寬"
     },
     {
       "Rank": "AB",
-      "O/B": "199.0",
-      "Name": "OMENGAN,CHRISTIAN KHALY ADDAWAN"
+      "O/B": "211.0",
+      "Name": "BOLASOC,MARK JULIUS MAMAAT"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "202.0",
+      "Name": "馬永飛"
     },
     {
       "Rank": "OS",
-      "O/B": "30.0",
-      "Name": "陳　兵"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "陳升祥"
     },
     {
+      "Rank": "OS",
+      "O/B": "42.0",
+      "Name": "陳　兵"
+    },
+    {
       "Rank": "FT",
-      "O/B": "190.0",
+      "O/B": "202.0",
       "Name": "邵　青"
     },
     {
       "Rank": "MM",
-      "O/B": "21.0",
+      "O/B": "33.0",
       "Name": "安　健"
     },
     {
       "Rank": "JMM",
-      "O/B": "190.0",
+      "O/B": "202.0",
       "Name": "歐陽恩雄"
     },
     {
       "Rank": "JMM",
-      "O/B": "100.0",
+      "O/B": "112.0",
       "Name": "王　冠"
     },
     {
       "Rank": "CA",
-      "O/B": "24.0",
+      "O/B": "36.0",
       "Name": "吳松峯"
     }
   ]

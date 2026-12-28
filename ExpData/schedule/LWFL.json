@@ -1,6 +1,6 @@
 {
   "scode": "LWFL",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "total_records": 30,
   "records": [
     {
@@ -77,8 +77,8 @@
       "Line": "WSA",
       "Voyage": "0811-074W",
       "Port Calling": "MXMZO",
-      "ETA Date/Time": "20261228/1100 (一)",
-      "ETD Date/Time": "20261231/0600"
+      "ETA Date/Time": "20261227/1100 (日)",
+      "ETD Date/Time": "20261230/0600"
     },
     {
       "Line": "WSA",

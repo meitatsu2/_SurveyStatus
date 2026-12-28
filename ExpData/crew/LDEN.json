@@ -1,126 +1,136 @@
 {
   "scode": "LDEN",
-  "last_updated": "2026-12-27",
-  "total_records": 24,
+  "last_updated": "2026-12-28",
+  "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "38.0",
+      "O/B": "50.0",
       "Name": "李大勝"
     },
     {
       "Rank": "1O",
-      "O/B": "109.0",
+      "O/B": "121.0",
       "Name": "SARIEGO,EDGAR ORJALEZA"
     },
     {
       "Rank": "2O",
-      "O/B": "233.0",
-      "Name": "DAPITAN,WALTER BAYON"
+      "O/B": "10.0",
+      "Name": "PASCUA, ARJAY SEGOVIA"
     },
     {
       "Rank": "3O",
-      "O/B": "205.0",
+      "O/B": "10.0",
+      "Name": "崔文玉"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "217.0",
       "Name": "豐萬年"
     },
     {
       "Rank": "3O",
-      "O/B": "24.0",
+      "O/B": "36.0",
       "Name": "MARTILLANO, OSCAR TAGUDIN"
     },
     {
       "Rank": "DC",
-      "O/B": "149.0",
+      "O/B": "161.0",
       "Name": "陳慧龍"
     },
     {
       "Rank": "DC",
-      "O/B": "149.0",
+      "O/B": "161.0",
       "Name": "田衛東"
     },
     {
       "Rank": "CE",
-      "O/B": "234.0",
+      "O/B": "10.0",
+      "Name": "EBLACAS, ERICK JOSEPH FERRER"
+    },
+    {
+      "Rank": "CE",
+      "O/B": "246.0",
       "Name": "SILVA,ROMAN SALINAS"
     },
     {
       "Rank": "2E",
-      "O/B": "182.0",
+      "O/B": "194.0",
       "Name": "CEPE,JOHN MICHAEL VILLADARES"
     },
     {
       "Rank": "3E",
-      "O/B": "182.0",
+      "O/B": "194.0",
       "Name": "MARQUEZ,JOEMARIE PANERGO"
     },
     {
       "Rank": "4E",
-      "O/B": "109.0",
-      "Name": "OLIDAN,JEROME AGUSTIN"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "182.0",
+      "O/B": "194.0",
       "Name": "CORTEZ,RANDALL ARIN TAGUILING"
     },
     {
+      "Rank": "4E",
+      "O/B": "121.0",
+      "Name": "OLIDAN,JEROME AGUSTIN"
+    },
+    {
       "Rank": "EC",
-      "O/B": "136.0",
+      "O/B": "148.0",
       "Name": "DESQUITADO,RODEL SALCEDO"
     },
     {
       "Rank": "BS",
-      "O/B": "24.0",
+      "O/B": "36.0",
       "Name": "GINGOYON, PERICLES GONZALES"
     },
     {
       "Rank": "AB",
-      "O/B": "35.0",
-      "Name": "李　磊"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "144.0",
-      "Name": "石軍磊"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "144.0",
+      "O/B": "156.0",
       "Name": "宋成飛"
     },
     {
       "Rank": "AB",
-      "O/B": "136.0",
+      "O/B": "156.0",
+      "Name": "石軍磊"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "47.0",
+      "Name": "李　磊"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "148.0",
       "Name": "HINGO,FRANCIS COLUBIO"
     },
     {
       "Rank": "AB",
-      "O/B": "136.0",
+      "O/B": "148.0",
       "Name": "TORREDONDO,JAYSON PASILAN"
     },
     {
       "Rank": "OS",
-      "O/B": "35.0",
+      "O/B": "47.0",
       "Name": "馬　君"
     },
     {
       "Rank": "FT",
-      "O/B": "24.0",
+      "O/B": "36.0",
       "Name": "VERO, VICTOR RAMADA"
     },
     {
       "Rank": "MM",
-      "O/B": "233.0",
-      "Name": "VILLAREZ,NAPOLEON ANG"
+      "O/B": "10.0",
+      "Name": "BAYNO, STANLEY GIRASOL"
     },
     {
       "Rank": "JMM",
-      "O/B": "233.0",
-      "Name": "ANIT,RYAN CHRISTOPHER ANUB"
+      "O/B": "10.0",
+      "Name": "CEFRE, ALVIN PACIS"
     },
     {
       "Rank": "CA",
-      "O/B": "24.0",
+      "O/B": "36.0",
       "Name": "MADERAZO, CRISTOPHER ENCINAS"
     }
   ]

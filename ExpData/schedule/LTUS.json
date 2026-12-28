@@ -1,15 +1,8 @@
 {
   "scode": "LTUS",
-  "last_updated": "2026-12-27",
-  "total_records": 26,
+  "last_updated": "2026-12-28",
+  "total_records": 25,
   "records": [
-    {
-      "Line": "WSA",
-      "Voyage": "0792-071W",
-      "Port Calling": "COBVT",
-      "ETA Date/Time": "20260917/2036 (四)",
-      "ETD Date/Time": "20260919/2208"
-    },
     {
       "Line": "OGWC",
       "Voyage": "0026-072E",
@@ -60,13 +53,6 @@
       "ETD Date/Time": "20261210/1105"
     },
     {
-      "Line": "WFS",
-      "Voyage": "1292-073S",
-      "Port Calling": "CNQND",
-      "ETA Date/Time": "20261212/1200 (六)",
-      "ETD Date/Time": "20270109/1200"
-    },
-    {
       "Line": "OGWC",
       "Voyage": "0026-072W",
       "Port Calling": "CNQND",
@@ -74,32 +60,39 @@
       "ETD Date/Time": "20261213/1500"
     },
     {
+      "Line": "WFS",
+      "Voyage": "1292-073S",
+      "Port Calling": "CNQND",
+      "ETA Date/Time": "20261214/1200 (一)",
+      "ETD Date/Time": "20270113/1200"
+    },
+    {
       "Line": "CIX3",
       "Voyage": "075W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270114/2100 (四)",
-      "ETD Date/Time": "20270115/2300"
+      "ETA Date/Time": "20270115/0800 (五)",
+      "ETD Date/Time": "20270116/2000"
     },
     {
       "Line": "CIX3",
       "Voyage": "075W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270117/0630 (日)",
-      "ETD Date/Time": "20270118/1230"
+      "ETA Date/Time": "20270117/0730 (日)",
+      "ETD Date/Time": "20270118/0730"
     },
     {
       "Line": "CIX3",
       "Voyage": "075W",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20270121/0830 (四)",
-      "ETD Date/Time": "20270122/0730"
+      "ETA Date/Time": "20270122/0400 (五)",
+      "ETD Date/Time": "20270123/0630"
     },
     {
       "Line": "CIX3",
       "Voyage": "075W",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270128/0300 (四)",
-      "ETD Date/Time": "20270128/1900"
+      "ETA Date/Time": "20270128/1600 (四)",
+      "ETD Date/Time": "20270129/1500"
     },
     {
       "Line": "CIX3",

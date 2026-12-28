@@ -1,131 +1,136 @@
 {
   "scode": "LEGN",
-  "last_updated": "2026-12-27",
-  "total_records": 25,
+  "last_updated": "2026-12-28",
+  "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "78.0",
+      "O/B": "90.0",
       "Name": "張加周"
     },
     {
       "Rank": "1O",
-      "O/B": "146.0",
+      "O/B": "158.0",
       "Name": "周　歡"
     },
     {
       "Rank": "2O",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "魯桓渭"
     },
     {
       "Rank": "3O",
-      "O/B": "241.0",
+      "O/B": "253.0",
       "Name": "李靖為"
     },
     {
       "Rank": "3O",
-      "O/B": "237.0",
+      "O/B": "249.0",
       "Name": "陳又嘉"
     },
     {
-      "Rank": "DC",
-      "O/B": "64.0",
-      "Name": "王志成"
+      "Rank": "5O",
+      "O/B": "2.0",
+      "Name": "潘乃鋒"
     },
     {
       "Rank": "DC",
-      "O/B": "64.0",
+      "O/B": "76.0",
       "Name": "燕昊辰"
     },
     {
+      "Rank": "DC",
+      "O/B": "76.0",
+      "Name": "王志成"
+    },
+    {
       "Rank": "CE",
-      "O/B": "64.0",
+      "O/B": "76.0",
       "Name": "唐和慶"
     },
     {
       "Rank": "2E",
-      "O/B": "241.0",
-      "Name": "王繼松"
+      "O/B": "2.0",
+      "Name": "康　龍"
     },
     {
       "Rank": "3E",
-      "O/B": "59.0",
-      "Name": "LAGUNA,VON-ROMULO CORDERO"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "RAZOTE,BRYLE JAKE ATIWON"
     },
     {
+      "Rank": "3E",
+      "O/B": "71.0",
+      "Name": "LAGUNA,VON-ROMULO CORDERO"
+    },
+    {
       "Rank": "4E",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "BAZAR,KENNETH MACAALAY"
     },
     {
       "Rank": "J4E",
-      "O/B": "241.0",
+      "O/B": "253.0",
       "Name": "PUA,MIO ANGELO MATEO"
     },
     {
       "Rank": "EC",
-      "O/B": "64.0",
-      "Name": "陳志杰"
-    },
-    {
-      "Rank": "EC",
-      "O/B": "64.0",
+      "O/B": "76.0",
       "Name": "孟繁豪"
     },
     {
+      "Rank": "EC",
+      "O/B": "76.0",
+      "Name": "陳志杰"
+    },
+    {
       "Rank": "BS",
-      "O/B": "77.0",
+      "O/B": "89.0",
       "Name": "郭　炯"
     },
     {
       "Rank": "AB",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "VILLALVA,RICKCEL PERGIS"
     },
     {
       "Rank": "AB",
-      "O/B": "64.0",
+      "O/B": "158.0",
+      "Name": "姬晨然"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "76.0",
       "Name": "董鑫澤"
     },
     {
       "Rank": "AB",
-      "O/B": "241.0",
+      "O/B": "253.0",
       "Name": "HERNANDEZ,RICHMOND JOHN SODSOD"
     },
     {
-      "Rank": "AB",
-      "O/B": "146.0",
-      "Name": "姬晨然"
-    },
-    {
       "Rank": "OS",
-      "O/B": "64.0",
-      "Name": "周德波"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "VERAZON,JOHN ROWIE RIAMBON"
     },
     {
+      "Rank": "OS",
+      "O/B": "76.0",
+      "Name": "周德波"
+    },
+    {
       "Rank": "FT",
-      "O/B": "241.0",
-      "Name": "郭梅輝"
+      "O/B": "2.0",
+      "Name": "陳伯忠"
     },
     {
       "Rank": "MM",
-      "O/B": "241.0",
+      "O/B": "253.0",
       "Name": "EVALLE,JOSE-III CURVERA"
     },
     {
       "Rank": "CA",
-      "O/B": "164.0",
+      "O/B": "176.0",
       "Name": "李　朋"
     }
   ]

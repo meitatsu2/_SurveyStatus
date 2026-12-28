@@ -1,131 +1,136 @@
 {
   "scode": "LBRL",
-  "last_updated": "2026-12-27",
-  "total_records": 25,
+  "last_updated": "2026-12-28",
+  "total_records": 26,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "GUIMARAY,PIO LEONES"
     },
     {
       "Rank": "1O",
-      "O/B": "134.0",
+      "O/B": "146.0",
       "Name": "CENA,ERICK PABLEA"
     },
     {
       "Rank": "2O",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "ARGAMASO,VICTOR JUN DELMONTE"
     },
     {
       "Rank": "3O",
-      "O/B": "134.0",
-      "Name": "RESTON,ROMERO RODRIGO"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "RAQUEDAN,LAURENCE SARMIENTO"
     },
     {
-      "Rank": "DC",
-      "O/B": "37.0",
-      "Name": "ALGHANEM, MUDHAFAR AHMED MANSOOR NASER"
+      "Rank": "3O",
+      "O/B": "146.0",
+      "Name": "RESTON,ROMERO RODRIGO"
     },
     {
       "Rank": "DC",
-      "O/B": "37.0",
-      "Name": "MARSHALL, TOMOS MATHOLWCH"
+      "O/B": "50.0",
+      "Name": "MARSHALL,TOMOS MATHOLWCH"
+    },
+    {
+      "Rank": "DC",
+      "O/B": "50.0",
+      "Name": "ALGHANEM,MUDHAFAR AHMED MANSOOR NASER"
     },
     {
       "Rank": "CE",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "LARON,MARK-ANTHONY PAYO"
     },
     {
       "Rank": "2E",
-      "O/B": "290.0",
+      "O/B": "7.0",
+      "Name": "FIGUEROA, ROGELIO LAVALLE"
+    },
+    {
+      "Rank": "2E",
+      "O/B": "302.0",
       "Name": "ASUNCION,GENESIS ADAWEY"
     },
     {
       "Rank": "3E",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "SAWADAN,JYLEX SHAYNE ALNGAG"
     },
     {
       "Rank": "4E",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "SIMANGAN,BENZ DAVE CANONIZADO"
     },
     {
       "Rank": "J4E",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "PRANGAN,IAN STEEVE PAGALA"
     },
     {
       "Rank": "EC",
-      "O/B": "134.0",
+      "O/B": "146.0",
       "Name": "BASA,TRISTAN JOHN TULAUAN"
     },
     {
       "Rank": "EC",
-      "O/B": "134.0",
+      "O/B": "146.0",
       "Name": "VARGAS,GEO-BENCE LANADA"
     },
     {
       "Rank": "BS",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "DE LEON,GEORGE PAGTALUNAN"
     },
     {
       "Rank": "AB",
-      "O/B": "213.0",
-      "Name": "MAJADAS,MARC LOU TAMPOS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "134.0",
-      "Name": "CAGAS,JOHN GILBERT MACALOS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "125.0",
+      "O/B": "137.0",
       "Name": "DAVID,NIKO REYES"
     },
     {
       "Rank": "AB",
-      "O/B": "134.0",
+      "O/B": "146.0",
       "Name": "ALAJID,DIOSDADO REYES"
     },
     {
       "Rank": "AB",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "SOLUTA,IAN PECATE"
     },
     {
+      "Rank": "AB",
+      "O/B": "225.0",
+      "Name": "MAJADAS,MARC LOU TAMPOS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "146.0",
+      "Name": "CAGAS,JOHN GILBERT MACALOS"
+    },
+    {
       "Rank": "OS",
-      "O/B": "125.0",
+      "O/B": "137.0",
       "Name": "GARCIA,JOMARY CASTILLEJO"
     },
     {
       "Rank": "FT",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "PARALLEON,BERNARDO ENCANTO"
     },
     {
       "Rank": "MM",
-      "O/B": "37.0",
+      "O/B": "49.0",
       "Name": "TALABONG,JHONE CARLO TALISIC"
     },
     {
       "Rank": "MM",
-      "O/B": "25.0",
+      "O/B": "37.0",
       "Name": "DELA CERNA,JUN-JUN CAGATAN"
     },
     {
       "Rank": "CA",
-      "O/B": "25.0",
+      "O/B": "37.0",
       "Name": "ASTILLO,MANUELO JR SUMBELING"
     }
   ]
