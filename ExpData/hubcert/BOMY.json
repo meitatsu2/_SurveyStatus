@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BOOMY",
   "VSL_CODE": "BOMY",
-  "last_updated": "2026-12-27",
-  "total_records": 10,
+  "last_updated": "2026-12-30",
+  "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2027/01/26",
@@ -83,6 +83,14 @@
       "SCHEDULE_DATE": "2027/02/18",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "預計安排2/18高雄港施作。"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF08",
+      "NAME": "FIXED CO2 5Y VALVE CHECK",
+      "SCHEDULE_DATE": "2027/03/11",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "預計安排3/11高雄港施作。"
     }
   ]
 }

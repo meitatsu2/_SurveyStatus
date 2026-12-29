@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER BEADY",
   "VSL_CODE": "BEDY",
-  "last_updated": "2026-12-27",
-  "total_records": 5,
+  "last_updated": "2026-12-30",
+  "total_records": 4,
   "records": [
-    {
-      "DUE_DATE": "2027/01/18",
-      "CODE": "CB18",
-      "NAME": "CARGO GEAR A/S",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 船期DELAY，將安排於20260120台北港實施."
-    },
     {
       "DUE_DATE": "2027/01/18",
       "CODE": "CF13",
@@ -26,7 +18,7 @@
       "NAME": "C.M.S.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "船期延後到6月5號"
+      "REMARK": "Please Schedule / Arrange Work// 船期延後到6月5號"
     },
     {
       "DUE_DATE": "2027/03/01",

@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER BURLY",
   "VSL_CODE": "BRLY",
-  "last_updated": "2026-12-27",
-  "total_records": 4,
+  "last_updated": "2026-12-30",
+  "total_records": 3,
   "records": [
-    {
-      "DUE_DATE": "2026/12/19",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/12/23",
-      "PLANNED_PORT": "IDDKT",
-      "REMARK": "Please Update Record / Rearrange Work// 大陸碼頭告知無法安排，目前申請12/25 SUB更新證書"
-    },
     {
       "DUE_DATE": "2027/02/17",
       "CODE": "CE02",

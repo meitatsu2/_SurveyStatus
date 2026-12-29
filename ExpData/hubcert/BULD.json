@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER BUILD",
   "VSL_CODE": "BULD",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 5,
   "records": [
     {
       "DUE_DATE": "2027/02/24",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261211 已發信提醒船端"
+      "SCHEDULE_DATE": "2027/02/20",
+      "PLANNED_PORT": "JPSMZ",
+      "REMARK": "20261211 已發信提醒船端"
     },
     {
       "DUE_DATE": "2027/02/27",

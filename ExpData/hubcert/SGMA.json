@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER SIGMA",
   "VSL_CODE": "SGMA",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 5,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "CLASS OUTSTANDING ITEMS",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Arrange Work// 預計2027/01/01上海安排CLASS"
     },
     {
       "DUE_DATE": "2027/02/01",

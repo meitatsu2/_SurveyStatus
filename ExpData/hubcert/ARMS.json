@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ARM",
   "VSL_CODE": "ARMS",
-  "last_updated": "2026-12-27",
-  "total_records": 20,
+  "last_updated": "2026-12-30",
+  "total_records": 23,
   "records": [
     {
       "DUE_DATE": "2027/01/20",
@@ -163,6 +163,30 @@
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB14",
+      "NAME": "IOPP A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB17",
+      "NAME": "BWMS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/29",
+      "CODE": "CB18",
+      "NAME": "CARGO GEAR A/S",
+      "SCHEDULE_DATE": "2026/07/25",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "07/25TWKSG"
     }
   ]
 }

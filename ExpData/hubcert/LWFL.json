@@ -1,25 +1,9 @@
 {
   "VESSEL": "EVER LAWFUL",
   "VSL_CODE": "LWFL",
-  "last_updated": "2026-12-27",
-  "total_records": 18,
+  "last_updated": "2026-12-30",
+  "total_records": 16,
   "records": [
-    {
-      "DUE_DATE": "2026/12/24",
-      "CODE": "CG02",
-      "NAME": "CALIBRATION CHECK CERTIFICATE FOR CD TANK",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/08",
-      "CODE": "CD01",
-      "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
     {
       "DUE_DATE": "2027/02/15",
       "CODE": "CB18",

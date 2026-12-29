@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER GOVERN",
   "VSL_CODE": "GVRN",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 9,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/03/13",

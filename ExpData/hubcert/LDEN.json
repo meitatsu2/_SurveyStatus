@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LADEN",
   "VSL_CODE": "LDEN",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 3,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// LDEN26S16201R1 20270101 CNQND"
     },
     {
       "DUE_DATE": "2027/02/22",

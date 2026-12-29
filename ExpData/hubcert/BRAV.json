@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BRAVE",
   "VSL_CODE": "BRAV",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 3,
   "records": [
     {
@@ -16,8 +16,8 @@
       "DUE_DATE": "2027/03/14",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2027/03/10",
+      "PLANNED_PORT": "SGSGP",
       "REMARK": "20261224 已發信提醒船端"
     },
     {

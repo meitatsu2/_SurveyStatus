@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER BIRTH",
   "VSL_CODE": "BRTH",
-  "last_updated": "2026-12-27",
-  "total_records": 2,
+  "last_updated": "2026-12-30",
+  "total_records": 15,
   "records": [
     {
       "DUE_DATE": "2027/02/27",
@@ -10,12 +10,116 @@
       "NAME": "CARGO GEAR A/S",
       "SCHEDULE_DATE": "2026/12/20",
       "PLANNED_PORT": "TWKSG",
-      "REMARK": "Plan on 1220 KSG"
+      "REMARK": "Please Update Record / Arrange Work// Plan on 1220 KSG"
     },
     {
       "DUE_DATE": "2027/03/06",
       "CODE": "CF11",
       "NAME": "EEBD CYL. HYD. TEST",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB01",
+      "NAME": "CLASS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB10",
+      "NAME": "L/L A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB11",
+      "NAME": "S/C A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB12",
+      "NAME": "S/E A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB13",
+      "NAME": "S/R A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB14",
+      "NAME": "IOPP A/S",
+      "SCHEDULE_DATE": "2022/01/09",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "20220110 KSG 驗船師登輪檢驗"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB15",
+      "NAME": "IAPP A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB16",
+      "NAME": "DG A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB17",
+      "NAME": "BWMS A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CE03",
+      "NAME": "VDR ANNUAL INSP.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CE08",
+      "NAME": "EPIRB ANNUAL INSP.",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF21",
+      "NAME": "LIFEBOAT A/S",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF23",
+      "NAME": "LIFEBOAT DAVIT & WINCH A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

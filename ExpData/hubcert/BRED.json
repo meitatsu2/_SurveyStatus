@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER BREED",
   "VSL_CODE": "BRED",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 6,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "CLASS A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/27",
@@ -26,7 +26,7 @@
       "NAME": "I/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/27",
@@ -34,7 +34,7 @@
       "NAME": "L/L A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/03/02",
@@ -48,8 +48,8 @@
       "DUE_DATE": "2027/03/08",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2027/03/06",
+      "PLANNED_PORT": "JPNGY",
       "REMARK": ""
     }
   ]

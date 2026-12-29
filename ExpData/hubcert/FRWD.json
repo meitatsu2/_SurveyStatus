@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER FORWARD",
   "VSL_CODE": "FRWD",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 6,
   "records": [
     {
@@ -16,9 +16,9 @@
       "DUE_DATE": "2027/03/08",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/08/23",
-      "PLANNED_PORT": "CNXSM",
-      "REMARK": "安排20260823廈門"
+      "SCHEDULE_DATE": "2027/02/27",
+      "PLANNED_PORT": "KRPUS",
+      "REMARK": "安排20270227KRPUS"
     },
     {
       "DUE_DATE": "2027/03/15",

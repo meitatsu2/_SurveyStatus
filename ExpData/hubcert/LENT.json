@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LENIENT",
   "VSL_CODE": "LENT",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 13,
   "records": [
     {
@@ -90,7 +90,7 @@
       "NAME": "IAFS CERT.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/02/28",
@@ -98,7 +98,7 @@
       "NAME": "D/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     },
     {
       "DUE_DATE": "2027/03/23",

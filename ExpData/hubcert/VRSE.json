@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER VERSE",
   "VSL_CODE": "VRSE",
-  "last_updated": "2026-12-27",
-  "total_records": 1,
+  "last_updated": "2026-12-30",
+  "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2027/03/09",
@@ -11,6 +11,62 @@
       "SCHEDULE_DATE": "2026/03/21",
       "PLANNED_PORT": "CNSHG",
       "REMARK": "將安排檢驗"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CE02",
+      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
+      "SCHEDULE_DATE": "2026/04/04",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排換證"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF06",
+      "NAME": "FIXED CO2 ANNUAL",
+      "SCHEDULE_DATE": "2026/04/04",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排換證"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF10",
+      "NAME": "EEBD ANNUAL",
+      "SCHEDULE_DATE": "2026/04/04",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排換證"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF12",
+      "NAME": "SCBA ANNUAL",
+      "SCHEDULE_DATE": "2026/04/04",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排換證"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF14",
+      "NAME": "P.F.E. CO2 ANNUAL",
+      "SCHEDULE_DATE": "2026/04/04",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排換證"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF16",
+      "NAME": "P.F.E. FOAM ANNUAL",
+      "SCHEDULE_DATE": "2026/04/04",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排換證"
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CF18",
+      "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "2026/04/04",
+      "PLANNED_PORT": "CNSHG",
+      "REMARK": "將安排換證"
     }
   ]
 }

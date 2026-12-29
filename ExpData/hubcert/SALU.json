@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER SALUTE",
   "VSL_CODE": "SALU",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 2,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "C.M.S.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "已安排2026.11.22 TWKSG，ABS檢驗"
+      "REMARK": "Please Schedule / Arrange Work// 已安排2026.11.22 TWKSG，ABS檢驗"
     }
   ]
 }

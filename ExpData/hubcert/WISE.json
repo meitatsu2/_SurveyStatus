@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER WISE",
   "VSL_CODE": "WISE",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 13,
   "records": [
     {
@@ -72,9 +72,9 @@
       "DUE_DATE": "2027/02/22",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261211 已發信提醒船端"
+      "SCHEDULE_DATE": "2027/02/22",
+      "PLANNED_PORT": "MYPKL",
+      "REMARK": "20261211 已發信提醒船端"
     },
     {
       "DUE_DATE": "2027/02/27",
@@ -82,7 +82,7 @@
       "NAME": "CARGO GEAR A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20270216 安排於SGSGP"
+      "REMARK": "Please Schedule / Arrange Work// 20270216 安排於SGSGP"
     },
     {
       "DUE_DATE": "2027/03/01",

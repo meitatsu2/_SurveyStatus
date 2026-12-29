@@ -1,25 +1,9 @@
 {
   "VESSEL": "UNI-ADROIT",
   "VSL_CODE": "ADRT",
-  "last_updated": "2026-12-27",
-  "total_records": 7,
+  "last_updated": "2026-12-30",
+  "total_records": 5,
   "records": [
-    {
-      "DUE_DATE": "2027/01/01",
-      "CODE": "CE04",
-      "NAME": "VDR BEACON BATTERY",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
-    },
-    {
-      "DUE_DATE": "2027/01/14",
-      "CODE": "CE02",
-      "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
-      "SCHEDULE_DATE": "2026/03/13",
-      "PLANNED_PORT": "CNXSM",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排"
-    },
     {
       "DUE_DATE": "2027/02/23",
       "CODE": "CF06",
@@ -58,7 +42,7 @@
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

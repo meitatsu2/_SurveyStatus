@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LISSOME",
   "VSL_CODE": "LISM",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 4,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "VDR FLOAT-FREE HRU",
       "SCHEDULE_DATE": "2025/04/30",
       "PLANNED_PORT": "SGSGP",
-      "REMARK": "BRSTO 2025/04/01 洽詢代理安排"
+      "REMARK": "Please Update Record / Arrange Work// BRSTO 2025/04/01 洽詢代理安排"
     },
     {
       "DUE_DATE": "2027/03/27",

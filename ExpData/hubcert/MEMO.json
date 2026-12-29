@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER MEMO",
   "VSL_CODE": "MEMO",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 2,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

@@ -1,17 +1,9 @@
 {
   "VESSEL": "EVER CAREER",
   "VSL_CODE": "CRER",
-  "last_updated": "2026-12-27",
-  "total_records": 2,
+  "last_updated": "2026-12-30",
+  "total_records": 1,
   "records": [
-    {
-      "DUE_DATE": "2027/01/23",
-      "CODE": "CA19",
-      "NAME": "CLASS OUTSTANDING ITEMS",
-      "SCHEDULE_DATE": "2026/12/23",
-      "PLANNED_PORT": "PACCT",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排12/21 PACCT驗船師登輪檢驗水艙狀況"
-    },
     {
       "DUE_DATE": "2027/02/28",
       "CODE": "CD01",

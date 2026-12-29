@@ -1,8 +1,8 @@
 {
   "VESSEL": "UNI-PRUDENT",
   "VSL_CODE": "PRDT",
-  "last_updated": "2026-12-27",
-  "total_records": 7,
+  "last_updated": "2026-12-30",
+  "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2027/02/03",
@@ -59,6 +59,14 @@
       "SCHEDULE_DATE": "2025/04/05",
       "PLANNED_PORT": "TWKSG",
       "REMARK": "安排廠商登輪檢查"
+    },
+    {
+      "DUE_DATE": "2027/03/29",
+      "CODE": "CE01",
+      "NAME": "GMDSS SHOREBASE",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
     }
   ]
 }

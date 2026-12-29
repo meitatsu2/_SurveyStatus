@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LUCENT",
   "VSL_CODE": "LUCT",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 3,
   "records": [
     {
@@ -26,7 +26,7 @@
       "NAME": "VDR BEACON BATTERY",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": ""
+      "REMARK": "Please Schedule / Arrange Work//"
     }
   ]
 }

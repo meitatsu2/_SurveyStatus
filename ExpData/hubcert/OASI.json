@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER OASIS",
   "VSL_CODE": "OASI",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 3,
   "records": [
     {
       "DUE_DATE": "2027/02/28",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "2026/03/03",
-      "PLANNED_PORT": "MYPKL",
-      "REMARK": "請船端向代理申請"
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": "Please Schedule / Arrange Work// 請船端向代理申請"
     },
     {
       "DUE_DATE": "2027/03/13",

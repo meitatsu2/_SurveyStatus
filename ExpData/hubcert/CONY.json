@@ -1,16 +1,16 @@
 {
   "VESSEL": "EVER CONVEY",
   "VSL_CODE": "CONY",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 8,
   "records": [
     {
       "DUE_DATE": "2027/01/07",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "SCHEDULE_DATE": "2027/01/01",
+      "PLANNED_PORT": "TWKSG",
+      "REMARK": "預計安排高雄港"
     },
     {
       "DUE_DATE": "2027/03/06",

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LOTUS",
   "VSL_CODE": "LTUS",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 20,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "CARGO GEAR A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計12.5年進塢後更新"
     },
     {
       "DUE_DATE": "2026/12/07",
@@ -18,7 +18,7 @@
       "NAME": "BWMS A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計12.5年進塢後更新"
     },
     {
       "DUE_DATE": "2026/12/18",
@@ -34,7 +34,7 @@
       "NAME": "IAFS CERT.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計12.5年進塢更新"
     },
     {
       "DUE_DATE": "2026/12/28",
@@ -42,7 +42,7 @@
       "NAME": "D/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計12.5年進塢後更新"
     },
     {
       "DUE_DATE": "2026/12/28",
@@ -50,7 +50,7 @@
       "NAME": "B/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 預計12.5年進塢後更新"
     },
     {
       "DUE_DATE": "2026/12/28",
@@ -58,7 +58,7 @@
       "NAME": "C.M.S.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 更改NOV/09/2026青島北海進塢"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work// 更改NOV/09/2026青島北海進塢"
     },
     {
       "DUE_DATE": "2027/01/05",

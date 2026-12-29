@@ -1,8 +1,8 @@
 {
   "VESSEL": "EVER ACME",
   "VSL_CODE": "ACME",
-  "last_updated": "2026-12-27",
-  "total_records": 8,
+  "last_updated": "2026-12-30",
+  "total_records": 9,
   "records": [
     {
       "DUE_DATE": "2027/03/22",
@@ -64,6 +64,14 @@
       "DUE_DATE": "2027/03/24",
       "CODE": "CF18",
       "NAME": "P.F.E. DP ANNUAL",
+      "SCHEDULE_DATE": "",
+      "PLANNED_PORT": "",
+      "REMARK": ""
+    },
+    {
+      "DUE_DATE": "2027/03/28",
+      "CODE": "CB01",
+      "NAME": "CLASS A/S",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
       "REMARK": ""

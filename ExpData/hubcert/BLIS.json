@@ -1,88 +1,16 @@
 {
   "VESSEL": "EVER BLISS",
   "VSL_CODE": "BLIS",
-  "last_updated": "2026-12-27",
-  "total_records": 10,
+  "last_updated": "2026-12-30",
+  "total_records": 1,
   "records": [
-    {
-      "DUE_DATE": "2027/01/11",
-      "CODE": "CF01",
-      "NAME": "LIFERAFSHIPT CERT.",
-      "SCHEDULE_DATE": "2026/12/14",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 預計安排年檢之港口及日期"
-    },
-    {
-      "DUE_DATE": "2027/01/11",
-      "CODE": "CF03",
-      "NAME": "LIFEJACKET ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CF06",
-      "NAME": "FIXED CO2 ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CF10",
-      "NAME": "EEBD ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CF12",
-      "NAME": "SCBA ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CF14",
-      "NAME": "P.F.E. CO2 ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CF16",
-      "NAME": "P.F.E. FOAM ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CF18",
-      "NAME": "P.F.E. DP ANNUAL",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
-    {
-      "DUE_DATE": "2027/01/12",
-      "CODE": "CF19",
-      "NAME": "P.F.E. DP CHARGE",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261224 安排高雄港施作"
-    },
     {
       "DUE_DATE": "2027/02/17",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work// 20261211 已發信提醒船端"
+      "SCHEDULE_DATE": "2027/02/13",
+      "PLANNED_PORT": "CNXTH",
+      "REMARK": "20261211 已發信提醒船端"
     }
   ]
 }

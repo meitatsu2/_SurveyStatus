@@ -1,11 +1,11 @@
 {
   "VESSEL": "EVER ULYSSES",
   "VSL_CODE": "ULYS",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 4,
   "records": [
     {
-      "DUE_DATE": "2026/12/24",
+      "DUE_DATE": "2027/01/23",
       "CODE": "CD01",
       "NAME": "SSCEC",
       "SCHEDULE_DATE": "2026/12/13",

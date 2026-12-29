@@ -1,15 +1,15 @@
 {
   "VESSEL": "EVER WARM",
   "VSL_CODE": "WARM",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 1,
   "records": [
     {
       "DUE_DATE": "2027/03/11",
       "CODE": "CD01",
       "NAME": "SSCEC",
-      "SCHEDULE_DATE": "",
-      "PLANNED_PORT": "",
+      "SCHEDULE_DATE": "2027/03/06",
+      "PLANNED_PORT": "JPYKC",
       "REMARK": "船端已提出申請於9/11-VNDNG。費用為200美金。"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LIBRA",
   "VSL_CODE": "LBRA",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 3,
   "records": [
     {
@@ -10,7 +10,7 @@
       "NAME": "MAGNETIC COMPASS ANNUAL ADJ.",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "Please Schedule / Arrange Work//"
+      "REMARK": "Please Schedule / Update Record / Rearrange Work//"
     },
     {
       "DUE_DATE": "2027/01/31",

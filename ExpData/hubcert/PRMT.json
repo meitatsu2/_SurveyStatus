@@ -1,16 +1,16 @@
 {
   "VESSEL": "UNI-PROMOTE",
   "VSL_CODE": "PRMT",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 11,
   "records": [
     {
       "DUE_DATE": "2026/10/31",
       "CODE": "CB07",
       "NAME": "C.M.S.",
-      "SCHEDULE_DATE": "2026/11/30",
-      "PLANNED_PORT": "TWKSG",
-      "REMARK": "Please Update Record / Rearrange Work// 安排年檢一併施作"
+      "SCHEDULE_DATE": "2027/01/31",
+      "PLANNED_PORT": "TWTPE",
+      "REMARK": "Keep Watching!// 安排年檢一併施作"
     },
     {
       "DUE_DATE": "2027/01/18",

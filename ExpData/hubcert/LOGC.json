@@ -1,7 +1,7 @@
 {
   "VESSEL": "EVER LOGIC",
   "VSL_CODE": "LOGC",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 7,
   "records": [
     {
@@ -18,7 +18,7 @@
       "NAME": "EPIRB HRU",
       "SCHEDULE_DATE": "",
       "PLANNED_PORT": "",
-      "REMARK": "20261201提醒船端"
+      "REMARK": "Please Schedule / Arrange Work// 20261201提醒船端"
     },
     {
       "DUE_DATE": "2027/03/03",
