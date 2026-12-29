@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER LEGION",
-  "last_updated": "2026-12-27",
-  "total_records": 33,
+  "last_updated": "2026-12-30",
+  "total_records": 34,
   "records": [
     {
       "DUE_DATE": "2027/06/04",
@@ -163,6 +163,12 @@
       "DUE_DATE": "2027/06/04",
       "CLASS": "AB",
       "DESCRIPTION": "CMS - Stern Tube Lubricating Oil System Piping // MACHINERY > Stern Tube Lubricating Oil System > Stern Tube Lubricating Oil System Piping",
+      "CODE": ""
+    },
+    {
+      "DUE_DATE": "2027/06/27",
+      "CLASS": "AB",
+      "DESCRIPTION": "Surv - Annual Survey - Elevator 4Remote",
       "CODE": ""
     },
     {

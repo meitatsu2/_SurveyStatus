@@ -1,24 +1,24 @@
 {
   "vessel_name": "EVER GENTLE",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 16,
   "records": [
     {
       "DUE_DATE": "2027/02/14",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 3Remote",
+      "DESCRIPTION": "Surv - Annual Survey - Cargo Gear 3RemoteIn Progress",
       "CODE": ""
     },
     {
       "DUE_DATE": "2027/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Drydocking SurveyRemote",
+      "DESCRIPTION": "Surv - Drydocking SurveyRemoteIn Progress",
       "CODE": "CB04"
     },
     {
       "DUE_DATE": "2027/06/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Intermediate Hull Survey 2",
+      "DESCRIPTION": "Surv - Intermediate Hull Survey 2In Progress",
       "CODE": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "DUE_DATE": "2029/03/15",
       "CLASS": "AB",
-      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 2Remote",
+      "DESCRIPTION": "Surv - Special Continuous Survey - Machinery 2RemoteIn Progress",
       "CODE": "CB03"
     },
     {

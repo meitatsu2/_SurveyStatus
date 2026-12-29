@@ -1,13 +1,25 @@
 {
   "vessel_name": "EVER VAST",
-  "last_updated": "2026-12-27",
-  "total_records": 7,
+  "last_updated": "2026-12-30",
+  "total_records": 9,
   "records": [
+    {
+      "DUE_DATE": "2027/06/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Class - Boiler Survey",
+      "CODE": ""
+    },
     {
       "DUE_DATE": "2027/06/26",
       "CLASS": "NK",
       "DESCRIPTION": "Class - Docking Survey",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2027/06/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "Anti-Fouling Systems - Periodical Survey",
+      "CODE": ""
     },
     {
       "DUE_DATE": "2027/06/26",

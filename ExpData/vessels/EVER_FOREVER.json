@@ -1,14 +1,8 @@
 {
   "vessel_name": "EVER FOREVER",
-  "last_updated": "2026-12-27",
-  "total_records": 14,
+  "last_updated": "2026-12-30",
+  "total_records": 13,
   "records": [
-    {
-      "DUE_DATE": "2027/01/05",
-      "CLASS": "AB",
-      "DESCRIPTION": "Cert - International Air Pollution Prevention CertificateECC",
-      "CODE": ""
-    },
     {
       "DUE_DATE": "2027/03/14",
       "CLASS": "AB",

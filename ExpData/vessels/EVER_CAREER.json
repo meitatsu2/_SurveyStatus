@@ -1,14 +1,8 @@
 {
   "vessel_name": "EVER CAREER",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-30",
   "total_records": 19,
   "records": [
-    {
-      "DUE_DATE": "2027/01/23",
-      "CLASS": "NK",
-      "DESCRIPTION": "NK - Internal Inspection i.w.o. Double Bottom W.B.T No.3(P) and Double Bottom W.B.T No.4(P) have to be carried out due to possible internal damages to bottom shell plating and members attached to and deal by attending Surveyor as necessary by due date below.",
-      "CODE": "CA19"
-    },
     {
       "DUE_DATE": "2027/04/14",
       "CLASS": "CR",
@@ -62,6 +56,12 @@
       "CLASS": "CR",
       "DESCRIPTION": "Surv - Bottom Survey",
       "CODE": "CB04"
+    },
+    {
+      "DUE_DATE": "2029/10/26",
+      "CLASS": "NK",
+      "DESCRIPTION": "NK - Steel Damages on Double Bottom W.B.T No.4(P) to be permanent repair by next Docking Survey subject to further inspection of affected area at every up-coming class annual surveys, which results are to be dealt as considered necessary by the attending class surveyor, until permanently repairs are carried out, as per follow findings:\n1)Bottom shell Indented and Bilge Trans. Web(Deformed) from about Transverse Web No. 57 to Transverse Web No. 58 and between Long. No.12 to No. 13. \n2)Bottom shell Indented and Bilge Trans. Web(Deformed) from about Transverse Web No. 56 to Transverse Web No. 57 and between Long. No.11 to No. 12.",
+      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2031/10/31",

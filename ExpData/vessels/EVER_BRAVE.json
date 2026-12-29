@@ -1,7 +1,7 @@
 {
   "vessel_name": "EVER BRAVE",
-  "last_updated": "2026-12-27",
-  "total_records": 8,
+  "last_updated": "2026-12-30",
+  "total_records": 7,
   "records": [
     {
       "DUE_DATE": "2028/08/29",
@@ -38,12 +38,6 @@
       "CLASS": "AB",
       "DESCRIPTION": "Surv - Tailshaft Propeller Connection - Survey - Tail Shaft",
       "CODE": "CB06"
-    },
-    {
-      "DUE_DATE": "2099/12/31",
-      "CLASS": "AB",
-      "DESCRIPTION": "ABS Outstanding : The Gray water overboard valve was found with temporary repairs (Cement box), at engine room 3rd deck, starboard side, frame 20. \nClose up examine of the temporary repair found that it remains intact and tight, without sign of water leakage.",
-      "CODE": "CA19"
     },
     {
       "DUE_DATE": "2099/12/31",
