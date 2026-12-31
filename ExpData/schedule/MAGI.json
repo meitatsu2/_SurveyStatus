@@ -1,6 +1,6 @@
 {
   "scode": "MAGI",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 32,
   "records": [
     {
@@ -84,36 +84,36 @@
       "Line": "OGEC",
       "Voyage": "0023-015E",
       "Port Calling": "VNVUU",
-      "ETA Date/Time": "20270107/0500 (四)",
-      "ETD Date/Time": "20270108/0200"
+      "ETA Date/Time": "20270109/0800 (六)",
+      "ETD Date/Time": "20270110/0500"
     },
     {
       "Line": "OGEC",
       "Voyage": "0023-015E",
       "Port Calling": "VNHPG",
-      "ETA Date/Time": "20270109/2300 (六)",
-      "ETD Date/Time": "20270110/2300"
+      "ETA Date/Time": "20270112/0400 (二)",
+      "ETD Date/Time": "20270113/0400"
     },
     {
       "Line": "OGEC",
       "Voyage": "0023-015E",
       "Port Calling": "HKHKG",
-      "ETA Date/Time": "20270112/1700 (二)",
-      "ETD Date/Time": "20270113/1300"
+      "ETA Date/Time": "20270115/0000 (五)",
+      "ETD Date/Time": "20270115/2000"
     },
     {
       "Line": "OGEC",
       "Voyage": "0023-015E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270114/1200 (四)",
-      "ETD Date/Time": "20270115/2200"
+      "ETA Date/Time": "20270116/1900 (六)",
+      "ETD Date/Time": "20270118/0500"
     },
     {
       "Line": "OGEC",
       "Voyage": "0023-015E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270116/2200 (六)",
-      "ETD Date/Time": "20270118/0600"
+      "ETA Date/Time": "20270119/0500 (二)",
+      "ETD Date/Time": "20270120/1300"
     },
     {
       "Line": "OGEC",
@@ -133,22 +133,22 @@
       "Line": "OGEC",
       "Voyage": "0023-015W",
       "Port Calling": "USSVN",
-      "ETA Date/Time": "20270217/1300 (三)",
-      "ETD Date/Time": "20270218/2300"
+      "ETA Date/Time": "20270218/0700 (四)",
+      "ETD Date/Time": "20270219/1700"
     },
     {
       "Line": "OGEC",
       "Voyage": "0023-015W",
       "Port Calling": "USNYC",
-      "ETA Date/Time": "20270221/0300 (日)",
-      "ETD Date/Time": "20270223/0900"
+      "ETA Date/Time": "20270221/2100 (日)",
+      "ETD Date/Time": "20270224/0300"
     },
     {
       "Line": "OGEC",
       "Voyage": "0023-015W",
       "Port Calling": "USNFK",
-      "ETA Date/Time": "20270224/2300 (三)",
-      "ETD Date/Time": "20270226/0000"
+      "ETA Date/Time": "20270225/1800 (四)",
+      "ETD Date/Time": "20270226/2000"
     },
     {
       "Line": "AUE",

@@ -1,6 +1,6 @@
 {
   "scode": "MGUS",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 34,
   "records": [
     {
@@ -84,29 +84,29 @@
       "Line": "HTW",
       "Voyage": "1485-010E",
       "Port Calling": "VNVUU",
-      "ETA Date/Time": "20261216/0120 (三)",
-      "ETD Date/Time": "20261216/2145"
+      "ETA Date/Time": "20261216/0119 (三)",
+      "ETD Date/Time": "20261216/2142"
     },
     {
       "Line": "HTW",
       "Voyage": "1485-010E",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20261219/2200 (六)",
-      "ETD Date/Time": "20261220/1600"
+      "ETA Date/Time": "20261219/2124 (六)",
+      "ETD Date/Time": "20261220/2200"
     },
     {
       "Line": "HTW",
       "Voyage": "1485-010E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261221/0600 (一)",
-      "ETD Date/Time": "20261222/1200"
+      "ETA Date/Time": "20261221/1105 (一)",
+      "ETD Date/Time": "20261222/2050"
     },
     {
       "Line": "HTW",
       "Voyage": "1485-010E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20261223/1200 (三)",
-      "ETD Date/Time": "20261225/0400"
+      "ETA Date/Time": "20261227/1700 (日)",
+      "ETD Date/Time": "20261229/1205"
     },
     {
       "Line": "HTW",

@@ -1,121 +1,126 @@
 {
   "scode": "OENT",
-  "last_updated": "2026-12-28",
-  "total_records": 23,
+  "last_updated": "2026-12-31",
+  "total_records": 24,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "173.0",
+      "O/B": "184.0",
       "Name": "NGUYEN,VAN QUYNH"
     },
     {
+      "Rank": "MS",
+      "O/B": "2.0",
+      "Name": "DINH,MINH QUANG"
+    },
+    {
       "Rank": "1O",
-      "O/B": "168.0",
+      "O/B": "179.0",
       "Name": "NGUYEN,DON HUY"
     },
     {
       "Rank": "2O",
-      "O/B": "206.0",
+      "O/B": "217.0",
       "Name": "ESCANILLAS,REGGIE JUADA"
     },
     {
       "Rank": "3O",
-      "O/B": "58.0",
+      "O/B": "69.0",
       "Name": "DO,MANH HUNG"
     },
     {
       "Rank": "J3O",
-      "O/B": "89.0",
+      "O/B": "100.0",
       "Name": "JUBAN,RAFHY BERNABE BEQUILLA"
     },
     {
       "Rank": "DC",
-      "O/B": "130.0",
+      "O/B": "141.0",
       "Name": "ADLAWAN,FRANCIS  IAN POSTRADO"
     },
     {
       "Rank": "CE",
-      "O/B": "123.0",
+      "O/B": "134.0",
       "Name": "FIRMANTO,DEDI"
     },
     {
       "Rank": "2E",
-      "O/B": "84.0",
+      "O/B": "95.0",
       "Name": "VU,VAN QUE"
     },
     {
       "Rank": "3E",
-      "O/B": "25.0",
+      "O/B": "36.0",
       "Name": "PENALES, MARION EDISON HUMOL"
     },
     {
       "Rank": "4E",
-      "O/B": "133.0",
-      "Name": "FARIZQY,RICCO  HARIT AL"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "59.0",
+      "O/B": "70.0",
       "Name": "BUGARIN,JOHN PAULO EDQUILANG"
     },
     {
+      "Rank": "4E",
+      "O/B": "144.0",
+      "Name": "FARIZQY,RICCO  HARIT AL"
+    },
+    {
       "Rank": "J4E",
-      "O/B": "62.0",
+      "O/B": "73.0",
       "Name": "COBILLA,ISANN CENTINO"
     },
     {
       "Rank": "BS",
-      "O/B": "89.0",
+      "O/B": "100.0",
       "Name": "BINAS,RICHARD PONCE"
     },
     {
       "Rank": "AB",
-      "O/B": "89.0",
-      "Name": "GUERRERO,BRANDON MORANTE"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "176.0",
+      "O/B": "187.0",
       "Name": "ABRENICA,LORNICO VALLEJO"
     },
     {
       "Rank": "AB",
-      "O/B": "176.0",
+      "O/B": "187.0",
       "Name": "MARIBAO,RONALD JR. AUREA"
     },
     {
       "Rank": "AB",
-      "O/B": "89.0",
+      "O/B": "100.0",
       "Name": "VELASCO,ED JAMES DAGMAN"
     },
     {
       "Rank": "AB",
-      "O/B": "82.0",
+      "O/B": "93.0",
       "Name": "SUMATRA,KELVIN MARK RASONABE"
     },
     {
       "Rank": "AB",
-      "O/B": "82.0",
+      "O/B": "100.0",
+      "Name": "GUERRERO,BRANDON MORANTE"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "93.0",
       "Name": "VELASCO,JOHN EDUARD DAGMAN"
     },
     {
       "Rank": "FT",
-      "O/B": "82.0",
+      "O/B": "93.0",
       "Name": "ABSALON,JOSE JR. GENOVES"
     },
     {
       "Rank": "MM",
-      "O/B": "25.0",
+      "O/B": "36.0",
       "Name": "REBUSTILLO, NEIL NABIA"
     },
     {
       "Rank": "MM",
-      "O/B": "123.0",
+      "O/B": "134.0",
       "Name": "PASTORITE,RANDY GILBUENA"
     },
     {
       "Rank": "CA",
-      "O/B": "127.0",
+      "O/B": "138.0",
       "Name": "PHAM,QUANG TRUNG"
     }
   ]

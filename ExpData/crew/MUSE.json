@@ -1,156 +1,141 @@
 {
   "scode": "MUSE",
-  "last_updated": "2026-12-28",
-  "total_records": 30,
+  "last_updated": "2026-12-31",
+  "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "97.0",
+      "O/B": "108.0",
       "Name": "宮國寶"
     },
     {
       "Rank": "1O",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "齊　淼"
     },
     {
       "Rank": "2O",
-      "O/B": "91.0",
+      "O/B": "102.0",
       "Name": "ESTORES,FRANCIS JOHN RUGAS"
     },
     {
       "Rank": "3O",
-      "O/B": "91.0",
+      "O/B": "102.0",
       "Name": "DOLIENTE,JOSEPH ATA"
     },
     {
       "Rank": "3O",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "周鉑涵"
     },
     {
       "Rank": "DC",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "王俊東"
     },
     {
       "Rank": "DC",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "劉東陽"
     },
     {
       "Rank": "CE",
-      "O/B": "100.0",
-      "Name": "于明濤"
+      "O/B": "5.0",
+      "Name": "花國慶"
     },
     {
       "Rank": "2E",
-      "O/B": "183.0",
-      "Name": "朱正龍"
-    },
-    {
-      "Rank": "2E",
-      "O/B": "1.0",
+      "O/B": "12.0",
       "Name": "陳都遠"
     },
     {
       "Rank": "3E",
-      "O/B": "196.0",
-      "Name": "鄭伸鴻"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "1.0",
+      "O/B": "12.0",
       "Name": "劉慶博"
     },
     {
       "Rank": "4E",
-      "O/B": "91.0",
-      "Name": "李劭冠"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "91.0",
+      "O/B": "102.0",
       "Name": "王肇平"
     },
     {
+      "Rank": "4E",
+      "O/B": "102.0",
+      "Name": "李劭冠"
+    },
+    {
       "Rank": "EC",
-      "O/B": "100.0",
+      "O/B": "111.0",
       "Name": "ACANGAN,MARC ROJAN BINALET"
     },
     {
       "Rank": "EC",
-      "O/B": "100.0",
+      "O/B": "111.0",
       "Name": "PERMALINO,JHUSTIN VER ASINAS"
     },
     {
       "Rank": "BS",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "陳習勇"
     },
     {
       "Rank": "AB",
-      "O/B": "89.0",
-      "Name": "PASCUA,REY JUSTIN DULLA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "89.0",
-      "Name": "PERALTA,ARCHIE CRISOSTOMO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "91.0",
-      "Name": "EGUAC,AL MALBAS"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "91.0",
+      "O/B": "102.0",
       "Name": "LAPINIG,BENHUR-III PARAISO"
     },
     {
       "Rank": "AB",
-      "O/B": "85.0",
+      "O/B": "102.0",
+      "Name": "EGUAC,AL MALBAS"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "96.0",
       "Name": "楊有強"
     },
     {
       "Rank": "AB",
-      "O/B": "91.0",
+      "O/B": "100.0",
+      "Name": "PERALTA,ARCHIE CRISOSTOMO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "102.0",
       "Name": "GAPOL,GEM KRISTOFEL SUMALPONG"
     },
     {
+      "Rank": "AB",
+      "O/B": "100.0",
+      "Name": "PASCUA,REY JUSTIN DULLA"
+    },
+    {
       "Rank": "OS",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "尹　杰"
     },
     {
       "Rank": "FT",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "成余琳"
     },
     {
       "Rank": "MM",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "隗　龍"
     },
     {
       "Rank": "MM",
-      "O/B": "183.0",
-      "Name": "高聰敏"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "85.0",
-      "Name": "李彥魁"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "1.0",
+      "O/B": "12.0",
       "Name": "劉　洋"
     },
     {
+      "Rank": "MM",
+      "O/B": "96.0",
+      "Name": "李彥魁"
+    },
+    {
       "Rank": "CA",
-      "O/B": "85.0",
+      "O/B": "96.0",
       "Name": "徐　國"
     }
   ]

@@ -1,121 +1,121 @@
 {
   "scode": "OASI",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "78.0",
+      "O/B": "89.0",
       "Name": "YULIANTO,EKO"
     },
     {
       "Rank": "1O",
-      "O/B": "149.0",
+      "O/B": "160.0",
       "Name": "BUI,VAN THANG"
     },
     {
       "Rank": "2O",
-      "O/B": "110.0",
+      "O/B": "121.0",
       "Name": "GERODIAS,LOYD MABATOAN"
     },
     {
       "Rank": "3O",
-      "O/B": "55.0",
-      "Name": "GUMAPAC,IAN PHILIP BONIOR"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "55.0",
+      "O/B": "66.0",
       "Name": "YAP,VINCENT NIKOLAI IV GRANADOS"
     },
     {
+      "Rank": "3O",
+      "O/B": "66.0",
+      "Name": "GUMAPAC,IAN PHILIP BONIOR"
+    },
+    {
       "Rank": "CE",
-      "O/B": "22.0",
+      "O/B": "33.0",
       "Name": "PHAM,VAN THUAN"
     },
     {
       "Rank": "2E",
-      "O/B": "142.0",
+      "O/B": "153.0",
       "Name": "RESURRECCION,ROBIN  PENEIRA"
     },
     {
       "Rank": "3E",
-      "O/B": "142.0",
-      "Name": "CAMPIL,RENZ  BERNARD MORALA"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "168.0",
+      "O/B": "179.0",
       "Name": "VILLANUEVA,KYLE KOBE SANCHEZ"
     },
     {
+      "Rank": "3E",
+      "O/B": "153.0",
+      "Name": "CAMPIL,RENZ  BERNARD MORALA"
+    },
+    {
       "Rank": "4E",
-      "O/B": "142.0",
+      "O/B": "153.0",
       "Name": "OMILA,JAPHIL  EDERECHO"
     },
     {
       "Rank": "J4E",
-      "O/B": "168.0",
+      "O/B": "179.0",
       "Name": "SADANG,MICHAEL  DAVID PULIDO"
     },
     {
       "Rank": "BS",
-      "O/B": "44.0",
+      "O/B": "55.0",
       "Name": "FIEDACAN,EUGENE FORMILOS"
     },
     {
       "Rank": "AB",
-      "O/B": "44.0",
-      "Name": "AUSTRIA,PER LOUIE PANG-AN"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "77.0",
+      "O/B": "88.0",
       "Name": "MELGAR,JAY CLAUDE BOREROS"
     },
     {
       "Rank": "AB",
-      "O/B": "44.0",
-      "Name": "PAGLALUNAN,JASON SALAZAR"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "44.0",
+      "O/B": "55.0",
       "Name": "MILES,CHARLES JR. BAYNO"
     },
     {
-      "Rank": "OS",
-      "O/B": "110.0",
-      "Name": "MABANSAY,JOHN KIM BERCASIO"
+      "Rank": "AB",
+      "O/B": "55.0",
+      "Name": "AUSTRIA,PER LOUIE PANG-AN"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "55.0",
+      "Name": "PAGLALUNAN,JASON SALAZAR"
     },
     {
       "Rank": "OS",
-      "O/B": "44.0",
+      "O/B": "55.0",
       "Name": "ABUNDO,DENZEL HARVEY DE JESUS"
     },
     {
+      "Rank": "OS",
+      "O/B": "121.0",
+      "Name": "MABANSAY,JOHN KIM BERCASIO"
+    },
+    {
       "Rank": "FT",
-      "O/B": "77.0",
+      "O/B": "88.0",
       "Name": "GANO,ADONIS BUCCAHI"
     },
     {
       "Rank": "MM",
-      "O/B": "77.0",
+      "O/B": "88.0",
       "Name": "DEL ROSARIO,JAYSON MAMALAYAN"
     },
     {
       "Rank": "JMM",
-      "O/B": "77.0",
-      "Name": "VILLAROJO,JOEY FEROLINO"
-    },
-    {
-      "Rank": "JMM",
-      "O/B": "168.0",
+      "O/B": "179.0",
       "Name": "BORATA,VINCENT AGDA"
     },
     {
+      "Rank": "JMM",
+      "O/B": "88.0",
+      "Name": "VILLAROJO,JOEY FEROLINO"
+    },
+    {
       "Rank": "CA",
-      "O/B": "19.0",
+      "O/B": "30.0",
       "Name": "LIM, ARJAY AYOP"
     }
   ]

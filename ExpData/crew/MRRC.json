@@ -1,131 +1,151 @@
 {
   "scode": "MRRC",
-  "last_updated": "2026-12-28",
-  "total_records": 25,
+  "last_updated": "2026-12-31",
+  "total_records": 29,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "170.0",
+      "O/B": "181.0",
       "Name": "LUZARITA,WILLIAM RYAN CASIPLE"
     },
     {
       "Rank": "1O",
-      "O/B": "140.0",
+      "O/B": "151.0",
       "Name": "RESANO,ARNOLD MONTUYA"
     },
     {
       "Rank": "2O",
-      "O/B": "170.0",
-      "Name": "CORDOVERO,JELMAR DIEZ"
-    },
-    {
-      "Rank": "2O",
-      "O/B": "170.0",
+      "O/B": "181.0",
       "Name": "MAPA,RALPH CUEVAS"
     },
     {
+      "Rank": "2O",
+      "O/B": "181.0",
+      "Name": "CORDOVERO,JELMAR DIEZ"
+    },
+    {
       "Rank": "3O",
-      "O/B": "81.0",
+      "O/B": "92.0",
       "Name": "ACOSTA,VLADIMIR PATUNGAN"
     },
     {
       "Rank": "DC",
-      "O/B": "63.0",
+      "O/B": "74.0",
       "Name": "焦才哲"
     },
     {
       "Rank": "CE",
-      "O/B": "81.0",
+      "O/B": "92.0",
       "Name": "石　川"
     },
     {
       "Rank": "2E",
-      "O/B": "81.0",
+      "O/B": "92.0",
       "Name": "周長生"
     },
     {
       "Rank": "3E",
-      "O/B": "167.0",
+      "O/B": "7.0",
+      "Name": "YAGUE, JUNE BERNARD CALMADA"
+    },
+    {
+      "Rank": "3E",
+      "O/B": "178.0",
       "Name": "郭禮安"
     },
     {
       "Rank": "4E",
-      "O/B": "70.0",
+      "O/B": "7.0",
+      "Name": "CARDINEZ, ARNOLD JR. LOYOSEN"
+    },
+    {
+      "Rank": "4E",
+      "O/B": "81.0",
       "Name": "陳世峰"
     },
     {
       "Rank": "4E",
-      "O/B": "170.0",
+      "O/B": "181.0",
       "Name": "徐忠嶸"
     },
     {
       "Rank": "5E(T5E)",
-      "O/B": "167.0",
+      "O/B": "178.0",
       "Name": "宋俊輝"
     },
     {
+      "Rank": "EC",
+      "O/B": "7.0",
+      "Name": "LIM, JIN CHEN"
+    },
+    {
+      "Rank": "EC",
+      "O/B": "7.0",
+      "Name": "TNEAH, ALYSA"
+    },
+    {
       "Rank": "BS",
-      "O/B": "170.0",
+      "O/B": "181.0",
       "Name": "NECESITO,EDERSON CABAIS"
     },
     {
       "Rank": "AB",
-      "O/B": "70.0",
-      "Name": "陶　然"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "70.0",
+      "O/B": "81.0",
       "Name": "姜錦慶"
     },
     {
       "Rank": "AB",
-      "O/B": "164.0",
-      "Name": "趙　彬"
+      "O/B": "81.0",
+      "Name": "陶　然"
     },
     {
       "Rank": "AB",
-      "O/B": "167.0",
+      "O/B": "178.0",
       "Name": "REYES,AUDREY GRIEGO"
     },
     {
       "Rank": "AB",
-      "O/B": "63.0",
+      "O/B": "175.0",
+      "Name": "趙　彬"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "74.0",
       "Name": "謝欣聞"
     },
     {
       "Rank": "OS",
-      "O/B": "167.0",
+      "O/B": "178.0",
       "Name": "CASIDSID,WYNJO BUCAYAN"
     },
     {
       "Rank": "OS",
-      "O/B": "164.0",
+      "O/B": "175.0",
       "Name": "何熹祥"
     },
     {
       "Rank": "FT",
-      "O/B": "164.0",
+      "O/B": "175.0",
       "Name": "陳海洋"
     },
     {
       "Rank": "MM",
-      "O/B": "170.0",
+      "O/B": "181.0",
+      "Name": "BANAAG,ADRIAN BALLOS"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "181.0",
       "Name": "JOSOL,MARK HALASAN"
     },
     {
       "Rank": "MM",
-      "O/B": "164.0",
+      "O/B": "175.0",
       "Name": "劉　洋"
     },
     {
-      "Rank": "MM",
-      "O/B": "170.0",
-      "Name": "BANAAG,ADRIAN BALLOS"
-    },
-    {
       "Rank": "CA",
-      "O/B": "170.0",
+      "O/B": "181.0",
       "Name": "CAPINDING,ROMMEL ILAC"
     }
   ]

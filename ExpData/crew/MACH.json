@@ -1,141 +1,141 @@
 {
   "scode": "MACH",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 27,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "24.0",
+      "O/B": "35.0",
       "Name": "EWICAN, RENO AVANCENA"
     },
     {
       "Rank": "1O",
-      "O/B": "40.0",
+      "O/B": "51.0",
       "Name": "陳世哲"
     },
     {
       "Rank": "2O",
-      "O/B": "29.0",
+      "O/B": "40.0",
       "Name": "MALANA, DIXIE MACAPULAY"
     },
     {
       "Rank": "3O",
-      "O/B": "145.0",
-      "Name": "趙新濤"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "145.0",
+      "O/B": "156.0",
       "Name": "陳偉鑫"
     },
     {
+      "Rank": "3O",
+      "O/B": "156.0",
+      "Name": "趙新濤"
+    },
+    {
       "Rank": "DC",
-      "O/B": "87.0",
+      "O/B": "98.0",
       "Name": "李天樂"
     },
     {
       "Rank": "DC",
-      "O/B": "87.0",
+      "O/B": "98.0",
       "Name": "邰偉軒"
     },
     {
       "Rank": "CE",
-      "O/B": "166.0",
+      "O/B": "177.0",
       "Name": "宋德偉"
     },
     {
       "Rank": "2E",
-      "O/B": "24.0",
+      "O/B": "35.0",
       "Name": "楊立強"
     },
     {
       "Rank": "3E",
-      "O/B": "40.0",
-      "Name": "MANIPON,KENNETH RAY DOMAN"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "40.0",
+      "O/B": "51.0",
       "Name": "ROSARIO,DANGIE DE GUZMAN"
     },
     {
+      "Rank": "3E",
+      "O/B": "51.0",
+      "Name": "MANIPON,KENNETH RAY DOMAN"
+    },
+    {
       "Rank": "4E",
-      "O/B": "40.0",
+      "O/B": "51.0",
       "Name": "BUENAFE,JOMEE DEL VALLE"
     },
     {
       "Rank": "EC",
-      "O/B": "86.0",
+      "O/B": "97.0",
       "Name": "田士成"
     },
     {
       "Rank": "EC",
-      "O/B": "87.0",
+      "O/B": "98.0",
       "Name": "張孝兵"
     },
     {
       "Rank": "BS",
-      "O/B": "152.0",
+      "O/B": "163.0",
       "Name": "張建瑋"
     },
     {
       "Rank": "AB",
-      "O/B": "19.0",
-      "Name": "張小成"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "90.0",
-      "Name": "PAPA,MARVIN DILIG"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "19.0",
+      "O/B": "30.0",
       "Name": "唐　駿"
     },
     {
       "Rank": "AB",
-      "O/B": "90.0",
+      "O/B": "162.0",
+      "Name": "GALANGA,ZANDRO CORDEVILLA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "101.0",
+      "Name": "PAPA,MARVIN DILIG"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "101.0",
       "Name": "ROJAS,CYRIL FRITZ ENRIQUEZ"
     },
     {
       "Rank": "AB",
-      "O/B": "151.0",
-      "Name": "GALANGA,ZANDRO CORDEVILLA"
+      "O/B": "30.0",
+      "Name": "張小成"
     },
     {
       "Rank": "OS",
-      "O/B": "145.0",
+      "O/B": "156.0",
       "Name": "賈　哲"
     },
     {
       "Rank": "OS",
-      "O/B": "151.0",
+      "O/B": "162.0",
       "Name": "CALDERON,SAMUEL JR. UBAT"
     },
     {
       "Rank": "FT",
-      "O/B": "40.0",
+      "O/B": "51.0",
       "Name": "張皓翔"
     },
     {
       "Rank": "MM",
-      "O/B": "26.0",
+      "O/B": "117.0",
+      "Name": "吳宗翰"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "37.0",
       "Name": "陳建宏"
     },
     {
       "Rank": "MM",
-      "O/B": "90.0",
+      "O/B": "101.0",
       "Name": "顏佑霖"
     },
     {
-      "Rank": "MM",
-      "O/B": "106.0",
-      "Name": "吳宗翰"
-    },
-    {
       "Rank": "CA",
-      "O/B": "90.0",
+      "O/B": "101.0",
       "Name": "陳純得"
     }
   ]

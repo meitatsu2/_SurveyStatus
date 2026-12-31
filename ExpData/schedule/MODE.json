@@ -1,22 +1,8 @@
 {
   "scode": "MODE",
-  "last_updated": "2026-12-28",
-  "total_records": 32,
+  "last_updated": "2026-12-31",
+  "total_records": 30,
   "records": [
-    {
-      "Line": "HTW",
-      "Voyage": "1473-010E",
-      "Port Calling": "THLCH",
-      "ETA Date/Time": "20260921/0912 (一)",
-      "ETD Date/Time": "20260923/1400"
-    },
-    {
-      "Line": "HTW",
-      "Voyage": "1473-010E",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260928/0830 (一)",
-      "ETD Date/Time": "20260929/1630"
-    },
     {
       "Line": "HTW",
       "Voyage": "1473-010E",
@@ -91,141 +77,141 @@
       "Line": "HTW",
       "Voyage": "1483-011W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20261226/0600 (六)",
-      "ETD Date/Time": "20261230/1800"
+      "ETA Date/Time": "20261226/1600 (六)",
+      "ETD Date/Time": "20270106/0300"
     },
     {
       "Line": "HTW",
       "Voyage": "1483-011W",
       "Port Calling": "USOKL",
-      "ETA Date/Time": "20270103/0700 (日)",
-      "ETD Date/Time": "20270105/0500"
+      "ETA Date/Time": "20270107/1700 (四)",
+      "ETD Date/Time": "20270109/1700"
     },
     {
       "Line": "HTW",
       "Voyage": "1483-011W",
       "Port Calling": "USTCM",
-      "ETA Date/Time": "20270107/1200 (四)",
-      "ETD Date/Time": "20270109/0500"
+      "ETA Date/Time": "20270112/0400 (二)",
+      "ETD Date/Time": "20270113/1700"
     },
     {
       "Line": "HTW",
       "Voyage": "1483-011W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270121/2200 (四)",
-      "ETD Date/Time": "20270123/1200"
+      "ETA Date/Time": "20270126/1800 (二)",
+      "ETD Date/Time": "20270128/1800"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012E",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20270127/0700 (三)",
-      "ETD Date/Time": "20270128/1700"
+      "ETA Date/Time": "20270201/1300 (一)",
+      "ETD Date/Time": "20270202/2300"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012E",
       "Port Calling": "VNVUU",
-      "ETA Date/Time": "20270129/1000 (五)",
-      "ETD Date/Time": "20270130/1200"
+      "ETA Date/Time": "20270206/1000 (六)",
+      "ETD Date/Time": "20270207/1200"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012E",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270202/1800 (二)",
-      "ETD Date/Time": "20270203/1100"
+      "ETA Date/Time": "20270210/1800 (三)",
+      "ETD Date/Time": "20270211/1100"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270204/1200 (四)",
-      "ETD Date/Time": "20270206/0200"
+      "ETA Date/Time": "20270212/1200 (五)",
+      "ETD Date/Time": "20270214/0200"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270207/1300 (日)",
-      "ETD Date/Time": "20270209/1200"
+      "ETA Date/Time": "20270215/1300 (一)",
+      "ETD Date/Time": "20270217/1200"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20270223/0400 (二)",
-      "ETD Date/Time": "20270227/1800"
+      "ETA Date/Time": "20270303/0400 (三)",
+      "ETD Date/Time": "20270307/1800"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012W",
       "Port Calling": "USOKL",
-      "ETA Date/Time": "20270301/1400 (一)",
-      "ETD Date/Time": "20270304/0600"
+      "ETA Date/Time": "20270309/1400 (二)",
+      "ETD Date/Time": "20270312/0600"
     },
     {
       "Line": "HTW",
       "Voyage": "1492-012W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270317/1300 (三)",
-      "ETD Date/Time": "20270319/1500"
+      "ETA Date/Time": "20270325/1300 (四)",
+      "ETD Date/Time": "20270327/1500"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013E",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20270323/0800 (二)",
-      "ETD Date/Time": "20270324/1000"
+      "ETA Date/Time": "20270331/0800 (三)",
+      "ETD Date/Time": "20270401/1000"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013E",
       "Port Calling": "VNVUU",
-      "ETA Date/Time": "20270326/1000 (五)",
-      "ETD Date/Time": "20270327/1200"
+      "ETA Date/Time": "20270403/1000 (六)",
+      "ETD Date/Time": "20270404/1200"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013E",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270330/1800 (二)",
-      "ETD Date/Time": "20270331/1100"
+      "ETA Date/Time": "20270407/1800 (三)",
+      "ETD Date/Time": "20270408/1100"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270401/1200 (四)",
-      "ETD Date/Time": "20270403/0200"
+      "ETA Date/Time": "20270409/1200 (五)",
+      "ETD Date/Time": "20270411/0200"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270404/1300 (日)",
-      "ETD Date/Time": "20270406/1200"
+      "ETA Date/Time": "20270412/1300 (一)",
+      "ETD Date/Time": "20270414/1200"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013W",
       "Port Calling": "USLAX",
-      "ETA Date/Time": "20270420/0400 (二)",
-      "ETD Date/Time": "20270424/1800"
+      "ETA Date/Time": "20270428/0400 (三)",
+      "ETD Date/Time": "20270502/1800"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013W",
       "Port Calling": "USOKL",
-      "ETA Date/Time": "20270426/1400 (一)",
-      "ETD Date/Time": "20270429/0600"
+      "ETA Date/Time": "20270504/1400 (二)",
+      "ETD Date/Time": "20270507/0600"
     },
     {
       "Line": "HTW",
       "Voyage": "1500-013W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270512/1300 (三)",
-      "ETD Date/Time": "20270514/1500"
+      "ETA Date/Time": "20270520/1300 (四)",
+      "ETD Date/Time": "20270522/1500"
     }
   ]
 }

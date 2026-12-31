@@ -1,136 +1,151 @@
 {
   "scode": "MTCH",
-  "last_updated": "2026-12-28",
-  "total_records": 26,
+  "last_updated": "2026-12-31",
+  "total_records": 29,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "69.0",
+      "O/B": "80.0",
       "Name": "李嘉承"
     },
     {
       "Rank": "1O",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "陳文中"
     },
     {
       "Rank": "2O",
-      "O/B": "233.0",
+      "O/B": "4.0",
+      "Name": "徐松壽"
+    },
+    {
+      "Rank": "2O",
+      "O/B": "244.0",
       "Name": "鄭琰勳"
     },
     {
       "Rank": "2O",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "賴維新"
     },
     {
       "Rank": "3O",
-      "O/B": "108.0",
+      "O/B": "4.0",
+      "Name": "謝青云"
+    },
+    {
+      "Rank": "3O",
+      "O/B": "119.0",
       "Name": "肖卓林"
     },
     {
+      "Rank": "5O",
+      "O/B": "4.0",
+      "Name": "范成宜"
+    },
+    {
       "Rank": "DC",
-      "O/B": "108.0",
+      "O/B": "119.0",
       "Name": "肖　李"
     },
     {
       "Rank": "CE",
-      "O/B": "5.0",
+      "O/B": "15.0",
       "Name": "楊月強"
     },
     {
       "Rank": "2E",
-      "O/B": "116.0",
+      "O/B": "127.0",
       "Name": "謝小保"
     },
     {
       "Rank": "3E",
-      "O/B": "69.0",
+      "O/B": "80.0",
       "Name": "魏濟飛"
     },
     {
       "Rank": "4E",
-      "O/B": "69.0",
-      "Name": "陳竑郡"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "69.0",
+      "O/B": "80.0",
       "Name": "田雲飛"
     },
     {
+      "Rank": "4E",
+      "O/B": "80.0",
+      "Name": "陳竑郡"
+    },
+    {
       "Rank": "EC",
-      "O/B": "116.0",
+      "O/B": "127.0",
       "Name": "DIMAPILIS,RHALP LHANCE MIER GELILIO"
     },
     {
       "Rank": "EC",
-      "O/B": "116.0",
+      "O/B": "127.0",
       "Name": "BALGUA,CHRISTIAN ALLEN OCHALE"
     },
     {
       "Rank": "BS",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "VILLAVERDE,ERNESTO JR. DE SAN ANDRES"
     },
     {
       "Rank": "AB",
-      "O/B": "52.0",
-      "Name": "詹冬冬"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "SILANG,RIZZI NINO CAESAR PERUCHO"
     },
     {
       "Rank": "AB",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "VALENCIA,HENREICH ENGEL PLAZA"
     },
     {
       "Rank": "AB",
-      "O/B": "108.0",
+      "O/B": "119.0",
       "Name": "張　浩"
     },
     {
       "Rank": "AB",
-      "O/B": "116.0",
+      "O/B": "63.0",
+      "Name": "詹冬冬"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "127.0",
       "Name": "LOPEZ,RODOLFO JR. SALENGA"
     },
     {
       "Rank": "OS",
-      "O/B": "132.0",
-      "Name": "PAREDES,MARVIN ROBLE"
-    },
-    {
-      "Rank": "OS",
-      "O/B": "116.0",
+      "O/B": "127.0",
       "Name": "VISCA,GABRIEL"
     },
     {
+      "Rank": "OS",
+      "O/B": "143.0",
+      "Name": "PAREDES,MARVIN ROBLE"
+    },
+    {
       "Rank": "FT",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "趙漢村"
     },
     {
       "Rank": "MM",
-      "O/B": "52.0",
-      "Name": "郭龍輝"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "傅　磊"
     },
     {
       "Rank": "MM",
-      "O/B": "132.0",
+      "O/B": "143.0",
       "Name": "翁萬翔"
     },
     {
+      "Rank": "MM",
+      "O/B": "63.0",
+      "Name": "郭龍輝"
+    },
+    {
       "Rank": "CA",
-      "O/B": "51.0",
+      "O/B": "62.0",
       "Name": "廖勝賢"
     }
   ]

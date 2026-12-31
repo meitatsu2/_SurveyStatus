@@ -1,121 +1,121 @@
 {
   "scode": "PRMR",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 23,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "227.0",
+      "O/B": "238.0",
       "Name": "WAROUW,JOFRY"
     },
     {
+      "Rank": "MS",
+      "O/B": "6.0",
+      "Name": "范振富"
+    },
+    {
       "Rank": "1O",
-      "O/B": "180.0",
-      "Name": "SAMILLANO,RAMON DELIMA"
+      "O/B": "6.0",
+      "Name": "BUDIMAN,WASKITO EDI"
     },
     {
       "Rank": "2O",
-      "O/B": "57.0",
+      "O/B": "68.0",
       "Name": "SUMINGUIT,ROLLY DAGASUHAN"
     },
     {
       "Rank": "3O",
-      "O/B": "135.0",
+      "O/B": "146.0",
       "Name": "GANDA,BENTARA"
     },
     {
       "Rank": "3O",
-      "O/B": "28.0",
+      "O/B": "39.0",
       "Name": "LAXINTO,REDRICK DARYL GARCE"
     },
     {
       "Rank": "CE",
-      "O/B": "114.0",
+      "O/B": "125.0",
       "Name": "NGUYEN,XUAN HUNG"
     },
     {
       "Rank": "2E",
-      "O/B": "201.0",
-      "Name": "DAU,NGOC TRAI"
+      "O/B": "10.0",
+      "Name": "NGUYEN,HUU TOAN"
     },
     {
       "Rank": "3E",
-      "O/B": "134.0",
-      "Name": "TRAN,VAN DAT"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "74.0",
+      "O/B": "85.0",
       "Name": "BALLESCA,GERALD SABIO"
     },
     {
-      "Rank": "4E",
-      "O/B": "180.0",
-      "Name": "VU,MINH TAN"
+      "Rank": "3E",
+      "O/B": "145.0",
+      "Name": "TRAN,VAN DAT"
     },
     {
       "Rank": "4E",
-      "O/B": "74.0",
+      "O/B": "85.0",
       "Name": "SEGUMALIAN,NIKKO ESMAJER"
     },
     {
+      "Rank": "4E",
+      "O/B": "6.0",
+      "Name": "PHAM,THE BINH"
+    },
+    {
       "Rank": "BS",
-      "O/B": "18.0",
-      "Name": "ABANO,CESAR  TENDINILLA"
+      "O/B": "29.0",
+      "Name": "ABANO,CESAR TENDINILLA"
     },
     {
       "Rank": "AB",
-      "O/B": "95.0",
+      "O/B": "106.0",
       "Name": "BANARES,PEGIE CASTANARES"
     },
     {
       "Rank": "AB",
-      "O/B": "176.0",
-      "Name": "YABUT,KIM SERRANO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "74.0",
-      "Name": "DAUBA,JOFEL MALABAGO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "74.0",
+      "O/B": "85.0",
       "Name": "DE LOS REYES,PRIMER RETES"
     },
     {
+      "Rank": "AB",
+      "O/B": "85.0",
+      "Name": "DAUBA,JOFEL MALABAGO"
+    },
+    {
       "Rank": "OS",
-      "O/B": "66.0",
+      "O/B": "77.0",
       "Name": "ROXAS,JOHN KARLO PAGARAN"
     },
     {
       "Rank": "OS",
-      "O/B": "74.0",
+      "O/B": "85.0",
       "Name": "BONGHANOY,TRACI REY GENON"
     },
     {
       "Rank": "FT",
-      "O/B": "45.0",
-      "Name": "MEDIGAR"
-    },
-    {
-      "Rank": "FT",
-      "O/B": "135.0",
+      "O/B": "146.0",
       "Name": "PADANG,SARI"
     },
     {
+      "Rank": "FT",
+      "O/B": "57.0",
+      "Name": "MEDIGAR"
+    },
+    {
       "Rank": "MM",
-      "O/B": "114.0",
+      "O/B": "125.0",
       "Name": "NGUYEN,VAN HIEU"
     },
     {
       "Rank": "MM",
-      "O/B": "70.0",
+      "O/B": "81.0",
       "Name": "CABALLA,CIRILO JR REBUSQUILLO"
     },
     {
       "Rank": "CA",
-      "O/B": "6.0",
+      "O/B": "17.0",
       "Name": "LUNA, RONALD ESTRELLA"
     }
   ]

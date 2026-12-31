@@ -1,36 +1,8 @@
 {
   "scode": "PPLR",
-  "last_updated": "2026-12-28",
-  "total_records": 104,
+  "last_updated": "2026-12-31",
+  "total_records": 109,
   "records": [
-    {
-      "Line": "JCH",
-      "Voyage": "0389-517S",
-      "Port Calling": "JPHKT",
-      "ETA Date/Time": "20260920/0440 (日)",
-      "ETD Date/Time": "20260920/1040"
-    },
-    {
-      "Line": "JCH",
-      "Voyage": "0389-517S",
-      "Port Calling": "CNSHG",
-      "ETA Date/Time": "20260922/1200 (二)",
-      "ETD Date/Time": "20260922/2100"
-    },
-    {
-      "Line": "JCH",
-      "Voyage": "0389-517S",
-      "Port Calling": "TWKSG",
-      "ETA Date/Time": "20260925/0140 (五)",
-      "ETD Date/Time": "20260926/0035"
-    },
-    {
-      "Line": "JCH",
-      "Voyage": "0389-517N",
-      "Port Calling": "VNHCM",
-      "ETA Date/Time": "20260929/1355 (二)",
-      "ETD Date/Time": "20260930/0255"
-    },
     {
       "Line": "JCH",
       "Voyage": "0389-517N",
@@ -252,8 +224,8 @@
       "Line": "JCH",
       "Voyage": "0402-521S",
       "Port Calling": "JPKMO",
-      "ETA Date/Time": "20261217/2300 (四)",
-      "ETD Date/Time": "20261217/2300"
+      "ETA Date/Time": "20261217/2255 (四)",
+      "ETD Date/Time": "20261218/0055"
     },
     {
       "Line": "JCH",
@@ -266,85 +238,85 @@
       "Line": "JCH",
       "Voyage": "0402-521S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20261220/0730 (日)",
-      "ETD Date/Time": "20261220/1930"
+      "ETA Date/Time": "20261220/1230 (日)",
+      "ETD Date/Time": "20261221/0230"
     },
     {
       "Line": "JCH",
       "Voyage": "0402-521S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261222/1630 (二)",
-      "ETD Date/Time": "20261223/0830"
+      "ETA Date/Time": "20261223/0335 (三)",
+      "ETD Date/Time": "20261223/1640"
     },
     {
       "Line": "JCH",
       "Voyage": "0402-521N",
       "Port Calling": "VNHCM",
-      "ETA Date/Time": "20261226/1230 (六)",
-      "ETD Date/Time": "20261227/0330"
+      "ETA Date/Time": "20261227/2040 (日)",
+      "ETD Date/Time": "20261228/1300"
     },
     {
       "Line": "JCH",
       "Voyage": "0402-521N",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261230/1130 (三)",
-      "ETD Date/Time": "20261231/0730"
+      "ETA Date/Time": "20270101/0100 (五)",
+      "ETD Date/Time": "20270101/2100"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522S",
       "Port Calling": "JPOSK",
       "ETA Date/Time": "20270107/0700 (四)",
-      "ETD Date/Time": "20270107/1900"
+      "ETD Date/Time": "20270107/1600"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522S",
       "Port Calling": "JPKBE",
-      "ETA Date/Time": "20270107/2300 (四)",
-      "ETD Date/Time": "20270108/1000"
+      "ETA Date/Time": "20270107/1800 (四)",
+      "ETD Date/Time": "20270108/0400"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522S",
       "Port Calling": "JPIWU",
-      "ETA Date/Time": "20270109/1800 (六)",
-      "ETD Date/Time": "20270110/0300"
+      "ETA Date/Time": "20270109/1200 (六)",
+      "ETD Date/Time": "20270109/2100"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522S",
       "Port Calling": "JPKMO",
-      "ETA Date/Time": "20270110/1000 (日)",
-      "ETD Date/Time": "20270110/1000"
+      "ETA Date/Time": "20270110/0400 (日)",
+      "ETD Date/Time": "20270110/0400"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522S",
       "Port Calling": "JPHKT",
-      "ETA Date/Time": "20270110/1600 (日)",
-      "ETD Date/Time": "20270111/0000"
+      "ETA Date/Time": "20270110/2130 (日)",
+      "ETD Date/Time": "20270111/0530"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270112/1330 (二)",
-      "ETD Date/Time": "20270113/0130"
+      "ETA Date/Time": "20270113/0200 (三)",
+      "ETD Date/Time": "20270113/1400"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270115/0800 (五)",
-      "ETD Date/Time": "20270115/2200"
+      "ETA Date/Time": "20270115/1100 (五)",
+      "ETD Date/Time": "20270116/0300"
     },
     {
       "Line": "JCH",
       "Voyage": "0406-522N",
       "Port Calling": "VNHCM",
-      "ETA Date/Time": "20270120/0300 (三)",
-      "ETD Date/Time": "20270120/2300"
+      "ETA Date/Time": "20270119/0700 (二)",
+      "ETD Date/Time": "20270120/0300"
     },
     {
       "Line": "JCH",
@@ -364,57 +336,57 @@
       "Line": "JCH",
       "Voyage": "0409-523S",
       "Port Calling": "JPKBE",
-      "ETA Date/Time": "20270128/1900 (四)",
-      "ETD Date/Time": "20270129/0400"
+      "ETA Date/Time": "20270128/1800 (四)",
+      "ETD Date/Time": "20270129/0300"
     },
     {
       "Line": "JCH",
       "Voyage": "0409-523S",
       "Port Calling": "JPIWU",
-      "ETA Date/Time": "20270130/1200 (六)",
-      "ETD Date/Time": "20270131/0300"
+      "ETA Date/Time": "20270131/0130 (日)",
+      "ETD Date/Time": "20270131/1630"
     },
     {
       "Line": "JCH",
       "Voyage": "0409-523S",
       "Port Calling": "JPKMO",
-      "ETA Date/Time": "20270131/1000 (日)",
-      "ETD Date/Time": "20270131/1000"
+      "ETA Date/Time": "20270131/2330 (日)",
+      "ETD Date/Time": "20270131/2330"
     },
     {
       "Line": "JCH",
       "Voyage": "0409-523S",
       "Port Calling": "JPHKT",
-      "ETA Date/Time": "20270131/2130 (日)",
-      "ETD Date/Time": "20270201/0930"
+      "ETA Date/Time": "20270201/1100 (一)",
+      "ETD Date/Time": "20270201/2300"
     },
     {
       "Line": "JCH",
       "Voyage": "0409-523S",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270202/1200 (二)",
-      "ETD Date/Time": "20270203/0400"
+      "ETA Date/Time": "20270203/2130 (三)",
+      "ETD Date/Time": "20270204/0930"
     },
     {
       "Line": "JCH",
       "Voyage": "0409-523S",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270205/0700 (五)",
-      "ETD Date/Time": "20270205/2200"
+      "ETA Date/Time": "20270206/0630 (六)",
+      "ETD Date/Time": "20270206/2230"
     },
     {
       "Line": "JCH",
       "Voyage": "0409-523N",
       "Port Calling": "VNHCM",
-      "ETA Date/Time": "20270209/2300 (二)",
-      "ETD Date/Time": "20270210/2300"
+      "ETA Date/Time": "20270210/0230 (三)",
+      "ETD Date/Time": "20270210/1730"
     },
     {
       "Line": "JCH",
       "Voyage": "0409-523N",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270214/0500 (日)",
-      "ETD Date/Time": "20270215/0100"
+      "ETA Date/Time": "20270214/0130 (日)",
+      "ETD Date/Time": "20270214/2130"
     },
     {
       "Line": "JCH",
@@ -730,6 +702,69 @@
       "Port Calling": "TWKSG",
       "ETA Date/Time": "20270530/0500 (日)",
       "ETD Date/Time": "20270531/0100"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529S",
+      "Port Calling": "JPOSK",
+      "ETA Date/Time": "20270603/0400 (四)",
+      "ETD Date/Time": "20270603/1600"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529S",
+      "Port Calling": "JPKBE",
+      "ETA Date/Time": "20270603/1800 (四)",
+      "ETD Date/Time": "20270604/0400"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529S",
+      "Port Calling": "JPIWU",
+      "ETA Date/Time": "20270605/1100 (六)",
+      "ETD Date/Time": "20270606/0300"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529S",
+      "Port Calling": "JPKMO",
+      "ETA Date/Time": "20270606/1300 (日)",
+      "ETD Date/Time": "20270606/1400"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529S",
+      "Port Calling": "JPHKT",
+      "ETA Date/Time": "20270606/2030 (日)",
+      "ETD Date/Time": "20270607/0930"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529S",
+      "Port Calling": "CNSHG",
+      "ETA Date/Time": "20270608/1200 (二)",
+      "ETD Date/Time": "20270609/0400"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529S",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270611/0700 (五)",
+      "ETD Date/Time": "20270611/2200"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529N",
+      "Port Calling": "VNHCM",
+      "ETA Date/Time": "20270615/2300 (二)",
+      "ETD Date/Time": "20270616/2300"
+    },
+    {
+      "Line": "JCH",
+      "Voyage": "0427-529N",
+      "Port Calling": "TWKSG",
+      "ETA Date/Time": "20270620/0500 (日)",
+      "ETD Date/Time": "20270621/0100"
     }
   ]
 }

@@ -1,111 +1,111 @@
 {
   "scode": "PRID",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "72.0",
+      "O/B": "83.0",
       "Name": "FABROA,GERARDO LUCERNAS"
     },
     {
       "Rank": "1O",
-      "O/B": "113.0",
+      "O/B": "124.0",
       "Name": "ROJAS,CARLO SOLDEVILLA"
     },
     {
       "Rank": "2O",
-      "O/B": "197.0",
+      "O/B": "208.0",
       "Name": "SOSING,BONIFACIO-JR ALAS"
     },
     {
       "Rank": "3O",
-      "O/B": "28.0",
-      "Name": "MULO, DAN REY LAGRIA"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "197.0",
+      "O/B": "208.0",
       "Name": "GUTAY,GODWIN MARK ROSETE"
     },
     {
+      "Rank": "3O",
+      "O/B": "39.0",
+      "Name": "MULO, DAN REY LAGRIA"
+    },
+    {
       "Rank": "CE",
-      "O/B": "43.0",
-      "Name": "ALCANTARA, HONORIO DUMAOP"
+      "O/B": "55.0",
+      "Name": "ALCANTARA,HONORIO DUMAOP"
     },
     {
       "Rank": "2E",
-      "O/B": "225.0",
+      "O/B": "236.0",
       "Name": "BANASAN,ELTON LIWANON"
     },
     {
       "Rank": "3E",
-      "O/B": "169.0",
+      "O/B": "180.0",
       "Name": "VILLANUEVA,RICARDO-JR. PANES"
     },
     {
       "Rank": "4E",
-      "O/B": "58.0",
+      "O/B": "69.0",
       "Name": "GALING,MARK JOSHUA SAYNES"
     },
     {
       "Rank": "4E",
-      "O/B": "58.0",
+      "O/B": "69.0",
       "Name": "RUSTIA,LUIS GABRIEL ESCOTO"
     },
     {
       "Rank": "BS",
-      "O/B": "72.0",
+      "O/B": "83.0",
       "Name": "FERNANDEZ,ROY NUNEZ"
     },
     {
       "Rank": "AB",
-      "O/B": "28.0",
+      "O/B": "39.0",
       "Name": "LUBAY, MARC JIM MORENO"
     },
     {
       "Rank": "AB",
-      "O/B": "127.0",
-      "Name": "CAPRICHO,JAY-R SULFO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "169.0",
+      "O/B": "180.0",
       "Name": "TOLEDO,JOSHUA REGUETA"
     },
     {
       "Rank": "AB",
-      "O/B": "127.0",
+      "O/B": "138.0",
+      "Name": "CAPRICHO,JAY-R SULFO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "138.0",
       "Name": "LAGUMBAY,IVN MONDILLA"
     },
     {
       "Rank": "OS",
-      "O/B": "58.0",
+      "O/B": "69.0",
       "Name": "JACINTO,JANSEN LANGIT"
     },
     {
       "Rank": "OS",
-      "O/B": "28.0",
+      "O/B": "39.0",
       "Name": "FERNANDEZ, KEITH CHRISNER SUMALINOG"
     },
     {
       "Rank": "FT",
-      "O/B": "28.0",
+      "O/B": "39.0",
       "Name": "ALINA, ALGAMES BENEMERITO"
     },
     {
       "Rank": "MM",
-      "O/B": "113.0",
+      "O/B": "124.0",
       "Name": "ORIBELLO,ALBERT KIM MIRANDA"
     },
     {
       "Rank": "MM",
-      "O/B": "113.0",
+      "O/B": "124.0",
       "Name": "RINON,RONNIE KEITH GELACIO"
     },
     {
       "Rank": "CA",
-      "O/B": "113.0",
+      "O/B": "124.0",
       "Name": "VILLANERA,KENNETH RANESES"
     }
   ]

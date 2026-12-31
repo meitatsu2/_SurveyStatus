@@ -1,116 +1,116 @@
 {
   "scode": "ORDR",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 22,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "181.0",
+      "O/B": "6.0",
+      "Name": "RIDWAN,BIN AHMAT"
+    },
+    {
+      "Rank": "MS",
+      "O/B": "192.0",
       "Name": "SAFII,DIDAH YUSALA"
     },
     {
       "Rank": "1O",
-      "O/B": "62.0",
+      "O/B": "73.0",
       "Name": "DE LA CRUZ,JADE MENDOZA"
     },
     {
       "Rank": "2O",
-      "O/B": "158.0",
+      "O/B": "169.0",
       "Name": "PANIQUE,CARLOS  ALDON"
     },
     {
       "Rank": "3O",
-      "O/B": "112.0",
-      "Name": "LUNA,JUDE  SIMON DUMAGUIT"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "158.0",
+      "O/B": "169.0",
       "Name": "RINGOR,JASON JAMES CASTRO"
     },
     {
+      "Rank": "3O",
+      "O/B": "123.0",
+      "Name": "LUNA,JUDE  SIMON DUMAGUIT"
+    },
+    {
       "Rank": "CE",
-      "O/B": "190.0",
+      "O/B": "201.0",
       "Name": "DAO,VAN TRUNG"
     },
     {
       "Rank": "2E",
-      "O/B": "188.0",
-      "Name": "REYES,ROAN ALLA"
+      "O/B": "8.0",
+      "Name": "NGUYEN,BA HUNG"
     },
     {
       "Rank": "3E",
-      "O/B": "210.0",
-      "Name": "NALANGAN,IVAN REY MANDERICO"
-    },
-    {
-      "Rank": "3E",
-      "O/B": "4.0",
+      "O/B": "15.0",
       "Name": "LANUZA, MICHAEL TALABIANA"
     },
     {
       "Rank": "4E",
-      "O/B": "75.0",
+      "O/B": "86.0",
       "Name": "SAGA,RAFFEE LACERNA"
     },
     {
       "Rank": "J4E",
-      "O/B": "4.0",
+      "O/B": "15.0",
       "Name": "MANGUNAY, LESTER ALUAN"
     },
     {
       "Rank": "BS",
-      "O/B": "40.0",
+      "O/B": "51.0",
       "Name": "PAMA,JOSEPH FRANZ ALJE GERONCA"
     },
     {
       "Rank": "AB",
-      "O/B": "158.0",
-      "Name": "DAYANGCO,PAULINO JR ROMANOS"
+      "O/B": "15.0",
+      "Name": "LONTOC, DARWIN PONGO"
     },
     {
       "Rank": "AB",
-      "O/B": "158.0",
-      "Name": "DE LOS REYES,ALLEN ARINAZA"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "135.0",
+      "O/B": "146.0",
       "Name": "VILLAREAL,JAKE  CORNELIO"
     },
     {
       "Rank": "AB",
-      "O/B": "135.0",
+      "O/B": "146.0",
       "Name": "SABE,JAYNIEL  BALO"
     },
     {
       "Rank": "AB",
-      "O/B": "4.0",
-      "Name": "LONTOC, DARWIN PONGO"
+      "O/B": "169.0",
+      "Name": "DE LOS REYES,ALLEN ARINAZA"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "169.0",
+      "Name": "DAYANGCO,PAULINO JR ROMANOS"
     },
     {
       "Rank": "OS",
-      "O/B": "4.0",
+      "O/B": "15.0",
       "Name": "PADILLA, GEISLER LOUISE GUIANG"
     },
     {
       "Rank": "FT",
-      "O/B": "5.0",
-      "Name": "ALFONSO,RONEL ALVAREZ"
+      "O/B": "15.0",
+      "Name": "ALFONSO, RONEL ALVAREZ"
     },
     {
       "Rank": "MM",
-      "O/B": "4.0",
+      "O/B": "15.0",
       "Name": "SALEN, GEORGE CANARIA"
     },
     {
       "Rank": "JMM",
-      "O/B": "93.0",
+      "O/B": "104.0",
       "Name": "PAGUNTALAN,MIKEL JAN NAMORA"
     },
     {
       "Rank": "CA",
-      "O/B": "93.0",
+      "O/B": "104.0",
       "Name": "SUPRIATNA,EPI"
     }
   ]

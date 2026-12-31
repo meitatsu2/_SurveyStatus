@@ -1,112 +1,112 @@
 {
   "scode": "PRBT",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "total_records": 21,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "25.0",
+      "O/B": "36.0",
       "Name": "曾天佑"
     },
     {
       "Rank": "1O",
-      "O/B": "143.0",
+      "O/B": "154.0",
       "Name": "張家瑞"
     },
     {
       "Rank": "2O",
-      "O/B": "143.0",
+      "O/B": "154.0",
       "Name": "蘇育萱"
     },
     {
       "Rank": "3O",
-      "O/B": "107.0",
-      "Name": "陳閩昌"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "53.0",
+      "O/B": "64.0",
       "Name": "陳彥旭"
     },
     {
+      "Rank": "3O",
+      "O/B": "118.0",
+      "Name": "陳閩昌"
+    },
+    {
       "Rank": "CE",
-      "O/B": "45.0",
+      "O/B": "56.0",
       "Name": "許天財"
     },
     {
       "Rank": "2E",
-      "O/B": "107.0",
+      "O/B": "118.0",
       "Name": "蘇明族"
     },
     {
       "Rank": "3E",
-      "O/B": "143.0",
+      "O/B": "154.0",
       "Name": "李玟鋒"
     },
     {
       "Rank": "4E",
-      "O/B": "143.0",
-      "Name": "陳品樺"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "13.0",
+      "O/B": "24.0",
       "Name": "許登傑"
     },
     {
+      "Rank": "4E",
+      "O/B": "154.0",
+      "Name": "陳品樺"
+    },
+    {
       "Rank": "T5E",
-      "O/B": "143.0",
+      "O/B": "154.0",
       "Name": "李厚賢"
     },
     {
       "Rank": "BS",
-      "O/B": "34.0",
+      "O/B": "45.0",
       "Name": "翁祥偉"
     },
     {
       "Rank": "AB",
-      "O/B": "14.0",
-      "Name": "ADAZA,RALPH CARBALLO"
+      "O/B": "25.0",
+      "Name": "CAGAS,RHEYNAN CANETE"
     },
     {
       "Rank": "AB",
-      "O/B": "96.0",
+      "O/B": "107.0",
       "Name": "謝安清"
     },
     {
       "Rank": "AB",
-      "O/B": "79.0",
+      "O/B": "2.0",
+      "Name": "黃子耀"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "25.0",
+      "Name": "ADAZA,RALPH CARBALLO"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "90.0",
       "Name": "黃建銘"
     },
     {
-      "Rank": "AB",
-      "O/B": "89.0",
-      "Name": "CALAMBA,JAPHET JUNIO"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "14.0",
-      "Name": "CAGAS,RHEYNAN CANETE"
-    },
-    {
       "Rank": "OS",
-      "O/B": "107.0",
+      "O/B": "118.0",
       "Name": "林育民"
     },
     {
       "Rank": "FT",
-      "O/B": "184.0",
-      "Name": "LLAGAS,JASON RIVERA"
+      "O/B": "2.0",
+      "Name": "REGADIO, GEMWEL MACAS"
     },
     {
       "Rank": "MM",
-      "O/B": "88.0",
+      "O/B": "99.0",
       "Name": "游冠廷"
     },
     {
       "Rank": "CA",
-      "O/B": "184.0",
-      "Name": "邱大城"
+      "O/B": "2.0",
+      "Name": "王祖源"
     }
   ]
 }

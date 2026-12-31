@@ -1,7 +1,7 @@
 {
   "scode": "MODL",
-  "last_updated": "2026-12-28",
-  "total_records": 32,
+  "last_updated": "2026-12-31",
+  "total_records": 33,
   "records": [
     {
       "Line": "AUE",
@@ -104,79 +104,86 @@
     {
       "Line": "BEX",
       "Voyage": "005E",
+      "Port Calling": "GRPIR A",
+      "ETA Date/Time": "20261223/0845 (三)",
+      "ETD Date/Time": "20261223/1415"
+    },
+    {
+      "Line": "BEX",
+      "Voyage": "005E",
       "Port Calling": "GRPIR B",
-      "ETA Date/Time": "20261227/0700 (日)",
-      "ETD Date/Time": "20261229/1500"
+      "ETA Date/Time": "20270101/2300 (五)",
+      "ETD Date/Time": "20270105/1500"
     },
     {
       "Line": "BEX",
       "Voyage": "005E",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20261231/2200 (四)",
-      "ETD Date/Time": "20270101/1800"
+      "ETA Date/Time": "20270106/2200 (三)",
+      "ETD Date/Time": "20270107/1800"
     },
     {
       "Line": "BEX",
       "Voyage": "005E",
       "Port Calling": "MYPKL",
-      "ETA Date/Time": "20270117/0200 (日)",
-      "ETD Date/Time": "20270118/0600"
+      "ETA Date/Time": "20270119/0000 (二)",
+      "ETD Date/Time": "20270120/2200"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "CNSHG",
-      "ETA Date/Time": "20270124/1600 (日)",
-      "ETD Date/Time": "20270125/1800"
+      "ETA Date/Time": "20270126/1400 (二)",
+      "ETD Date/Time": "20270127/0400"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "CNNBO",
-      "ETA Date/Time": "20270127/0100 (三)",
-      "ETD Date/Time": "20270128/0100"
+      "ETA Date/Time": "20270127/2300 (三)",
+      "ETD Date/Time": "20270129/0700"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "CNXSM",
-      "ETA Date/Time": "20270129/1800 (五)",
-      "ETD Date/Time": "20270130/1000"
+      "ETA Date/Time": "20270130/1500 (六)",
+      "ETD Date/Time": "20270131/1400"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "CNXHK",
-      "ETA Date/Time": "20270131/1500 (日)",
-      "ETD Date/Time": "20270201/1500"
+      "ETA Date/Time": "20270201/1300 (一)",
+      "ETD Date/Time": "20270202/1600"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "CNXTH",
-      "ETA Date/Time": "20270202/0300 (二)",
-      "ETD Date/Time": "20270202/1900"
+      "ETA Date/Time": "20270203/0000 (三)",
+      "ETD Date/Time": "20270204/0000"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "VNVUU",
-      "ETA Date/Time": "20270206/0300 (六)",
-      "ETD Date/Time": "20270206/1700"
+      "ETA Date/Time": "20270207/0100 (日)",
+      "ETD Date/Time": "20270207/1700"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "SGSGP",
-      "ETA Date/Time": "20270208/2200 (一)",
-      "ETD Date/Time": "20270209/1800"
+      "ETA Date/Time": "20270209/2000 (二)",
+      "ETD Date/Time": "20270210/2200"
     },
     {
       "Line": "BEX",
       "Voyage": "006W",
       "Port Calling": "EGSUZ",
-      "ETA Date/Time": "20270224/2200 (三)",
-      "ETD Date/Time": "20270225/1600"
+      "ETA Date/Time": "20270218/0030 (四)",
+      "ETD Date/Time": "20270219/0030"
     },
     {
       "Line": "BEX",

@@ -1,136 +1,146 @@
 {
   "scode": "MEMO",
-  "last_updated": "2026-12-28",
-  "total_records": 26,
+  "last_updated": "2026-12-31",
+  "total_records": 28,
   "records": [
     {
       "Rank": "MS",
-      "O/B": "107.0",
+      "O/B": "118.0",
       "Name": "黃盈智"
     },
     {
       "Rank": "1O",
-      "O/B": "229.0",
+      "O/B": "240.0",
       "Name": "李尚恒"
     },
     {
+      "Rank": "1O",
+      "O/B": "5.0",
+      "Name": "左　銳"
+    },
+    {
       "Rank": "2O",
-      "O/B": "224.0",
+      "O/B": "235.0",
       "Name": "陳　鵬"
     },
     {
       "Rank": "3O",
-      "O/B": "44.0",
-      "Name": "胡　簫"
-    },
-    {
-      "Rank": "3O",
-      "O/B": "172.0",
+      "O/B": "183.0",
       "Name": "周伯諺"
     },
     {
+      "Rank": "3O",
+      "O/B": "56.0",
+      "Name": "胡　簫"
+    },
+    {
       "Rank": "DC",
-      "O/B": "104.0",
+      "O/B": "115.0",
       "Name": "趙　琿"
     },
     {
       "Rank": "CE",
-      "O/B": "173.0",
+      "O/B": "5.0",
+      "Name": "劉宇祥"
+    },
+    {
+      "Rank": "CE",
+      "O/B": "184.0",
       "Name": "王　泉"
     },
     {
       "Rank": "2E",
-      "O/B": "229.0",
-      "Name": "車亦勳"
+      "O/B": "5.0",
+      "Name": "劉　亞"
     },
     {
       "Rank": "3E",
-      "O/B": "58.0",
+      "O/B": "69.0",
       "Name": "葉宜進"
     },
     {
       "Rank": "4E",
-      "O/B": "58.0",
-      "Name": "韓青松"
-    },
-    {
-      "Rank": "4E",
-      "O/B": "58.0",
+      "O/B": "69.0",
       "Name": "胡建強"
     },
     {
+      "Rank": "4E",
+      "O/B": "69.0",
+      "Name": "韓青松"
+    },
+    {
       "Rank": "EC",
-      "O/B": "125.0",
+      "O/B": "136.0",
       "Name": "ARABE,KEVIN CARL LAWAG"
     },
     {
       "Rank": "EC",
-      "O/B": "125.0",
+      "O/B": "136.0",
       "Name": "AQUINO,MATTHEW LOUIS DE VERA"
     },
     {
       "Rank": "BS",
-      "O/B": "233.0",
-      "Name": "ILAGAN,JOHN CHESTER PENARUBIA"
+      "O/B": "5.0",
+      "Name": "許志賢"
     },
     {
       "Rank": "AB",
-      "O/B": "58.0",
-      "Name": "黃柏森"
-    },
-    {
-      "Rank": "AB",
-      "O/B": "42.0",
+      "O/B": "54.0",
       "Name": "張海波"
     },
     {
       "Rank": "AB",
-      "O/B": "58.0",
-      "Name": "黃國良"
+      "O/B": "54.0",
+      "Name": "武曉辰"
     },
     {
       "Rank": "AB",
-      "O/B": "168.0",
+      "O/B": "179.0",
       "Name": "羅　旋"
     },
     {
       "Rank": "AB",
-      "O/B": "42.0",
+      "O/B": "69.0",
+      "Name": "黃柏森"
+    },
+    {
+      "Rank": "AB",
+      "O/B": "54.0",
       "Name": "張豔飛"
     },
     {
       "Rank": "AB",
-      "O/B": "42.0",
-      "Name": "武曉辰"
+      "O/B": "69.0",
+      "Name": "黃國良"
     },
     {
       "Rank": "OS",
-      "O/B": "58.0",
+      "O/B": "69.0",
       "Name": "PAGUIRIGAN,BRAINER JAMES CAUSAPIN"
     },
     {
       "Rank": "FT",
-      "O/B": "42.0",
+      "O/B": "54.0",
       "Name": "鄭嘉龍"
     },
     {
       "Rank": "MM",
-      "O/B": "104.0",
-      "Name": "喬永生"
-    },
-    {
-      "Rank": "MM",
-      "O/B": "42.0",
+      "O/B": "54.0",
       "Name": "李慶凱"
     },
     {
       "Rank": "MM",
-      "O/B": "168.0",
+      "O/B": "115.0",
+      "Name": "喬永生"
+    },
+    {
+      "Rank": "MM",
+      "O/B": "179.0",
       "Name": "劉祖彬"
     },
     {
       "Rank": "CA",
-      "O/B": "42.0",
+      "O/B": "54.0",
       "Name": "王學福"
     }
   ]

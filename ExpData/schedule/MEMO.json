@@ -1,15 +1,8 @@
 {
   "scode": "MEMO",
-  "last_updated": "2026-12-28",
-  "total_records": 19,
+  "last_updated": "2026-12-31",
+  "total_records": 18,
   "records": [
-    {
-      "Line": "OGWC",
-      "Voyage": "0024-013W",
-      "Port Calling": "USLAX",
-      "ETA Date/Time": "20260925/0600 (五)",
-      "ETD Date/Time": "20260929/1820"
-    },
     {
       "Line": "OGWC",
       "Voyage": "0024-013W",
@@ -77,43 +70,43 @@
       "Line": "HTW",
       "Voyage": "1479-014W",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20261227/0800 (日)",
-      "ETD Date/Time": "20261228/2200"
+      "ETA Date/Time": "20261227/0645 (日)",
+      "ETD Date/Time": "20261229/0223"
     },
     {
       "Line": "OGWC",
       "Voyage": "0028-015E",
       "Port Calling": "THLCH",
-      "ETA Date/Time": "20270101/1700 (五)",
-      "ETD Date/Time": "20270103/0300"
+      "ETA Date/Time": "20270101/1900 (五)",
+      "ETD Date/Time": "20270103/1000"
     },
     {
       "Line": "OGWC",
       "Voyage": "0028-015E",
       "Port Calling": "VNVUU",
-      "ETA Date/Time": "20270104/1800 (一)",
-      "ETD Date/Time": "20270105/1400"
+      "ETA Date/Time": "20270105/0100 (二)",
+      "ETD Date/Time": "20270105/2100"
     },
     {
       "Line": "OGWC",
       "Voyage": "0028-015E",
       "Port Calling": "TWTPE",
-      "ETA Date/Time": "20270108/1500 (五)",
-      "ETD Date/Time": "20270109/0500"
+      "ETA Date/Time": "20270108/2200 (五)",
+      "ETD Date/Time": "20270109/1200"
     },
     {
       "Line": "OGWC",
       "Voyage": "0028-015E",
       "Port Calling": "TWKSG",
-      "ETA Date/Time": "20270109/1900 (六)",
-      "ETD Date/Time": "20270111/0100"
+      "ETA Date/Time": "20270110/0200 (日)",
+      "ETD Date/Time": "20270111/0800"
     },
     {
       "Line": "OGWC",
       "Voyage": "0028-015E",
       "Port Calling": "CNYYT",
-      "ETA Date/Time": "20270112/0200 (二)",
-      "ETD Date/Time": "20270113/1400"
+      "ETA Date/Time": "20270112/0800 (二)",
+      "ETD Date/Time": "20270113/2000"
     },
     {
       "Line": "OGWC",
